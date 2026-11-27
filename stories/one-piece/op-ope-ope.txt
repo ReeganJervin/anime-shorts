@@ -1,0 +1,72 @@
+# ============================================================
+#  One Piece: Ope Ope no Mi Explained (~55-60 s, vertical, manga style)
+#  Episode 04 - Devil Fruit Series
+#  Focus: The Ope Ope no Mi (Op-Op Fruit), Paramecia type,
+#  wielded by Trafalgar D. Water Law. ROOM, Shambles, Amputate,
+#  Takt, K-ROOM, R-ROOM, and stamina drawback.
+# ============================================================
+
+title: Ope Ope no Mi Explained
+anime: One Piece
+scenes: op-ope-ope
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: suspense
+cover: "Op-Op" in line 2
+cover text: "OP-OP FRUIT / *OPE OPE NO MI*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+In One Piece, one Devil Fruit turns the battlefield into an *operating room!*
+This is the *Ope Ope no Mi* — the *Op-Op Fruit,* eaten by *Trafalgar D. Water Law!*
+It's a *Paramecia-type* Devil Fruit that allows Law to create a special space called *ROOM.*
+Inside this sphere, Law can control the position of people and objects — with *Shambles,* he can instantly *swap* their locations!
+With *Amputate,* he can slice targets apart without the *usual injury!*
+And with *Takt,* he can lift and control *massive objects!*
+His awakened ability, *K-ROOM,* coats his sword so it passes through solid targets and strikes from the *inside!*
+And with *R-ROOM,* he can attach a room to a target and apply *special effects!*
+But these incredible abilities come at a cost: they consume enormous amounts of *stamina!*
+The power to operate on *space itself* — that's the terrifying ability of the *Op-Op Fruit!*
+
+youtube title: Law's Op-Op Fruit Explained ⚔️ | Ope Ope no Mi
+
+youtube description:
+The Ope Ope no Mi — Op-Op Fruit — is a powerful Paramecia Devil Fruit used by Trafalgar D. Water Law, the Surgeon of Death.
+
+Inside his special operating space called ROOM, Law can manipulate people and objects, swap their positions, spatially slice targets, and perform incredible surgical techniques.
+
+His awakening introduces K-ROOM and R-ROOM, taking his spatial abilities even further — but at a massive stamina cost.
+
+Discover the powers and techniques of the Op-Op Fruit!
+
+🍈 One Piece Devil Fruits Explained
+⚔️ Ope Ope no Mi — Op-Op Fruit
+👤 Trafalgar D. Water Law
+
+Follow {handle} for more anime powers, explained.
+
+#OnePiece #TrafalgarLaw #OpeOpeNoMi #DevilFruit #AnimeExplained #OnePieceShorts
+
+{music credit}
+
+youtube tags: one piece, trafalgar law, ope ope no mi, op op fruit, trafalgar d water law, devil fruit, paramecia devil fruit, room, shambles, amputate, k-room, r-room, one piece explained, anime explained, one piece shorts
+
+instagram caption:
+⚔️ The Op-Op Fruit!
+
+The Ope Ope no Mi allows Trafalgar D. Water Law to create ROOM — a special space where he can manipulate people and objects like a surgeon!
+
+From Shambles to Amputate and his awakened K-ROOM…
+
+Law can turn the entire battlefield into his operating room.
+
+But his strongest techniques consume huge amounts of stamina!
+
+🍈 One Piece Devil Fruits Explained
+⚔️ Ope Ope no Mi — Op-Op Fruit
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #OnePiece #TrafalgarLaw #OpeOpeNoMi #DevilFruit #AnimeReels

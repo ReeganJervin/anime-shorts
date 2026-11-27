@@ -1,0 +1,1026 @@
+{
+ "duration": 55.577,
+ "voiceKey": "9da2b8ae",
+ "lines": [
+  "Shadow Clones let Naruto multiply his training in a single afternoon.",
+  "Unlike a basic clone, a Shadow Clone is a solid copy that can think, fight, and use jutsu.",
+  "The user's available chakra is divided between the original and every clone.",
+  "That's why the Multiple Shadow Clone Technique is forbidden. Creating too many clones can drain a ninja dangerously fast.",
+  "But Naruto has enormous chakra reserves, allowing him to create hundreds of clones.",
+  "Shadow Clones disappear when they take enough damage, vanishing in a puff of smoke.",
+  "Here's the secret: when a clone disappears, its memories and experience return to the original.",
+  "Kakashi used this trick to help Naruto train with many clones at once, multiplying his learning experience.",
+  "But their fatigue comes back too, so pushing too hard can wear Naruto out.",
+  "Next: the Flying Thunder God, the jutsu behind Minato's legendary speed."
+ ],
+ "words": [
+  {
+   "text": "Shadow",
+   "line": 0,
+   "start": 0,
+   "end": 0.453,
+   "key": true
+  },
+  {
+   "text": "Clones",
+   "line": 0,
+   "start": 0.453,
+   "end": 0.906,
+   "key": false
+  },
+  {
+   "text": "let",
+   "line": 0,
+   "start": 0.906,
+   "end": 1.189,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 0,
+   "start": 1.189,
+   "end": 1.642,
+   "key": false
+  },
+  {
+   "text": "multiply",
+   "line": 0,
+   "start": 1.642,
+   "end": 2.208,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 0,
+   "start": 2.208,
+   "end": 2.492,
+   "key": false
+  },
+  {
+   "text": "training",
+   "line": 0,
+   "start": 2.492,
+   "end": 3.058,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 0,
+   "start": 3.058,
+   "end": 3.284,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 3.284,
+   "end": 3.454,
+   "key": false
+  },
+  {
+   "text": "single",
+   "line": 0,
+   "start": 3.454,
+   "end": 3.907,
+   "key": false
+  },
+  {
+   "text": "afternoon.",
+   "line": 0,
+   "start": 3.907,
+   "end": 4.53,
+   "key": true
+  },
+  {
+   "text": "Unlike",
+   "line": 1,
+   "start": 4.895,
+   "end": 5.279,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 5.279,
+   "end": 5.424,
+   "key": false
+  },
+  {
+   "text": "basic",
+   "line": 1,
+   "start": 5.424,
+   "end": 5.76,
+   "key": false
+  },
+  {
+   "text": "clone,",
+   "line": 1,
+   "start": 5.76,
+   "end": 6.241,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 6.241,
+   "end": 6.385,
+   "key": false
+  },
+  {
+   "text": "Shadow",
+   "line": 1,
+   "start": 6.385,
+   "end": 6.769,
+   "key": false
+  },
+  {
+   "text": "Clone",
+   "line": 1,
+   "start": 6.769,
+   "end": 7.106,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 1,
+   "start": 7.106,
+   "end": 7.298,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 7.298,
+   "end": 7.442,
+   "key": false
+  },
+  {
+   "text": "solid",
+   "line": 1,
+   "start": 7.442,
+   "end": 7.779,
+   "key": true
+  },
+  {
+   "text": "copy",
+   "line": 1,
+   "start": 7.779,
+   "end": 8.067,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 1,
+   "start": 8.067,
+   "end": 8.355,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 1,
+   "start": 8.355,
+   "end": 8.596,
+   "key": false
+  },
+  {
+   "text": "think,",
+   "line": 1,
+   "start": 8.596,
+   "end": 9.076,
+   "key": false
+  },
+  {
+   "text": "fight,",
+   "line": 1,
+   "start": 9.076,
+   "end": 9.557,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 1,
+   "start": 9.557,
+   "end": 9.797,
+   "key": false
+  },
+  {
+   "text": "use",
+   "line": 1,
+   "start": 9.797,
+   "end": 10.038,
+   "key": false
+  },
+  {
+   "text": "jutsu.",
+   "line": 1,
+   "start": 10.038,
+   "end": 10.374,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 2,
+   "start": 10.739,
+   "end": 11,
+   "key": false
+  },
+  {
+   "text": "user's",
+   "line": 2,
+   "start": 11,
+   "end": 11.366,
+   "key": false
+  },
+  {
+   "text": "available",
+   "line": 2,
+   "start": 11.366,
+   "end": 11.94,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 2,
+   "start": 11.94,
+   "end": 12.358,
+   "key": true
+  },
+  {
+   "text": "is",
+   "line": 2,
+   "start": 12.358,
+   "end": 12.567,
+   "key": false
+  },
+  {
+   "text": "divided",
+   "line": 2,
+   "start": 12.567,
+   "end": 13.037,
+   "key": false
+  },
+  {
+   "text": "between",
+   "line": 2,
+   "start": 13.037,
+   "end": 13.507,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 13.507,
+   "end": 13.768,
+   "key": false
+  },
+  {
+   "text": "original",
+   "line": 2,
+   "start": 13.768,
+   "end": 14.29,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 14.29,
+   "end": 14.551,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 2,
+   "start": 14.551,
+   "end": 14.916,
+   "key": false
+  },
+  {
+   "text": "clone.",
+   "line": 2,
+   "start": 14.916,
+   "end": 15.282,
+   "key": false
+  },
+  {
+   "text": "That's",
+   "line": 3,
+   "start": 15.647,
+   "end": 15.971,
+   "key": false
+  },
+  {
+   "text": "why",
+   "line": 3,
+   "start": 15.971,
+   "end": 16.202,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 16.202,
+   "end": 16.433,
+   "key": false
+  },
+  {
+   "text": "Multiple",
+   "line": 3,
+   "start": 16.433,
+   "end": 16.895,
+   "key": false
+  },
+  {
+   "text": "Shadow",
+   "line": 3,
+   "start": 16.895,
+   "end": 17.265,
+   "key": false
+  },
+  {
+   "text": "Clone",
+   "line": 3,
+   "start": 17.265,
+   "end": 17.588,
+   "key": false
+  },
+  {
+   "text": "Technique",
+   "line": 3,
+   "start": 17.588,
+   "end": 18.097,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 3,
+   "start": 18.097,
+   "end": 18.282,
+   "key": false
+  },
+  {
+   "text": "forbidden.",
+   "line": 3,
+   "start": 18.282,
+   "end": 18.79,
+   "key": true
+  },
+  {
+   "text": "Creating",
+   "line": 3,
+   "start": 19.09,
+   "end": 19.627,
+   "key": false
+  },
+  {
+   "text": "too",
+   "line": 3,
+   "start": 19.627,
+   "end": 19.895,
+   "key": false
+  },
+  {
+   "text": "many",
+   "line": 3,
+   "start": 19.895,
+   "end": 20.217,
+   "key": false
+  },
+  {
+   "text": "clones",
+   "line": 3,
+   "start": 20.217,
+   "end": 20.646,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 20.646,
+   "end": 20.914,
+   "key": false
+  },
+  {
+   "text": "drain",
+   "line": 3,
+   "start": 20.914,
+   "end": 21.29,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 21.29,
+   "end": 21.451,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 3,
+   "start": 21.451,
+   "end": 21.827,
+   "key": false
+  },
+  {
+   "text": "dangerously",
+   "line": 3,
+   "start": 21.827,
+   "end": 22.524,
+   "key": false
+  },
+  {
+   "text": "fast.",
+   "line": 3,
+   "start": 22.524,
+   "end": 22.846,
+   "key": true
+  },
+  {
+   "text": "But",
+   "line": 4,
+   "start": 23.211,
+   "end": 23.469,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 4,
+   "start": 23.469,
+   "end": 23.882,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 4,
+   "start": 23.882,
+   "end": 24.139,
+   "key": false
+  },
+  {
+   "text": "enormous",
+   "line": 4,
+   "start": 24.139,
+   "end": 24.655,
+   "key": true
+  },
+  {
+   "text": "chakra",
+   "line": 4,
+   "start": 24.655,
+   "end": 25.068,
+   "key": false
+  },
+  {
+   "text": "reserves,",
+   "line": 4,
+   "start": 25.068,
+   "end": 25.738,
+   "key": false
+  },
+  {
+   "text": "allowing",
+   "line": 4,
+   "start": 25.738,
+   "end": 26.254,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 4,
+   "start": 26.254,
+   "end": 26.512,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 4,
+   "start": 26.512,
+   "end": 26.719,
+   "key": false
+  },
+  {
+   "text": "create",
+   "line": 4,
+   "start": 26.719,
+   "end": 27.131,
+   "key": false
+  },
+  {
+   "text": "hundreds",
+   "line": 4,
+   "start": 27.131,
+   "end": 27.647,
+   "key": true
+  },
+  {
+   "text": "of",
+   "line": 4,
+   "start": 27.647,
+   "end": 27.853,
+   "key": false
+  },
+  {
+   "text": "clones.",
+   "line": 4,
+   "start": 27.853,
+   "end": 28.266,
+   "key": false
+  },
+  {
+   "text": "Shadow",
+   "line": 5,
+   "start": 28.631,
+   "end": 28.997,
+   "key": false
+  },
+  {
+   "text": "Clones",
+   "line": 5,
+   "start": 28.997,
+   "end": 29.363,
+   "key": false
+  },
+  {
+   "text": "disappear",
+   "line": 5,
+   "start": 29.363,
+   "end": 29.866,
+   "key": false
+  },
+  {
+   "text": "when",
+   "line": 5,
+   "start": 29.866,
+   "end": 30.141,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 5,
+   "start": 30.141,
+   "end": 30.416,
+   "key": false
+  },
+  {
+   "text": "take",
+   "line": 5,
+   "start": 30.416,
+   "end": 30.69,
+   "key": false
+  },
+  {
+   "text": "enough",
+   "line": 5,
+   "start": 30.69,
+   "end": 31.056,
+   "key": false
+  },
+  {
+   "text": "damage,",
+   "line": 5,
+   "start": 31.056,
+   "end": 31.559,
+   "key": true
+  },
+  {
+   "text": "vanishing",
+   "line": 5,
+   "start": 31.559,
+   "end": 32.063,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 5,
+   "start": 32.063,
+   "end": 32.246,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 32.246,
+   "end": 32.383,
+   "key": false
+  },
+  {
+   "text": "puff",
+   "line": 5,
+   "start": 32.383,
+   "end": 32.658,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 5,
+   "start": 32.658,
+   "end": 32.841,
+   "key": false
+  },
+  {
+   "text": "smoke.",
+   "line": 5,
+   "start": 32.841,
+   "end": 33.161,
+   "key": true
+  },
+  {
+   "text": "Here's",
+   "line": 6,
+   "start": 33.526,
+   "end": 33.868,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 33.868,
+   "end": 34.111,
+   "key": false
+  },
+  {
+   "text": "secret:",
+   "line": 6,
+   "start": 34.111,
+   "end": 34.648,
+   "key": false
+  },
+  {
+   "text": "when",
+   "line": 6,
+   "start": 34.648,
+   "end": 34.941,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 34.941,
+   "end": 35.087,
+   "key": false
+  },
+  {
+   "text": "clone",
+   "line": 6,
+   "start": 35.087,
+   "end": 35.429,
+   "key": false
+  },
+  {
+   "text": "disappears,",
+   "line": 6,
+   "start": 35.429,
+   "end": 36.161,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 6,
+   "start": 36.161,
+   "end": 36.404,
+   "key": false
+  },
+  {
+   "text": "memories",
+   "line": 6,
+   "start": 36.404,
+   "end": 36.892,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 6,
+   "start": 36.892,
+   "end": 37.136,
+   "key": false
+  },
+  {
+   "text": "experience",
+   "line": 6,
+   "start": 37.136,
+   "end": 37.722,
+   "key": false
+  },
+  {
+   "text": "return",
+   "line": 6,
+   "start": 37.722,
+   "end": 38.112,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 38.112,
+   "end": 38.307,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 38.307,
+   "end": 38.551,
+   "key": false
+  },
+  {
+   "text": "original.",
+   "line": 6,
+   "start": 38.551,
+   "end": 39.039,
+   "key": true
+  },
+  {
+   "text": "Kakashi",
+   "line": 7,
+   "start": 39.404,
+   "end": 39.863,
+   "key": false
+  },
+  {
+   "text": "used",
+   "line": 7,
+   "start": 39.863,
+   "end": 40.169,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 7,
+   "start": 40.169,
+   "end": 40.474,
+   "key": false
+  },
+  {
+   "text": "trick",
+   "line": 7,
+   "start": 40.474,
+   "end": 40.831,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 40.831,
+   "end": 41.035,
+   "key": false
+  },
+  {
+   "text": "help",
+   "line": 7,
+   "start": 41.035,
+   "end": 41.341,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 7,
+   "start": 41.341,
+   "end": 41.749,
+   "key": false
+  },
+  {
+   "text": "train",
+   "line": 7,
+   "start": 41.749,
+   "end": 42.105,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 7,
+   "start": 42.105,
+   "end": 42.411,
+   "key": false
+  },
+  {
+   "text": "many",
+   "line": 7,
+   "start": 42.411,
+   "end": 42.717,
+   "key": true
+  },
+  {
+   "text": "clones",
+   "line": 7,
+   "start": 42.717,
+   "end": 43.125,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 7,
+   "start": 43.125,
+   "end": 43.329,
+   "key": false
+  },
+  {
+   "text": "once,",
+   "line": 7,
+   "start": 43.329,
+   "end": 43.787,
+   "key": false
+  },
+  {
+   "text": "multiplying",
+   "line": 7,
+   "start": 43.787,
+   "end": 44.45,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 7,
+   "start": 44.45,
+   "end": 44.705,
+   "key": false
+  },
+  {
+   "text": "learning",
+   "line": 7,
+   "start": 44.705,
+   "end": 45.214,
+   "key": false
+  },
+  {
+   "text": "experience.",
+   "line": 7,
+   "start": 45.214,
+   "end": 45.826,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 8,
+   "start": 46.191,
+   "end": 46.428,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 8,
+   "start": 46.428,
+   "end": 46.76,
+   "key": false
+  },
+  {
+   "text": "fatigue",
+   "line": 8,
+   "start": 46.76,
+   "end": 47.186,
+   "key": true
+  },
+  {
+   "text": "comes",
+   "line": 8,
+   "start": 47.186,
+   "end": 47.518,
+   "key": false
+  },
+  {
+   "text": "back",
+   "line": 8,
+   "start": 47.518,
+   "end": 47.803,
+   "key": false
+  },
+  {
+   "text": "too,",
+   "line": 8,
+   "start": 47.803,
+   "end": 48.182,
+   "key": false
+  },
+  {
+   "text": "so",
+   "line": 8,
+   "start": 48.182,
+   "end": 48.371,
+   "key": false
+  },
+  {
+   "text": "pushing",
+   "line": 8,
+   "start": 48.371,
+   "end": 48.798,
+   "key": false
+  },
+  {
+   "text": "too",
+   "line": 8,
+   "start": 48.798,
+   "end": 49.035,
+   "key": false
+  },
+  {
+   "text": "hard",
+   "line": 8,
+   "start": 49.035,
+   "end": 49.319,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 8,
+   "start": 49.319,
+   "end": 49.556,
+   "key": false
+  },
+  {
+   "text": "wear",
+   "line": 8,
+   "start": 49.556,
+   "end": 49.841,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 8,
+   "start": 49.841,
+   "end": 50.22,
+   "key": false
+  },
+  {
+   "text": "out.",
+   "line": 8,
+   "start": 50.22,
+   "end": 50.457,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 50.822,
+   "end": 51.299,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 51.299,
+   "end": 51.564,
+   "key": false
+  },
+  {
+   "text": "Flying",
+   "line": 9,
+   "start": 51.564,
+   "end": 51.987,
+   "key": true
+  },
+  {
+   "text": "Thunder",
+   "line": 9,
+   "start": 51.987,
+   "end": 52.464,
+   "key": false
+  },
+  {
+   "text": "God,",
+   "line": 9,
+   "start": 52.464,
+   "end": 52.888,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 52.888,
+   "end": 53.152,
+   "key": false
+  },
+  {
+   "text": "jutsu",
+   "line": 9,
+   "start": 53.152,
+   "end": 53.523,
+   "key": false
+  },
+  {
+   "text": "behind",
+   "line": 9,
+   "start": 53.523,
+   "end": 53.947,
+   "key": false
+  },
+  {
+   "text": "Minato's",
+   "line": 9,
+   "start": 53.947,
+   "end": 54.424,
+   "key": false
+  },
+  {
+   "text": "legendary",
+   "line": 9,
+   "start": 54.424,
+   "end": 55.006,
+   "key": false
+  },
+  {
+   "text": "speed.",
+   "line": 9,
+   "start": 55.006,
+   "end": 55.377,
+   "key": false
+  }
+ ]
+}

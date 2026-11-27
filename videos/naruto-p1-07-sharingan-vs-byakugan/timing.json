@@ -1,0 +1,949 @@
+{
+ "duration": 55.362,
+ "voiceKey": "1d8b7ec1",
+ "lines": [
+  "The Sharingan and the Byakugan are both legendary eyes, but they see the world very differently.",
+  "The Byakugan belongs to the Hyuga clan. When it activates, veins bulge around the eyes.",
+  "It sees in almost every direction at once, with just one tiny blind spot.",
+  "It can see through obstacles and spot targets from far away.",
+  "Most importantly, it sees the chakra network inside the body, including all 361 chakra points.",
+  "The Hyuga's Gentle Fist strikes these points to disrupt an enemy's chakra flow.",
+  "The Sharingan can see chakra too, but its real strength is reading movement and copying many jutsu.",
+  "So which eye sees more? The Byakugan sees further and wider.",
+  "But the Sharingan reads what's coming, predicting moves before they land.",
+  "Next: Shadow Clones, and why Naruto learns faster with them."
+ ],
+ "words": [
+  {
+   "text": "The",
+   "line": 0,
+   "start": 0,
+   "end": 0.263,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 0,
+   "start": 0.263,
+   "end": 0.841,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 0,
+   "start": 0.841,
+   "end": 1.104,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 1.104,
+   "end": 1.367,
+   "key": false
+  },
+  {
+   "text": "Byakugan",
+   "line": 0,
+   "start": 1.367,
+   "end": 1.893,
+   "key": true
+  },
+  {
+   "text": "are",
+   "line": 0,
+   "start": 1.893,
+   "end": 2.155,
+   "key": false
+  },
+  {
+   "text": "both",
+   "line": 0,
+   "start": 2.155,
+   "end": 2.471,
+   "key": false
+  },
+  {
+   "text": "legendary",
+   "line": 0,
+   "start": 2.471,
+   "end": 3.049,
+   "key": false
+  },
+  {
+   "text": "eyes,",
+   "line": 0,
+   "start": 3.049,
+   "end": 3.522,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 0,
+   "start": 3.522,
+   "end": 3.785,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 0,
+   "start": 3.785,
+   "end": 4.1,
+   "key": false
+  },
+  {
+   "text": "see",
+   "line": 0,
+   "start": 4.1,
+   "end": 4.363,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 4.363,
+   "end": 4.626,
+   "key": false
+  },
+  {
+   "text": "world",
+   "line": 0,
+   "start": 4.626,
+   "end": 4.994,
+   "key": false
+  },
+  {
+   "text": "very",
+   "line": 0,
+   "start": 4.994,
+   "end": 5.31,
+   "key": false
+  },
+  {
+   "text": "differently.",
+   "line": 0,
+   "start": 5.31,
+   "end": 5.993,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 1,
+   "start": 6.343,
+   "end": 6.656,
+   "key": false
+  },
+  {
+   "text": "Byakugan",
+   "line": 1,
+   "start": 6.656,
+   "end": 7.282,
+   "key": false
+  },
+  {
+   "text": "belongs",
+   "line": 1,
+   "start": 7.282,
+   "end": 7.845,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 1,
+   "start": 7.845,
+   "end": 8.095,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 8.095,
+   "end": 8.408,
+   "key": false
+  },
+  {
+   "text": "Hyuga",
+   "line": 1,
+   "start": 8.408,
+   "end": 8.846,
+   "key": true
+  },
+  {
+   "text": "clan.",
+   "line": 1,
+   "start": 8.846,
+   "end": 9.222,
+   "key": false
+  },
+  {
+   "text": "When",
+   "line": 1,
+   "start": 9.522,
+   "end": 9.824,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 1,
+   "start": 9.824,
+   "end": 10.025,
+   "key": false
+  },
+  {
+   "text": "activates,",
+   "line": 1,
+   "start": 10.025,
+   "end": 10.729,
+   "key": false
+  },
+  {
+   "text": "veins",
+   "line": 1,
+   "start": 10.729,
+   "end": 11.081,
+   "key": true
+  },
+  {
+   "text": "bulge",
+   "line": 1,
+   "start": 11.081,
+   "end": 11.433,
+   "key": false
+  },
+  {
+   "text": "around",
+   "line": 1,
+   "start": 11.433,
+   "end": 11.835,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 11.835,
+   "end": 12.086,
+   "key": false
+  },
+  {
+   "text": "eyes.",
+   "line": 1,
+   "start": 12.086,
+   "end": 12.388,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 2,
+   "start": 12.738,
+   "end": 12.964,
+   "key": false
+  },
+  {
+   "text": "sees",
+   "line": 2,
+   "start": 12.964,
+   "end": 13.304,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 2,
+   "start": 13.304,
+   "end": 13.53,
+   "key": false
+  },
+  {
+   "text": "almost",
+   "line": 2,
+   "start": 13.53,
+   "end": 13.983,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 2,
+   "start": 13.983,
+   "end": 14.379,
+   "key": false
+  },
+  {
+   "text": "direction",
+   "line": 2,
+   "start": 14.379,
+   "end": 15.001,
+   "key": true
+  },
+  {
+   "text": "at",
+   "line": 2,
+   "start": 15.001,
+   "end": 15.228,
+   "key": false
+  },
+  {
+   "text": "once,",
+   "line": 2,
+   "start": 15.228,
+   "end": 15.737,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 2,
+   "start": 15.737,
+   "end": 16.076,
+   "key": false
+  },
+  {
+   "text": "just",
+   "line": 2,
+   "start": 16.076,
+   "end": 16.416,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 2,
+   "start": 16.416,
+   "end": 16.699,
+   "key": false
+  },
+  {
+   "text": "tiny",
+   "line": 2,
+   "start": 16.699,
+   "end": 17.038,
+   "key": false
+  },
+  {
+   "text": "blind",
+   "line": 2,
+   "start": 17.038,
+   "end": 17.434,
+   "key": true
+  },
+  {
+   "text": "spot.",
+   "line": 2,
+   "start": 17.434,
+   "end": 17.774,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 3,
+   "start": 18.124,
+   "end": 18.346,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 18.346,
+   "end": 18.624,
+   "key": false
+  },
+  {
+   "text": "see",
+   "line": 3,
+   "start": 18.624,
+   "end": 18.902,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 3,
+   "start": 18.902,
+   "end": 19.402,
+   "key": false
+  },
+  {
+   "text": "obstacles",
+   "line": 3,
+   "start": 19.402,
+   "end": 20.013,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 20.013,
+   "end": 20.291,
+   "key": false
+  },
+  {
+   "text": "spot",
+   "line": 3,
+   "start": 20.291,
+   "end": 20.624,
+   "key": false
+  },
+  {
+   "text": "targets",
+   "line": 3,
+   "start": 20.624,
+   "end": 21.124,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 3,
+   "start": 21.124,
+   "end": 21.458,
+   "key": false
+  },
+  {
+   "text": "far",
+   "line": 3,
+   "start": 21.458,
+   "end": 21.736,
+   "key": false
+  },
+  {
+   "text": "away.",
+   "line": 3,
+   "start": 21.736,
+   "end": 22.069,
+   "key": true
+  },
+  {
+   "text": "Most",
+   "line": 4,
+   "start": 22.419,
+   "end": 22.756,
+   "key": false
+  },
+  {
+   "text": "importantly,",
+   "line": 4,
+   "start": 22.756,
+   "end": 23.654,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 4,
+   "start": 23.654,
+   "end": 23.878,
+   "key": false
+  },
+  {
+   "text": "sees",
+   "line": 4,
+   "start": 23.878,
+   "end": 24.215,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 24.215,
+   "end": 24.496,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 4,
+   "start": 24.496,
+   "end": 24.945,
+   "key": false
+  },
+  {
+   "text": "network",
+   "line": 4,
+   "start": 24.945,
+   "end": 25.45,
+   "key": false
+  },
+  {
+   "text": "inside",
+   "line": 4,
+   "start": 25.45,
+   "end": 25.899,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 25.899,
+   "end": 26.18,
+   "key": false
+  },
+  {
+   "text": "body,",
+   "line": 4,
+   "start": 26.18,
+   "end": 26.685,
+   "key": false
+  },
+  {
+   "text": "including",
+   "line": 4,
+   "start": 26.685,
+   "end": 27.303,
+   "key": false
+  },
+  {
+   "text": "all",
+   "line": 4,
+   "start": 27.303,
+   "end": 27.583,
+   "key": false
+  },
+  {
+   "text": "361",
+   "line": 4,
+   "start": 27.583,
+   "end": 28.706,
+   "key": true
+  },
+  {
+   "text": "chakra",
+   "line": 4,
+   "start": 28.706,
+   "end": 29.155,
+   "key": false
+  },
+  {
+   "text": "points.",
+   "line": 4,
+   "start": 29.155,
+   "end": 29.604,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 5,
+   "start": 29.954,
+   "end": 30.242,
+   "key": false
+  },
+  {
+   "text": "Hyuga's",
+   "line": 5,
+   "start": 30.242,
+   "end": 30.702,
+   "key": false
+  },
+  {
+   "text": "Gentle",
+   "line": 5,
+   "start": 30.702,
+   "end": 31.162,
+   "key": true
+  },
+  {
+   "text": "Fist",
+   "line": 5,
+   "start": 31.162,
+   "end": 31.508,
+   "key": false
+  },
+  {
+   "text": "strikes",
+   "line": 5,
+   "start": 31.508,
+   "end": 32.026,
+   "key": false
+  },
+  {
+   "text": "these",
+   "line": 5,
+   "start": 32.026,
+   "end": 32.428,
+   "key": false
+  },
+  {
+   "text": "points",
+   "line": 5,
+   "start": 32.428,
+   "end": 32.889,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 5,
+   "start": 32.889,
+   "end": 33.119,
+   "key": false
+  },
+  {
+   "text": "disrupt",
+   "line": 5,
+   "start": 33.119,
+   "end": 33.637,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 5,
+   "start": 33.637,
+   "end": 33.867,
+   "key": false
+  },
+  {
+   "text": "enemy's",
+   "line": 5,
+   "start": 33.867,
+   "end": 34.327,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 5,
+   "start": 34.327,
+   "end": 34.788,
+   "key": true
+  },
+  {
+   "text": "flow.",
+   "line": 5,
+   "start": 34.788,
+   "end": 35.133,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 6,
+   "start": 35.483,
+   "end": 35.746,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 6,
+   "start": 35.746,
+   "end": 36.325,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 6,
+   "start": 36.325,
+   "end": 36.588,
+   "key": false
+  },
+  {
+   "text": "see",
+   "line": 6,
+   "start": 36.588,
+   "end": 36.851,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 6,
+   "start": 36.851,
+   "end": 37.271,
+   "key": false
+  },
+  {
+   "text": "too,",
+   "line": 6,
+   "start": 37.271,
+   "end": 37.692,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 6,
+   "start": 37.692,
+   "end": 37.955,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 6,
+   "start": 37.955,
+   "end": 38.218,
+   "key": false
+  },
+  {
+   "text": "real",
+   "line": 6,
+   "start": 38.218,
+   "end": 38.534,
+   "key": false
+  },
+  {
+   "text": "strength",
+   "line": 6,
+   "start": 38.534,
+   "end": 39.06,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 6,
+   "start": 39.06,
+   "end": 39.27,
+   "key": false
+  },
+  {
+   "text": "reading",
+   "line": 6,
+   "start": 39.27,
+   "end": 39.744,
+   "key": false
+  },
+  {
+   "text": "movement",
+   "line": 6,
+   "start": 39.744,
+   "end": 40.27,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 6,
+   "start": 40.27,
+   "end": 40.533,
+   "key": false
+  },
+  {
+   "text": "copying",
+   "line": 6,
+   "start": 40.533,
+   "end": 41.006,
+   "key": true
+  },
+  {
+   "text": "many",
+   "line": 6,
+   "start": 41.006,
+   "end": 41.322,
+   "key": false
+  },
+  {
+   "text": "jutsu.",
+   "line": 6,
+   "start": 41.322,
+   "end": 41.69,
+   "key": false
+  },
+  {
+   "text": "So",
+   "line": 7,
+   "start": 42.04,
+   "end": 42.258,
+   "key": false
+  },
+  {
+   "text": "which",
+   "line": 7,
+   "start": 42.258,
+   "end": 42.638,
+   "key": false
+  },
+  {
+   "text": "eye",
+   "line": 7,
+   "start": 42.638,
+   "end": 42.91,
+   "key": false
+  },
+  {
+   "text": "sees",
+   "line": 7,
+   "start": 42.91,
+   "end": 43.237,
+   "key": false
+  },
+  {
+   "text": "more?",
+   "line": 7,
+   "start": 43.237,
+   "end": 43.563,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 7,
+   "start": 43.863,
+   "end": 44.147,
+   "key": false
+  },
+  {
+   "text": "Byakugan",
+   "line": 7,
+   "start": 44.147,
+   "end": 44.716,
+   "key": false
+  },
+  {
+   "text": "sees",
+   "line": 7,
+   "start": 44.716,
+   "end": 45.057,
+   "key": false
+  },
+  {
+   "text": "further",
+   "line": 7,
+   "start": 45.057,
+   "end": 45.569,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 45.569,
+   "end": 45.853,
+   "key": false
+  },
+  {
+   "text": "wider.",
+   "line": 7,
+   "start": 45.853,
+   "end": 46.251,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 8,
+   "start": 46.601,
+   "end": 46.855,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 46.855,
+   "end": 47.108,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 8,
+   "start": 47.108,
+   "end": 47.666,
+   "key": false
+  },
+  {
+   "text": "reads",
+   "line": 8,
+   "start": 47.666,
+   "end": 48.021,
+   "key": false
+  },
+  {
+   "text": "what's",
+   "line": 8,
+   "start": 48.021,
+   "end": 48.376,
+   "key": false
+  },
+  {
+   "text": "coming,",
+   "line": 8,
+   "start": 48.376,
+   "end": 48.934,
+   "key": true
+  },
+  {
+   "text": "predicting",
+   "line": 8,
+   "start": 48.934,
+   "end": 49.543,
+   "key": false
+  },
+  {
+   "text": "moves",
+   "line": 8,
+   "start": 49.543,
+   "end": 49.898,
+   "key": false
+  },
+  {
+   "text": "before",
+   "line": 8,
+   "start": 49.898,
+   "end": 50.303,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 8,
+   "start": 50.303,
+   "end": 50.608,
+   "key": false
+  },
+  {
+   "text": "land.",
+   "line": 8,
+   "start": 50.608,
+   "end": 50.912,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 51.262,
+   "end": 51.736,
+   "key": false
+  },
+  {
+   "text": "Shadow",
+   "line": 9,
+   "start": 51.736,
+   "end": 52.158,
+   "key": true
+  },
+  {
+   "text": "Clones,",
+   "line": 9,
+   "start": 52.158,
+   "end": 52.738,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 9,
+   "start": 52.738,
+   "end": 53.001,
+   "key": false
+  },
+  {
+   "text": "why",
+   "line": 9,
+   "start": 53.001,
+   "end": 53.265,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 9,
+   "start": 53.265,
+   "end": 53.686,
+   "key": false
+  },
+  {
+   "text": "learns",
+   "line": 9,
+   "start": 53.686,
+   "end": 54.108,
+   "key": false
+  },
+  {
+   "text": "faster",
+   "line": 9,
+   "start": 54.108,
+   "end": 54.53,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 9,
+   "start": 54.53,
+   "end": 54.846,
+   "key": false
+  },
+  {
+   "text": "them.",
+   "line": 9,
+   "start": 54.846,
+   "end": 55.162,
+   "key": false
+  }
+ ]
+}

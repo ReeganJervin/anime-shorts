@@ -1,0 +1,53 @@
+# ============================================================
+#  {anime}: {title}   (~10 min, wide 16:9, manga style, a long YouTube video)
+#  One line about what this video explains.
+#  "chapter:" lines start a chapter: a title card on screen, and a timestamp in the YouTube description.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat {path}
+#    Watch it:            preview.bat {path}
+#    Make everything:     make-video.bat {path}
+#    Only covers + text:  make-video.bat {path} --no-video
+# ============================================================
+
+title: {title}
+anime: {anime}
+scenes: {slug}
+format: wide
+style: manga
+voice: george
+speed: 1.1
+music: suspense, tense
+cover: "payoff" in line 3
+thumbnail text: "Big *thumbnail* title"
+
+# One line = one caption line. *word* = keyword. A few lines of hook first, then the chapters (at least 3).
+script:
+Here is the *hook* that makes people stay.
+Say what the video will *cover.*
+
+chapter: The First Thing
+A *fact* about the first thing.
+And the *payoff.*
+
+chapter: The Second Thing
+A *fact* about the second thing.
+
+chapter: The Third Thing
+A *fact* about the third thing.
+Next: the *next* video.
+
+youtube title: {title} 🔥 {anime} Explained
+
+youtube description:
+One or two sentences about what the video explains.
+
+{chapters}
+
+Follow {handle} for more anime powers, explained.
+
+#anime
+
+{music credit}
+
+youtube tags: anime, anime explained, manga

@@ -1,0 +1,59 @@
+# ============================================================
+#  Naruto Phase 1, Episode 10: The Eight Gates, Power That Can Kill You   (~57 s, vertical, manga style)
+#  Last gate means death -> limiters in the chakra network -> all eight gate names (the ladder) -> power vs strain
+#  -> Lee: five gates -> Guy: all eight vs Madara -> Night Guy -> saved by Naruto's Six Paths power.
+#  Follows P1-9 (ends "Next: the Eight Gates, the technique that lets Guy and Lee push past their body's limits.");
+#  last episode of Phase 1, ends by teasing Phase 2 #11 (Rasenshuriken).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-p1-10-eight-gates.txt
+#    Watch it:            preview.bat stories\naruto\naruto-p1-10-eight-gates.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-p1-10-eight-gates.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-p1-10-eight-gates.txt --no-video
+# ============================================================
+
+title: The Eight Gates, Power That Can Kill You
+anime: Naruto
+scenes: naruto-p1-10-eight-gates
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "Death" in line 3
+cover text: "The 8th gate means *death*"
+
+# Confirmed script (the user's corrected version, word for word; keywords in *asterisks*).
+script:
+The Eight *Gates* can make a ninja unbelievably strong, but opening the last one normally means *death.*
+They're eight points in the chakra network that *limit* chakra flow to *protect* the body.
+In order, they're the Gates of *Opening,* Healing, Life, Pain, Limit, View, Wonder, and *Death.*
+Each gate releases more *power,* but puts greater *strain* on the body.
+Rock Lee opened *five* gates in the Chunin Exams, pushing his body to its *breaking* point.
+His teacher, Might *Guy,* went further and opened all eight against *Madara Uchiha.*
+The Eighth Gate, the Gate of *Death,* gave him enough power to nearly *kill* Madara Uchiha.
+It should have cost Might Guy his *life,* but Naruto Uzumaki saved him using his Six Paths *power.*
+Next: the *Rasenshuriken,* the jutsu so powerful it once hurt Naruto Uzumaki himself.
+
+youtube title: The Eight Gates: Power That Can Kill You 🔥 Naruto Explained #shorts
+
+youtube description:
+The Eight Gates explained: the eight limiters in the chakra network, every gate in order from Opening to Death, why each one strains the body more, Rock Lee's five gates in the Chunin Exams, and Might Guy opening all eight against Madara.
+
+Next: the Rasenshuriken, the jutsu so powerful it once hurt Naruto himself.
+
+Follow {handle} for more Naruto powers, explained one move at a time.
+
+#naruto #mightguy #rocklee #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, eight gates, eight inner gates, gate of death, might guy, rock lee, night guy, madara, taijutsu, naruto explained, anime explained, anime shorts
+
+instagram caption:
+The 8th gate means death. 🔥
+
+All eight gates, Rock Lee's five, and Might Guy's last stand against Madara. Next: the Rasenshuriken.
+
+Follow {handle} for more Naruto powers, explained.
+
+instagram hashtags: #naruto #mightguy #rocklee #anime #animeexplained

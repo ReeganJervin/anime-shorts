@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Julius Novachrono (Black Clover). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="wizard-king">
+  <title>Julius Novachrono</title>
+  <g inkscape:groupmode="layer" inkscape:label="Body" id="layer-body">
+    <defs><radialGradient id="bc-wk-aura" cx="50%" cy="40%" r="55%"><stop offset="0%" stop-color="#fde047" stop-opacity="0.35"></stop><stop offset="100%" stop-color="#facc15" stop-opacity="0"></stop></radialGradient></defs>
+    <g transform="translate(300 350) scale(1 1) translate(-300 -350)"><circle cx="300" cy="300" r="270" fill="url(#bc-wk-aura)"></circle><path d="M 185 268 L 70 660 L 530 660 L 415 268 Z" fill="#0f172a" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 215 320 L 165 655 M 385 320 L 435 655" stroke="#1e293b" stroke-width="8"></path><path d="M 155 280 Q 300 340 445 280 L 465 345 Q 300 405 135 345 Z" fill="#facc15" stroke="#111111" stroke-width="7"></path><rect x="266" y="245" width="68" height="55" fill="#090d16" stroke="#111111" stroke-width="5"></rect><path d="M 225 170 Q 220 260 300 282 Q 380 260 375 170 Q 370 115 300 115 Q 230 115 225 170 Z" fill="#090d16" stroke="#111111" stroke-width="7"></path><path d="M 254 196 Q 272 186 288 198 Q 272 208 254 196 Z" fill="#fde047"></path><path d="M 346 196 Q 328 186 312 198 Q 328 208 346 196 Z" fill="#fde047"></path><polygon points="226,142 242,68 276,112 300,36 324,112 358,68 374,142" fill="#facc15" stroke="#111111" stroke-width="7" stroke-linejoin="round"></polygon><circle cx="300" cy="104" r="13" fill="#60a5fa" stroke="#111111" stroke-width="4"></circle><circle cx="300" cy="100" r="4" fill="#ffffff"></circle></g>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+# ============================================================
+#  One Piece: The Three Kinds of Haki   (~38 s, vertical, manga style)
+#  One in millions -> Haki has three kinds -> Observation (Katakuri sees the future) -> Armament (black, hardened)
+#  -> Conqueror's (overpowers weaker wills) -> Luffy knocks out 50,000 at once -> question.
+#  Fact-check: Rayleigh says only one in several million people has Conqueror's Haki; Charlotte Katakuri
+#  can see a short way into the future; at Fishman Island Monkey D. Luffy knocked out about 50,000 of the
+#  New Fishman Pirates' 100,000 men with Conqueror's Haki.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\one-piece\op-three-haki.txt
+#    Watch it:            preview.bat stories\one-piece\op-three-haki.txt
+#    Make everything:     make-video.bat stories\one-piece\op-three-haki.txt
+#    Only covers + text:  make-video.bat stories\one-piece\op-three-haki.txt --no-video
+# ============================================================
+
+title: One Piece: The Three Kinds of Haki
+anime: One Piece
+scenes: op-three-haki
+style: manga
+voice: george
+speed: 1.15
+music: suspense
+cover: "enemies" in line 7
+cover text: "3 KINDS OF *HAKI*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+Only one in *millions* is born with this power.
+In *One Piece,* it's called *Haki,* and it comes in three *kinds.*
+*Observation* Haki senses people nearby and reads their next *attack.*
+Charlotte Katakuri trained it so far, he can see moments into the *future.*
+*Armament* Haki is invisible *armor.* Harden it, and your fist turns *black.*
+*Conqueror's* Haki is the rare one: it overpowers weaker *wills.*
+Monkey D. Luffy once knocked out *fifty thousand* enemies at *once.*
+If you could awaken one, which Haki would you *choose?*
+
+youtube title: The 3 Kinds of Haki Explained: Observation, Armament, Conqueror's ⚡ #shorts
+
+youtube description:
+What are the three kinds of Haki in One Piece? Observation Haki senses people and reads their next attack, and Charlotte Katakuri can even see moments into the future. Armament Haki is invisible armor that turns your fist black. Conqueror's Haki, born in only one in millions, overpowers weaker wills: Monkey D. Luffy once knocked out fifty thousand enemies at once.
+
+If you could awaken one, which Haki would you choose? Tell us in the comments.
+
+Follow {handle} for more anime powers, explained.
+
+#onepiece #haki #luffy #katakuri #anime #shorts
+
+{music credit}
+
+youtube tags: one piece, haki, three kinds of haki, observation haki, armament haki, conqueror's haki, kenbunshoku, busoshoku, haoshoku, luffy, katakuri, one piece explained, anime explained, anime shorts
+
+instagram caption:
+Only one in millions is born with it. ⚡
+
+If you could awaken one, which Haki would you choose? 👇
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #onepiece #haki #luffy #katakuri #animeexplained

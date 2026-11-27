@@ -1,0 +1,58 @@
+# ============================================================
+#  Hunter x Hunter: How Gon's Power Works   (~40 s, vertical, manga style)
+#  Nen -> water test -> Enhancer -> Jajanken (rock / paper / scissors) -> the weakness.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\hunter-x-hunter\gon-jajanken.txt
+#    Watch it:            preview.bat stories\hunter-x-hunter\gon-jajanken.txt
+#    Make everything:     make-video.bat stories\hunter-x-hunter\gon-jajanken.txt
+#    Only covers + text:  make-video.bat stories\hunter-x-hunter\gon-jajanken.txt --no-video
+# ============================================================
+
+title: How Gon's Power Works
+anime: Hunter x Hunter
+scenes: gon-jajanken
+style: manga
+voice: george
+speed: 1.0
+music: suspense
+cover: "power" in line 1
+cover text: "How *Gon's* power works"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+# The scenes react to these exact words, so check-story.bat warns you if an edit breaks one.
+script:
+How does *Gon Freecss's* power actually work?
+It all starts with *Nen,* the *life energy* every living thing gives off.
+Put Gon Freecss's aura into a glass of *water,* and the water *overflows.*
+That makes him an *Enhancer,* built to make his own body stronger.
+So he made one move. *Jajanken.* *Rock,* *paper,* *scissors.*
+*Rock* puts all his aura into one *punch.*
+*Paper* fires it as a *blast.* *Scissors* turns it into a *blade.*
+The catch? It takes time to *charge,* and it leaves his body *defenseless.*
+
+youtube title: How Gon's Power Actually Works 👊 Hunter x Hunter Explained #shorts
+
+youtube description:
+Gon's Jajanken explained in under a minute: Nen, the water test, why he's an Enhancer, and the Rock / Paper / Scissors techniques.
+
+👊 Rock = Enhancement
+✋ Paper = Emission
+✌️ Scissors = Transmutation
+
+Follow {handle} for more anime powers, explained.
+
+#hunterxhunter #gon #anime #shorts
+
+{music credit}
+
+youtube tags: hunter x hunter, hxh, gon, gon freecss, jajanken, nen, nen explained, enhancer, hunter x hunter explained, anime explained, anime shorts, manga
+
+instagram caption:
+How does Gon's power actually work? 👊✋✌️
+
+Nen → water test → Enhancer → Jajanken. And the one weakness nobody talks about.
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #hunterxhunter #gon #jajanken #anime #animeexplained

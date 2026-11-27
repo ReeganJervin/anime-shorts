@@ -1,0 +1,162 @@
+# ============================================================
+#  Naruto long video 3: Naruto's Most Powerful Techniques, and What They Cost   (~10-11 min, wide 16:9, manga style)
+#  DRAFT, waiting for the owner's fact-check. The scenes are built after the fact-check.
+#  Built from Phase 1 Episodes 8-10 and Phase 2 Episode 11, plus new material: Sage Mode, the Nine-Tails' chakra,
+#  the Reaper Death Seal and Edo Tensei (Phase 2/3 topics that have no Short yet).
+#  The thread: every technique is ordered from the cheapest price to the most terrible one.
+#  "chapter:" lines start a chapter: a title card on screen, and a timestamp in the YouTube description.
+#  Follows long video 2 (ends "Next: Naruto's most powerful techniques, and what they cost."); promises long video 4 (the Rinnegan).
+# ============================================================
+
+title: Naruto's Most Powerful Techniques, and What They Cost
+anime: Naruto
+scenes: naruto-long-03-powerful-techniques
+format: wide
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+thumbnail text: "What Their Power *Costs*"
+
+script:
+Some jutsu in Naruto are so powerful they can change the outcome of a *war.*
+One lets a single ninja become a *hundred.* Another opens a gate that ends in *death.*
+One can even pull a soul straight out of the *body.*
+But in Naruto, real power always comes with a *price.*
+Sometimes the price is *chakra.* Sometimes it's your *body.* And sometimes, it's your *life.*
+In this video, we'll go through Naruto's most powerful techniques, and exactly what each one *costs.*
+We'll start with the cheapest price, and finish with the most *terrible.*
+
+chapter: Shadow Clones
+The *Shadow* Clone Technique was created by the Second Hokage, *Tobirama* Senju.
+Unlike a basic clone, a Shadow Clone is *solid.* It can think, fight, and use *jutsu.*
+Naruto Uzumaki learned it from a forbidden *scroll,* on the night he became a *ninja.*
+The user's chakra is divided *equally* between the original and every *clone.*
+That's why the Multiple Shadow Clone Technique is *forbidden.* Too many clones can drain a ninja dangerously *fast.*
+But Naruto Uzumaki's chakra is *enormous,* thanks to his Uzumaki blood and the Nine-Tails sealed inside *him.*
+So he can create *hundreds* of clones, and still keep *fighting.*
+When a clone disappears, its *memories* and experience return to the *original.*
+Naruto Uzumaki used this to multiply his *training,* learning far faster than he could *alone.*
+But the clones' *fatigue* comes back too. Train with too many, and Naruto Uzumaki is completely *exhausted.*
+The price of Shadow Clones: your chakra, *divided,* and your exhaustion, *multiplied.*
+
+chapter: The Flying Thunder God
+Tobirama Senju also created another legendary jutsu: the *Flying* Thunder God.
+It's a space-time technique that lets the user *teleport* instantly to a special *mark.*
+The mark is a *formula,* written on an object, a surface, or even a *person.*
+Minato Namikaze, the Fourth Hokage, made it *famous.*
+He threw *three-pronged* kunai across the battlefield, and appeared wherever they *landed.*
+He could mark an enemy with a single *touch,* then return to that mark in a *flash.*
+During the Third Shinobi World War, enemy ninja were ordered to *flee* if they saw him.
+That's how he earned the name the Yellow *Flash* of the Leaf.
+Its price isn't pain. It's *preparation.*
+Without a *mark,* there's nowhere to teleport *to.*
+And it takes incredible skill and *timing* to use it in a real fight.
+
+chapter: The Rasenshuriken
+Minato Namikaze created the *Rasengan,* a spinning sphere of chakra held in the *palm.*
+He wanted to add a chakra *nature* to it, but he never *completed* it.
+Naruto Uzumaki finished what his father *started.* He added his *Wind* Release, creating the *Rasenshuriken.*
+He trained with hundreds of Shadow *Clones,* with help from Kakashi Hatake and *Yamato.*
+When it hits, it bursts into countless microscopic wind *blades.*
+They damage the target's chakra pathways at the *cellular* level.
+But at first, Naruto Uzumaki could only use it at close *range,* and the blades damaged his own *arm.*
+Tsunade warned that repeated use could permanently harm him, and *forbade* it.
+The fix came later: *Sage* Mode let him *throw* it from a distance.
+The price of the Rasenshuriken, at first: Naruto Uzumaki's own *arm.*
+
+chapter: Sage Mode
+Sage Mode lets a ninja draw on *natural* energy, the energy of the world *itself.*
+Mixed perfectly with their own chakra, it becomes *senjutsu* chakra.
+A Sage becomes stronger, faster, and can sense chakra from far *away.*
+Even their punches reach further, carried by the natural energy around *them.*
+But gathering natural energy is *dangerous.*
+The user must stay completely *still,* which is almost impossible in the middle of a *fight.*
+And if they take in too *much,* their body starts turning into a *toad,* and then into *stone.*
+Jiraiya never fully mastered it. He needed two elder toads on his *shoulders* to keep it *balanced.*
+Naruto Uzumaki found a clever *trick.* He left Shadow Clones gathering natural energy far *away.*
+When one of them disappeared, its natural energy went straight to *Naruto Uzumaki.*
+The price of Sage Mode: stillness, *risk,* and only a short time of *power.*
+
+chapter: The Nine-Tails' Chakra
+Inside Naruto Uzumaki lives the strongest of the tailed beasts, the *Nine-Tails.*
+Its chakra gives him enormous power, but at first, it wasn't his to *control.*
+When Naruto Uzumaki lost control, a cloak of red *chakra* covered his body.
+The more *tails* appeared, the more the Nine-Tails took *over.*
+At *four* tails, the chakra was so strong it *burned* Naruto Uzumaki's own skin.
+In that state, he even *wounded* Jiraiya, without knowing it.
+Using it again and again could even shorten his *life.*
+Later, Naruto Uzumaki faced the Nine-Tails *himself,* and took its chakra by *force.*
+In the end, they became *partners,* and Naruto Uzumaki learned its name: *Kurama.*
+Together, they reached a power neither could reach *alone.*
+The price was paid *early:* in pain, and in a long, hard road to *trust.*
+
+chapter: The Eight Gates
+The Eight *Gates* are eight points in the chakra network that limit chakra *flow.*
+They protect the body, by stopping it from using more power than it can *survive.*
+Opening them removes those *limits,* one by one.
+Rock Lee opened *five* gates in the Chunin Exams, pushing his body to its *breaking* point.
+At the *seventh* gate, the user's sweat turns into a blue *steam.*
+The Eighth Gate, the Gate of *Death,* gives power beyond even the Five *Kage.*
+But opening it means the body burns itself *out.*
+Might *Guy* opened it against *Madara Uchiha,* and fought in his ultimate form, Night *Guy.*
+He nearly *killed* Madara Uchiha, who said he'd never fought anyone stronger in *taijutsu.*
+Naruto Uzumaki saved Might Guy's life with his Six Paths *power,* but his leg never fully *healed.*
+The price of the Eighth Gate: your body, and almost your *life.*
+
+chapter: The Reaper Death Seal
+Some techniques don't cost your body. They cost your *soul.*
+The *Reaper* Death Seal summons the *Death* God.
+It pulls the target's soul out, and seals it inside the Death God's *stomach.*
+But the user's soul is taken *too.*
+The *Third* Hokage used it against *Orochimaru.*
+He couldn't take his whole soul, so he sealed the soul of his *arms.*
+Orochimaru could no longer use *jutsu* with them, and the Third Hokage *died.*
+Years earlier, *Minato Namikaze* had used the same seal on the *Nine-Tails.*
+He sealed half its chakra inside the Death *God,* and the other half inside his newborn son, *Naruto Uzumaki.*
+It cost Minato Namikaze his *life,* and left Naruto Uzumaki to grow up *alone.*
+
+chapter: Edo Tensei
+*Edo* Tensei, the Impure World Reincarnation, brings the dead back to *fight.*
+Like Shadow Clones and the Flying Thunder God, it was created by *Tobirama Senju.*
+It needs the *DNA* of a dead ninja, and a living human *sacrifice.*
+The dead return with endless chakra, and their bodies *rebuild* after any damage.
+They never *tire,* and they can't truly *die.*
+Orochimaru used it to bring back the First and Second *Hokage* against the Third.
+In the Fourth Shinobi World War, *Kabuto Yakushi* brought back an entire army of legendary *ninja.*
+They could only be stopped by *sealing* them, or by stopping the *caster.*
+Itachi Uchiha trapped Kabuto Yakushi in *Izanami,* and made him *release* the jutsu.
+Its price is the most terrible of all, because someone *else* pays it.
+
+chapter: The Price of Power, Ranked
+Let's line them up by what they *cost.*
+Shadow Clones cost *chakra,* and leave you exhausted.
+The Flying Thunder God costs *preparation.*
+The Rasenshuriken cost Naruto Uzumaki his *arm,* for a while.
+Sage Mode risks turning you to *stone.*
+The Nine-Tails' chakra cost Naruto Uzumaki *pain,* before it became his *strength.*
+The Eighth Gate costs your *body,* and nearly your *life.*
+The Reaper Death Seal costs your *soul.*
+And Edo Tensei costs someone *else's* life.
+In Naruto, the strongest techniques are never truly *free.*
+But one power seems to break every rule: an eye that can command life, and *death.*
+If this helped, like the video and subscribe to *Hissatsu* Anime for every power, explained one move at a time.
+Next: the *Rinnegan,* and the Six Paths of *Pain.*
+
+youtube title: Naruto's Most Powerful Jutsu and What They Cost 💀 Eight Gates, Sage Mode, Reaper Death Seal
+
+youtube description:
+Every technique in this video is ranked from the cheapest price to the most terrible: Shadow Clones, the Flying Thunder God, the Rasenshuriken, Sage Mode, the Nine-Tails' chakra, the Eight Gates, the Reaper Death Seal, and Edo Tensei. What each one does, who used it, and exactly what it costs.
+
+{chapters}
+
+Watch the Shorts: one technique at a time, on our channel.
+Next: the Rinnegan, and the Six Paths of Pain.
+
+Follow {handle} for more anime powers, explained one move at a time.
+
+#naruto #anime #jutsu
+
+{music credit}
+
+youtube tags: naruto, naruto explained, naruto jutsu, strongest jutsu, shadow clone jutsu, flying thunder god, minato, rasenshuriken, sage mode, nine tails, kurama, eight gates, might guy, night guy, reaper death seal, third hokage, edo tensei, tobirama, kabuto, anime explained

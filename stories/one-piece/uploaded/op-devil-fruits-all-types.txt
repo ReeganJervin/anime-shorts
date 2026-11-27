@@ -1,0 +1,65 @@
+# ============================================================
+#  One Piece: Devil Fruits Explained — All 3 Types (~50-55 s)
+#  Episode 00 - Devil Fruit Series
+#  Comprehensive guide to the 3 classes: Paramecia, Zoan, and Logia.
+# ============================================================
+
+title: Devil Fruits Explained: All 3 Types
+anime: One Piece
+scenes: op-devil-fruits-all-types
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: action
+cover: "Fruits" in line 2
+cover text: "DEVIL FRUITS EXPLAINED / *ALL 3 TYPES*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+What if eating a single fruit could give you *god-like powers?*
+In *One Piece,* these mystical treasures are known as *Devil Fruits.*
+One bite grants incredible *ability,* but the sea will forever reject you — you lose the power to *swim.*
+There are three main classes. First are *Paramecia* fruits, which alter the body or environment.
+Like Luffy's *rubber* body, Whitebeard's *earthquakes,* or Law's spatial *ROOM.*
+Next are *Zoan* fruits, allowing users to transform into animals and *mythical beasts.*
+Seen in Chopper, Rob Lucci's *leopard* form, and Kaido's *azure dragon.*
+And the rarest of all — *Logia* fruits, granting the power to create, control, and transform into a *natural element.*
+Like Ace becoming *fire,* Enel commanding *lightning,* or Crocodile turning into *sand.*
+From controlling earthquakes to becoming fire itself, every fruit offers a different *power.*
+Which Devil Fruit would you *choose?*
+
+youtube title: Devil Fruits Explained: All 3 Types 🍈 | One Piece
+
+youtube description:
+What are Devil Fruits in One Piece, and how do their powers work?
+
+In this introductory guide to our Devil Fruit Series, discover the three legendary classes:
+- Paramecia: Altering bodies and environments (Luffy, Whitebeard, Law)
+- Zoan: Animal and mythical transformations (Chopper, Lucci, Kaido)
+- Logia: Becoming natural elements like fire, lightning, and sand (Ace, Enel, Crocodile)
+
+Plus the ultimate curse: losing the ability to swim in the sea.
+
+Which Devil Fruit would you eat? Tell us in the comments!
+
+Follow {handle} for more anime powers, explained.
+
+#OnePiece #DevilFruit #AnimeExplained #Paramecia #Zoan #Logia #Luffy #OnePieceShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, devil fruits, devil fruit types, paramecia, zoan, logia, luffy, gomu gomu no mi, hito hito no mi, whitebeard, trafalgar law, chopper, rob lucci, kaido, ace, mera mera no mi, enel, crocodile, anime explained, one piece shorts, anime shorts
+
+instagram caption:
+DEVIL FRUITS EXPLAINED: ALL 3 TYPES! 🍈
+
+Paramecia. Zoan. Logia.
+
+God-like powers at the cost of the ocean's curse. 🌊
+
+Which Devil Fruit would you choose? 👇
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #onepiece #devilfruit #paramecia #zoan #logia

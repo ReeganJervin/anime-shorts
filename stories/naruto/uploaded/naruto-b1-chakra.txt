@@ -1,0 +1,57 @@
+# ============================================================
+#  Naruto Basics #1: How Does Chakra Work?   (~35 s, vertical, manga style)
+#  Series opener: physical + spiritual energy -> chakra network -> 361 points -> the danger.
+#  Ends by teasing Basics #2 (how chakra becomes a jutsu).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-b1-chakra.txt
+#    Watch it:            preview.bat stories\naruto\naruto-b1-chakra.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-b1-chakra.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-b1-chakra.txt --no-video
+# ============================================================
+
+title: How Does Chakra Work in Naruto?
+anime: Naruto
+scenes: naruto-b1-chakra
+style: manga
+voice: george
+speed: 1.0
+music: suspense
+cover: "chakra" in line 1
+cover text: "How *chakra* works"
+
+# Confirmed script (keywords in *asterisks*).
+script:
+Every *jutsu* in Naruto runs on one thing: *chakra.*
+But what actually *is* chakra?
+It's two types of energy *combined.*
+*Physical* energy comes from every cell in your *body.*
+*Spiritual* energy comes from your *mind* and spirit, developed through training and experience.
+A ninja *combines* them inside their body, then channels the energy through the *chakra network.*
+It flows through a network of pathways connected by *361* chakra points.
+Use too much, and you can *collapse.* Exhaust your chakra completely, and you can *die.*
+Next: how chakra transforms into a *jutsu.*
+
+youtube title: How Does Chakra Work in Naruto? 🍥 Naruto Basics #1 #shorts
+
+youtube description:
+Naruto Basics #1: what chakra actually is. Physical energy + spiritual energy, the chakra network, the 361 chakra points, and why running out can kill a ninja.
+
+Next episode: how chakra turns into a jutsu.
+
+Follow {handle} for the whole Naruto Basics series, one power at a time.
+
+#naruto #narutoshippuden #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, chakra, naruto chakra, how chakra works, naruto explained, naruto basics, jutsu, anime explained, anime shorts, manga
+
+instagram caption:
+How does chakra actually work in Naruto? 🍥
+
+Body + mind = chakra. Part 1 of Naruto Basics. Part 2: how chakra becomes a jutsu.
+
+Follow {handle} for the whole series.
+
+instagram hashtags: #naruto #narutoshippuden #chakra #anime #animeexplained

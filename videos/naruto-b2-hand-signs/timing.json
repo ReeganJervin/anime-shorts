@@ -1,0 +1,801 @@
+{
+ "duration": 49.965,
+ "voiceKey": "7e0f7e3",
+ "lines": [
+  "Why do ninja make hand signs before performing a jutsu?",
+  "Because chakra needs to be moulded and controlled to perform many techniques.",
+  "First, the ninja moulds chakra by mixing physical and spiritual energy.",
+  "Then come the hand signs. There are twelve basic signs, each named after a Chinese zodiac animal.",
+  "Each sign helps shape the chakra, almost like entering a secret code.",
+  "Snake, Ram, Monkey, Boar, Horse, Tiger. That's the sequence Sasuke uses for his Fireball Jutsu.",
+  "More complex jutsu may require more hand signs, but not every powerful technique does.",
+  "And the best ninja perform them so fast, you can barely see their hands move.",
+  "Next: the three kinds of jutsu."
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "line": 0,
+   "start": 0,
+   "end": 0.301,
+   "key": false
+  },
+  {
+   "text": "do",
+   "line": 0,
+   "start": 0.301,
+   "end": 0.541,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 0,
+   "start": 0.541,
+   "end": 0.962,
+   "key": false
+  },
+  {
+   "text": "make",
+   "line": 0,
+   "start": 0.962,
+   "end": 1.323,
+   "key": false
+  },
+  {
+   "text": "hand",
+   "line": 0,
+   "start": 1.323,
+   "end": 1.684,
+   "key": true
+  },
+  {
+   "text": "signs",
+   "line": 0,
+   "start": 1.684,
+   "end": 2.105,
+   "key": true
+  },
+  {
+   "text": "before",
+   "line": 0,
+   "start": 2.105,
+   "end": 2.586,
+   "key": false
+  },
+  {
+   "text": "performing",
+   "line": 0,
+   "start": 2.586,
+   "end": 3.308,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 3.308,
+   "end": 3.488,
+   "key": false
+  },
+  {
+   "text": "jutsu?",
+   "line": 0,
+   "start": 3.488,
+   "end": 3.909,
+   "key": true
+  },
+  {
+   "text": "Because",
+   "line": 1,
+   "start": 4.459,
+   "end": 4.968,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 1,
+   "start": 4.968,
+   "end": 5.42,
+   "key": false
+  },
+  {
+   "text": "needs",
+   "line": 1,
+   "start": 5.42,
+   "end": 5.815,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 1,
+   "start": 5.815,
+   "end": 6.041,
+   "key": false
+  },
+  {
+   "text": "be",
+   "line": 1,
+   "start": 6.041,
+   "end": 6.267,
+   "key": false
+  },
+  {
+   "text": "moulded",
+   "line": 1,
+   "start": 6.267,
+   "end": 6.776,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 1,
+   "start": 6.776,
+   "end": 7.058,
+   "key": false
+  },
+  {
+   "text": "controlled",
+   "line": 1,
+   "start": 7.058,
+   "end": 7.736,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 1,
+   "start": 7.736,
+   "end": 7.962,
+   "key": false
+  },
+  {
+   "text": "perform",
+   "line": 1,
+   "start": 7.962,
+   "end": 8.471,
+   "key": false
+  },
+  {
+   "text": "many",
+   "line": 1,
+   "start": 8.471,
+   "end": 8.81,
+   "key": false
+  },
+  {
+   "text": "techniques.",
+   "line": 1,
+   "start": 8.81,
+   "end": 9.488,
+   "key": false
+  },
+  {
+   "text": "First,",
+   "line": 2,
+   "start": 10.038,
+   "end": 10.646,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 10.646,
+   "end": 10.95,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 2,
+   "start": 10.95,
+   "end": 11.376,
+   "key": false
+  },
+  {
+   "text": "moulds",
+   "line": 2,
+   "start": 11.376,
+   "end": 11.862,
+   "key": true
+  },
+  {
+   "text": "chakra",
+   "line": 2,
+   "start": 11.862,
+   "end": 12.348,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 2,
+   "start": 12.348,
+   "end": 12.591,
+   "key": false
+  },
+  {
+   "text": "mixing",
+   "line": 2,
+   "start": 12.591,
+   "end": 13.078,
+   "key": false
+  },
+  {
+   "text": "physical",
+   "line": 2,
+   "start": 13.078,
+   "end": 13.686,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 13.686,
+   "end": 13.99,
+   "key": false
+  },
+  {
+   "text": "spiritual",
+   "line": 2,
+   "start": 13.99,
+   "end": 14.659,
+   "key": true
+  },
+  {
+   "text": "energy.",
+   "line": 2,
+   "start": 14.659,
+   "end": 15.145,
+   "key": false
+  },
+  {
+   "text": "Then",
+   "line": 3,
+   "start": 15.695,
+   "end": 16.071,
+   "key": false
+  },
+  {
+   "text": "come",
+   "line": 3,
+   "start": 16.071,
+   "end": 16.448,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 16.448,
+   "end": 16.761,
+   "key": false
+  },
+  {
+   "text": "hand",
+   "line": 3,
+   "start": 16.761,
+   "end": 17.138,
+   "key": false
+  },
+  {
+   "text": "signs.",
+   "line": 3,
+   "start": 17.138,
+   "end": 17.577,
+   "key": false
+  },
+  {
+   "text": "There",
+   "line": 3,
+   "start": 17.877,
+   "end": 18.285,
+   "key": false
+  },
+  {
+   "text": "are",
+   "line": 3,
+   "start": 18.285,
+   "end": 18.577,
+   "key": false
+  },
+  {
+   "text": "twelve",
+   "line": 3,
+   "start": 18.577,
+   "end": 19.044,
+   "key": true
+  },
+  {
+   "text": "basic",
+   "line": 3,
+   "start": 19.044,
+   "end": 19.452,
+   "key": false
+  },
+  {
+   "text": "signs,",
+   "line": 3,
+   "start": 19.452,
+   "end": 20.036,
+   "key": false
+  },
+  {
+   "text": "each",
+   "line": 3,
+   "start": 20.036,
+   "end": 20.386,
+   "key": false
+  },
+  {
+   "text": "named",
+   "line": 3,
+   "start": 20.386,
+   "end": 20.794,
+   "key": false
+  },
+  {
+   "text": "after",
+   "line": 3,
+   "start": 20.794,
+   "end": 21.202,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 21.202,
+   "end": 21.377,
+   "key": false
+  },
+  {
+   "text": "Chinese",
+   "line": 3,
+   "start": 21.377,
+   "end": 21.903,
+   "key": false
+  },
+  {
+   "text": "zodiac",
+   "line": 3,
+   "start": 21.903,
+   "end": 22.369,
+   "key": true
+  },
+  {
+   "text": "animal.",
+   "line": 3,
+   "start": 22.369,
+   "end": 22.836,
+   "key": false
+  },
+  {
+   "text": "Each",
+   "line": 4,
+   "start": 23.386,
+   "end": 23.702,
+   "key": false
+  },
+  {
+   "text": "sign",
+   "line": 4,
+   "start": 23.702,
+   "end": 24.017,
+   "key": false
+  },
+  {
+   "text": "helps",
+   "line": 4,
+   "start": 24.017,
+   "end": 24.385,
+   "key": false
+  },
+  {
+   "text": "shape",
+   "line": 4,
+   "start": 24.385,
+   "end": 24.754,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 24.754,
+   "end": 25.017,
+   "key": false
+  },
+  {
+   "text": "chakra,",
+   "line": 4,
+   "start": 25.017,
+   "end": 25.595,
+   "key": false
+  },
+  {
+   "text": "almost",
+   "line": 4,
+   "start": 25.595,
+   "end": 26.016,
+   "key": false
+  },
+  {
+   "text": "like",
+   "line": 4,
+   "start": 26.016,
+   "end": 26.332,
+   "key": false
+  },
+  {
+   "text": "entering",
+   "line": 4,
+   "start": 26.332,
+   "end": 26.858,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 26.858,
+   "end": 27.016,
+   "key": false
+  },
+  {
+   "text": "secret",
+   "line": 4,
+   "start": 27.016,
+   "end": 27.436,
+   "key": false
+  },
+  {
+   "text": "code.",
+   "line": 4,
+   "start": 27.436,
+   "end": 27.752,
+   "key": true
+  },
+  {
+   "text": "Snake,",
+   "line": 5,
+   "start": 28.302,
+   "end": 28.811,
+   "key": true
+  },
+  {
+   "text": "Ram,",
+   "line": 5,
+   "start": 28.811,
+   "end": 29.218,
+   "key": true
+  },
+  {
+   "text": "Monkey,",
+   "line": 5,
+   "start": 29.218,
+   "end": 29.777,
+   "key": true
+  },
+  {
+   "text": "Boar,",
+   "line": 5,
+   "start": 29.777,
+   "end": 30.235,
+   "key": true
+  },
+  {
+   "text": "Horse,",
+   "line": 5,
+   "start": 30.235,
+   "end": 30.744,
+   "key": true
+  },
+  {
+   "text": "Tiger.",
+   "line": 5,
+   "start": 30.744,
+   "end": 31.1,
+   "key": true
+  },
+  {
+   "text": "That's",
+   "line": 5,
+   "start": 31.4,
+   "end": 31.809,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 31.809,
+   "end": 32.101,
+   "key": false
+  },
+  {
+   "text": "sequence",
+   "line": 5,
+   "start": 32.101,
+   "end": 32.685,
+   "key": false
+  },
+  {
+   "text": "Sasuke",
+   "line": 5,
+   "start": 32.685,
+   "end": 33.153,
+   "key": false
+  },
+  {
+   "text": "uses",
+   "line": 5,
+   "start": 33.153,
+   "end": 33.503,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 5,
+   "start": 33.503,
+   "end": 33.796,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 5,
+   "start": 33.796,
+   "end": 34.088,
+   "key": false
+  },
+  {
+   "text": "Fireball",
+   "line": 5,
+   "start": 34.088,
+   "end": 34.672,
+   "key": true
+  },
+  {
+   "text": "Jutsu.",
+   "line": 5,
+   "start": 34.672,
+   "end": 35.081,
+   "key": false
+  },
+  {
+   "text": "More",
+   "line": 6,
+   "start": 35.631,
+   "end": 35.978,
+   "key": false
+  },
+  {
+   "text": "complex",
+   "line": 6,
+   "start": 35.978,
+   "end": 36.499,
+   "key": false
+  },
+  {
+   "text": "jutsu",
+   "line": 6,
+   "start": 36.499,
+   "end": 36.904,
+   "key": false
+  },
+  {
+   "text": "may",
+   "line": 6,
+   "start": 36.904,
+   "end": 37.194,
+   "key": false
+  },
+  {
+   "text": "require",
+   "line": 6,
+   "start": 37.194,
+   "end": 37.714,
+   "key": false
+  },
+  {
+   "text": "more",
+   "line": 6,
+   "start": 37.714,
+   "end": 38.062,
+   "key": false
+  },
+  {
+   "text": "hand",
+   "line": 6,
+   "start": 38.062,
+   "end": 38.409,
+   "key": false
+  },
+  {
+   "text": "signs,",
+   "line": 6,
+   "start": 38.409,
+   "end": 38.988,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 6,
+   "start": 38.988,
+   "end": 39.277,
+   "key": false
+  },
+  {
+   "text": "not",
+   "line": 6,
+   "start": 39.277,
+   "end": 39.566,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 6,
+   "start": 39.566,
+   "end": 39.971,
+   "key": false
+  },
+  {
+   "text": "powerful",
+   "line": 6,
+   "start": 39.971,
+   "end": 40.55,
+   "key": true
+  },
+  {
+   "text": "technique",
+   "line": 6,
+   "start": 40.55,
+   "end": 41.187,
+   "key": false
+  },
+  {
+   "text": "does.",
+   "line": 6,
+   "start": 41.187,
+   "end": 41.534,
+   "key": false
+  },
+  {
+   "text": "And",
+   "line": 7,
+   "start": 42.084,
+   "end": 42.345,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 42.345,
+   "end": 42.606,
+   "key": false
+  },
+  {
+   "text": "best",
+   "line": 7,
+   "start": 42.606,
+   "end": 42.92,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 7,
+   "start": 42.92,
+   "end": 43.285,
+   "key": false
+  },
+  {
+   "text": "perform",
+   "line": 7,
+   "start": 43.285,
+   "end": 43.755,
+   "key": false
+  },
+  {
+   "text": "them",
+   "line": 7,
+   "start": 43.755,
+   "end": 44.068,
+   "key": false
+  },
+  {
+   "text": "so",
+   "line": 7,
+   "start": 44.068,
+   "end": 44.277,
+   "key": false
+  },
+  {
+   "text": "fast,",
+   "line": 7,
+   "start": 44.277,
+   "end": 44.747,
+   "key": true
+  },
+  {
+   "text": "you",
+   "line": 7,
+   "start": 44.747,
+   "end": 45.009,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 7,
+   "start": 45.009,
+   "end": 45.27,
+   "key": false
+  },
+  {
+   "text": "barely",
+   "line": 7,
+   "start": 45.27,
+   "end": 45.687,
+   "key": false
+  },
+  {
+   "text": "see",
+   "line": 7,
+   "start": 45.687,
+   "end": 45.949,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 7,
+   "start": 45.949,
+   "end": 46.314,
+   "key": false
+  },
+  {
+   "text": "hands",
+   "line": 7,
+   "start": 46.314,
+   "end": 46.68,
+   "key": false
+  },
+  {
+   "text": "move.",
+   "line": 7,
+   "start": 46.68,
+   "end": 46.993,
+   "key": false
+  },
+  {
+   "text": "Next:",
+   "line": 8,
+   "start": 47.543,
+   "end": 48.056,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 48.056,
+   "end": 48.341,
+   "key": false
+  },
+  {
+   "text": "three",
+   "line": 8,
+   "start": 48.341,
+   "end": 48.739,
+   "key": true
+  },
+  {
+   "text": "kinds",
+   "line": 8,
+   "start": 48.739,
+   "end": 49.138,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 8,
+   "start": 49.138,
+   "end": 49.366,
+   "key": false
+  },
+  {
+   "text": "jutsu.",
+   "line": 8,
+   "start": 49.366,
+   "end": 49.765,
+   "key": false
+  }
+ ]
+}

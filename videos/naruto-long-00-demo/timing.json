@@ -1,0 +1,576 @@
+{
+ "duration": 42.214,
+ "voiceKey": "1ce886e6",
+ "lines": [
+  "Every jutsu in Naruto runs on the same hidden system.",
+  "Let's build it, one piece at a time, starting with chakra.",
+  "Chakra is two types of energy, combined.",
+  "Physical energy from the body, and spiritual energy from the mind.",
+  "Hand signs mould chakra, almost like entering a secret code.",
+  "There are twelve basic signs, each named after a zodiac animal.",
+  "Chakra can become fire, wind, lightning, earth, or water.",
+  "Naruto's affinity is wind. Next: which element beats which."
+ ],
+ "chapters": [
+  {
+   "title": "What Is Chakra?",
+   "line": 2
+  },
+  {
+   "title": "Why Ninja Make Hand Signs",
+   "line": 4
+  },
+  {
+   "title": "The Five Chakra Natures",
+   "line": 6
+  }
+ ],
+ "words": [
+  {
+   "text": "Every",
+   "line": 0,
+   "start": 0,
+   "end": 0.437,
+   "key": false
+  },
+  {
+   "text": "jutsu",
+   "line": 0,
+   "start": 0.437,
+   "end": 0.874,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 0,
+   "start": 0.874,
+   "end": 1.124,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 0,
+   "start": 1.124,
+   "end": 1.623,
+   "key": false
+  },
+  {
+   "text": "runs",
+   "line": 0,
+   "start": 1.623,
+   "end": 1.998,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 0,
+   "start": 1.998,
+   "end": 2.247,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 2.247,
+   "end": 2.56,
+   "key": false
+  },
+  {
+   "text": "same",
+   "line": 0,
+   "start": 2.56,
+   "end": 2.934,
+   "key": false
+  },
+  {
+   "text": "hidden",
+   "line": 0,
+   "start": 2.934,
+   "end": 3.434,
+   "key": false
+  },
+  {
+   "text": "system.",
+   "line": 0,
+   "start": 3.434,
+   "end": 3.933,
+   "key": true
+  },
+  {
+   "text": "Let's",
+   "line": 1,
+   "start": 4.483,
+   "end": 4.766,
+   "key": false
+  },
+  {
+   "text": "build",
+   "line": 1,
+   "start": 4.766,
+   "end": 5.096,
+   "key": false
+  },
+  {
+   "text": "it,",
+   "line": 1,
+   "start": 5.096,
+   "end": 5.426,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 1,
+   "start": 5.426,
+   "end": 5.662,
+   "key": false
+  },
+  {
+   "text": "piece",
+   "line": 1,
+   "start": 5.662,
+   "end": 5.992,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 1,
+   "start": 5.992,
+   "end": 6.181,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 6.181,
+   "end": 6.322,
+   "key": false
+  },
+  {
+   "text": "time,",
+   "line": 1,
+   "start": 6.322,
+   "end": 6.747,
+   "key": false
+  },
+  {
+   "text": "starting",
+   "line": 1,
+   "start": 6.747,
+   "end": 7.219,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 1,
+   "start": 7.219,
+   "end": 7.502,
+   "key": false
+  },
+  {
+   "text": "chakra.",
+   "line": 1,
+   "start": 7.502,
+   "end": 7.879,
+   "key": true
+  },
+  {
+   "text": "Chakra",
+   "line": 2,
+   "start": 11.079,
+   "end": 11.523,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 2,
+   "start": 11.523,
+   "end": 11.745,
+   "key": false
+  },
+  {
+   "text": "two",
+   "line": 2,
+   "start": 11.745,
+   "end": 12.022,
+   "key": false
+  },
+  {
+   "text": "types",
+   "line": 2,
+   "start": 12.022,
+   "end": 12.41,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 12.41,
+   "end": 12.632,
+   "key": false
+  },
+  {
+   "text": "energy,",
+   "line": 2,
+   "start": 12.632,
+   "end": 13.242,
+   "key": false
+  },
+  {
+   "text": "combined.",
+   "line": 2,
+   "start": 13.242,
+   "end": 13.797,
+   "key": true
+  },
+  {
+   "text": "Physical",
+   "line": 3,
+   "start": 14.347,
+   "end": 14.849,
+   "key": true
+  },
+  {
+   "text": "energy",
+   "line": 3,
+   "start": 14.849,
+   "end": 15.25,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 3,
+   "start": 15.25,
+   "end": 15.551,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 15.551,
+   "end": 15.802,
+   "key": false
+  },
+  {
+   "text": "body,",
+   "line": 3,
+   "start": 15.802,
+   "end": 16.253,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 16.253,
+   "end": 16.504,
+   "key": false
+  },
+  {
+   "text": "spiritual",
+   "line": 3,
+   "start": 16.504,
+   "end": 17.056,
+   "key": true
+  },
+  {
+   "text": "energy",
+   "line": 3,
+   "start": 17.056,
+   "end": 17.457,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 3,
+   "start": 17.457,
+   "end": 17.758,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 17.758,
+   "end": 18.009,
+   "key": false
+  },
+  {
+   "text": "mind.",
+   "line": 3,
+   "start": 18.009,
+   "end": 18.31,
+   "key": false
+  },
+  {
+   "text": "Hand",
+   "line": 4,
+   "start": 21.51,
+   "end": 21.838,
+   "key": false
+  },
+  {
+   "text": "signs",
+   "line": 4,
+   "start": 21.838,
+   "end": 22.221,
+   "key": false
+  },
+  {
+   "text": "mould",
+   "line": 4,
+   "start": 22.221,
+   "end": 22.604,
+   "key": true
+  },
+  {
+   "text": "chakra,",
+   "line": 4,
+   "start": 22.604,
+   "end": 23.205,
+   "key": false
+  },
+  {
+   "text": "almost",
+   "line": 4,
+   "start": 23.205,
+   "end": 23.643,
+   "key": false
+  },
+  {
+   "text": "like",
+   "line": 4,
+   "start": 23.643,
+   "end": 23.971,
+   "key": false
+  },
+  {
+   "text": "entering",
+   "line": 4,
+   "start": 23.971,
+   "end": 24.517,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 24.517,
+   "end": 24.681,
+   "key": false
+  },
+  {
+   "text": "secret",
+   "line": 4,
+   "start": 24.681,
+   "end": 25.119,
+   "key": false
+  },
+  {
+   "text": "code.",
+   "line": 4,
+   "start": 25.119,
+   "end": 25.447,
+   "key": true
+  },
+  {
+   "text": "There",
+   "line": 5,
+   "start": 25.997,
+   "end": 26.371,
+   "key": false
+  },
+  {
+   "text": "are",
+   "line": 5,
+   "start": 26.371,
+   "end": 26.639,
+   "key": false
+  },
+  {
+   "text": "twelve",
+   "line": 5,
+   "start": 26.639,
+   "end": 27.066,
+   "key": true
+  },
+  {
+   "text": "basic",
+   "line": 5,
+   "start": 27.066,
+   "end": 27.44,
+   "key": false
+  },
+  {
+   "text": "signs,",
+   "line": 5,
+   "start": 27.44,
+   "end": 27.975,
+   "key": false
+  },
+  {
+   "text": "each",
+   "line": 5,
+   "start": 27.975,
+   "end": 28.296,
+   "key": false
+  },
+  {
+   "text": "named",
+   "line": 5,
+   "start": 28.296,
+   "end": 28.67,
+   "key": false
+  },
+  {
+   "text": "after",
+   "line": 5,
+   "start": 28.67,
+   "end": 29.044,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 29.044,
+   "end": 29.205,
+   "key": false
+  },
+  {
+   "text": "zodiac",
+   "line": 5,
+   "start": 29.205,
+   "end": 29.632,
+   "key": false
+  },
+  {
+   "text": "animal.",
+   "line": 5,
+   "start": 29.632,
+   "end": 30.06,
+   "key": true
+  },
+  {
+   "text": "Chakra",
+   "line": 6,
+   "start": 33.26,
+   "end": 33.676,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 6,
+   "start": 33.676,
+   "end": 33.937,
+   "key": false
+  },
+  {
+   "text": "become",
+   "line": 6,
+   "start": 33.937,
+   "end": 34.353,
+   "key": false
+  },
+  {
+   "text": "fire,",
+   "line": 6,
+   "start": 34.353,
+   "end": 34.821,
+   "key": true
+  },
+  {
+   "text": "wind,",
+   "line": 6,
+   "start": 34.821,
+   "end": 35.29,
+   "key": true
+  },
+  {
+   "text": "lightning,",
+   "line": 6,
+   "start": 35.29,
+   "end": 36.018,
+   "key": true
+  },
+  {
+   "text": "earth,",
+   "line": 6,
+   "start": 36.018,
+   "end": 36.539,
+   "key": true
+  },
+  {
+   "text": "or",
+   "line": 6,
+   "start": 36.539,
+   "end": 36.747,
+   "key": false
+  },
+  {
+   "text": "water.",
+   "line": 6,
+   "start": 36.747,
+   "end": 37.111,
+   "key": true
+  },
+  {
+   "text": "Naruto's",
+   "line": 7,
+   "start": 37.661,
+   "end": 38.316,
+   "key": false
+  },
+  {
+   "text": "affinity",
+   "line": 7,
+   "start": 38.316,
+   "end": 39.045,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 7,
+   "start": 39.045,
+   "end": 39.336,
+   "key": false
+  },
+  {
+   "text": "wind.",
+   "line": 7,
+   "start": 39.336,
+   "end": 39.773,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 7,
+   "start": 40.073,
+   "end": 40.521,
+   "key": false
+  },
+  {
+   "text": "which",
+   "line": 7,
+   "start": 40.521,
+   "end": 40.869,
+   "key": false
+  },
+  {
+   "text": "element",
+   "line": 7,
+   "start": 40.869,
+   "end": 41.317,
+   "key": false
+  },
+  {
+   "text": "beats",
+   "line": 7,
+   "start": 41.317,
+   "end": 41.666,
+   "key": true
+  },
+  {
+   "text": "which.",
+   "line": 7,
+   "start": 41.666,
+   "end": 42.014,
+   "key": false
+  }
+ ]
+}

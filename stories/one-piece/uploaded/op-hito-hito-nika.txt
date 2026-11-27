@@ -1,0 +1,66 @@
+# ============================================================
+#  One Piece: Hito Hito no Mi, Model: Nika Explained (~50-60 s, vertical, manga style)
+#  Episode 02 - Devil Fruit Series
+#  Focus: Monkey D. Luffy's Devil Fruit true identity, Mythical Zoan
+#  classification, and Gear Five awakening.
+# ============================================================
+
+title: Hito Hito no Mi, Model: Nika Explained
+anime: One Piece
+scenes: op-hito-hito-nika
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: action
+cover: "Nika" in line 3
+cover text: "GEAR FIVE / *HITO HITO NO MI • MODEL: NIKA*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+What if the most ridiculous power in *One Piece* was actually one of the most *legendary?*
+Monkey D. Luffy's Devil Fruit was believed to be the *Gomu Gomu no Mi* — the *Gum-Gum Fruit.*
+But its true identity is the *Hito Hito no Mi, Model: Nika* — the *Human-Human Fruit, Model: Nika!*
+It's a *Mythical Zoan* Devil Fruit, hidden by the World Government for centuries.
+It gives Luffy a body with the properties of *rubber,* just like the legendary Sun God *Nika,* the Warrior of *Liberation.*
+But when the fruit *awakens,* Luffy unlocks *Gear Five!*
+His rubber powers become even more powerful, allowing him to stretch his surroundings and fight with unbelievable *freedom.*
+He can turn the battlefield into a cartoon-like *battlefield,* grab lightning, and even become a giant!
+This is the power the World Government feared for *eight hundred* years.
+The legendary *Nika* — the Warrior of Liberation!
+
+youtube title: Hito Hito no Mi, Model: Nika Explained 🔥 | Luffy's Gear 5 | One Piece
+
+youtube description:
+Monkey D. Luffy's Devil Fruit has a legendary secret!
+
+The Hito Hito no Mi, Model: Nika (ヒトヒトの実 幻獣種 モデル“ニカ”), also known as the Human-Human Fruit, Model: Nika, is a Mythical Zoan-type Devil Fruit.
+
+Previously believed to be the Gomu Gomu no Mi (Gum-Gum Fruit), its true identity was hidden by the World Government.
+
+When awakened, it unlocks Gear Five — giving Luffy extraordinary rubber powers and incredible freedom in battle.
+
+Discover the legendary power of Nika, the Warrior of Liberation!
+
+Which Devil Fruit should we explain next?
+
+Follow {handle} for more anime powers, explained.
+
+#OnePiece #Luffy #Gear5 #Nika #DevilFruit #AnimeExplained #OnePieceShorts
+
+{music credit}
+
+youtube tags: one piece, one piece devil fruits, hito hito no mi model nika, human human fruit model nika, gear 5, gear five, monkey d luffy, nika, sun god nika, warrior of liberation, mythical zoan, gomu gomu no mi, gum gum fruit, one piece explained, anime explained, one piece shorts
+
+instagram caption:
+THE TRUE IDENTITY OF LUFFY'S DEVIL FRUIT! 🔥
+
+Hito Hito no Mi, Model: Nika — Human-Human Fruit, Model: Nika.
+
+A Mythical Zoan that unlocks the legendary Gear Five!
+
+The Warrior of Liberation. The Sun God Nika.
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #OnePiece #Gear5 #Nika #DevilFruit #AnimeExplained

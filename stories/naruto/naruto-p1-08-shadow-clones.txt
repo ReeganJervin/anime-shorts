@@ -1,0 +1,59 @@
+# ============================================================
+#  Naruto Phase 1, Episode 8: Shadow Clones, Why Naruto Learns So Fast   (~57 s, vertical, manga style)
+#  Multiply training -> solid copies -> chakra divided -> Multiple Shadow Clone is forbidden -> Naruto's reserves
+#  -> poof on damage -> memories return (the reveal) -> Kakashi's training trick -> fatigue returns too.
+#  Follows P1-7 (ends "Next: Shadow Clones, and why Naruto learns faster with them."); ends by teasing P1-9 (Flying Thunder God).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-p1-08-shadow-clones.txt
+#    Watch it:            preview.bat stories\naruto\naruto-p1-08-shadow-clones.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-p1-08-shadow-clones.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-p1-08-shadow-clones.txt --no-video
+# ============================================================
+
+title: Shadow Clones, Why Naruto Learns So Fast
+anime: Naruto
+scenes: naruto-p1-08-shadow-clones
+style: manga
+voice: george
+speed: 1.2
+music: suspense
+cover: "memories" in line 7
+cover text: "Days of training in *one afternoon*"
+
+# Confirmed script (the user's corrected version, word for word; keywords in *asterisks*).
+script:
+*Shadow* Clones let Naruto Uzumaki multiply his training in a single *afternoon.*
+Unlike a basic clone, a Shadow Clone is a *solid* copy that can think, fight, and use *jutsu.*
+The user's available *chakra* is divided between the original and every clone.
+That's why the Multiple Shadow Clone Technique is *forbidden.* Creating too many clones can drain a ninja dangerously *fast.*
+But Naruto Uzumaki has *enormous* chakra reserves, allowing him to create *hundreds* of clones.
+Shadow Clones disappear when they take enough *damage,* vanishing in a puff of *smoke.*
+Here's the secret: when a clone disappears, its *memories* and experience return to the *original.*
+Kakashi Hatake used this trick to help Naruto Uzumaki train with *many* clones at once, multiplying his learning experience.
+But their *fatigue* comes back too, so pushing too hard can wear Naruto Uzumaki *out.*
+Next: the *Flying* Thunder God, the jutsu behind Minato Namikaze's legendary speed.
+
+youtube title: Shadow Clones: Why Naruto Learns So Fast 🍥 Naruto Explained #shorts
+
+youtube description:
+Shadow Clone Jutsu explained: how solid clones differ from basic clones, why the user's chakra is divided between them, why the Multiple Shadow Clone Technique is forbidden, and the secret of clone memories returning to the original, which Kakashi used to speed up Naruto's training.
+
+Next: the Flying Thunder God, the jutsu behind Minato's legendary speed.
+
+Follow {handle} for more Naruto powers, explained one move at a time.
+
+#naruto #shadowclone #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, shadow clone jutsu, multiple shadow clone, kage bunshin, naruto training, kakashi, clone memories, naruto explained, anime explained, anime shorts
+
+instagram caption:
+Days of training in one afternoon. 🍥
+
+How Naruto's Shadow Clones send their memories back, explained. Next: Flying Thunder God.
+
+Follow {handle} for more Naruto powers, explained.
+
+instagram hashtags: #naruto #shadowclone #kakashi #anime #animeexplained

@@ -1,0 +1,605 @@
+{
+ "duration": 32.8,
+ "voiceKey": "f3002862",
+ "lines": [
+  "In a world where magic is everything…",
+  "One boy was born with none.",
+  "In Black Clover, everyone uses magic — from creating fire and controlling wind, to wielding powerful grimoires.",
+  "Those who protect the kingdom become Magic Knights.",
+  "And the greatest among them earns the title…",
+  "Wizard King!",
+  "Asta has no magic, but he refuses to give up.",
+  "With a mysterious five-leaf grimoire and the power of Anti-Magic, he will challenge a world that once rejected him.",
+  "This is the world of Black Clover!"
+ ],
+ "words": [
+  {
+   "text": "In",
+   "line": 0,
+   "start": 0,
+   "end": 0.06,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 0.08,
+   "end": 0.16,
+   "key": false
+  },
+  {
+   "text": "world",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.576,
+   "key": false
+  },
+  {
+   "text": "where",
+   "line": 0,
+   "start": 0.64,
+   "end": 0.848,
+   "key": false
+  },
+  {
+   "text": "magic",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.36,
+   "key": true
+  },
+  {
+   "text": "is",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.6,
+   "key": false
+  },
+  {
+   "text": "everything…",
+   "line": 0,
+   "start": 1.68,
+   "end": 2.96,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 1,
+   "start": 3.04,
+   "end": 3.2,
+   "key": false
+  },
+  {
+   "text": "boy",
+   "line": 1,
+   "start": 3.28,
+   "end": 3.52,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 1,
+   "start": 3.68,
+   "end": 3.84,
+   "key": false
+  },
+  {
+   "text": "born",
+   "line": 1,
+   "start": 3.96,
+   "end": 4.08,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 1,
+   "start": 4.16,
+   "end": 4.24,
+   "key": false
+  },
+  {
+   "text": "none.",
+   "line": 1,
+   "start": 4.4,
+   "end": 4.8,
+   "key": true
+  },
+  {
+   "text": "In",
+   "line": 2,
+   "start": 5.28,
+   "end": 5.36,
+   "key": false
+  },
+  {
+   "text": "Black",
+   "line": 2,
+   "start": 5.44,
+   "end": 5.68,
+   "key": true
+  },
+  {
+   "text": "Clover,",
+   "line": 2,
+   "start": 5.76,
+   "end": 6.4,
+   "key": true
+  },
+  {
+   "text": "everyone",
+   "line": 2,
+   "start": 6.48,
+   "end": 6.88,
+   "key": false
+  },
+  {
+   "text": "uses",
+   "line": 2,
+   "start": 6.96,
+   "end": 7.2,
+   "key": false
+  },
+  {
+   "text": "magic",
+   "line": 2,
+   "start": 7.28,
+   "end": 7.68,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 2,
+   "start": 8,
+   "end": 8.053,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 2,
+   "start": 8.107,
+   "end": 8.16,
+   "key": false
+  },
+  {
+   "text": "creating",
+   "line": 2,
+   "start": 8.24,
+   "end": 8.56,
+   "key": false
+  },
+  {
+   "text": "fire",
+   "line": 2,
+   "start": 8.72,
+   "end": 9.04,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 9.12,
+   "end": 9.2,
+   "key": false
+  },
+  {
+   "text": "controlling",
+   "line": 2,
+   "start": 9.32,
+   "end": 9.68,
+   "key": false
+  },
+  {
+   "text": "wind,",
+   "line": 2,
+   "start": 9.76,
+   "end": 10.32,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 10.4,
+   "end": 10.48,
+   "key": false
+  },
+  {
+   "text": "wielding",
+   "line": 2,
+   "start": 10.56,
+   "end": 10.88,
+   "key": false
+  },
+  {
+   "text": "powerful",
+   "line": 2,
+   "start": 10.96,
+   "end": 11.44,
+   "key": false
+  },
+  {
+   "text": "grimoires.",
+   "line": 2,
+   "start": 11.52,
+   "end": 12.4,
+   "key": true
+  },
+  {
+   "text": "Those",
+   "line": 3,
+   "start": 12.64,
+   "end": 12.88,
+   "key": false
+  },
+  {
+   "text": "who",
+   "line": 3,
+   "start": 12.92,
+   "end": 12.96,
+   "key": false
+  },
+  {
+   "text": "protect",
+   "line": 3,
+   "start": 13.04,
+   "end": 13.36,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 13.4,
+   "end": 13.44,
+   "key": false
+  },
+  {
+   "text": "kingdom",
+   "line": 3,
+   "start": 13.52,
+   "end": 13.92,
+   "key": false
+  },
+  {
+   "text": "become",
+   "line": 3,
+   "start": 14,
+   "end": 14.32,
+   "key": false
+  },
+  {
+   "text": "Magic",
+   "line": 3,
+   "start": 14.4,
+   "end": 14.8,
+   "key": true
+  },
+  {
+   "text": "Knights.",
+   "line": 3,
+   "start": 14.96,
+   "end": 15.52,
+   "key": true
+  },
+  {
+   "text": "And",
+   "line": 4,
+   "start": 15.68,
+   "end": 15.76,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 15.84,
+   "end": 15.88,
+   "key": false
+  },
+  {
+   "text": "greatest",
+   "line": 4,
+   "start": 15.92,
+   "end": 16.32,
+   "key": false
+  },
+  {
+   "text": "among",
+   "line": 4,
+   "start": 16.4,
+   "end": 16.64,
+   "key": false
+  },
+  {
+   "text": "them",
+   "line": 4,
+   "start": 16.72,
+   "end": 16.88,
+   "key": false
+  },
+  {
+   "text": "earns",
+   "line": 4,
+   "start": 16.96,
+   "end": 17.28,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 17.32,
+   "end": 17.36,
+   "key": false
+  },
+  {
+   "text": "title…",
+   "line": 4,
+   "start": 17.44,
+   "end": 18.16,
+   "key": false
+  },
+  {
+   "text": "Wizard",
+   "line": 5,
+   "start": 18.32,
+   "end": 18.64,
+   "key": true
+  },
+  {
+   "text": "King!",
+   "line": 5,
+   "start": 18.72,
+   "end": 19.12,
+   "key": true
+  },
+  {
+   "text": "Asta",
+   "line": 6,
+   "start": 19.68,
+   "end": 20.08,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 6,
+   "start": 20.24,
+   "end": 20.48,
+   "key": false
+  },
+  {
+   "text": "no",
+   "line": 6,
+   "start": 20.56,
+   "end": 20.64,
+   "key": false
+  },
+  {
+   "text": "magic,",
+   "line": 6,
+   "start": 20.72,
+   "end": 21.36,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 6,
+   "start": 21.44,
+   "end": 21.52,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 6,
+   "start": 21.6,
+   "end": 21.68,
+   "key": false
+  },
+  {
+   "text": "refuses",
+   "line": 6,
+   "start": 21.84,
+   "end": 22.32,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 22.4,
+   "end": 22.48,
+   "key": false
+  },
+  {
+   "text": "give",
+   "line": 6,
+   "start": 22.56,
+   "end": 22.64,
+   "key": true
+  },
+  {
+   "text": "up.",
+   "line": 6,
+   "start": 22.72,
+   "end": 23.12,
+   "key": true
+  },
+  {
+   "text": "With",
+   "line": 7,
+   "start": 23.28,
+   "end": 23.44,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 23.48,
+   "end": 23.52,
+   "key": false
+  },
+  {
+   "text": "mysterious",
+   "line": 7,
+   "start": 23.56,
+   "end": 24.24,
+   "key": false
+  },
+  {
+   "text": "five-leaf",
+   "line": 7,
+   "start": 24.32,
+   "end": 24.8,
+   "key": true
+  },
+  {
+   "text": "grimoire",
+   "line": 7,
+   "start": 24.88,
+   "end": 25.44,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 25.48,
+   "end": 25.52,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 25.6,
+   "end": 25.68,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 7,
+   "start": 25.76,
+   "end": 26,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 7,
+   "start": 26.08,
+   "end": 26.16,
+   "key": false
+  },
+  {
+   "text": "Anti-Magic,",
+   "line": 7,
+   "start": 26.24,
+   "end": 27.28,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 7,
+   "start": 27.36,
+   "end": 27.44,
+   "key": false
+  },
+  {
+   "text": "will",
+   "line": 7,
+   "start": 27.52,
+   "end": 27.68,
+   "key": false
+  },
+  {
+   "text": "challenge",
+   "line": 7,
+   "start": 27.88,
+   "end": 28.08,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 28.16,
+   "end": 28.24,
+   "key": false
+  },
+  {
+   "text": "world",
+   "line": 7,
+   "start": 28.4,
+   "end": 28.56,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 7,
+   "start": 28.64,
+   "end": 28.72,
+   "key": false
+  },
+  {
+   "text": "once",
+   "line": 7,
+   "start": 28.88,
+   "end": 29.04,
+   "key": false
+  },
+  {
+   "text": "rejected",
+   "line": 7,
+   "start": 29.12,
+   "end": 29.6,
+   "key": false
+  },
+  {
+   "text": "him.",
+   "line": 7,
+   "start": 29.72,
+   "end": 30.08,
+   "key": false
+  },
+  {
+   "text": "This",
+   "line": 8,
+   "start": 30.32,
+   "end": 30.64,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 8,
+   "start": 30.8,
+   "end": 30.88,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 30.96,
+   "end": 31.04,
+   "key": false
+  },
+  {
+   "text": "world",
+   "line": 8,
+   "start": 31.12,
+   "end": 31.44,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 8,
+   "start": 31.52,
+   "end": 31.6,
+   "key": false
+  },
+  {
+   "text": "Black",
+   "line": 8,
+   "start": 31.76,
+   "end": 32,
+   "key": true
+  },
+  {
+   "text": "Clover!",
+   "line": 8,
+   "start": 32.08,
+   "end": 32.88,
+   "key": true
+  }
+ ]
+}

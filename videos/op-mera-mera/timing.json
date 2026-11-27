@@ -1,0 +1,891 @@
+{
+ "duration": 49.348,
+ "voiceKey": "6905852d",
+ "lines": [
+  "What if you could turn into fire — and burn through an entire fleet?",
+  "This is the Mera Mera no Mi — the Flame-Flame Fruit!",
+  "A Logia-type Devil Fruit, originally wielded by Portgas D. Ace — the legendary Fire Fist!",
+  "Ace can create, control, and transform into fire — launching projectiles and evading physical attacks!",
+  "His signature move is Hiken — Fire Fist! A gigantic flame column tearing through multiple ships!",
+  "With Dai Enkai: Entei, he forms a giant fireball — a blazing sun aimed straight at his enemy!",
+  "But the Magu Magu no Mi held a superior elemental advantage — magma could burn through his fire!",
+  "Yet Ace's flames lived on — inherited by Sabo to carry the Fire Fist into a new era!"
+ ],
+ "words": [
+  {
+   "text": "What",
+   "line": 0,
+   "start": 0,
+   "end": 0.267,
+   "key": false
+  },
+  {
+   "text": "if",
+   "line": 0,
+   "start": 0.267,
+   "end": 0.446,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 0,
+   "start": 0.446,
+   "end": 0.669,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 0,
+   "start": 0.669,
+   "end": 0.98,
+   "key": false
+  },
+  {
+   "text": "turn",
+   "line": 0,
+   "start": 0.98,
+   "end": 1.248,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 0,
+   "start": 1.248,
+   "end": 1.515,
+   "key": false
+  },
+  {
+   "text": "fire",
+   "line": 0,
+   "start": 1.515,
+   "end": 1.783,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 0,
+   "start": 1.783,
+   "end": 1.872,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 0,
+   "start": 1.872,
+   "end": 2.095,
+   "key": false
+  },
+  {
+   "text": "burn",
+   "line": 0,
+   "start": 2.095,
+   "end": 2.362,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 0,
+   "start": 2.362,
+   "end": 2.763,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 0,
+   "start": 2.763,
+   "end": 2.941,
+   "key": false
+  },
+  {
+   "text": "entire",
+   "line": 0,
+   "start": 2.941,
+   "end": 3.298,
+   "key": false
+  },
+  {
+   "text": "fleet?",
+   "line": 0,
+   "start": 3.298,
+   "end": 3.61,
+   "key": true
+  },
+  {
+   "text": "This",
+   "line": 1,
+   "start": 4.16,
+   "end": 4.494,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 1,
+   "start": 4.494,
+   "end": 4.717,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 4.717,
+   "end": 4.996,
+   "key": false
+  },
+  {
+   "text": "Mera",
+   "line": 1,
+   "start": 4.996,
+   "end": 5.33,
+   "key": true
+  },
+  {
+   "text": "Mera",
+   "line": 1,
+   "start": 5.33,
+   "end": 5.664,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 5.664,
+   "end": 5.887,
+   "key": true
+  },
+  {
+   "text": "Mi",
+   "line": 1,
+   "start": 5.887,
+   "end": 6.11,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 1,
+   "start": 6.11,
+   "end": 6.222,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 6.222,
+   "end": 6.5,
+   "key": false
+  },
+  {
+   "text": "Flame-Flame",
+   "line": 1,
+   "start": 6.5,
+   "end": 7.169,
+   "key": true
+  },
+  {
+   "text": "Fruit!",
+   "line": 1,
+   "start": 7.169,
+   "end": 7.559,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 2,
+   "start": 8.109,
+   "end": 8.3,
+   "key": false
+  },
+  {
+   "text": "Logia-type",
+   "line": 2,
+   "start": 8.3,
+   "end": 8.999,
+   "key": true
+  },
+  {
+   "text": "Devil",
+   "line": 2,
+   "start": 8.999,
+   "end": 9.445,
+   "key": false
+  },
+  {
+   "text": "Fruit,",
+   "line": 2,
+   "start": 9.445,
+   "end": 10.081,
+   "key": false
+  },
+  {
+   "text": "originally",
+   "line": 2,
+   "start": 10.081,
+   "end": 10.844,
+   "key": false
+  },
+  {
+   "text": "wielded",
+   "line": 2,
+   "start": 10.844,
+   "end": 11.416,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 2,
+   "start": 11.416,
+   "end": 11.671,
+   "key": false
+  },
+  {
+   "text": "Portgas",
+   "line": 2,
+   "start": 11.671,
+   "end": 12.243,
+   "key": true
+  },
+  {
+   "text": "D.",
+   "line": 2,
+   "start": 12.243,
+   "end": 12.434,
+   "key": true
+  },
+  {
+   "text": "Ace",
+   "line": 2,
+   "start": 12.734,
+   "end": 13.022,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 2,
+   "start": 13.022,
+   "end": 13.137,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 13.137,
+   "end": 13.425,
+   "key": false
+  },
+  {
+   "text": "legendary",
+   "line": 2,
+   "start": 13.425,
+   "end": 14.058,
+   "key": false
+  },
+  {
+   "text": "Fire",
+   "line": 2,
+   "start": 14.058,
+   "end": 14.404,
+   "key": true
+  },
+  {
+   "text": "Fist!",
+   "line": 2,
+   "start": 14.404,
+   "end": 14.749,
+   "key": true
+  },
+  {
+   "text": "Ace",
+   "line": 3,
+   "start": 15.299,
+   "end": 15.575,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 15.575,
+   "end": 15.852,
+   "key": false
+  },
+  {
+   "text": "create,",
+   "line": 3,
+   "start": 15.852,
+   "end": 16.459,
+   "key": true
+  },
+  {
+   "text": "control,",
+   "line": 3,
+   "start": 16.459,
+   "end": 17.123,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 17.123,
+   "end": 17.399,
+   "key": false
+  },
+  {
+   "text": "transform",
+   "line": 3,
+   "start": 17.399,
+   "end": 18.007,
+   "key": true
+  },
+  {
+   "text": "into",
+   "line": 3,
+   "start": 18.007,
+   "end": 18.338,
+   "key": false
+  },
+  {
+   "text": "fire",
+   "line": 3,
+   "start": 18.338,
+   "end": 18.67,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 3,
+   "start": 18.67,
+   "end": 18.78,
+   "key": false
+  },
+  {
+   "text": "launching",
+   "line": 3,
+   "start": 18.78,
+   "end": 19.388,
+   "key": false
+  },
+  {
+   "text": "projectiles",
+   "line": 3,
+   "start": 19.388,
+   "end": 20.106,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 20.106,
+   "end": 20.383,
+   "key": false
+  },
+  {
+   "text": "evading",
+   "line": 3,
+   "start": 20.383,
+   "end": 20.88,
+   "key": false
+  },
+  {
+   "text": "physical",
+   "line": 3,
+   "start": 20.88,
+   "end": 21.433,
+   "key": false
+  },
+  {
+   "text": "attacks!",
+   "line": 3,
+   "start": 21.433,
+   "end": 21.93,
+   "key": false
+  },
+  {
+   "text": "His",
+   "line": 4,
+   "start": 22.48,
+   "end": 22.763,
+   "key": false
+  },
+  {
+   "text": "signature",
+   "line": 4,
+   "start": 22.763,
+   "end": 23.385,
+   "key": false
+  },
+  {
+   "text": "move",
+   "line": 4,
+   "start": 23.385,
+   "end": 23.724,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 4,
+   "start": 23.724,
+   "end": 23.95,
+   "key": false
+  },
+  {
+   "text": "Hiken",
+   "line": 4,
+   "start": 23.95,
+   "end": 24.346,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 4,
+   "start": 24.346,
+   "end": 24.459,
+   "key": false
+  },
+  {
+   "text": "Fire",
+   "line": 4,
+   "start": 24.459,
+   "end": 24.798,
+   "key": true
+  },
+  {
+   "text": "Fist!",
+   "line": 4,
+   "start": 24.798,
+   "end": 25.137,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 4,
+   "start": 25.437,
+   "end": 25.599,
+   "key": false
+  },
+  {
+   "text": "gigantic",
+   "line": 4,
+   "start": 25.599,
+   "end": 26.141,
+   "key": false
+  },
+  {
+   "text": "flame",
+   "line": 4,
+   "start": 26.141,
+   "end": 26.52,
+   "key": false
+  },
+  {
+   "text": "column",
+   "line": 4,
+   "start": 26.52,
+   "end": 26.953,
+   "key": false
+  },
+  {
+   "text": "tearing",
+   "line": 4,
+   "start": 26.953,
+   "end": 27.44,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 4,
+   "start": 27.44,
+   "end": 27.928,
+   "key": false
+  },
+  {
+   "text": "multiple",
+   "line": 4,
+   "start": 27.928,
+   "end": 28.469,
+   "key": false
+  },
+  {
+   "text": "ships!",
+   "line": 4,
+   "start": 28.469,
+   "end": 28.848,
+   "key": false
+  },
+  {
+   "text": "With",
+   "line": 5,
+   "start": 29.398,
+   "end": 29.717,
+   "key": false
+  },
+  {
+   "text": "Dai",
+   "line": 5,
+   "start": 29.717,
+   "end": 29.982,
+   "key": true
+  },
+  {
+   "text": "Enkai:",
+   "line": 5,
+   "start": 29.982,
+   "end": 30.513,
+   "key": true
+  },
+  {
+   "text": "Entei,",
+   "line": 5,
+   "start": 30.513,
+   "end": 31.044,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 5,
+   "start": 31.044,
+   "end": 31.256,
+   "key": false
+  },
+  {
+   "text": "forms",
+   "line": 5,
+   "start": 31.256,
+   "end": 31.628,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 31.628,
+   "end": 31.787,
+   "key": false
+  },
+  {
+   "text": "giant",
+   "line": 5,
+   "start": 31.787,
+   "end": 32.159,
+   "key": true
+  },
+  {
+   "text": "fireball",
+   "line": 5,
+   "start": 32.159,
+   "end": 32.689,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 5,
+   "start": 32.689,
+   "end": 32.796,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 32.796,
+   "end": 32.955,
+   "key": false
+  },
+  {
+   "text": "blazing",
+   "line": 5,
+   "start": 32.955,
+   "end": 33.433,
+   "key": false
+  },
+  {
+   "text": "sun",
+   "line": 5,
+   "start": 33.433,
+   "end": 33.698,
+   "key": false
+  },
+  {
+   "text": "aimed",
+   "line": 5,
+   "start": 33.698,
+   "end": 34.07,
+   "key": false
+  },
+  {
+   "text": "straight",
+   "line": 5,
+   "start": 34.07,
+   "end": 34.601,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 5,
+   "start": 34.601,
+   "end": 34.813,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 5,
+   "start": 34.813,
+   "end": 35.078,
+   "key": false
+  },
+  {
+   "text": "enemy!",
+   "line": 5,
+   "start": 35.078,
+   "end": 35.45,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 6,
+   "start": 36,
+   "end": 36.289,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 36.289,
+   "end": 36.578,
+   "key": false
+  },
+  {
+   "text": "Magu",
+   "line": 6,
+   "start": 36.578,
+   "end": 36.925,
+   "key": true
+  },
+  {
+   "text": "Magu",
+   "line": 6,
+   "start": 36.925,
+   "end": 37.272,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 6,
+   "start": 37.272,
+   "end": 37.503,
+   "key": true
+  },
+  {
+   "text": "Mi",
+   "line": 6,
+   "start": 37.503,
+   "end": 37.734,
+   "key": true
+  },
+  {
+   "text": "held",
+   "line": 6,
+   "start": 37.734,
+   "end": 38.081,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 38.081,
+   "end": 38.254,
+   "key": false
+  },
+  {
+   "text": "superior",
+   "line": 6,
+   "start": 38.254,
+   "end": 38.832,
+   "key": true
+  },
+  {
+   "text": "elemental",
+   "line": 6,
+   "start": 38.832,
+   "end": 39.468,
+   "key": true
+  },
+  {
+   "text": "advantage",
+   "line": 6,
+   "start": 39.468,
+   "end": 40.104,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 6,
+   "start": 40.104,
+   "end": 40.22,
+   "key": false
+  },
+  {
+   "text": "magma",
+   "line": 6,
+   "start": 40.22,
+   "end": 40.624,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 6,
+   "start": 40.624,
+   "end": 41.029,
+   "key": false
+  },
+  {
+   "text": "burn",
+   "line": 6,
+   "start": 41.029,
+   "end": 41.376,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 6,
+   "start": 41.376,
+   "end": 41.896,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 6,
+   "start": 41.896,
+   "end": 42.185,
+   "key": false
+  },
+  {
+   "text": "fire!",
+   "line": 6,
+   "start": 42.185,
+   "end": 42.532,
+   "key": false
+  },
+  {
+   "text": "Yet",
+   "line": 7,
+   "start": 43.082,
+   "end": 43.385,
+   "key": false
+  },
+  {
+   "text": "Ace's",
+   "line": 7,
+   "start": 43.385,
+   "end": 43.749,
+   "key": false
+  },
+  {
+   "text": "flames",
+   "line": 7,
+   "start": 43.749,
+   "end": 44.235,
+   "key": false
+  },
+  {
+   "text": "lived",
+   "line": 7,
+   "start": 44.235,
+   "end": 44.659,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 7,
+   "start": 44.659,
+   "end": 44.902,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 7,
+   "start": 44.902,
+   "end": 45.023,
+   "key": false
+  },
+  {
+   "text": "inherited",
+   "line": 7,
+   "start": 45.023,
+   "end": 45.69,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 7,
+   "start": 45.69,
+   "end": 45.933,
+   "key": false
+  },
+  {
+   "text": "Sabo",
+   "line": 7,
+   "start": 45.933,
+   "end": 46.297,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 46.297,
+   "end": 46.54,
+   "key": false
+  },
+  {
+   "text": "carry",
+   "line": 7,
+   "start": 46.54,
+   "end": 46.964,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 46.964,
+   "end": 47.268,
+   "key": false
+  },
+  {
+   "text": "Fire",
+   "line": 7,
+   "start": 47.268,
+   "end": 47.632,
+   "key": false
+  },
+  {
+   "text": "Fist",
+   "line": 7,
+   "start": 47.632,
+   "end": 47.995,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 7,
+   "start": 47.995,
+   "end": 48.359,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 48.359,
+   "end": 48.541,
+   "key": false
+  },
+  {
+   "text": "new",
+   "line": 7,
+   "start": 48.541,
+   "end": 48.845,
+   "key": true
+  },
+  {
+   "text": "era!",
+   "line": 7,
+   "start": 48.845,
+   "end": 49.148,
+   "key": true
+  }
+ ]
+}

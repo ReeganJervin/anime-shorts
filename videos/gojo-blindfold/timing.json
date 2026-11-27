@@ -1,0 +1,372 @@
+{
+ "duration": 23.474,
+ "voiceKey": "75f2982a",
+ "lines": [
+  "Why does Gojo cover his eyes?",
+  "He was born with the Six Eyes.",
+  "They see every drop of cursed energy around him.",
+  "Every flicker. Every thread. All at once.",
+  "That much information is exhausting, even for the strongest.",
+  "So the blindfold dims the world.",
+  "And he still sees right through it."
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "line": 0,
+   "start": 0,
+   "end": 0.341,
+   "key": false
+  },
+  {
+   "text": "does",
+   "line": 0,
+   "start": 0.341,
+   "end": 0.751,
+   "key": false
+  },
+  {
+   "text": "Gojo",
+   "line": 0,
+   "start": 0.751,
+   "end": 1.16,
+   "key": true
+  },
+  {
+   "text": "cover",
+   "line": 0,
+   "start": 1.16,
+   "end": 1.638,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 0,
+   "start": 1.638,
+   "end": 1.979,
+   "key": false
+  },
+  {
+   "text": "eyes?",
+   "line": 0,
+   "start": 1.979,
+   "end": 2.389,
+   "key": true
+  },
+  {
+   "text": "He",
+   "line": 1,
+   "start": 2.939,
+   "end": 3.163,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 1,
+   "start": 3.163,
+   "end": 3.442,
+   "key": false
+  },
+  {
+   "text": "born",
+   "line": 1,
+   "start": 3.442,
+   "end": 3.777,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 1,
+   "start": 3.777,
+   "end": 4.113,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 4.113,
+   "end": 4.392,
+   "key": false
+  },
+  {
+   "text": "Six",
+   "line": 1,
+   "start": 4.392,
+   "end": 4.672,
+   "key": true
+  },
+  {
+   "text": "Eyes.",
+   "line": 1,
+   "start": 4.672,
+   "end": 5.007,
+   "key": true
+  },
+  {
+   "text": "They",
+   "line": 2,
+   "start": 5.557,
+   "end": 5.903,
+   "key": false
+  },
+  {
+   "text": "see",
+   "line": 2,
+   "start": 5.903,
+   "end": 6.191,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 2,
+   "start": 6.191,
+   "end": 6.594,
+   "key": true
+  },
+  {
+   "text": "drop",
+   "line": 2,
+   "start": 6.594,
+   "end": 6.94,
+   "key": true
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 6.94,
+   "end": 7.171,
+   "key": false
+  },
+  {
+   "text": "cursed",
+   "line": 2,
+   "start": 7.171,
+   "end": 7.632,
+   "key": true
+  },
+  {
+   "text": "energy",
+   "line": 2,
+   "start": 7.632,
+   "end": 8.093,
+   "key": false
+  },
+  {
+   "text": "around",
+   "line": 2,
+   "start": 8.093,
+   "end": 8.554,
+   "key": false
+  },
+  {
+   "text": "him.",
+   "line": 2,
+   "start": 8.554,
+   "end": 8.842,
+   "key": false
+  },
+  {
+   "text": "Every",
+   "line": 3,
+   "start": 9.392,
+   "end": 9.85,
+   "key": false
+  },
+  {
+   "text": "flicker.",
+   "line": 3,
+   "start": 9.85,
+   "end": 10.438,
+   "key": true
+  },
+  {
+   "text": "Every",
+   "line": 3,
+   "start": 10.738,
+   "end": 11.217,
+   "key": false
+  },
+  {
+   "text": "thread.",
+   "line": 3,
+   "start": 11.217,
+   "end": 11.765,
+   "key": true
+  },
+  {
+   "text": "All",
+   "line": 3,
+   "start": 12.065,
+   "end": 12.399,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 3,
+   "start": 12.399,
+   "end": 12.666,
+   "key": false
+  },
+  {
+   "text": "once.",
+   "line": 3,
+   "start": 12.666,
+   "end": 13.066,
+   "key": true
+  },
+  {
+   "text": "That",
+   "line": 4,
+   "start": 13.616,
+   "end": 13.957,
+   "key": false
+  },
+  {
+   "text": "much",
+   "line": 4,
+   "start": 13.957,
+   "end": 14.298,
+   "key": false
+  },
+  {
+   "text": "information",
+   "line": 4,
+   "start": 14.298,
+   "end": 15.036,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 4,
+   "start": 15.036,
+   "end": 15.264,
+   "key": false
+  },
+  {
+   "text": "exhausting,",
+   "line": 4,
+   "start": 15.264,
+   "end": 16.116,
+   "key": true
+  },
+  {
+   "text": "even",
+   "line": 4,
+   "start": 16.116,
+   "end": 16.457,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 4,
+   "start": 16.457,
+   "end": 16.741,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 16.741,
+   "end": 17.025,
+   "key": false
+  },
+  {
+   "text": "strongest.",
+   "line": 4,
+   "start": 17.025,
+   "end": 17.65,
+   "key": true
+  },
+  {
+   "text": "So",
+   "line": 5,
+   "start": 18.2,
+   "end": 18.448,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 18.448,
+   "end": 18.758,
+   "key": false
+  },
+  {
+   "text": "blindfold",
+   "line": 5,
+   "start": 18.758,
+   "end": 19.441,
+   "key": true
+  },
+  {
+   "text": "dims",
+   "line": 5,
+   "start": 19.441,
+   "end": 19.813,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 19.813,
+   "end": 20.123,
+   "key": false
+  },
+  {
+   "text": "world.",
+   "line": 5,
+   "start": 20.123,
+   "end": 20.557,
+   "key": false
+  },
+  {
+   "text": "And",
+   "line": 6,
+   "start": 21.107,
+   "end": 21.365,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 6,
+   "start": 21.365,
+   "end": 21.571,
+   "key": false
+  },
+  {
+   "text": "still",
+   "line": 6,
+   "start": 21.571,
+   "end": 21.933,
+   "key": false
+  },
+  {
+   "text": "sees",
+   "line": 6,
+   "start": 21.933,
+   "end": 22.242,
+   "key": false
+  },
+  {
+   "text": "right",
+   "line": 6,
+   "start": 22.242,
+   "end": 22.603,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 6,
+   "start": 22.603,
+   "end": 23.068,
+   "key": true
+  },
+  {
+   "text": "it.",
+   "line": 6,
+   "start": 23.068,
+   "end": 23.274,
+   "key": false
+  }
+ ]
+}

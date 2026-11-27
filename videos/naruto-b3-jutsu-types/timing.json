@@ -1,0 +1,865 @@
+{
+ "duration": 55.526,
+ "voiceKey": "ee486111",
+ "lines": [
+  "What's the difference between Ninjutsu, Genjutsu, and Taijutsu?",
+  "These are the three basic categories of jutsu.",
+  "First is Ninjutsu. Using chakra to create effects like fire, water, or Shadow Clones.",
+  "Many ninjutsu require hand signs, like Sasuke's Fireball.",
+  "Second is Genjutsu. A ninja uses chakra to manipulate the enemy's senses.",
+  "The victim sees, hears, or feels things that aren't real.",
+  "To break free, a ninja can disrupt their own chakra flow, or receive help from someone who can disturb the chakra affecting them.",
+  "Third is Taijutsu. Physical combat built on speed, strength, and training.",
+  "Rock Lee has almost no talent for ninjutsu or genjutsu. So he dedicated himself to becoming a taijutsu master.",
+  "Next: how ninja walk on walls and water."
+ ],
+ "words": [
+  {
+   "text": "What's",
+   "line": 0,
+   "start": 0,
+   "end": 0.379,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 0.379,
+   "end": 0.649,
+   "key": false
+  },
+  {
+   "text": "difference",
+   "line": 0,
+   "start": 0.649,
+   "end": 1.298,
+   "key": false
+  },
+  {
+   "text": "between",
+   "line": 0,
+   "start": 1.298,
+   "end": 1.785,
+   "key": false
+  },
+  {
+   "text": "Ninjutsu,",
+   "line": 0,
+   "start": 1.785,
+   "end": 2.488,
+   "key": true
+  },
+  {
+   "text": "Genjutsu,",
+   "line": 0,
+   "start": 2.488,
+   "end": 3.191,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 0,
+   "start": 3.191,
+   "end": 3.461,
+   "key": false
+  },
+  {
+   "text": "Taijutsu?",
+   "line": 0,
+   "start": 3.461,
+   "end": 4.002,
+   "key": true
+  },
+  {
+   "text": "These",
+   "line": 1,
+   "start": 4.552,
+   "end": 4.959,
+   "key": false
+  },
+  {
+   "text": "are",
+   "line": 1,
+   "start": 4.959,
+   "end": 5.25,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 5.25,
+   "end": 5.541,
+   "key": false
+  },
+  {
+   "text": "three",
+   "line": 1,
+   "start": 5.541,
+   "end": 5.948,
+   "key": true
+  },
+  {
+   "text": "basic",
+   "line": 1,
+   "start": 5.948,
+   "end": 6.355,
+   "key": false
+  },
+  {
+   "text": "categories",
+   "line": 1,
+   "start": 6.355,
+   "end": 7.052,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 1,
+   "start": 7.052,
+   "end": 7.285,
+   "key": false
+  },
+  {
+   "text": "jutsu.",
+   "line": 1,
+   "start": 7.285,
+   "end": 7.692,
+   "key": false
+  },
+  {
+   "text": "First",
+   "line": 2,
+   "start": 8.242,
+   "end": 8.802,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 2,
+   "start": 8.802,
+   "end": 9.121,
+   "key": false
+  },
+  {
+   "text": "Ninjutsu.",
+   "line": 2,
+   "start": 9.121,
+   "end": 9.921,
+   "key": true
+  },
+  {
+   "text": "Using",
+   "line": 2,
+   "start": 10.221,
+   "end": 10.602,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 2,
+   "start": 10.602,
+   "end": 11.037,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 11.037,
+   "end": 11.255,
+   "key": false
+  },
+  {
+   "text": "create",
+   "line": 2,
+   "start": 11.255,
+   "end": 11.691,
+   "key": false
+  },
+  {
+   "text": "effects",
+   "line": 2,
+   "start": 11.691,
+   "end": 12.181,
+   "key": false
+  },
+  {
+   "text": "like",
+   "line": 2,
+   "start": 12.181,
+   "end": 12.507,
+   "key": false
+  },
+  {
+   "text": "fire,",
+   "line": 2,
+   "start": 12.507,
+   "end": 12.997,
+   "key": true
+  },
+  {
+   "text": "water,",
+   "line": 2,
+   "start": 12.997,
+   "end": 13.541,
+   "key": true
+  },
+  {
+   "text": "or",
+   "line": 2,
+   "start": 13.541,
+   "end": 13.759,
+   "key": false
+  },
+  {
+   "text": "Shadow",
+   "line": 2,
+   "start": 13.759,
+   "end": 14.195,
+   "key": true
+  },
+  {
+   "text": "Clones.",
+   "line": 2,
+   "start": 14.195,
+   "end": 14.63,
+   "key": true
+  },
+  {
+   "text": "Many",
+   "line": 3,
+   "start": 15.18,
+   "end": 15.545,
+   "key": false
+  },
+  {
+   "text": "ninjutsu",
+   "line": 3,
+   "start": 15.545,
+   "end": 16.155,
+   "key": false
+  },
+  {
+   "text": "require",
+   "line": 3,
+   "start": 16.155,
+   "end": 16.703,
+   "key": false
+  },
+  {
+   "text": "hand",
+   "line": 3,
+   "start": 16.703,
+   "end": 17.068,
+   "key": true
+  },
+  {
+   "text": "signs,",
+   "line": 3,
+   "start": 17.068,
+   "end": 17.677,
+   "key": true
+  },
+  {
+   "text": "like",
+   "line": 3,
+   "start": 17.677,
+   "end": 18.043,
+   "key": false
+  },
+  {
+   "text": "Sasuke's",
+   "line": 3,
+   "start": 18.043,
+   "end": 18.591,
+   "key": false
+  },
+  {
+   "text": "Fireball.",
+   "line": 3,
+   "start": 18.591,
+   "end": 19.2,
+   "key": true
+  },
+  {
+   "text": "Second",
+   "line": 4,
+   "start": 19.75,
+   "end": 20.395,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 4,
+   "start": 20.395,
+   "end": 20.717,
+   "key": false
+  },
+  {
+   "text": "Genjutsu.",
+   "line": 4,
+   "start": 20.717,
+   "end": 21.523,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 4,
+   "start": 21.823,
+   "end": 22.007,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 4,
+   "start": 22.007,
+   "end": 22.437,
+   "key": false
+  },
+  {
+   "text": "uses",
+   "line": 4,
+   "start": 22.437,
+   "end": 22.806,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 4,
+   "start": 22.806,
+   "end": 23.297,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 4,
+   "start": 23.297,
+   "end": 23.543,
+   "key": false
+  },
+  {
+   "text": "manipulate",
+   "line": 4,
+   "start": 23.543,
+   "end": 24.28,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 24.28,
+   "end": 24.587,
+   "key": false
+  },
+  {
+   "text": "enemy's",
+   "line": 4,
+   "start": 24.587,
+   "end": 25.079,
+   "key": false
+  },
+  {
+   "text": "senses.",
+   "line": 4,
+   "start": 25.079,
+   "end": 25.57,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 5,
+   "start": 26.12,
+   "end": 26.347,
+   "key": false
+  },
+  {
+   "text": "victim",
+   "line": 5,
+   "start": 26.347,
+   "end": 26.71,
+   "key": false
+  },
+  {
+   "text": "sees,",
+   "line": 5,
+   "start": 26.71,
+   "end": 27.119,
+   "key": true
+  },
+  {
+   "text": "hears,",
+   "line": 5,
+   "start": 27.119,
+   "end": 27.573,
+   "key": true
+  },
+  {
+   "text": "or",
+   "line": 5,
+   "start": 27.573,
+   "end": 27.754,
+   "key": false
+  },
+  {
+   "text": "feels",
+   "line": 5,
+   "start": 27.754,
+   "end": 28.072,
+   "key": true
+  },
+  {
+   "text": "things",
+   "line": 5,
+   "start": 28.072,
+   "end": 28.435,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 5,
+   "start": 28.435,
+   "end": 28.708,
+   "key": false
+  },
+  {
+   "text": "aren't",
+   "line": 5,
+   "start": 28.708,
+   "end": 29.026,
+   "key": false
+  },
+  {
+   "text": "real.",
+   "line": 5,
+   "start": 29.026,
+   "end": 29.298,
+   "key": true
+  },
+  {
+   "text": "To",
+   "line": 6,
+   "start": 29.848,
+   "end": 30.052,
+   "key": false
+  },
+  {
+   "text": "break",
+   "line": 6,
+   "start": 30.052,
+   "end": 30.408,
+   "key": false
+  },
+  {
+   "text": "free,",
+   "line": 6,
+   "start": 30.408,
+   "end": 30.866,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 30.866,
+   "end": 31.018,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 6,
+   "start": 31.018,
+   "end": 31.374,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 6,
+   "start": 31.374,
+   "end": 31.629,
+   "key": false
+  },
+  {
+   "text": "disrupt",
+   "line": 6,
+   "start": 31.629,
+   "end": 32.087,
+   "key": true
+  },
+  {
+   "text": "their",
+   "line": 6,
+   "start": 32.087,
+   "end": 32.443,
+   "key": false
+  },
+  {
+   "text": "own",
+   "line": 6,
+   "start": 32.443,
+   "end": 32.697,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 6,
+   "start": 32.697,
+   "end": 33.104,
+   "key": false
+  },
+  {
+   "text": "flow,",
+   "line": 6,
+   "start": 33.104,
+   "end": 33.562,
+   "key": false
+  },
+  {
+   "text": "or",
+   "line": 6,
+   "start": 33.562,
+   "end": 33.766,
+   "key": false
+  },
+  {
+   "text": "receive",
+   "line": 6,
+   "start": 33.766,
+   "end": 34.224,
+   "key": false
+  },
+  {
+   "text": "help",
+   "line": 6,
+   "start": 34.224,
+   "end": 34.529,
+   "key": true
+  },
+  {
+   "text": "from",
+   "line": 6,
+   "start": 34.529,
+   "end": 34.834,
+   "key": false
+  },
+  {
+   "text": "someone",
+   "line": 6,
+   "start": 34.834,
+   "end": 35.292,
+   "key": false
+  },
+  {
+   "text": "who",
+   "line": 6,
+   "start": 35.292,
+   "end": 35.546,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 6,
+   "start": 35.546,
+   "end": 35.801,
+   "key": false
+  },
+  {
+   "text": "disturb",
+   "line": 6,
+   "start": 35.801,
+   "end": 36.259,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 36.259,
+   "end": 36.513,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 6,
+   "start": 36.513,
+   "end": 36.92,
+   "key": false
+  },
+  {
+   "text": "affecting",
+   "line": 6,
+   "start": 36.92,
+   "end": 37.48,
+   "key": false
+  },
+  {
+   "text": "them.",
+   "line": 6,
+   "start": 37.48,
+   "end": 37.785,
+   "key": false
+  },
+  {
+   "text": "Third",
+   "line": 7,
+   "start": 38.335,
+   "end": 38.885,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 7,
+   "start": 38.885,
+   "end": 39.199,
+   "key": false
+  },
+  {
+   "text": "Taijutsu.",
+   "line": 7,
+   "start": 39.199,
+   "end": 39.984,
+   "key": true
+  },
+  {
+   "text": "Physical",
+   "line": 7,
+   "start": 40.284,
+   "end": 40.767,
+   "key": false
+  },
+  {
+   "text": "combat",
+   "line": 7,
+   "start": 40.767,
+   "end": 41.154,
+   "key": false
+  },
+  {
+   "text": "built",
+   "line": 7,
+   "start": 41.154,
+   "end": 41.492,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 7,
+   "start": 41.492,
+   "end": 41.685,
+   "key": false
+  },
+  {
+   "text": "speed,",
+   "line": 7,
+   "start": 41.685,
+   "end": 42.168,
+   "key": true
+  },
+  {
+   "text": "strength,",
+   "line": 7,
+   "start": 42.168,
+   "end": 42.796,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 42.796,
+   "end": 43.038,
+   "key": false
+  },
+  {
+   "text": "training.",
+   "line": 7,
+   "start": 43.038,
+   "end": 43.521,
+   "key": true
+  },
+  {
+   "text": "Rock",
+   "line": 8,
+   "start": 44.071,
+   "end": 44.429,
+   "key": false
+  },
+  {
+   "text": "Lee",
+   "line": 8,
+   "start": 44.429,
+   "end": 44.727,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 8,
+   "start": 44.727,
+   "end": 45.026,
+   "key": false
+  },
+  {
+   "text": "almost",
+   "line": 8,
+   "start": 45.026,
+   "end": 45.503,
+   "key": false
+  },
+  {
+   "text": "no",
+   "line": 8,
+   "start": 45.503,
+   "end": 45.742,
+   "key": false
+  },
+  {
+   "text": "talent",
+   "line": 8,
+   "start": 45.742,
+   "end": 46.219,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 8,
+   "start": 46.219,
+   "end": 46.518,
+   "key": false
+  },
+  {
+   "text": "ninjutsu",
+   "line": 8,
+   "start": 46.518,
+   "end": 47.115,
+   "key": false
+  },
+  {
+   "text": "or",
+   "line": 8,
+   "start": 47.115,
+   "end": 47.353,
+   "key": false
+  },
+  {
+   "text": "genjutsu.",
+   "line": 8,
+   "start": 47.353,
+   "end": 47.95,
+   "key": false
+  },
+  {
+   "text": "So",
+   "line": 8,
+   "start": 48.25,
+   "end": 48.486,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 8,
+   "start": 48.486,
+   "end": 48.723,
+   "key": false
+  },
+  {
+   "text": "dedicated",
+   "line": 8,
+   "start": 48.723,
+   "end": 49.373,
+   "key": false
+  },
+  {
+   "text": "himself",
+   "line": 8,
+   "start": 49.373,
+   "end": 49.904,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 8,
+   "start": 49.904,
+   "end": 50.141,
+   "key": false
+  },
+  {
+   "text": "becoming",
+   "line": 8,
+   "start": 50.141,
+   "end": 50.731,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 50.731,
+   "end": 50.909,
+   "key": false
+  },
+  {
+   "text": "taijutsu",
+   "line": 8,
+   "start": 50.909,
+   "end": 51.499,
+   "key": false
+  },
+  {
+   "text": "master.",
+   "line": 8,
+   "start": 51.499,
+   "end": 51.972,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 52.522,
+   "end": 53.027,
+   "key": false
+  },
+  {
+   "text": "how",
+   "line": 9,
+   "start": 53.027,
+   "end": 53.307,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 9,
+   "start": 53.307,
+   "end": 53.7,
+   "key": false
+  },
+  {
+   "text": "walk",
+   "line": 9,
+   "start": 53.7,
+   "end": 54.036,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 9,
+   "start": 54.036,
+   "end": 54.26,
+   "key": false
+  },
+  {
+   "text": "walls",
+   "line": 9,
+   "start": 54.26,
+   "end": 54.653,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 9,
+   "start": 54.653,
+   "end": 54.933,
+   "key": false
+  },
+  {
+   "text": "water.",
+   "line": 9,
+   "start": 54.933,
+   "end": 55.326,
+   "key": true
+  }
+ ]
+}

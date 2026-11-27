@@ -1,0 +1,4 @@
+# Channel settings used by every video.
+# Your handle appears in the videos ("Follow @...") and in the post text ({handle}).
+handle: @HissatsuAnime
+

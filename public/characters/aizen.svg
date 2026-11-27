@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sōsuke Aizen (Bleach). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="aizen">
+  <title>Sōsuke Aizen</title>
+  <g inkscape:groupmode="layer" inkscape:label="Body" id="layer-body">
+    <path d="M 30 720 Q 50 580 200 548 L 400 548 Q 550 580 570 720 Z" fill="#f4f1ea" stroke="#111111" stroke-width="7" stroke-linejoin="round"></path>
+    <path d="M 196 470 L 214 600 L 300 640 L 386 600 L 404 470 L 360 520 L 300 540 L 240 520 Z" fill="#f4f1ea" stroke="#111111" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M 252 540 L 300 600 L 348 540 Z" fill="#111111"></path>
+    <path d="M 300 640 L 300 720" stroke="#111111" stroke-width="5"></path>
+    <rect x="274" y="466" width="52" height="60" fill="#cdb39a" stroke="#111111" stroke-width="5"></rect>
+    <path d="M 182 360 Q 156 354 158 388 Q 162 418 186 412 Z M 418 360 Q 444 354 442 388 Q 438 418 414 412 Z" fill="#f3e2cf" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 184 320 Q 182 232 300 226 Q 418 232 416 320 Q 416 434 350 482 Q 300 504 250 482 Q 184 434 184 320 Z" fill="#f3e2cf" stroke="#111111" stroke-width="6"></path>
+    <path d="M 180 316 Q 168 188 300 176 Q 432 188 420 316 Q 404 250 360 236 Q 300 224 240 236 Q 196 250 180 316 Z" fill="#5c4a3e" stroke="#111111" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M 220 248 Q 260 200 330 198 M 250 240 Q 300 210 380 222 M 330 232 Q 380 230 404 270" fill="none" stroke="#3b2f27" stroke-width="4" stroke-linecap="round"></path>
+    <path d="M 318 236 Q 342 270 326 304 Q 318 320 330 340" fill="none" stroke="#5c4a3e" stroke-width="9" stroke-linecap="round"></path>
+    <path d="M 318 236 Q 342 270 326 304 Q 318 320 330 340" fill="none" stroke="#111111" stroke-width="2.5" stroke-linecap="round"></path>
+    <g transform="translate(252 370) scale(1 1)"><path d="M -32 0 Q -4 -16 32 -6 Q 10 12 -32 0 Z" fill="#ffffff" stroke="#111111" stroke-width="4.5"></path><circle cx="2" cy="-2" r="9" fill="#7a5a3e" stroke="#111111" stroke-width="2.5"></circle><circle cx="2" cy="-2" r="3.5" fill="#111111"></circle><path d="M -34 -6 Q 0 -20 34 -14" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round"></path><path d="M -36 -24 Q 0 -36 36 -28" fill="none" stroke="#5c4a3e" stroke-width="6" stroke-linecap="round"></path></g>
+    <g transform="translate(348 370) scale(-1 1)"><path d="M -32 0 Q -4 -16 32 -6 Q 10 12 -32 0 Z" fill="#ffffff" stroke="#111111" stroke-width="4.5"></path><circle cx="2" cy="-2" r="9" fill="#7a5a3e" stroke="#111111" stroke-width="2.5"></circle><circle cx="2" cy="-2" r="3.5" fill="#111111"></circle><path d="M -34 -6 Q 0 -20 34 -14" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round"></path><path d="M -36 -24 Q 0 -36 36 -28" fill="none" stroke="#5c4a3e" stroke-width="6" stroke-linecap="round"></path></g>
+    <path d="M 300 396 L 294 420 L 306 422" fill="none" stroke="#cdb39a" stroke-width="4" stroke-linecap="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Smile" id="layer-smile" data-group="smile#1">
+    <g inkscape:groupmode="layer" inkscape:label="smile=1" id="layer-smile--smile-1" data-combo="[{&quot;smile&quot;:1}]">
+      <path d="M 268 454 Q 300 464 336 442" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="smile=0" id="layer-smile--smile-0" data-combo="[{&quot;smile&quot;:0}]" style="display:none">
+      <path d="M 268 454 Q 300 454 336 448" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+  </g>
+</svg>

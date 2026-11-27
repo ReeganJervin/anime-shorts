@@ -1,0 +1,927 @@
+{
+ "duration": 49.366,
+ "voiceKey": "820e8535",
+ "lines": [
+  "The Eight Gates can make a ninja unbelievably strong, but opening the last one normally means death.",
+  "They're eight points in the chakra network that limit chakra flow to protect the body.",
+  "In order, they're the Gates of Opening, Healing, Life, Pain, Limit, View, Wonder, and Death.",
+  "Each gate releases more power, but puts greater strain on the body.",
+  "Rock Lee opened five gates in the Chunin Exams, pushing his body to its breaking point.",
+  "His teacher, Might Guy, went further and opened all eight against Madara.",
+  "The Eighth Gate, the Gate of Death, gave him enough power to nearly kill Madara.",
+  "It should have cost Guy his life, but Naruto saved him using his Six Paths power.",
+  "Next: the Rasenshuriken, the jutsu so powerful it once hurt Naruto himself."
+ ],
+ "words": [
+  {
+   "text": "The",
+   "line": 0,
+   "start": 0,
+   "end": 0.249,
+   "key": false
+  },
+  {
+   "text": "Eight",
+   "line": 0,
+   "start": 0.249,
+   "end": 0.599,
+   "key": false
+  },
+  {
+   "text": "Gates",
+   "line": 0,
+   "start": 0.599,
+   "end": 0.948,
+   "key": true
+  },
+  {
+   "text": "can",
+   "line": 0,
+   "start": 0.948,
+   "end": 1.198,
+   "key": false
+  },
+  {
+   "text": "make",
+   "line": 0,
+   "start": 1.198,
+   "end": 1.497,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 1.497,
+   "end": 1.647,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 0,
+   "start": 1.647,
+   "end": 1.996,
+   "key": false
+  },
+  {
+   "text": "unbelievably",
+   "line": 0,
+   "start": 1.996,
+   "end": 2.695,
+   "key": false
+  },
+  {
+   "text": "strong,",
+   "line": 0,
+   "start": 2.695,
+   "end": 3.243,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 0,
+   "start": 3.243,
+   "end": 3.493,
+   "key": false
+  },
+  {
+   "text": "opening",
+   "line": 0,
+   "start": 3.493,
+   "end": 3.942,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 3.942,
+   "end": 4.192,
+   "key": false
+  },
+  {
+   "text": "last",
+   "line": 0,
+   "start": 4.192,
+   "end": 4.491,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 0,
+   "start": 4.491,
+   "end": 4.74,
+   "key": false
+  },
+  {
+   "text": "normally",
+   "line": 0,
+   "start": 4.74,
+   "end": 5.239,
+   "key": false
+  },
+  {
+   "text": "means",
+   "line": 0,
+   "start": 5.239,
+   "end": 5.589,
+   "key": false
+  },
+  {
+   "text": "death.",
+   "line": 0,
+   "start": 5.589,
+   "end": 5.938,
+   "key": true
+  },
+  {
+   "text": "They're",
+   "line": 1,
+   "start": 6.488,
+   "end": 6.89,
+   "key": false
+  },
+  {
+   "text": "eight",
+   "line": 1,
+   "start": 6.89,
+   "end": 7.242,
+   "key": false
+  },
+  {
+   "text": "points",
+   "line": 1,
+   "start": 7.242,
+   "end": 7.644,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 1,
+   "start": 7.644,
+   "end": 7.844,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 7.844,
+   "end": 8.096,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 1,
+   "start": 8.096,
+   "end": 8.498,
+   "key": false
+  },
+  {
+   "text": "network",
+   "line": 1,
+   "start": 8.498,
+   "end": 8.95,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 1,
+   "start": 8.95,
+   "end": 9.251,
+   "key": false
+  },
+  {
+   "text": "limit",
+   "line": 1,
+   "start": 9.251,
+   "end": 9.603,
+   "key": true
+  },
+  {
+   "text": "chakra",
+   "line": 1,
+   "start": 9.603,
+   "end": 10.005,
+   "key": false
+  },
+  {
+   "text": "flow",
+   "line": 1,
+   "start": 10.005,
+   "end": 10.306,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 1,
+   "start": 10.306,
+   "end": 10.507,
+   "key": false
+  },
+  {
+   "text": "protect",
+   "line": 1,
+   "start": 10.507,
+   "end": 10.959,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 10.959,
+   "end": 11.211,
+   "key": false
+  },
+  {
+   "text": "body.",
+   "line": 1,
+   "start": 11.211,
+   "end": 11.512,
+   "key": false
+  },
+  {
+   "text": "In",
+   "line": 2,
+   "start": 12.062,
+   "end": 12.228,
+   "key": false
+  },
+  {
+   "text": "order,",
+   "line": 2,
+   "start": 12.228,
+   "end": 12.643,
+   "key": false
+  },
+  {
+   "text": "they're",
+   "line": 2,
+   "start": 12.643,
+   "end": 12.976,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 12.976,
+   "end": 13.183,
+   "key": false
+  },
+  {
+   "text": "Gates",
+   "line": 2,
+   "start": 13.183,
+   "end": 13.474,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 13.474,
+   "end": 13.64,
+   "key": false
+  },
+  {
+   "text": "Opening,",
+   "line": 2,
+   "start": 13.64,
+   "end": 14.138,
+   "key": true
+  },
+  {
+   "text": "Healing,",
+   "line": 2,
+   "start": 14.138,
+   "end": 14.637,
+   "key": false
+  },
+  {
+   "text": "Life,",
+   "line": 2,
+   "start": 14.637,
+   "end": 15.01,
+   "key": false
+  },
+  {
+   "text": "Pain,",
+   "line": 2,
+   "start": 15.01,
+   "end": 15.384,
+   "key": false
+  },
+  {
+   "text": "Limit,",
+   "line": 2,
+   "start": 15.384,
+   "end": 15.799,
+   "key": false
+  },
+  {
+   "text": "View,",
+   "line": 2,
+   "start": 15.799,
+   "end": 16.173,
+   "key": false
+  },
+  {
+   "text": "Wonder,",
+   "line": 2,
+   "start": 16.173,
+   "end": 16.63,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 16.63,
+   "end": 16.837,
+   "key": false
+  },
+  {
+   "text": "Death.",
+   "line": 2,
+   "start": 16.837,
+   "end": 17.128,
+   "key": true
+  },
+  {
+   "text": "Each",
+   "line": 3,
+   "start": 17.678,
+   "end": 17.976,
+   "key": false
+  },
+  {
+   "text": "gate",
+   "line": 3,
+   "start": 17.976,
+   "end": 18.275,
+   "key": false
+  },
+  {
+   "text": "releases",
+   "line": 3,
+   "start": 18.275,
+   "end": 18.772,
+   "key": false
+  },
+  {
+   "text": "more",
+   "line": 3,
+   "start": 18.772,
+   "end": 19.07,
+   "key": false
+  },
+  {
+   "text": "power,",
+   "line": 3,
+   "start": 19.07,
+   "end": 19.567,
+   "key": true
+  },
+  {
+   "text": "but",
+   "line": 3,
+   "start": 19.567,
+   "end": 19.816,
+   "key": false
+  },
+  {
+   "text": "puts",
+   "line": 3,
+   "start": 19.816,
+   "end": 20.114,
+   "key": false
+  },
+  {
+   "text": "greater",
+   "line": 3,
+   "start": 20.114,
+   "end": 20.562,
+   "key": false
+  },
+  {
+   "text": "strain",
+   "line": 3,
+   "start": 20.562,
+   "end": 20.959,
+   "key": true
+  },
+  {
+   "text": "on",
+   "line": 3,
+   "start": 20.959,
+   "end": 21.158,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 21.158,
+   "end": 21.407,
+   "key": false
+  },
+  {
+   "text": "body.",
+   "line": 3,
+   "start": 21.407,
+   "end": 21.705,
+   "key": false
+  },
+  {
+   "text": "Rock",
+   "line": 4,
+   "start": 22.255,
+   "end": 22.563,
+   "key": false
+  },
+  {
+   "text": "Lee",
+   "line": 4,
+   "start": 22.563,
+   "end": 22.82,
+   "key": false
+  },
+  {
+   "text": "opened",
+   "line": 4,
+   "start": 22.82,
+   "end": 23.23,
+   "key": false
+  },
+  {
+   "text": "five",
+   "line": 4,
+   "start": 23.23,
+   "end": 23.538,
+   "key": true
+  },
+  {
+   "text": "gates",
+   "line": 4,
+   "start": 23.538,
+   "end": 23.898,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 4,
+   "start": 23.898,
+   "end": 24.103,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 24.103,
+   "end": 24.36,
+   "key": false
+  },
+  {
+   "text": "Chunin",
+   "line": 4,
+   "start": 24.36,
+   "end": 24.77,
+   "key": false
+  },
+  {
+   "text": "Exams,",
+   "line": 4,
+   "start": 24.77,
+   "end": 25.284,
+   "key": false
+  },
+  {
+   "text": "pushing",
+   "line": 4,
+   "start": 25.284,
+   "end": 25.746,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 4,
+   "start": 25.746,
+   "end": 26.002,
+   "key": false
+  },
+  {
+   "text": "body",
+   "line": 4,
+   "start": 26.002,
+   "end": 26.31,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 4,
+   "start": 26.31,
+   "end": 26.516,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 4,
+   "start": 26.516,
+   "end": 26.772,
+   "key": false
+  },
+  {
+   "text": "breaking",
+   "line": 4,
+   "start": 26.772,
+   "end": 27.286,
+   "key": true
+  },
+  {
+   "text": "point.",
+   "line": 4,
+   "start": 27.286,
+   "end": 27.645,
+   "key": false
+  },
+  {
+   "text": "His",
+   "line": 5,
+   "start": 28.195,
+   "end": 28.449,
+   "key": false
+  },
+  {
+   "text": "teacher,",
+   "line": 5,
+   "start": 28.449,
+   "end": 29.06,
+   "key": false
+  },
+  {
+   "text": "Might",
+   "line": 5,
+   "start": 29.06,
+   "end": 29.415,
+   "key": false
+  },
+  {
+   "text": "Guy,",
+   "line": 5,
+   "start": 29.415,
+   "end": 29.822,
+   "key": true
+  },
+  {
+   "text": "went",
+   "line": 5,
+   "start": 29.822,
+   "end": 30.127,
+   "key": false
+  },
+  {
+   "text": "further",
+   "line": 5,
+   "start": 30.127,
+   "end": 30.585,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 5,
+   "start": 30.585,
+   "end": 30.839,
+   "key": false
+  },
+  {
+   "text": "opened",
+   "line": 5,
+   "start": 30.839,
+   "end": 31.246,
+   "key": false
+  },
+  {
+   "text": "all",
+   "line": 5,
+   "start": 31.246,
+   "end": 31.501,
+   "key": false
+  },
+  {
+   "text": "eight",
+   "line": 5,
+   "start": 31.501,
+   "end": 31.856,
+   "key": false
+  },
+  {
+   "text": "against",
+   "line": 5,
+   "start": 31.856,
+   "end": 32.314,
+   "key": false
+  },
+  {
+   "text": "Madara.",
+   "line": 5,
+   "start": 32.314,
+   "end": 32.721,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 6,
+   "start": 33.271,
+   "end": 33.5,
+   "key": false
+  },
+  {
+   "text": "Eighth",
+   "line": 6,
+   "start": 33.5,
+   "end": 33.868,
+   "key": false
+  },
+  {
+   "text": "Gate,",
+   "line": 6,
+   "start": 33.868,
+   "end": 34.281,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 34.281,
+   "end": 34.51,
+   "key": false
+  },
+  {
+   "text": "Gate",
+   "line": 6,
+   "start": 34.51,
+   "end": 34.786,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 6,
+   "start": 34.786,
+   "end": 34.969,
+   "key": false
+  },
+  {
+   "text": "Death,",
+   "line": 6,
+   "start": 34.969,
+   "end": 35.428,
+   "key": true
+  },
+  {
+   "text": "gave",
+   "line": 6,
+   "start": 35.428,
+   "end": 35.704,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 6,
+   "start": 35.704,
+   "end": 35.933,
+   "key": false
+  },
+  {
+   "text": "enough",
+   "line": 6,
+   "start": 35.933,
+   "end": 36.3,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 6,
+   "start": 36.3,
+   "end": 36.622,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 36.622,
+   "end": 36.805,
+   "key": false
+  },
+  {
+   "text": "nearly",
+   "line": 6,
+   "start": 36.805,
+   "end": 37.172,
+   "key": false
+  },
+  {
+   "text": "kill",
+   "line": 6,
+   "start": 37.172,
+   "end": 37.448,
+   "key": true
+  },
+  {
+   "text": "Madara.",
+   "line": 6,
+   "start": 37.448,
+   "end": 37.815,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 7,
+   "start": 38.365,
+   "end": 38.57,
+   "key": false
+  },
+  {
+   "text": "should",
+   "line": 7,
+   "start": 38.57,
+   "end": 38.979,
+   "key": false
+  },
+  {
+   "text": "have",
+   "line": 7,
+   "start": 38.979,
+   "end": 39.286,
+   "key": false
+  },
+  {
+   "text": "cost",
+   "line": 7,
+   "start": 39.286,
+   "end": 39.594,
+   "key": false
+  },
+  {
+   "text": "Guy",
+   "line": 7,
+   "start": 39.594,
+   "end": 39.85,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 7,
+   "start": 39.85,
+   "end": 40.106,
+   "key": false
+  },
+  {
+   "text": "life,",
+   "line": 7,
+   "start": 40.106,
+   "end": 40.566,
+   "key": true
+  },
+  {
+   "text": "but",
+   "line": 7,
+   "start": 40.566,
+   "end": 40.822,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 7,
+   "start": 40.822,
+   "end": 41.232,
+   "key": false
+  },
+  {
+   "text": "saved",
+   "line": 7,
+   "start": 41.232,
+   "end": 41.59,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 7,
+   "start": 41.59,
+   "end": 41.846,
+   "key": false
+  },
+  {
+   "text": "using",
+   "line": 7,
+   "start": 41.846,
+   "end": 42.204,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 7,
+   "start": 42.204,
+   "end": 42.46,
+   "key": false
+  },
+  {
+   "text": "Six",
+   "line": 7,
+   "start": 42.46,
+   "end": 42.716,
+   "key": false
+  },
+  {
+   "text": "Paths",
+   "line": 7,
+   "start": 42.716,
+   "end": 43.075,
+   "key": false
+  },
+  {
+   "text": "power.",
+   "line": 7,
+   "start": 43.075,
+   "end": 43.433,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 8,
+   "start": 43.983,
+   "end": 44.496,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 44.496,
+   "end": 44.78,
+   "key": false
+  },
+  {
+   "text": "Rasenshuriken,",
+   "line": 8,
+   "start": 44.78,
+   "end": 45.806,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 45.806,
+   "end": 46.09,
+   "key": false
+  },
+  {
+   "text": "jutsu",
+   "line": 8,
+   "start": 46.09,
+   "end": 46.489,
+   "key": false
+  },
+  {
+   "text": "so",
+   "line": 8,
+   "start": 46.489,
+   "end": 46.717,
+   "key": false
+  },
+  {
+   "text": "powerful",
+   "line": 8,
+   "start": 46.717,
+   "end": 47.286,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 8,
+   "start": 47.286,
+   "end": 47.514,
+   "key": false
+  },
+  {
+   "text": "once",
+   "line": 8,
+   "start": 47.514,
+   "end": 47.856,
+   "key": false
+  },
+  {
+   "text": "hurt",
+   "line": 8,
+   "start": 47.856,
+   "end": 48.198,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 8,
+   "start": 48.198,
+   "end": 48.653,
+   "key": false
+  },
+  {
+   "text": "himself.",
+   "line": 8,
+   "start": 48.653,
+   "end": 49.166,
+   "key": false
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+# ============================================================
+#  Naruto Phase 1, Episode 1: What the Sharingan Actually Does   (~55 s, vertical, manga style)
+#  Insight (see chakra, track, predict, copy) -> Copy Ninja Kakashi -> hypnosis (genjutsu) -> tomoe -> Kakashi's always-on cost.
+#  Follows Naruto Basics #8; ends by teasing P1-2/P1-3 (the Mangekyō).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-p1-01-sharingan.txt
+#    Watch it:            preview.bat stories\naruto\naruto-p1-01-sharingan.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-p1-01-sharingan.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-p1-01-sharingan.txt --no-video
+# ============================================================
+
+title: What the Sharingan Actually Does
+anime: Naruto
+scenes: naruto-p1-01-sharingan
+style: manga
+voice: george
+speed: 1.15
+music: suspense
+cover: "copies" in line 1
+cover text: "More than *copying*"
+
+# Confirmed script (user's final version; keywords in *asterisks*).
+script:
+The *Sharingan* isn't just an eye that *copies* jutsu.
+It's the *Uchiha* clan's Kekkei Genkai, and it can awaken during moments of intense *emotion.*
+Its first power is *insight.* It can see chakra and track incredibly fast *movements.*
+By reading tiny muscle movements, it can *predict* an opponent's next attack.
+That insight also lets it *copy* many techniques it sees, but not inherited *bloodline* abilities.
+Kakashi copied over a *thousand* techniques this way, earning the name *Copy* Ninja.
+Its second power is *hypnosis.* Through eye contact, it can trap enemies in *genjutsu.*
+The Sharingan evolves as it matures, from *one* tomoe, to *two,* to *three.*
+But Kakashi isn't an Uchiha, so he can't turn his Sharingan *off.* It constantly drains his *chakra.*
+Next: the darker evolution of the Sharingan, the *Mangekyō.*
+
+youtube title: What the Sharingan Actually Does 👁️ Naruto Explained #shorts
+
+youtube description:
+The Sharingan explained: insight (seeing chakra, tracking and predicting movement, copying techniques), hypnosis (genjutsu through eye contact), the three tomoe, and why Kakashi's Sharingan never turns off.
+
+Next: the darker evolution of the Sharingan, the Mangekyō.
+
+Follow {handle} for more Naruto powers, explained one move at a time.
+
+#naruto #sharingan #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, sharingan, sharingan explained, uchiha, kakashi, copy ninja, tomoe, genjutsu, mangekyou sharingan, naruto explained, anime explained, anime shorts
+
+instagram caption:
+The Sharingan isn't just a copy machine. 👁️
+
+Insight, hypnosis, three tomoe, and Kakashi's hidden cost. Next: the Mangekyō.
+
+Follow {handle} for more Naruto powers, explained.
+
+instagram hashtags: #naruto #sharingan #kakashi #anime #animeexplained

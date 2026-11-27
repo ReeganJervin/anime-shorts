@@ -1,0 +1,57 @@
+# ============================================================
+#  Fullmetal Alchemist: Equivalent Exchange   (~38 s, vertical, manga style)
+#  The rule -> what it means -> the brothers' failed transmutation -> the price -> Edward's arm for Alphonse's soul -> question.
+#  Fact-check: Edward lost his left leg and Alphonse his whole body; Edward then gave his right arm to bind
+#  Alphonse's soul to a suit of armor. No spoilers past the first episodes.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\fullmetal-alchemist\fma-equivalent-exchange.txt
+#    Watch it:            preview.bat stories\fullmetal-alchemist\fma-equivalent-exchange.txt
+#    Make everything:     make-video.bat stories\fullmetal-alchemist\fma-equivalent-exchange.txt
+#    Only covers + text:  make-video.bat stories\fullmetal-alchemist\fma-equivalent-exchange.txt --no-video
+# ============================================================
+
+title: Equivalent Exchange Explained
+anime: Fullmetal Alchemist
+scenes: fma-equivalent-exchange
+style: manga
+voice: george
+speed: 1.15
+music: suspense
+cover: "armor" in line 7
+cover text: "NOTHING IS *FREE*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+One rule took a leg, an arm, and a *body.*
+It's *Fullmetal Alchemist's* law of *Equivalent Exchange.*
+To *gain* anything, you must give up something of *equal value.*
+Edward and Alphonse Elric broke the ultimate *taboo.* They used forbidden alchemy to bring their mother *back.*
+But it *failed.*
+Edward lost his *leg.* Alphonse lost his entire *body.*
+And to save his brother, Edward sacrificed his right *arm* to bind Alphonse's soul to a suit of *armor.*
+If you could bring back one thing you lost, what would you *give* for it?
+
+youtube title: Equivalent Exchange Explained: The Cruelest Rule in Fullmetal Alchemist ⚗️ #shorts
+
+youtube description:
+What is Equivalent Exchange in Fullmetal Alchemist? To gain anything, an alchemist must lose something of equal value. When Edward Elric and Alphonse Elric tried to bring their mother back, Edward lost his leg and Alphonse lost his whole body. Then Edward gave his right arm to bind his brother's soul to a suit of armor.
+
+If you could bring back one thing you lost, what would you give for it? Tell us in the comments.
+
+Follow {handle} for more anime powers, explained.
+
+#fullmetalalchemist #fmab #edwardelric #anime #shorts
+
+{music credit}
+
+youtube tags: fullmetal alchemist, fullmetal alchemist brotherhood, fmab, equivalent exchange, edward elric, alphonse elric, alchemy, human transmutation, anime explained, anime shorts, manga
+
+instagram caption:
+In alchemy, nothing is free. ⚗️
+
+If you could bring back one thing you lost, what would you give for it? 👇
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #fullmetalalchemist #fmab #edwardelric #equivalentexchange #animeexplained

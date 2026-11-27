@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Minato Namikaze (Naruto). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="minato">
+  <title>Minato Namikaze</title>
+  <g inkscape:groupmode="layer" inkscape:label="Body 1 (back)" id="layer-body-1-back">
+    <path d="M 50 720 Q 70 590 196 548 L 404 548 Q 530 590 550 720 Z" fill="#f4f4f2" stroke="#16141f" stroke-width="6"></path>
+    <path d="M 50 720 L 80 690 L 104 720 L 132 688 L 160 720 Z M 440 720 L 468 688 L 496 720 L 520 690 L 550 720 Z" fill="#d6262f" stroke="#16141f" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M 196 556 L 260 720 L 340 720 L 404 556 Z" fill="#6b7f4a" stroke="#16141f" stroke-width="5" stroke-linejoin="round"></path>
+    <rect x="268" y="472" width="64" height="84" fill="#e3b898" stroke="#16141f" stroke-width="5"></rect>
+    <path d="M 224 512 Q 300 494 376 512 L 388 586 Q 300 610 212 586 Z" fill="#26315a" stroke="#16141f" stroke-width="6" stroke-linejoin="round"></path>
+    <ellipse cx="178" cy="392" rx="18" ry="28" fill="#f6d8bf" stroke="#16141f" stroke-width="5"></ellipse>
+    <ellipse cx="422" cy="392" rx="18" ry="28" fill="#f6d8bf" stroke="#16141f" stroke-width="5"></ellipse>
+    <path d="M 180 330 Q 176 212 300 206 Q 424 212 420 330 Q 420 438 350 484 Q 300 506 250 484 Q 180 438 180 330 Z" fill="#f6d8bf" stroke="#16141f" stroke-width="6"></path>
+    <path d="M 172 300 L 108 250 L 164 236 L 110 166 L 192 184 L 168 92 L 246 158 L 270 52 L 316 150 L 370 66 L 380 168 L 456 118 L 434 206 L 500 210 L 438 270 L 428 300 L 404 262 L 196 262 Z" fill="#f6d24a" stroke="#16141f" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M 192 184 L 226 230 M 270 70 L 282 196 M 380 168 L 352 226 M 456 128 L 410 230" stroke="#d9ab22" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M 180 262 Q 300 240 420 262 L 422 300 Q 300 280 178 300 Z" fill="#26355f" stroke="#16141f" stroke-width="5"></path>
+    <rect x="238" y="248" width="124" height="50" rx="8" fill="#cfd5de" stroke="#16141f" stroke-width="5"></rect>
+    <path d="M 314 262 Q 296 254 286 268 Q 280 284 298 286 Q 310 286 308 274 Q 304 266 298 270 M 314 262 L 326 284 L 300 288" fill="none" stroke="#16141f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M 186 290 Q 164 380 196 470 L 210 390 L 222 320 Z" fill="#f6d24a" stroke="#16141f" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 414 290 Q 436 380 404 470 L 390 390 L 378 320 Z" fill="#f6d24a" stroke="#16141f" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 220 336 L 276 340" stroke="#d9ab22" stroke-width="7" stroke-linecap="round"></path>
+    <path d="M 380 336 L 324 340" stroke="#d9ab22" stroke-width="7" stroke-linecap="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Eyes" id="layer-eyes" data-group="eyes#1">
+    <g inkscape:groupmode="layer" inkscape:label="eyes=open" id="layer-eyes--eyes-open" data-combo="[{&quot;eyes&quot;:&quot;open&quot;}]">
+      <g transform="translate(250 374) scale(1 1)"><path d="M -34 6 Q -8 -24 34 -6 Q 18 20 -34 6 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="2" cy="0" r="13" fill="#2f7fd8"></circle><circle cx="2" cy="0" r="6" fill="#0e2a52"></circle><circle cx="-3" cy="-5" r="4" fill="#ffffff"></circle><path d="M -38 4 Q -8 -28 38 -8" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path></g>
+      <g transform="translate(350 374) scale(-1 1)"><path d="M -34 6 Q -8 -24 34 -6 Q 18 20 -34 6 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="2" cy="0" r="13" fill="#2f7fd8"></circle><circle cx="2" cy="0" r="6" fill="#0e2a52"></circle><circle cx="-3" cy="-5" r="4" fill="#ffffff"></circle><path d="M -38 4 Q -8 -28 38 -8" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path></g>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="eyes=happy" id="layer-eyes--eyes-happy" data-combo="[{&quot;eyes&quot;:&quot;happy&quot;}]" style="display:none">
+      <path d="M 224 378 Q 250 354 276 378" fill="none" stroke="#16141f" stroke-width="7" stroke-linecap="round"></path>
+      <path d="M 324 378 Q 350 354 376 378" fill="none" stroke="#16141f" stroke-width="7" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="eyes=serious" id="layer-eyes--eyes-serious" data-combo="[{&quot;eyes&quot;:&quot;serious&quot;}]" style="display:none">
+      <g transform="translate(250 374) scale(1 1)"><path d="M -34 6 Q -8 -24 34 -6 Q 18 20 -34 6 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="2" cy="0" r="13" fill="#2f7fd8"></circle><circle cx="2" cy="0" r="6" fill="#0e2a52"></circle><circle cx="-3" cy="-5" r="4" fill="#ffffff"></circle><path d="M -38 -2 L 36 -10" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path></g>
+      <g transform="translate(350 374) scale(-1 1)"><path d="M -34 6 Q -8 -24 34 -6 Q 18 20 -34 6 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="2" cy="0" r="13" fill="#2f7fd8"></circle><circle cx="2" cy="0" r="6" fill="#0e2a52"></circle><circle cx="-3" cy="-5" r="4" fill="#ffffff"></circle><path d="M -38 -2 L 36 -10" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path></g>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Body 2 (front)" id="layer-body-2-front">
+    <path d="M 300 406 L 295 424 L 304 426" fill="none" stroke="#e3b898" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Mouth" id="layer-mouth" data-group="mouth#1">
+    <g inkscape:groupmode="layer" inkscape:label="mouth=smile" id="layer-mouth--mouth-smile" data-combo="[{&quot;mouth&quot;:&quot;smile&quot;}]">
+      <path d="M 270 452 Q 300 474 330 452" fill="none" stroke="#16141f" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="mouth=determined" id="layer-mouth--mouth-determined" data-combo="[{&quot;mouth&quot;:&quot;determined&quot;}]" style="display:none">
+      <path d="M 276 460 Q 300 452 324 460" fill="none" stroke="#16141f" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="mouth=focused" id="layer-mouth--mouth-focused" data-combo="[{&quot;mouth&quot;:&quot;focused&quot;}]" style="display:none">
+      <path d="M 282 458 L 318 458" stroke="#16141f" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+  </g>
+</svg>

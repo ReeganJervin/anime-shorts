@@ -1,0 +1,653 @@
+{
+ "duration": 36.082,
+ "voiceKey": "f075ce11",
+ "lines": [
+  "Three powers rule the seas of One Piece.",
+  "Eat a Devil Fruit, gain a power, and never swim again.",
+  "Monkey D. Luffy's Gomu Gomu no Mi, the Gum-Gum Fruit, turned his body to rubber.",
+  "Haki is a hidden willpower that can hit a Logia body made of smoke, sand, or fire.",
+  "It comes in three kinds: Observation, Armament, and the rare Conqueror's.",
+  "And then there's the sword. Only twelve blades are Supreme Grade.",
+  "Dracule Mihawk, the world's strongest swordsman, wields one: Yoru.",
+  "Fruit, Haki, or sword: which power would you choose?"
+ ],
+ "words": [
+  {
+   "text": "Three",
+   "line": 0,
+   "start": 0,
+   "end": 0.379,
+   "key": false
+  },
+  {
+   "text": "powers",
+   "line": 0,
+   "start": 0.379,
+   "end": 0.811,
+   "key": false
+  },
+  {
+   "text": "rule",
+   "line": 0,
+   "start": 0.811,
+   "end": 1.136,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 1.136,
+   "end": 1.406,
+   "key": false
+  },
+  {
+   "text": "seas",
+   "line": 0,
+   "start": 1.406,
+   "end": 1.731,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 0,
+   "start": 1.731,
+   "end": 1.947,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 0,
+   "start": 1.947,
+   "end": 2.217,
+   "key": true
+  },
+  {
+   "text": "Piece.",
+   "line": 0,
+   "start": 2.217,
+   "end": 2.596,
+   "key": true
+  },
+  {
+   "text": "Eat",
+   "line": 1,
+   "start": 3.046,
+   "end": 3.285,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 3.285,
+   "end": 3.429,
+   "key": false
+  },
+  {
+   "text": "Devil",
+   "line": 1,
+   "start": 3.429,
+   "end": 3.764,
+   "key": true
+  },
+  {
+   "text": "Fruit,",
+   "line": 1,
+   "start": 3.764,
+   "end": 4.242,
+   "key": true
+  },
+  {
+   "text": "gain",
+   "line": 1,
+   "start": 4.242,
+   "end": 4.53,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 4.53,
+   "end": 4.673,
+   "key": false
+  },
+  {
+   "text": "power,",
+   "line": 1,
+   "start": 4.673,
+   "end": 5.152,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 1,
+   "start": 5.152,
+   "end": 5.391,
+   "key": false
+  },
+  {
+   "text": "never",
+   "line": 1,
+   "start": 5.391,
+   "end": 5.726,
+   "key": false
+  },
+  {
+   "text": "swim",
+   "line": 1,
+   "start": 5.726,
+   "end": 6.013,
+   "key": true
+  },
+  {
+   "text": "again.",
+   "line": 1,
+   "start": 6.013,
+   "end": 6.348,
+   "key": false
+  },
+  {
+   "text": "Monkey",
+   "line": 2,
+   "start": 6.798,
+   "end": 7.457,
+   "key": false
+  },
+  {
+   "text": "D.",
+   "line": 2,
+   "start": 7.457,
+   "end": 7.704,
+   "key": false
+  },
+  {
+   "text": "Luffy's",
+   "line": 2,
+   "start": 8.004,
+   "end": 8.424,
+   "key": false
+  },
+  {
+   "text": "Gomu",
+   "line": 2,
+   "start": 8.424,
+   "end": 8.739,
+   "key": true
+  },
+  {
+   "text": "Gomu",
+   "line": 2,
+   "start": 8.739,
+   "end": 9.053,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 2,
+   "start": 9.053,
+   "end": 9.263,
+   "key": true
+  },
+  {
+   "text": "Mi,",
+   "line": 2,
+   "start": 9.263,
+   "end": 9.631,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 9.631,
+   "end": 9.893,
+   "key": false
+  },
+  {
+   "text": "Gum-Gum",
+   "line": 2,
+   "start": 9.893,
+   "end": 10.313,
+   "key": true
+  },
+  {
+   "text": "Fruit,",
+   "line": 2,
+   "start": 10.313,
+   "end": 10.837,
+   "key": true
+  },
+  {
+   "text": "turned",
+   "line": 2,
+   "start": 10.837,
+   "end": 11.257,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 2,
+   "start": 11.257,
+   "end": 11.52,
+   "key": false
+  },
+  {
+   "text": "body",
+   "line": 2,
+   "start": 11.52,
+   "end": 11.834,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 11.834,
+   "end": 12.044,
+   "key": false
+  },
+  {
+   "text": "rubber.",
+   "line": 2,
+   "start": 12.044,
+   "end": 12.464,
+   "key": true
+  },
+  {
+   "text": "Haki",
+   "line": 3,
+   "start": 12.914,
+   "end": 13.232,
+   "key": true
+  },
+  {
+   "text": "is",
+   "line": 3,
+   "start": 13.232,
+   "end": 13.444,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 13.444,
+   "end": 13.603,
+   "key": false
+  },
+  {
+   "text": "hidden",
+   "line": 3,
+   "start": 13.603,
+   "end": 14.027,
+   "key": false
+  },
+  {
+   "text": "willpower",
+   "line": 3,
+   "start": 14.027,
+   "end": 14.61,
+   "key": true
+  },
+  {
+   "text": "that",
+   "line": 3,
+   "start": 14.61,
+   "end": 14.928,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 14.928,
+   "end": 15.193,
+   "key": false
+  },
+  {
+   "text": "hit",
+   "line": 3,
+   "start": 15.193,
+   "end": 15.458,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 15.458,
+   "end": 15.617,
+   "key": false
+  },
+  {
+   "text": "Logia",
+   "line": 3,
+   "start": 15.617,
+   "end": 15.989,
+   "key": true
+  },
+  {
+   "text": "body",
+   "line": 3,
+   "start": 15.989,
+   "end": 16.307,
+   "key": false
+  },
+  {
+   "text": "made",
+   "line": 3,
+   "start": 16.307,
+   "end": 16.625,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 3,
+   "start": 16.625,
+   "end": 16.837,
+   "key": false
+  },
+  {
+   "text": "smoke,",
+   "line": 3,
+   "start": 16.837,
+   "end": 17.367,
+   "key": true
+  },
+  {
+   "text": "sand,",
+   "line": 3,
+   "start": 17.367,
+   "end": 17.844,
+   "key": true
+  },
+  {
+   "text": "or",
+   "line": 3,
+   "start": 17.844,
+   "end": 18.056,
+   "key": false
+  },
+  {
+   "text": "fire.",
+   "line": 3,
+   "start": 18.056,
+   "end": 18.374,
+   "key": true
+  },
+  {
+   "text": "It",
+   "line": 4,
+   "start": 18.824,
+   "end": 19.02,
+   "key": false
+  },
+  {
+   "text": "comes",
+   "line": 4,
+   "start": 19.02,
+   "end": 19.362,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 4,
+   "start": 19.362,
+   "end": 19.558,
+   "key": false
+  },
+  {
+   "text": "three",
+   "line": 4,
+   "start": 19.558,
+   "end": 19.9,
+   "key": false
+  },
+  {
+   "text": "kinds:",
+   "line": 4,
+   "start": 19.9,
+   "end": 20.389,
+   "key": false
+  },
+  {
+   "text": "Observation,",
+   "line": 4,
+   "start": 20.389,
+   "end": 21.172,
+   "key": true
+  },
+  {
+   "text": "Armament,",
+   "line": 4,
+   "start": 21.172,
+   "end": 21.808,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 21.808,
+   "end": 22.053,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 22.053,
+   "end": 22.297,
+   "key": false
+  },
+  {
+   "text": "rare",
+   "line": 4,
+   "start": 22.297,
+   "end": 22.591,
+   "key": false
+  },
+  {
+   "text": "Conqueror's.",
+   "line": 4,
+   "start": 22.591,
+   "end": 23.178,
+   "key": true
+  },
+  {
+   "text": "And",
+   "line": 5,
+   "start": 23.628,
+   "end": 23.863,
+   "key": false
+  },
+  {
+   "text": "then",
+   "line": 5,
+   "start": 23.863,
+   "end": 24.146,
+   "key": false
+  },
+  {
+   "text": "there's",
+   "line": 5,
+   "start": 24.146,
+   "end": 24.522,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 24.522,
+   "end": 24.758,
+   "key": false
+  },
+  {
+   "text": "sword.",
+   "line": 5,
+   "start": 24.758,
+   "end": 25.087,
+   "key": true
+  },
+  {
+   "text": "Only",
+   "line": 5,
+   "start": 25.387,
+   "end": 25.721,
+   "key": false
+  },
+  {
+   "text": "twelve",
+   "line": 5,
+   "start": 25.721,
+   "end": 26.166,
+   "key": false
+  },
+  {
+   "text": "blades",
+   "line": 5,
+   "start": 26.166,
+   "end": 26.611,
+   "key": false
+  },
+  {
+   "text": "are",
+   "line": 5,
+   "start": 26.611,
+   "end": 26.89,
+   "key": false
+  },
+  {
+   "text": "Supreme",
+   "line": 5,
+   "start": 26.89,
+   "end": 27.39,
+   "key": true
+  },
+  {
+   "text": "Grade.",
+   "line": 5,
+   "start": 27.39,
+   "end": 27.78,
+   "key": true
+  },
+  {
+   "text": "Dracule",
+   "line": 6,
+   "start": 28.23,
+   "end": 28.691,
+   "key": false
+  },
+  {
+   "text": "Mihawk,",
+   "line": 6,
+   "start": 28.691,
+   "end": 29.254,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 29.254,
+   "end": 29.51,
+   "key": false
+  },
+  {
+   "text": "world's",
+   "line": 6,
+   "start": 29.51,
+   "end": 29.92,
+   "key": false
+  },
+  {
+   "text": "strongest",
+   "line": 6,
+   "start": 29.92,
+   "end": 30.483,
+   "key": false
+  },
+  {
+   "text": "swordsman,",
+   "line": 6,
+   "start": 30.483,
+   "end": 31.2,
+   "key": false
+  },
+  {
+   "text": "wields",
+   "line": 6,
+   "start": 31.2,
+   "end": 31.61,
+   "key": false
+  },
+  {
+   "text": "one:",
+   "line": 6,
+   "start": 31.61,
+   "end": 32.02,
+   "key": false
+  },
+  {
+   "text": "Yoru.",
+   "line": 6,
+   "start": 32.02,
+   "end": 32.327,
+   "key": true
+  },
+  {
+   "text": "Fruit,",
+   "line": 7,
+   "start": 32.777,
+   "end": 33.24,
+   "key": false
+  },
+  {
+   "text": "Haki,",
+   "line": 7,
+   "start": 33.24,
+   "end": 33.658,
+   "key": false
+  },
+  {
+   "text": "or",
+   "line": 7,
+   "start": 33.658,
+   "end": 33.843,
+   "key": false
+  },
+  {
+   "text": "sword:",
+   "line": 7,
+   "start": 33.843,
+   "end": 34.306,
+   "key": false
+  },
+  {
+   "text": "which",
+   "line": 7,
+   "start": 34.306,
+   "end": 34.631,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 7,
+   "start": 34.631,
+   "end": 34.955,
+   "key": false
+  },
+  {
+   "text": "would",
+   "line": 7,
+   "start": 34.955,
+   "end": 35.28,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 7,
+   "start": 35.28,
+   "end": 35.511,
+   "key": false
+  },
+  {
+   "text": "choose?",
+   "line": 7,
+   "start": 35.511,
+   "end": 35.882,
+   "key": true
+  }
+ ]
+}

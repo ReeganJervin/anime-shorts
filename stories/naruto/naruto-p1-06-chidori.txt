@@ -1,0 +1,58 @@
+# ============================================================
+#  Naruto Phase 1, Episode 6: Chidori, Too Fast to See   (~55 s, vertical, manga style)
+#  Kakashi's own jutsu -> lightning chakra in the hand -> a thousand birds -> the charge -> tunnel vision -> the Sharingan tracks -> Sasuke -> Raikiri.
+#  Follows P1-5 (ends "Next: why Kakashi needed the Sharingan for Chidori."); ends by teasing P1-7 (Sharingan vs Byakugan).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-p1-06-chidori.txt
+#    Watch it:            preview.bat stories\naruto\naruto-p1-06-chidori.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-p1-06-chidori.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-p1-06-chidori.txt --no-video
+# ============================================================
+
+title: Chidori, Too Fast to See
+anime: Naruto
+scenes: naruto-p1-06-chidori
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "tunnel" in line 5
+cover text: "Too fast to *see*"
+
+# Confirmed script (the user's corrected version, word for word; keywords in *asterisks*).
+script:
+*Chidori* is Kakashi Hatake's own jutsu, but its biggest weakness made it *dangerous* to use.
+He created it by gathering *Lightning* Release chakra in his hand.
+Its crackling sounds like a thousand *birds* chirping. That's what Chidori means.
+The user charges forward at incredible *speed* and thrusts straight into the *target.*
+But that speed creates a deadly problem: *tunnel* vision.
+Moving that fast, the user struggles to see an enemy's *counterattack* coming.
+The *Sharingan* helps overcome this. It tracks the opponent's *movements,* even during the charge.
+That's why Kakashi Hatake later taught Chidori to *Sasuke Uchiha,* another Sharingan user.
+After Kakashi Hatake used it to cut a bolt of *lightning,* it became known as the *Raikiri,* or Lightning Blade.
+Next: Sharingan versus *Byakugan.* Which eye sees more?
+
+youtube title: Chidori: Why Kakashi Needed the Sharingan ⚡ Naruto Explained #shorts
+
+youtube description:
+Chidori explained: Kakashi's own Lightning Release jutsu, why it sounds like a thousand birds, the tunnel vision that made its high-speed charge so dangerous, how the Sharingan helps overcome it, and how it became the Raikiri, or Lightning Blade.
+
+Next: Sharingan versus Byakugan. Which eye sees more?
+
+Follow {handle} for more Naruto powers, explained one move at a time.
+
+#naruto #kakashi #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, chidori, raikiri, lightning blade, kakashi, sasuke, sharingan, tunnel vision, lightning release, naruto explained, anime explained, anime shorts
+
+instagram caption:
+Too fast to see. ⚡
+
+Why Kakashi's Chidori needed the Sharingan, and how it became the Raikiri. Next: Sharingan vs Byakugan.
+
+Follow {handle} for more Naruto powers, explained.
+
+instagram hashtags: #naruto #kakashi #chidori #anime #animeexplained

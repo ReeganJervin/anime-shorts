@@ -1,0 +1,58 @@
+# ============================================================
+#  Naruto Basics #8 (FINAL): Kekkei Genkai, Powers You're Born With   (~55 s, vertical, manga style)
+#  Bloodline abilities -> nature combinations (wood, ice, lava) -> unique abilities (Sharingan, Byakugan) -> the copy rule.
+#  Last Basics episode; hands off to Phase 1 (the Sharingan).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-b8-kekkei-genkai.txt
+#    Watch it:            preview.bat stories\naruto\naruto-b8-kekkei-genkai.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-b8-kekkei-genkai.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-b8-kekkei-genkai.txt --no-video
+# ============================================================
+
+title: Kekkei Genkai Explained
+anime: Naruto
+scenes: naruto-b8-kekkei-genkai
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "Sharingan" in line 8
+cover text: "Born with *power*"
+
+# Confirmed script (user's final version; keywords in *asterisks*).
+script:
+Some powers in Naruto are *inherited.* You can't simply learn them through ordinary *training.*
+These are called *Kekkei* *Genkai,* special abilities passed down through *bloodlines.*
+Some combine *two* chakra natures to create a completely *new* one.
+Earth plus water creates *Wood* Release, used by the First Hokage, *Hashirama.*
+Wind plus water creates *Ice* Release, used by *Haku.*
+Fire plus earth creates *Lava* Release.
+But not all Kekkei Genkai combine elements. Some grant *unique* abilities, including special *eyes.*
+The *Sharingan* and the *Byakugan* are both examples of these ocular Kekkei Genkai.
+The Sharingan can *copy* many techniques, but it can't copy another ninja's *Kekkei* Genkai.
+That's the end of Naruto Basics. Next: the *Sharingan,* explained.
+
+youtube title: Kekkei Genkai Explained: Powers You're Born With 🍥 Naruto Basics #8 #shorts
+
+youtube description:
+Naruto Basics #8, the final episode: Kekkei Genkai. Bloodline abilities like Wood Release (Hashirama Senju, the First Hokage), Ice Release (Haku) and Lava Release, plus the special eyes: the Sharingan and the Byakugan. And the one thing the Sharingan can't copy.
+
+That completes Naruto Basics! Next: the Sharingan, explained.
+
+Follow {handle} for the next series, one power at a time.
+
+#naruto #narutoshippuden #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, kekkei genkai, bloodline, wood release, ice release, lava release, sharingan, byakugan, hashirama senju, haku, naruto explained, naruto basics, anime explained, anime shorts
+
+instagram caption:
+Some powers can't be learned. You're born with them. 🍥
+
+Kekkei Genkai explained: Wood, Ice, Lava, the Sharingan and the Byakugan. The final part of Naruto Basics. Next: the Sharingan.
+
+Follow {handle} for the next series.
+
+instagram hashtags: #naruto #narutoshippuden #sharingan #anime #animeexplained

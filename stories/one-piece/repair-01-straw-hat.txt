@@ -1,0 +1,63 @@
+# ============================================================
+#  One Piece: Anime Repair Shop #1, Luffy's Straw Hat   (~50 s, vertical, anime style)
+#  An old craftsman repairs the torn straw hat and tells its story while he works:
+#  Gol D. Roger -> Red-Haired Shanks -> Monkey D. Luffy. 3D shots rendered in Blender
+#  (blender/repair-shop), the repair ticket and captions in Remotion.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\one-piece\repair-01-straw-hat.txt
+#    Watch it:            preview.bat stories\one-piece\repair-01-straw-hat.txt
+#    Make everything:     make-video.bat stories\one-piece\repair-01-straw-hat.txt
+# ============================================================
+
+title: Repairing Luffy's Straw Hat
+anime: One Piece
+scenes: repair-01-straw-hat
+style: anime
+voice: eleven hans
+voice feel: emotional
+voice model: v4
+music: Repair Shop Bed
+cover: "Luffy" in line 6
+cover text: "REPAIRING *LUFFY'S* STRAW HAT"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+This hat has been to the *end of the world*… and back.
+So before I fix a single straw, let me tell you whose it is.
+Its first owner was *Gol D. Roger*, the *King of the Pirates.*
+Roger placed it on the head of his young apprentice, *Red-Haired Shanks.*
+Years later, Shanks lost his *left arm* saving a little boy from a *Sea King*…
+and gave that boy this hat. *Monkey D. Luffy.*
+Shanks made him promise to bring it back… once he became a *great pirate.*
+Since then it's been torn, stabbed and soaked in the sea… and every time, Monkey D. Luffy came back for it.
+There. I only fixed the straw. The *promise* was never broken.
+Which broken treasure should come into my shop *next?*
+
+youtube title: Repairing Luffy's Straw Hat 👒 Anime Repair Shop #1 | One Piece #shorts
+
+youtube description:
+A torn straw hat comes into the Anime Repair Shop, and while the old craftsman stitches it back together, he tells its story: from Gol D. Roger, the King of the Pirates, to Red-Haired Shanks, to Monkey D. Luffy.
+
+Which broken anime treasure should come into the shop next? Tell us in the comments!
+
+Follow {handle} for more stories from the Anime Repair Shop.
+
+#OnePiece #StrawHat #Luffy #Shanks #AnimeRepairShop #OnePieceShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, straw hat, luffy straw hat, monkey d luffy, red haired shanks, gol d roger, one piece straw hat story, anime repair shop, one piece shorts, anime shorts, one piece lore
+
+instagram caption:
+This hat has been to the end of the world… and back. 👒
+
+A torn straw hat comes into the Anime Repair Shop. Gol D. Roger → Red-Haired Shanks → Monkey D. Luffy.
+
+"I only fixed the straw. The promise was never broken."
+
+Which broken treasure should come into the shop next? 👇
+
+Follow {handle} for more.
+
+instagram hashtags: #onepiece #luffy #strawhat #animerepairshop #animereels

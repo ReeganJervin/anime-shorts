@@ -1,0 +1,711 @@
+{
+ "duration": 42.535,
+ "voiceKey": "ceff7f55",
+ "lines": [
+  "In Naruto, every element has one it beats, and one it loses to.",
+  "Together, they form a circle of five.",
+  "Fire beats wind, because wind only feeds the flames.",
+  "Wind beats lightning.",
+  "Lightning beats earth, because lightning can pierce and break through earth-based defences.",
+  "Earth beats water, like a wall holding back a flood.",
+  "And water beats fire, putting out the flames.",
+  "But this is only the basic advantage. Stronger chakra and better skill can still win.",
+  "That's why skilled teams combine different elemental abilities, creating more options in battle.",
+  "Next: why the Rasengan has no element at all."
+ ],
+ "words": [
+  {
+   "text": "In",
+   "line": 0,
+   "start": 0,
+   "end": 0.21,
+   "key": false
+  },
+  {
+   "text": "Naruto,",
+   "line": 0,
+   "start": 0.21,
+   "end": 0.789,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 0,
+   "start": 0.789,
+   "end": 1.157,
+   "key": false
+  },
+  {
+   "text": "element",
+   "line": 0,
+   "start": 1.157,
+   "end": 1.63,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 0,
+   "start": 1.63,
+   "end": 1.893,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 0,
+   "start": 1.893,
+   "end": 2.156,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 0,
+   "start": 2.156,
+   "end": 2.366,
+   "key": false
+  },
+  {
+   "text": "beats,",
+   "line": 0,
+   "start": 2.366,
+   "end": 2.892,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 0,
+   "start": 2.892,
+   "end": 3.155,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 0,
+   "start": 3.155,
+   "end": 3.417,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 0,
+   "start": 3.417,
+   "end": 3.628,
+   "key": false
+  },
+  {
+   "text": "loses",
+   "line": 0,
+   "start": 3.628,
+   "end": 3.996,
+   "key": true
+  },
+  {
+   "text": "to.",
+   "line": 0,
+   "start": 3.996,
+   "end": 4.206,
+   "key": false
+  },
+  {
+   "text": "Together,",
+   "line": 1,
+   "start": 4.756,
+   "end": 5.418,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 1,
+   "start": 5.418,
+   "end": 5.723,
+   "key": false
+  },
+  {
+   "text": "form",
+   "line": 1,
+   "start": 5.723,
+   "end": 6.029,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 6.029,
+   "end": 6.182,
+   "key": false
+  },
+  {
+   "text": "circle",
+   "line": 1,
+   "start": 6.182,
+   "end": 6.589,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 1,
+   "start": 6.589,
+   "end": 6.793,
+   "key": false
+  },
+  {
+   "text": "five.",
+   "line": 1,
+   "start": 6.793,
+   "end": 7.098,
+   "key": true
+  },
+  {
+   "text": "Fire",
+   "line": 2,
+   "start": 7.648,
+   "end": 7.994,
+   "key": true
+  },
+  {
+   "text": "beats",
+   "line": 2,
+   "start": 7.994,
+   "end": 8.398,
+   "key": false
+  },
+  {
+   "text": "wind,",
+   "line": 2,
+   "start": 8.398,
+   "end": 8.917,
+   "key": true
+  },
+  {
+   "text": "because",
+   "line": 2,
+   "start": 8.917,
+   "end": 9.437,
+   "key": false
+  },
+  {
+   "text": "wind",
+   "line": 2,
+   "start": 9.437,
+   "end": 9.783,
+   "key": false
+  },
+  {
+   "text": "only",
+   "line": 2,
+   "start": 9.783,
+   "end": 10.129,
+   "key": false
+  },
+  {
+   "text": "feeds",
+   "line": 2,
+   "start": 10.129,
+   "end": 10.533,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 10.533,
+   "end": 10.821,
+   "key": false
+  },
+  {
+   "text": "flames.",
+   "line": 2,
+   "start": 10.821,
+   "end": 11.283,
+   "key": false
+  },
+  {
+   "text": "Wind",
+   "line": 3,
+   "start": 11.833,
+   "end": 12.208,
+   "key": true
+  },
+  {
+   "text": "beats",
+   "line": 3,
+   "start": 12.208,
+   "end": 12.646,
+   "key": false
+  },
+  {
+   "text": "lightning.",
+   "line": 3,
+   "start": 12.646,
+   "end": 13.334,
+   "key": true
+  },
+  {
+   "text": "Lightning",
+   "line": 4,
+   "start": 13.884,
+   "end": 14.416,
+   "key": true
+  },
+  {
+   "text": "beats",
+   "line": 4,
+   "start": 14.416,
+   "end": 14.754,
+   "key": false
+  },
+  {
+   "text": "earth,",
+   "line": 4,
+   "start": 14.754,
+   "end": 15.237,
+   "key": true
+  },
+  {
+   "text": "because",
+   "line": 4,
+   "start": 15.237,
+   "end": 15.672,
+   "key": false
+  },
+  {
+   "text": "lightning",
+   "line": 4,
+   "start": 15.672,
+   "end": 16.204,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 4,
+   "start": 16.204,
+   "end": 16.446,
+   "key": false
+  },
+  {
+   "text": "pierce",
+   "line": 4,
+   "start": 16.446,
+   "end": 16.833,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 16.833,
+   "end": 17.074,
+   "key": false
+  },
+  {
+   "text": "break",
+   "line": 4,
+   "start": 17.074,
+   "end": 17.413,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 4,
+   "start": 17.413,
+   "end": 17.848,
+   "key": false
+  },
+  {
+   "text": "earth-based",
+   "line": 4,
+   "start": 17.848,
+   "end": 18.428,
+   "key": false
+  },
+  {
+   "text": "defences.",
+   "line": 4,
+   "start": 18.428,
+   "end": 18.911,
+   "key": false
+  },
+  {
+   "text": "Earth",
+   "line": 5,
+   "start": 19.461,
+   "end": 19.804,
+   "key": true
+  },
+  {
+   "text": "beats",
+   "line": 5,
+   "start": 19.804,
+   "end": 20.146,
+   "key": false
+  },
+  {
+   "text": "water,",
+   "line": 5,
+   "start": 20.146,
+   "end": 20.636,
+   "key": true
+  },
+  {
+   "text": "like",
+   "line": 5,
+   "start": 20.636,
+   "end": 20.93,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 20.93,
+   "end": 21.076,
+   "key": false
+  },
+  {
+   "text": "wall",
+   "line": 5,
+   "start": 21.076,
+   "end": 21.37,
+   "key": false
+  },
+  {
+   "text": "holding",
+   "line": 5,
+   "start": 21.37,
+   "end": 21.811,
+   "key": false
+  },
+  {
+   "text": "back",
+   "line": 5,
+   "start": 21.811,
+   "end": 22.104,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 22.104,
+   "end": 22.251,
+   "key": false
+  },
+  {
+   "text": "flood.",
+   "line": 5,
+   "start": 22.251,
+   "end": 22.594,
+   "key": true
+  },
+  {
+   "text": "And",
+   "line": 6,
+   "start": 23.144,
+   "end": 23.381,
+   "key": false
+  },
+  {
+   "text": "water",
+   "line": 6,
+   "start": 23.381,
+   "end": 23.713,
+   "key": true
+  },
+  {
+   "text": "beats",
+   "line": 6,
+   "start": 23.713,
+   "end": 24.045,
+   "key": false
+  },
+  {
+   "text": "fire,",
+   "line": 6,
+   "start": 24.045,
+   "end": 24.472,
+   "key": true
+  },
+  {
+   "text": "putting",
+   "line": 6,
+   "start": 24.472,
+   "end": 24.899,
+   "key": false
+  },
+  {
+   "text": "out",
+   "line": 6,
+   "start": 24.899,
+   "end": 25.136,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 25.136,
+   "end": 25.374,
+   "key": false
+  },
+  {
+   "text": "flames.",
+   "line": 6,
+   "start": 25.374,
+   "end": 25.753,
+   "key": true
+  },
+  {
+   "text": "But",
+   "line": 7,
+   "start": 26.303,
+   "end": 26.601,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 7,
+   "start": 26.601,
+   "end": 26.957,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 7,
+   "start": 26.957,
+   "end": 27.195,
+   "key": false
+  },
+  {
+   "text": "only",
+   "line": 7,
+   "start": 27.195,
+   "end": 27.553,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 27.553,
+   "end": 27.85,
+   "key": false
+  },
+  {
+   "text": "basic",
+   "line": 7,
+   "start": 27.85,
+   "end": 28.267,
+   "key": true
+  },
+  {
+   "text": "advantage.",
+   "line": 7,
+   "start": 28.267,
+   "end": 28.921,
+   "key": false
+  },
+  {
+   "text": "Stronger",
+   "line": 7,
+   "start": 29.221,
+   "end": 29.775,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 7,
+   "start": 29.775,
+   "end": 30.219,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 30.219,
+   "end": 30.496,
+   "key": false
+  },
+  {
+   "text": "better",
+   "line": 7,
+   "start": 30.496,
+   "end": 30.94,
+   "key": false
+  },
+  {
+   "text": "skill",
+   "line": 7,
+   "start": 30.94,
+   "end": 31.328,
+   "key": true
+  },
+  {
+   "text": "can",
+   "line": 7,
+   "start": 31.328,
+   "end": 31.605,
+   "key": false
+  },
+  {
+   "text": "still",
+   "line": 7,
+   "start": 31.605,
+   "end": 31.993,
+   "key": false
+  },
+  {
+   "text": "win.",
+   "line": 7,
+   "start": 31.993,
+   "end": 32.27,
+   "key": false
+  },
+  {
+   "text": "That's",
+   "line": 8,
+   "start": 32.82,
+   "end": 33.197,
+   "key": false
+  },
+  {
+   "text": "why",
+   "line": 8,
+   "start": 33.197,
+   "end": 33.465,
+   "key": false
+  },
+  {
+   "text": "skilled",
+   "line": 8,
+   "start": 33.465,
+   "end": 33.95,
+   "key": false
+  },
+  {
+   "text": "teams",
+   "line": 8,
+   "start": 33.95,
+   "end": 34.326,
+   "key": false
+  },
+  {
+   "text": "combine",
+   "line": 8,
+   "start": 34.326,
+   "end": 34.81,
+   "key": true
+  },
+  {
+   "text": "different",
+   "line": 8,
+   "start": 34.81,
+   "end": 35.402,
+   "key": false
+  },
+  {
+   "text": "elemental",
+   "line": 8,
+   "start": 35.402,
+   "end": 35.994,
+   "key": false
+  },
+  {
+   "text": "abilities,",
+   "line": 8,
+   "start": 35.994,
+   "end": 36.747,
+   "key": false
+  },
+  {
+   "text": "creating",
+   "line": 8,
+   "start": 36.747,
+   "end": 37.285,
+   "key": false
+  },
+  {
+   "text": "more",
+   "line": 8,
+   "start": 37.285,
+   "end": 37.607,
+   "key": false
+  },
+  {
+   "text": "options",
+   "line": 8,
+   "start": 37.607,
+   "end": 38.092,
+   "key": true
+  },
+  {
+   "text": "in",
+   "line": 8,
+   "start": 38.092,
+   "end": 38.307,
+   "key": false
+  },
+  {
+   "text": "battle.",
+   "line": 8,
+   "start": 38.307,
+   "end": 38.737,
+   "key": false
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 39.287,
+   "end": 39.777,
+   "key": false
+  },
+  {
+   "text": "why",
+   "line": 9,
+   "start": 39.777,
+   "end": 40.049,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 40.049,
+   "end": 40.321,
+   "key": false
+  },
+  {
+   "text": "Rasengan",
+   "line": 9,
+   "start": 40.321,
+   "end": 40.865,
+   "key": true
+  },
+  {
+   "text": "has",
+   "line": 9,
+   "start": 40.865,
+   "end": 41.138,
+   "key": false
+  },
+  {
+   "text": "no",
+   "line": 9,
+   "start": 41.138,
+   "end": 41.355,
+   "key": false
+  },
+  {
+   "text": "element",
+   "line": 9,
+   "start": 41.355,
+   "end": 41.845,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 9,
+   "start": 41.845,
+   "end": 42.063,
+   "key": false
+  },
+  {
+   "text": "all.",
+   "line": 9,
+   "start": 42.063,
+   "end": 42.335,
+   "key": false
+  }
+ ]
+}

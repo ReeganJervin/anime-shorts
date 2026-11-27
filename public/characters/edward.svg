@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Edward Elric (Fullmetal Alchemist). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="edward">
+  <title>Edward Elric</title>
+  <g inkscape:groupmode="layer" inkscape:label="Body 1 (back)" id="layer-body-1-back">
+    <ellipse cx="414" cy="450" rx="20" ry="22" fill="#f1ead2" stroke="#111111" stroke-width="5"></ellipse>
+    <ellipse cx="420" cy="484" rx="18.5" ry="22" fill="#f1ead2" stroke="#111111" stroke-width="5"></ellipse>
+    <ellipse cx="426" cy="518" rx="17" ry="22" fill="#f1ead2" stroke="#111111" stroke-width="5"></ellipse>
+    <ellipse cx="432" cy="552" rx="15.5" ry="22" fill="#f1ead2" stroke="#111111" stroke-width="5"></ellipse>
+    <ellipse cx="438" cy="586" rx="14" ry="22" fill="#f1ead2" stroke="#111111" stroke-width="5"></ellipse>
+    <path d="M 36 720 Q 58 584 196 548 L 404 548 Q 542 584 564 720 Z" fill="#d6262f" stroke="#111111" stroke-width="7" stroke-linejoin="round"></path>
+    <path d="M 208 548 L 300 700 L 392 548 Z" fill="#111111"></path>
+    <path d="M 196 548 Q 230 610 214 720 M 404 548 Q 370 610 386 720" fill="none" stroke="#111111" stroke-width="6"></path>
+    <rect x="266" y="468" width="68" height="86" fill="#cdb8a2" stroke="#111111" stroke-width="5"></rect>
+    <path d="M 236 520 Q 300 506 364 520 L 372 566 Q 300 584 228 566 Z" fill="#111111" stroke="#111111" stroke-width="4"></path>
+    <ellipse cx="178" cy="392" rx="17" ry="27" fill="#f3e6d6" stroke="#111111" stroke-width="5"></ellipse>
+    <ellipse cx="422" cy="392" rx="17" ry="27" fill="#f3e6d6" stroke="#111111" stroke-width="5"></ellipse>
+    <path d="M 182 330 Q 178 214 300 208 Q 422 214 418 330 Q 418 430 350 480 Q 300 504 250 480 Q 182 430 182 330 Z" fill="#f3e6d6" stroke="#111111" stroke-width="6"></path>
+    <path d="M 172 330 Q 160 196 300 182 Q 440 196 428 330 Q 404 250 330 236 L 300 262 L 270 236 Q 196 250 172 330 Z" fill="#f1ead2" stroke="#111111" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M 270 236 Q 226 280 212 360 L 236 300 Z M 330 236 Q 374 280 388 360 L 364 300 Z" fill="#f1ead2" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 178 300 Q 164 380 192 448 L 200 360 Z M 422 300 Q 436 380 408 448 L 400 360 Z" fill="#f1ead2" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 230 214 Q 250 226 262 244 M 370 214 Q 350 226 338 244 M 300 186 L 300 236" fill="none" stroke="#b9ac84" stroke-width="4" stroke-linecap="round"></path>
+    <path d="M 298 186 Q 280 120 318 92 Q 300 130 312 184 Z" fill="#f1ead2" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Fierce" id="layer-fierce" data-group="fierce#1">
+    <g inkscape:groupmode="layer" inkscape:label="fierce=0.4" id="layer-fierce--fierce-0-4" data-combo="[{&quot;fierce&quot;:0.4}]">
+      <path d="M 218 334.64 L 276 344.8" stroke="#111111" stroke-width="7" stroke-linecap="round"></path>
+      <path d="M 382 334.64 L 324 344.8" stroke="#111111" stroke-width="7" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="fierce=1" id="layer-fierce--fierce-1" data-combo="[{&quot;fierce&quot;:1}]" style="display:none">
+      <path d="M 218 333.2 L 276 352" stroke="#111111" stroke-width="7" stroke-linecap="round"></path>
+      <path d="M 382 333.2 L 324 352" stroke="#111111" stroke-width="7" stroke-linecap="round"></path>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Body 2 (front)" id="layer-body-2-front">
+    <g transform="translate(250 378) scale(1 1)"><path d="M -36 6 Q -8 -22 36 -6 Q 18 18 -36 6 Z" fill="#ffffff" stroke="#111111" stroke-width="5"></path><circle cx="2" cy="0" r="14" fill="#e3b64a" stroke="#111111" stroke-width="3"></circle><circle cx="2" cy="0" r="6" fill="#111111"></circle><circle cx="-4" cy="-5" r="4" fill="#ffffff"></circle><path d="M -40 4 Q -8 -28 40 -8" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round"></path></g>
+    <g transform="translate(350 378) scale(-1 1)"><path d="M -36 6 Q -8 -22 36 -6 Q 18 18 -36 6 Z" fill="#ffffff" stroke="#111111" stroke-width="5"></path><circle cx="2" cy="0" r="14" fill="#e3b64a" stroke="#111111" stroke-width="3"></circle><circle cx="2" cy="0" r="6" fill="#111111"></circle><circle cx="-4" cy="-5" r="4" fill="#ffffff"></circle><path d="M -40 4 Q -8 -28 40 -8" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round"></path></g>
+    <path d="M 300 408 L 295 426 L 304 428" fill="none" stroke="#cdb8a2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Mouth" id="layer-mouth" data-group="mouth#1">
+    <g inkscape:groupmode="layer" inkscape:label="mouth=determined" id="layer-mouth--mouth-determined" data-combo="[{&quot;mouth&quot;:&quot;determined&quot;}]">
+      <path d="M 278 460 Q 300 452 322 460" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="mouth=shout" id="layer-mouth--mouth-shout" data-combo="[{&quot;mouth&quot;:&quot;shout&quot;}]" style="display:none">
+      <path d="M 274 446 Q 300 440 326 446 Q 322 484 300 486 Q 278 484 274 446 Z" fill="#7a1f24" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="mouth=sad" id="layer-mouth--mouth-sad" data-combo="[{&quot;mouth&quot;:&quot;sad&quot;}]" style="display:none">
+      <path d="M 280 464 Q 300 452 320 464" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="mouth=grin" id="layer-mouth--mouth-grin" data-combo="[{&quot;mouth&quot;:&quot;grin&quot;}]" style="display:none">
+      <path d="M 270 450 Q 300 476 330 450 Z" fill="#ffffff" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,816 @@
+{
+ "duration": 53.561,
+ "voiceKey": "48d5e7d0",
+ "lines": [
+  "Some powers in Naruto are inherited. You can't simply learn them through ordinary training.",
+  "These are called Kekkei Genkai, special abilities passed down through bloodlines.",
+  "Some combine two chakra natures to create a completely new one.",
+  "Earth plus water creates Wood Release, used by the First Hokage, Hashirama.",
+  "Wind plus water creates Ice Release, used by Haku.",
+  "Fire plus earth creates Lava Release.",
+  "But not all Kekkei Genkai combine elements. Some grant unique abilities, including special eyes.",
+  "The Sharingan and the Byakugan are both examples of these ocular Kekkei Genkai.",
+  "The Sharingan can copy many techniques, but it can't copy another ninja's Kekkei Genkai.",
+  "That's the end of Naruto Basics. Next: the Sharingan, explained."
+ ],
+ "words": [
+  {
+   "text": "Some",
+   "line": 0,
+   "start": 0,
+   "end": 0.39,
+   "key": false
+  },
+  {
+   "text": "powers",
+   "line": 0,
+   "start": 0.39,
+   "end": 0.909,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 0,
+   "start": 0.909,
+   "end": 1.169,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 0,
+   "start": 1.169,
+   "end": 1.689,
+   "key": false
+  },
+  {
+   "text": "are",
+   "line": 0,
+   "start": 1.689,
+   "end": 2.014,
+   "key": false
+  },
+  {
+   "text": "inherited.",
+   "line": 0,
+   "start": 2.014,
+   "end": 2.728,
+   "key": true
+  },
+  {
+   "text": "You",
+   "line": 0,
+   "start": 3.028,
+   "end": 3.25,
+   "key": false
+  },
+  {
+   "text": "can't",
+   "line": 0,
+   "start": 3.25,
+   "end": 3.517,
+   "key": false
+  },
+  {
+   "text": "simply",
+   "line": 0,
+   "start": 3.517,
+   "end": 3.872,
+   "key": false
+  },
+  {
+   "text": "learn",
+   "line": 0,
+   "start": 3.872,
+   "end": 4.183,
+   "key": false
+  },
+  {
+   "text": "them",
+   "line": 0,
+   "start": 4.183,
+   "end": 4.449,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 0,
+   "start": 4.449,
+   "end": 4.849,
+   "key": false
+  },
+  {
+   "text": "ordinary",
+   "line": 0,
+   "start": 4.849,
+   "end": 5.293,
+   "key": false
+  },
+  {
+   "text": "training.",
+   "line": 0,
+   "start": 5.293,
+   "end": 5.737,
+   "key": true
+  },
+  {
+   "text": "These",
+   "line": 1,
+   "start": 6.287,
+   "end": 6.636,
+   "key": false
+  },
+  {
+   "text": "are",
+   "line": 1,
+   "start": 6.636,
+   "end": 6.886,
+   "key": false
+  },
+  {
+   "text": "called",
+   "line": 1,
+   "start": 6.886,
+   "end": 7.286,
+   "key": false
+  },
+  {
+   "text": "Kekkei",
+   "line": 1,
+   "start": 7.286,
+   "end": 7.685,
+   "key": true
+  },
+  {
+   "text": "Genkai,",
+   "line": 1,
+   "start": 7.685,
+   "end": 8.234,
+   "key": true
+  },
+  {
+   "text": "special",
+   "line": 1,
+   "start": 8.234,
+   "end": 8.683,
+   "key": false
+  },
+  {
+   "text": "abilities",
+   "line": 1,
+   "start": 8.683,
+   "end": 9.233,
+   "key": false
+  },
+  {
+   "text": "passed",
+   "line": 1,
+   "start": 9.233,
+   "end": 9.632,
+   "key": false
+  },
+  {
+   "text": "down",
+   "line": 1,
+   "start": 9.632,
+   "end": 9.932,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 1,
+   "start": 9.932,
+   "end": 10.381,
+   "key": false
+  },
+  {
+   "text": "bloodlines.",
+   "line": 1,
+   "start": 10.381,
+   "end": 10.98,
+   "key": true
+  },
+  {
+   "text": "Some",
+   "line": 2,
+   "start": 11.53,
+   "end": 11.87,
+   "key": false
+  },
+  {
+   "text": "combine",
+   "line": 2,
+   "start": 11.87,
+   "end": 12.38,
+   "key": false
+  },
+  {
+   "text": "two",
+   "line": 2,
+   "start": 12.38,
+   "end": 12.664,
+   "key": true
+  },
+  {
+   "text": "chakra",
+   "line": 2,
+   "start": 12.664,
+   "end": 13.117,
+   "key": false
+  },
+  {
+   "text": "natures",
+   "line": 2,
+   "start": 13.117,
+   "end": 13.627,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 13.627,
+   "end": 13.854,
+   "key": false
+  },
+  {
+   "text": "create",
+   "line": 2,
+   "start": 13.854,
+   "end": 14.308,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 14.308,
+   "end": 14.478,
+   "key": false
+  },
+  {
+   "text": "completely",
+   "line": 2,
+   "start": 14.478,
+   "end": 15.158,
+   "key": false
+  },
+  {
+   "text": "new",
+   "line": 2,
+   "start": 15.158,
+   "end": 15.442,
+   "key": true
+  },
+  {
+   "text": "one.",
+   "line": 2,
+   "start": 15.442,
+   "end": 15.725,
+   "key": false
+  },
+  {
+   "text": "Earth",
+   "line": 3,
+   "start": 16.275,
+   "end": 16.668,
+   "key": false
+  },
+  {
+   "text": "plus",
+   "line": 3,
+   "start": 16.668,
+   "end": 17.005,
+   "key": false
+  },
+  {
+   "text": "water",
+   "line": 3,
+   "start": 17.005,
+   "end": 17.398,
+   "key": false
+  },
+  {
+   "text": "creates",
+   "line": 3,
+   "start": 17.398,
+   "end": 17.904,
+   "key": false
+  },
+  {
+   "text": "Wood",
+   "line": 3,
+   "start": 17.904,
+   "end": 18.241,
+   "key": true
+  },
+  {
+   "text": "Release,",
+   "line": 3,
+   "start": 18.241,
+   "end": 18.915,
+   "key": false
+  },
+  {
+   "text": "used",
+   "line": 3,
+   "start": 18.915,
+   "end": 19.252,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 3,
+   "start": 19.252,
+   "end": 19.476,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 19.476,
+   "end": 19.757,
+   "key": false
+  },
+  {
+   "text": "First",
+   "line": 3,
+   "start": 19.757,
+   "end": 20.15,
+   "key": false
+  },
+  {
+   "text": "Hokage,",
+   "line": 3,
+   "start": 20.15,
+   "end": 20.768,
+   "key": false
+  },
+  {
+   "text": "Hashirama.",
+   "line": 3,
+   "start": 20.768,
+   "end": 21.386,
+   "key": true
+  },
+  {
+   "text": "Wind",
+   "line": 4,
+   "start": 21.936,
+   "end": 22.296,
+   "key": false
+  },
+  {
+   "text": "plus",
+   "line": 4,
+   "start": 22.296,
+   "end": 22.657,
+   "key": false
+  },
+  {
+   "text": "water",
+   "line": 4,
+   "start": 22.657,
+   "end": 23.077,
+   "key": false
+  },
+  {
+   "text": "creates",
+   "line": 4,
+   "start": 23.077,
+   "end": 23.618,
+   "key": false
+  },
+  {
+   "text": "Ice",
+   "line": 4,
+   "start": 23.618,
+   "end": 23.918,
+   "key": true
+  },
+  {
+   "text": "Release,",
+   "line": 4,
+   "start": 23.918,
+   "end": 24.639,
+   "key": false
+  },
+  {
+   "text": "used",
+   "line": 4,
+   "start": 24.639,
+   "end": 24.999,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 4,
+   "start": 24.999,
+   "end": 25.24,
+   "key": false
+  },
+  {
+   "text": "Haku.",
+   "line": 4,
+   "start": 25.24,
+   "end": 25.6,
+   "key": true
+  },
+  {
+   "text": "Fire",
+   "line": 5,
+   "start": 26.15,
+   "end": 26.512,
+   "key": false
+  },
+  {
+   "text": "plus",
+   "line": 5,
+   "start": 26.512,
+   "end": 26.875,
+   "key": false
+  },
+  {
+   "text": "earth",
+   "line": 5,
+   "start": 26.875,
+   "end": 27.298,
+   "key": false
+  },
+  {
+   "text": "creates",
+   "line": 5,
+   "start": 27.298,
+   "end": 27.841,
+   "key": false
+  },
+  {
+   "text": "Lava",
+   "line": 5,
+   "start": 27.841,
+   "end": 28.203,
+   "key": true
+  },
+  {
+   "text": "Release.",
+   "line": 5,
+   "start": 28.203,
+   "end": 28.747,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 6,
+   "start": 29.297,
+   "end": 29.577,
+   "key": false
+  },
+  {
+   "text": "not",
+   "line": 6,
+   "start": 29.577,
+   "end": 29.857,
+   "key": false
+  },
+  {
+   "text": "all",
+   "line": 6,
+   "start": 29.857,
+   "end": 30.137,
+   "key": false
+  },
+  {
+   "text": "Kekkei",
+   "line": 6,
+   "start": 30.137,
+   "end": 30.585,
+   "key": false
+  },
+  {
+   "text": "Genkai",
+   "line": 6,
+   "start": 30.585,
+   "end": 31.034,
+   "key": false
+  },
+  {
+   "text": "combine",
+   "line": 6,
+   "start": 31.034,
+   "end": 31.538,
+   "key": false
+  },
+  {
+   "text": "elements.",
+   "line": 6,
+   "start": 31.538,
+   "end": 32.098,
+   "key": false
+  },
+  {
+   "text": "Some",
+   "line": 6,
+   "start": 32.398,
+   "end": 32.731,
+   "key": false
+  },
+  {
+   "text": "grant",
+   "line": 6,
+   "start": 32.731,
+   "end": 33.119,
+   "key": false
+  },
+  {
+   "text": "unique",
+   "line": 6,
+   "start": 33.119,
+   "end": 33.562,
+   "key": true
+  },
+  {
+   "text": "abilities,",
+   "line": 6,
+   "start": 33.562,
+   "end": 34.338,
+   "key": false
+  },
+  {
+   "text": "including",
+   "line": 6,
+   "start": 34.338,
+   "end": 34.948,
+   "key": false
+  },
+  {
+   "text": "special",
+   "line": 6,
+   "start": 34.948,
+   "end": 35.446,
+   "key": false
+  },
+  {
+   "text": "eyes.",
+   "line": 6,
+   "start": 35.446,
+   "end": 35.779,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 7,
+   "start": 36.33,
+   "end": 36.626,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 7,
+   "start": 36.626,
+   "end": 37.277,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 37.277,
+   "end": 37.572,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 37.572,
+   "end": 37.868,
+   "key": false
+  },
+  {
+   "text": "Byakugan",
+   "line": 7,
+   "start": 37.868,
+   "end": 38.46,
+   "key": true
+  },
+  {
+   "text": "are",
+   "line": 7,
+   "start": 38.46,
+   "end": 38.756,
+   "key": false
+  },
+  {
+   "text": "both",
+   "line": 7,
+   "start": 38.756,
+   "end": 39.111,
+   "key": false
+  },
+  {
+   "text": "examples",
+   "line": 7,
+   "start": 39.111,
+   "end": 39.702,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 7,
+   "start": 39.702,
+   "end": 39.939,
+   "key": false
+  },
+  {
+   "text": "these",
+   "line": 7,
+   "start": 39.939,
+   "end": 40.353,
+   "key": false
+  },
+  {
+   "text": "ocular",
+   "line": 7,
+   "start": 40.353,
+   "end": 40.826,
+   "key": false
+  },
+  {
+   "text": "Kekkei",
+   "line": 7,
+   "start": 40.826,
+   "end": 41.3,
+   "key": false
+  },
+  {
+   "text": "Genkai.",
+   "line": 7,
+   "start": 41.3,
+   "end": 41.773,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 8,
+   "start": 42.323,
+   "end": 42.595,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 8,
+   "start": 42.595,
+   "end": 43.193,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 8,
+   "start": 43.193,
+   "end": 43.465,
+   "key": false
+  },
+  {
+   "text": "copy",
+   "line": 8,
+   "start": 43.465,
+   "end": 43.792,
+   "key": true
+  },
+  {
+   "text": "many",
+   "line": 8,
+   "start": 43.792,
+   "end": 44.118,
+   "key": false
+  },
+  {
+   "text": "techniques,",
+   "line": 8,
+   "start": 44.118,
+   "end": 44.934,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 8,
+   "start": 44.934,
+   "end": 45.206,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 8,
+   "start": 45.206,
+   "end": 45.424,
+   "key": false
+  },
+  {
+   "text": "can't",
+   "line": 8,
+   "start": 45.424,
+   "end": 45.75,
+   "key": false
+  },
+  {
+   "text": "copy",
+   "line": 8,
+   "start": 45.75,
+   "end": 46.077,
+   "key": false
+  },
+  {
+   "text": "another",
+   "line": 8,
+   "start": 46.077,
+   "end": 46.566,
+   "key": false
+  },
+  {
+   "text": "ninja's",
+   "line": 8,
+   "start": 46.566,
+   "end": 47.002,
+   "key": false
+  },
+  {
+   "text": "Kekkei",
+   "line": 8,
+   "start": 47.002,
+   "end": 47.437,
+   "key": true
+  },
+  {
+   "text": "Genkai.",
+   "line": 8,
+   "start": 47.437,
+   "end": 47.872,
+   "key": false
+  },
+  {
+   "text": "That's",
+   "line": 9,
+   "start": 48.422,
+   "end": 48.862,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 48.862,
+   "end": 49.177,
+   "key": false
+  },
+  {
+   "text": "end",
+   "line": 9,
+   "start": 49.177,
+   "end": 49.491,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 9,
+   "start": 49.491,
+   "end": 49.743,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 9,
+   "start": 49.743,
+   "end": 50.246,
+   "key": false
+  },
+  {
+   "text": "Basics.",
+   "line": 9,
+   "start": 50.246,
+   "end": 50.749,
+   "key": false
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 51.049,
+   "end": 51.583,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 51.583,
+   "end": 51.879,
+   "key": false
+  },
+  {
+   "text": "Sharingan,",
+   "line": 9,
+   "start": 51.879,
+   "end": 52.709,
+   "key": true
+  },
+  {
+   "text": "explained.",
+   "line": 9,
+   "start": 52.709,
+   "end": 53.361,
+   "key": false
+  }
+ ]
+}

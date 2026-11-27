@@ -1,0 +1,886 @@
+{
+ "duration": 52.452,
+ "voiceKey": "38766d5",
+ "lines": [
+  "Susanoo is a giant warrior made of chakra that surrounds and protects its user.",
+  "Like Amaterasu and Tsukuyomi, it's named after a Shinto god: their brother, the storm god.",
+  "It appears when a user has awakened the Mangekyō in both eyes.",
+  "Susanoo forms in stages: first ribs, then a skeleton, then a full armored warrior.",
+  "The final stage, Perfect Susanoo, is strong enough to slice through mountains.",
+  "Each user's Susanoo has its own color and weapons.",
+  "Itachi's carries the Totsuka Blade, which seals whoever it pierces, and the Yata Mirror, a shield.",
+  "But Susanoo comes at a heavy price.",
+  "Using it causes pain in every cell of the body, and burns through huge amounts of chakra.",
+  "Next: why Kakashi needed the Sharingan for Chidori."
+ ],
+ "words": [
+  {
+   "text": "Susanoo",
+   "line": 0,
+   "start": 0,
+   "end": 0.53,
+   "key": true
+  },
+  {
+   "text": "is",
+   "line": 0,
+   "start": 0.53,
+   "end": 0.765,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 0.765,
+   "end": 0.942,
+   "key": false
+  },
+  {
+   "text": "giant",
+   "line": 0,
+   "start": 0.942,
+   "end": 1.354,
+   "key": false
+  },
+  {
+   "text": "warrior",
+   "line": 0,
+   "start": 1.354,
+   "end": 1.884,
+   "key": false
+  },
+  {
+   "text": "made",
+   "line": 0,
+   "start": 1.884,
+   "end": 2.237,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 0,
+   "start": 2.237,
+   "end": 2.472,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 0,
+   "start": 2.472,
+   "end": 2.943,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 0,
+   "start": 2.943,
+   "end": 3.296,
+   "key": false
+  },
+  {
+   "text": "surrounds",
+   "line": 0,
+   "start": 3.296,
+   "end": 3.944,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 0,
+   "start": 3.944,
+   "end": 4.238,
+   "key": false
+  },
+  {
+   "text": "protects",
+   "line": 0,
+   "start": 4.238,
+   "end": 4.827,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 0,
+   "start": 4.827,
+   "end": 5.121,
+   "key": false
+  },
+  {
+   "text": "user.",
+   "line": 0,
+   "start": 5.121,
+   "end": 5.474,
+   "key": false
+  },
+  {
+   "text": "Like",
+   "line": 1,
+   "start": 6.024,
+   "end": 6.351,
+   "key": false
+  },
+  {
+   "text": "Amaterasu",
+   "line": 1,
+   "start": 6.351,
+   "end": 6.949,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 1,
+   "start": 6.949,
+   "end": 7.221,
+   "key": false
+  },
+  {
+   "text": "Tsukuyomi,",
+   "line": 1,
+   "start": 7.221,
+   "end": 7.983,
+   "key": true
+  },
+  {
+   "text": "it's",
+   "line": 1,
+   "start": 7.983,
+   "end": 8.256,
+   "key": false
+  },
+  {
+   "text": "named",
+   "line": 1,
+   "start": 8.256,
+   "end": 8.637,
+   "key": false
+  },
+  {
+   "text": "after",
+   "line": 1,
+   "start": 8.637,
+   "end": 9.018,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 9.018,
+   "end": 9.181,
+   "key": false
+  },
+  {
+   "text": "Shinto",
+   "line": 1,
+   "start": 9.181,
+   "end": 9.616,
+   "key": false
+  },
+  {
+   "text": "god:",
+   "line": 1,
+   "start": 9.616,
+   "end": 10.052,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 1,
+   "start": 10.052,
+   "end": 10.433,
+   "key": false
+  },
+  {
+   "text": "brother,",
+   "line": 1,
+   "start": 10.433,
+   "end": 11.086,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 11.086,
+   "end": 11.358,
+   "key": false
+  },
+  {
+   "text": "storm",
+   "line": 1,
+   "start": 11.358,
+   "end": 11.739,
+   "key": false
+  },
+  {
+   "text": "god.",
+   "line": 1,
+   "start": 11.739,
+   "end": 12.011,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 2,
+   "start": 12.56,
+   "end": 12.784,
+   "key": false
+  },
+  {
+   "text": "appears",
+   "line": 2,
+   "start": 12.784,
+   "end": 13.289,
+   "key": false
+  },
+  {
+   "text": "when",
+   "line": 2,
+   "start": 13.289,
+   "end": 13.626,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 13.626,
+   "end": 13.794,
+   "key": false
+  },
+  {
+   "text": "user",
+   "line": 2,
+   "start": 13.794,
+   "end": 14.131,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 2,
+   "start": 14.131,
+   "end": 14.411,
+   "key": false
+  },
+  {
+   "text": "awakened",
+   "line": 2,
+   "start": 14.411,
+   "end": 14.972,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 14.972,
+   "end": 15.253,
+   "key": false
+  },
+  {
+   "text": "Mangekyō",
+   "line": 2,
+   "start": 15.253,
+   "end": 15.757,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 2,
+   "start": 15.757,
+   "end": 15.982,
+   "key": false
+  },
+  {
+   "text": "both",
+   "line": 2,
+   "start": 15.982,
+   "end": 16.318,
+   "key": true
+  },
+  {
+   "text": "eyes.",
+   "line": 2,
+   "start": 16.318,
+   "end": 16.655,
+   "key": false
+  },
+  {
+   "text": "Susanoo",
+   "line": 3,
+   "start": 17.205,
+   "end": 17.714,
+   "key": false
+  },
+  {
+   "text": "forms",
+   "line": 3,
+   "start": 17.714,
+   "end": 18.11,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 3,
+   "start": 18.11,
+   "end": 18.337,
+   "key": false
+  },
+  {
+   "text": "stages:",
+   "line": 3,
+   "start": 18.337,
+   "end": 18.959,
+   "key": false
+  },
+  {
+   "text": "first",
+   "line": 3,
+   "start": 18.959,
+   "end": 19.355,
+   "key": false
+  },
+  {
+   "text": "ribs,",
+   "line": 3,
+   "start": 19.355,
+   "end": 19.864,
+   "key": true
+  },
+  {
+   "text": "then",
+   "line": 3,
+   "start": 19.864,
+   "end": 20.204,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 20.204,
+   "end": 20.373,
+   "key": false
+  },
+  {
+   "text": "skeleton,",
+   "line": 3,
+   "start": 20.373,
+   "end": 21.109,
+   "key": false
+  },
+  {
+   "text": "then",
+   "line": 3,
+   "start": 21.109,
+   "end": 21.448,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 21.448,
+   "end": 21.618,
+   "key": false
+  },
+  {
+   "text": "full",
+   "line": 3,
+   "start": 21.618,
+   "end": 21.958,
+   "key": false
+  },
+  {
+   "text": "armored",
+   "line": 3,
+   "start": 21.958,
+   "end": 22.467,
+   "key": false
+  },
+  {
+   "text": "warrior.",
+   "line": 3,
+   "start": 22.467,
+   "end": 22.976,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 4,
+   "start": 23.526,
+   "end": 23.789,
+   "key": false
+  },
+  {
+   "text": "final",
+   "line": 4,
+   "start": 23.789,
+   "end": 24.158,
+   "key": false
+  },
+  {
+   "text": "stage,",
+   "line": 4,
+   "start": 24.158,
+   "end": 24.685,
+   "key": false
+  },
+  {
+   "text": "Perfect",
+   "line": 4,
+   "start": 24.685,
+   "end": 25.159,
+   "key": true
+  },
+  {
+   "text": "Susanoo,",
+   "line": 4,
+   "start": 25.159,
+   "end": 25.791,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 4,
+   "start": 25.791,
+   "end": 26.002,
+   "key": false
+  },
+  {
+   "text": "strong",
+   "line": 4,
+   "start": 26.002,
+   "end": 26.423,
+   "key": false
+  },
+  {
+   "text": "enough",
+   "line": 4,
+   "start": 26.423,
+   "end": 26.845,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 4,
+   "start": 26.845,
+   "end": 27.056,
+   "key": false
+  },
+  {
+   "text": "slice",
+   "line": 4,
+   "start": 27.056,
+   "end": 27.424,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 4,
+   "start": 27.424,
+   "end": 27.899,
+   "key": false
+  },
+  {
+   "text": "mountains.",
+   "line": 4,
+   "start": 27.899,
+   "end": 28.478,
+   "key": true
+  },
+  {
+   "text": "Each",
+   "line": 5,
+   "start": 29.028,
+   "end": 29.398,
+   "key": false
+  },
+  {
+   "text": "user's",
+   "line": 5,
+   "start": 29.398,
+   "end": 29.829,
+   "key": false
+  },
+  {
+   "text": "Susanoo",
+   "line": 5,
+   "start": 29.829,
+   "end": 30.383,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 5,
+   "start": 30.383,
+   "end": 30.691,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 5,
+   "start": 30.691,
+   "end": 30.999,
+   "key": false
+  },
+  {
+   "text": "own",
+   "line": 5,
+   "start": 30.999,
+   "end": 31.307,
+   "key": false
+  },
+  {
+   "text": "color",
+   "line": 5,
+   "start": 31.307,
+   "end": 31.739,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 5,
+   "start": 31.739,
+   "end": 32.047,
+   "key": false
+  },
+  {
+   "text": "weapons.",
+   "line": 5,
+   "start": 32.047,
+   "end": 32.601,
+   "key": false
+  },
+  {
+   "text": "Itachi's",
+   "line": 6,
+   "start": 33.151,
+   "end": 33.641,
+   "key": false
+  },
+  {
+   "text": "carries",
+   "line": 6,
+   "start": 33.641,
+   "end": 34.132,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 34.132,
+   "end": 34.404,
+   "key": false
+  },
+  {
+   "text": "Totsuka",
+   "line": 6,
+   "start": 34.404,
+   "end": 34.895,
+   "key": true
+  },
+  {
+   "text": "Blade,",
+   "line": 6,
+   "start": 34.895,
+   "end": 35.44,
+   "key": false
+  },
+  {
+   "text": "which",
+   "line": 6,
+   "start": 35.44,
+   "end": 35.821,
+   "key": false
+  },
+  {
+   "text": "seals",
+   "line": 6,
+   "start": 35.821,
+   "end": 36.203,
+   "key": false
+  },
+  {
+   "text": "whoever",
+   "line": 6,
+   "start": 36.203,
+   "end": 36.693,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 36.693,
+   "end": 36.911,
+   "key": false
+  },
+  {
+   "text": "pierces,",
+   "line": 6,
+   "start": 36.911,
+   "end": 37.565,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 6,
+   "start": 37.565,
+   "end": 37.838,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 37.838,
+   "end": 38.11,
+   "key": false
+  },
+  {
+   "text": "Yata",
+   "line": 6,
+   "start": 38.11,
+   "end": 38.437,
+   "key": true
+  },
+  {
+   "text": "Mirror,",
+   "line": 6,
+   "start": 38.437,
+   "end": 39.037,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 39.037,
+   "end": 39.2,
+   "key": false
+  },
+  {
+   "text": "shield.",
+   "line": 6,
+   "start": 39.2,
+   "end": 39.636,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 7,
+   "start": 40.186,
+   "end": 40.476,
+   "key": false
+  },
+  {
+   "text": "Susanoo",
+   "line": 7,
+   "start": 40.476,
+   "end": 40.999,
+   "key": false
+  },
+  {
+   "text": "comes",
+   "line": 7,
+   "start": 40.999,
+   "end": 41.406,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 7,
+   "start": 41.406,
+   "end": 41.638,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 41.638,
+   "end": 41.813,
+   "key": false
+  },
+  {
+   "text": "heavy",
+   "line": 7,
+   "start": 41.813,
+   "end": 42.219,
+   "key": false
+  },
+  {
+   "text": "price.",
+   "line": 7,
+   "start": 42.219,
+   "end": 42.626,
+   "key": true
+  },
+  {
+   "text": "Using",
+   "line": 8,
+   "start": 43.176,
+   "end": 43.52,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 8,
+   "start": 43.52,
+   "end": 43.716,
+   "key": false
+  },
+  {
+   "text": "causes",
+   "line": 8,
+   "start": 43.716,
+   "end": 44.109,
+   "key": false
+  },
+  {
+   "text": "pain",
+   "line": 8,
+   "start": 44.109,
+   "end": 44.404,
+   "key": true
+  },
+  {
+   "text": "in",
+   "line": 8,
+   "start": 44.404,
+   "end": 44.6,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 8,
+   "start": 44.6,
+   "end": 44.944,
+   "key": false
+  },
+  {
+   "text": "cell",
+   "line": 8,
+   "start": 44.944,
+   "end": 45.239,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 8,
+   "start": 45.239,
+   "end": 45.436,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 45.436,
+   "end": 45.681,
+   "key": false
+  },
+  {
+   "text": "body,",
+   "line": 8,
+   "start": 45.681,
+   "end": 46.123,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 8,
+   "start": 46.123,
+   "end": 46.369,
+   "key": false
+  },
+  {
+   "text": "burns",
+   "line": 8,
+   "start": 46.369,
+   "end": 46.713,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 8,
+   "start": 46.713,
+   "end": 47.155,
+   "key": false
+  },
+  {
+   "text": "huge",
+   "line": 8,
+   "start": 47.155,
+   "end": 47.449,
+   "key": false
+  },
+  {
+   "text": "amounts",
+   "line": 8,
+   "start": 47.449,
+   "end": 47.892,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 8,
+   "start": 47.892,
+   "end": 48.088,
+   "key": false
+  },
+  {
+   "text": "chakra.",
+   "line": 8,
+   "start": 48.088,
+   "end": 48.481,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 49.031,
+   "end": 49.506,
+   "key": false
+  },
+  {
+   "text": "why",
+   "line": 9,
+   "start": 49.506,
+   "end": 49.77,
+   "key": false
+  },
+  {
+   "text": "Kakashi",
+   "line": 9,
+   "start": 49.77,
+   "end": 50.245,
+   "key": false
+  },
+  {
+   "text": "needed",
+   "line": 9,
+   "start": 50.245,
+   "end": 50.668,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 50.668,
+   "end": 50.932,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 9,
+   "start": 50.932,
+   "end": 51.513,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 9,
+   "start": 51.513,
+   "end": 51.777,
+   "key": false
+  },
+  {
+   "text": "Chidori.",
+   "line": 9,
+   "start": 51.777,
+   "end": 52.252,
+   "key": true
+  }
+ ]
+}

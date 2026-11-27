@@ -1,0 +1,280 @@
+{
+  "note": "Written by \"npm run characters\". A character SVG whose hash differs from here counts as edited and is used in the videos.",
+  "files": {
+    "naruto": {
+      "name": "Naruto Uzumaki",
+      "hash": "899b0088",
+      "layers": [
+        "Body 1 (back)",
+        "Fierce: fierce=0 / fierce=1",
+        "Eyes + Blink: eyes=open, blink=0 / eyes=open|tired, blink=1 / eyes=happy / eyes=tired, blink=0 / eyes=dazed / eyes=sage",
+        "Body 2 (front)",
+        "Mouth: mouth=grin / mouth=smile / mouth=determined / mouth=tired / mouth=curious",
+        "Sweat: sweat=0 / sweat=1"
+      ]
+    },
+    "sasuke": {
+      "name": "Sasuke Uchiha",
+      "hash": "56273144",
+      "layers": [
+        "Body 1 (back)",
+        "Eyes + Blink + Fierce: eyes=normal, blink=0, fierce=0 / eyes=normal, blink=0, fierce=1 / eyes=normal, blink=1, fierce=0 / eyes=normal, blink=1, fierce=1 / eyes=sharingan, blink=0, fierce=0 / eyes=sharingan, blink=0, fierce=1 / eyes=sharingan, blink=1, fierce=0 / eyes=sharingan, blink=1, fierce=1 / eyes=closed, fierce=0 / eyes=closed, fierce=1",
+        "Body 2 (front)",
+        "Mouth: mouth=neutral / mouth=smirk / mouth=determined / mouth=blow"
+      ]
+    },
+    "sakura": {
+      "name": "Sakura Haruno",
+      "hash": "3a47bcd1",
+      "layers": [
+        "Body 1 (back)",
+        "Eyes: eyes=open / eyes=happy / eyes=fierce",
+        "Body 2",
+        "Mouth: mouth=smile / mouth=grin / mouth=determined / mouth=shout",
+        "Body 3 (front)"
+      ]
+    },
+    "kakashi": {
+      "name": "Kakashi Hatake",
+      "hash": "9c1476d0",
+      "layers": [
+        "Body 1 (back)",
+        "Sharingan (part 1): sharingan=false / sharingan=true",
+        "Eye: eye=lazy / eye=happy / eye=serious",
+        "Sharingan (part 2): sharingan=false / sharingan=true",
+        "Body 2 (front)"
+      ]
+    },
+    "minato": {
+      "name": "Minato Namikaze",
+      "hash": "45e8f201",
+      "layers": [
+        "Body 1 (back)",
+        "Eyes: eyes=open / eyes=happy / eyes=serious",
+        "Body 2 (front)",
+        "Mouth: mouth=smile / mouth=determined / mouth=focused"
+      ]
+    },
+    "itachi": {
+      "name": "Itachi Uchiha",
+      "hash": "7a356bb3",
+      "layers": [
+        "Body 1 (back)",
+        "Eyes: eyes=normal / eyes=sharingan / eyes=closed",
+        "Body 2 (front)",
+        "Mouth: mouth=neutral / mouth=soft"
+      ]
+    },
+    "jiraiya": {
+      "name": "Jiraiya",
+      "hash": "67d37112",
+      "layers": [
+        "Body",
+        "Mouth: mouth=grin / mouth=serious / mouth=shout"
+      ]
+    },
+    "rock-lee": {
+      "name": "Rock Lee",
+      "hash": "d4690bc0",
+      "layers": [
+        "Body 1 (back)",
+        "Fierce: fierce=0 / fierce=1",
+        "Body 2 (front)",
+        "Mouth: mouth=grin / mouth=shout / mouth=determined",
+        "Sparkle: sparkle=0 / sparkle=1"
+      ]
+    },
+    "might-guy": {
+      "name": "Might Guy",
+      "hash": "35838241",
+      "layers": [
+        "Body 1 (back)",
+        "Hair Up: hairUp=0 / hairUp=1",
+        "Fierce: fierce=0 / fierce=1",
+        "Eyes: eyes=open / eyes=blank / eyes=closed",
+        "Body 2 (front)",
+        "Mouth: mouth=grin / mouth=shout / mouth=determined / mouth=pained",
+        "Sparkle: sparkle=0 / sparkle=1"
+      ]
+    },
+    "yamato": {
+      "name": "Yamato",
+      "hash": "c21c2a62",
+      "layers": [
+        "Body 1 (back)",
+        "Eyes: eyes=normal / eyes=scary",
+        "Body 2 (front)",
+        "Mouth: mouth=neutral / mouth=smile / mouth=stern"
+      ]
+    },
+    "gojo": {
+      "name": "Satoru Gojo",
+      "hash": "9da56c34",
+      "layers": [
+        "Body 1 (back)",
+        "Blindfold + Glow + Blink (part 1): blindfold=1, glow=0, blink=0 / blindfold=1, glow=0, blink=1 / blindfold=1, glow=1, blink=0 / blindfold=1, glow=1, blink=1 / blindfold=0, glow=0, blink=0 / blindfold=0, glow=0, blink=1 / blindfold=0, glow=1, blink=0 / blindfold=0, glow=1, blink=1",
+        "Body 2",
+        "Mouth: mouth=calm / mouth=smirk / mouth=strain",
+        "Blindfold + Glow + Blink (part 2): blindfold=1 / blindfold=0",
+        "Body 3 (front)",
+        "Sweat: sweat=0 / sweat=1"
+      ]
+    },
+    "gon": {
+      "name": "Gon Freecss",
+      "hash": "3d4ff154",
+      "layers": [
+        "Body 1 (back)",
+        "Fierce: fierce=0 / fierce=1",
+        "Blink: blink=0 / blink=1",
+        "Body 2 (front)",
+        "Mouth: mouth=grin / mouth=smile / mouth=determined / mouth=shout"
+      ]
+    },
+    "luffy": {
+      "name": "Monkey D. Luffy",
+      "hash": "d3ecced6",
+      "layers": [
+        "Body 1 (back)",
+        "Grin (part 1): grin=true / grin=false",
+        "Body 2 (front)",
+        "Grin (part 2): grin=true / grin=false"
+      ]
+    },
+    "luffy-gear5": {
+      "name": "Luffy (Gear Fifth)",
+      "hash": "e68e2ac6",
+      "layers": [
+        "Body 1 (back)",
+        "Grin (part 1): grin=true / grin=false",
+        "Body 2 (front)",
+        "Grin (part 2): grin=true / grin=false"
+      ]
+    },
+    "mihawk": {
+      "name": "Dracule Mihawk",
+      "hash": "3c4a255f",
+      "layers": [
+        "Body 1 (back)",
+        "Glare: glare=0 / glare=1",
+        "Body 2 (front)"
+      ]
+    },
+    "katakuri": {
+      "name": "Charlotte Katakuri",
+      "hash": "efa7c9a9",
+      "layers": [
+        "Body 1 (back)",
+        "Sight: sight=0 / sight=1",
+        "Body 2 (front)"
+      ]
+    },
+    "whitebeard": {
+      "name": "Edward Newgate (Whitebeard)",
+      "hash": "aa9a1187",
+      "layers": [
+        "Coat (part 1): coat=true / coat=false",
+        "Body",
+        "Pose: pose=stand|hold-weapon / pose=punch",
+        "Coat (part 2): coat=true / coat=false",
+        "Bandana: bandana=true / bandana=false"
+      ]
+    },
+    "edward": {
+      "name": "Edward Elric",
+      "hash": "e7ee853d",
+      "layers": [
+        "Body 1 (back)",
+        "Fierce: fierce=0.4 / fierce=1",
+        "Body 2 (front)",
+        "Mouth: mouth=determined / mouth=shout / mouth=sad / mouth=grin"
+      ]
+    },
+    "alphonse": {
+      "name": "Alphonse Elric",
+      "hash": "7815318c",
+      "layers": [
+        "Body",
+        "Glow + Seal: glow=1, seal=0 / glow=1, seal=1 / glow=0, seal=0 / glow=0, seal=1"
+      ]
+    },
+    "ichigo": {
+      "name": "Ichigo Kurosaki",
+      "hash": "ea7922f2",
+      "layers": [
+        "Body",
+        "Shout: shout=false / shout=true"
+      ]
+    },
+    "byakuya": {
+      "name": "Byakuya Kuchiki",
+      "hash": "8e28227a",
+      "layers": [
+        "Body 1 (back)",
+        "Glare: glare=0 / glare=1",
+        "Body 2 (front)"
+      ]
+    },
+    "yamamoto": {
+      "name": "Genryūsai Yamamoto",
+      "hash": "90382d97",
+      "layers": [
+        "Body 1 (back)",
+        "Open: open=false / open=true",
+        "Body 2 (front)"
+      ]
+    },
+    "aizen": {
+      "name": "Sōsuke Aizen",
+      "hash": "fcb10106",
+      "layers": [
+        "Body",
+        "Smile: smile=1 / smile=0"
+      ]
+    },
+    "escanor": {
+      "name": "Escanor (night)",
+      "hash": "d7966a60",
+      "layers": [
+        "Sweat: sweat=false / sweat=true",
+        "Body"
+      ]
+    },
+    "escanor-day": {
+      "name": "Escanor (day)",
+      "hash": "ef87ad98",
+      "layers": [
+        "Sweat: sweat=false / sweat=true",
+        "Body"
+      ]
+    },
+    "asta": {
+      "name": "Asta",
+      "hash": "5d299bbe",
+      "layers": [
+        "Sword: sword=false / sword=true",
+        "Body 1 (back)",
+        "Grit: grit=true / grit=false",
+        "Body 2 (front)"
+      ]
+    },
+    "asta-black": {
+      "name": "Asta (Black Asta)",
+      "hash": "1a2af40d",
+      "layers": [
+        "Body 1 (back)",
+        "Sword: sword=false / sword=true",
+        "Body 2",
+        "Grit: grit=true / grit=false",
+        "Body 3 (front)"
+      ]
+    },
+    "wizard-king": {
+      "name": "Julius Novachrono",
+      "hash": "c51e76ac",
+      "layers": [
+        "Body"
+      ]
+    }
+  }
+}

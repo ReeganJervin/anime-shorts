@@ -1,0 +1,58 @@
+# ============================================================
+#  Naruto Basics #4: Walking on Walls and Water   (~55 s, vertical, manga style)
+#  Tree climbing -> the exact amount of chakra -> Team 7's training -> water walking -> efficiency.
+#  Follows Basics #3 (types of jutsu); ends by teasing Basics #5 (chakra natures).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-b4-chakra-control.txt
+#    Watch it:            preview.bat stories\naruto\naruto-b4-chakra-control.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-b4-chakra-control.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-b4-chakra-control.txt --no-video
+# ============================================================
+
+title: How Ninja Walk on Walls and Water
+anime: Naruto
+scenes: naruto-b4-chakra-control
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "tree" in line 1
+cover text: "Walk on *water*?"
+
+# Confirmed script (user's polished version; keywords in *asterisks*).
+script:
+How do ninja walk straight up a *tree,* without using their *hands?*
+The secret is *chakra control.*
+A ninja sends chakra to the soles of their *feet,* allowing them to *stick* to the surface.
+But the amount has to be *exact.*
+Too little, and you *slip* off. Too much, and you're *pushed* away from the tree.
+Kakashi used this training to teach Team *Seven.* Sakura mastered it *first,* thanks to her precise chakra *control.*
+Walking on *water* is even harder, because the surface keeps *moving.*
+The ninja must release a *steady* flow of chakra and *adjust* it constantly to stay afloat.
+Mastering this control helps ninja waste *less* chakra and use their techniques more *efficiently.*
+Next: why every ninja has a chakra *nature.*
+
+youtube title: How Ninja Walk on Walls and Water 🍥 Naruto Basics #4 #shorts
+
+youtube description:
+Naruto Basics #4: chakra control. How ninja climb trees with no hands, why the amount of chakra has to be exact, how Sakura beat Naruto and Sasuke to the top, and why water walking is even harder.
+
+Missed parts 1 to 3? They cover chakra, hand signs and the three types of jutsu. Next episode: chakra natures.
+
+Follow {handle} for the whole Naruto Basics series, one power at a time.
+
+#naruto #narutoshippuden #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, chakra control, tree climbing, water walking, kakashi, sakura, team 7, naruto training, naruto explained, naruto basics, anime explained, anime shorts
+
+instagram caption:
+How do ninja walk up trees and on water? 🍥
+
+Too little chakra and you slip. Too much and you're blasted off. Part 4 of Naruto Basics.
+
+Follow {handle} for the whole series.
+
+instagram hashtags: #naruto #narutoshippuden #sakura #anime #animeexplained

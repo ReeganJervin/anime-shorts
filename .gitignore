@@ -1,0 +1,19 @@
+node_modules/
+out/
+.env
+# generated audio (rebuild with: npm run voice -- <slug>)
+public/videos/*/voice.*
+voice-raw.json
+
+# local voice tools
+.models/
+voice-samples/
+
+# original downloads (levelled copies live in public/music/)
+music-downloads/
+
+# Blender: rendered frames, local backups and auto-saves (rebuild/re-render from the scripts)
+blender/*/frames/
+blender/*/_backup/
+*.blend1
+__pycache__/

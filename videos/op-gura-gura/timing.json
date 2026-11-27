@@ -1,0 +1,963 @@
+{
+ "duration": 53.12,
+ "voiceKey": "b217736f",
+ "lines": [
+  "What if you could shake the entire world with just your fists?",
+  "In One Piece, this terrifying power comes from the Gura Gura no Mi — the Tremor-Tremor Fruit, a Paramecia-type Devil Fruit.",
+  "Its former user was Edward Newgate, better known as Whitebeard.",
+  "This fruit allows its user to create devastating vibrations and shockwaves.",
+  "Whitebeard could literally crack the air with his fists, releasing shockwaves powerful enough to cause massive destruction.",
+  "He could shake the ground, trigger enormous seaquakes, and create devastating tsunamis.",
+  "He could even tilt an entire island by manipulating the surrounding air.",
+  "And his weapon, Murakumogiri, could be coated with concentrated quake power, making every strike even more destructive.",
+  "It's no wonder this fruit is feared as having the power to destroy the world.",
+  "Would you dare to eat the Tremor-Tremor Fruit?"
+ ],
+ "words": [
+  {
+   "text": "What",
+   "line": 0,
+   "start": 0,
+   "end": 0.24,
+   "key": false
+  },
+  {
+   "text": "if",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.32,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.48,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 0,
+   "start": 0.6,
+   "end": 0.72,
+   "key": false
+  },
+  {
+   "text": "shake",
+   "line": 0,
+   "start": 0.84,
+   "end": 0.96,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.08,
+   "key": false
+  },
+  {
+   "text": "entire",
+   "line": 0,
+   "start": 1.12,
+   "end": 1.68,
+   "key": true
+  },
+  {
+   "text": "world",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.24,
+   "key": true
+  },
+  {
+   "text": "with",
+   "line": 0,
+   "start": 2.36,
+   "end": 2.48,
+   "key": false
+  },
+  {
+   "text": "just",
+   "line": 0,
+   "start": 2.64,
+   "end": 2.8,
+   "key": false
+  },
+  {
+   "text": "your",
+   "line": 0,
+   "start": 2.88,
+   "end": 3.04,
+   "key": false
+  },
+  {
+   "text": "fists?",
+   "line": 0,
+   "start": 3.12,
+   "end": 3.92,
+   "key": false
+  },
+  {
+   "text": "In",
+   "line": 1,
+   "start": 4.16,
+   "end": 4.24,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 1,
+   "start": 4.32,
+   "end": 4.48,
+   "key": true
+  },
+  {
+   "text": "Piece,",
+   "line": 1,
+   "start": 4.56,
+   "end": 5.12,
+   "key": true
+  },
+  {
+   "text": "this",
+   "line": 1,
+   "start": 5.28,
+   "end": 5.44,
+   "key": false
+  },
+  {
+   "text": "terrifying",
+   "line": 1,
+   "start": 5.6,
+   "end": 6.16,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 1,
+   "start": 6.36,
+   "end": 6.56,
+   "key": false
+  },
+  {
+   "text": "comes",
+   "line": 1,
+   "start": 6.72,
+   "end": 6.88,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 1,
+   "start": 6.96,
+   "end": 7.04,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 7.08,
+   "end": 7.12,
+   "key": false
+  },
+  {
+   "text": "Gura",
+   "line": 1,
+   "start": 7.28,
+   "end": 7.52,
+   "key": true
+  },
+  {
+   "text": "Gura",
+   "line": 1,
+   "start": 7.6,
+   "end": 7.84,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 7.92,
+   "end": 8,
+   "key": true
+  },
+  {
+   "text": "Mi",
+   "line": 1,
+   "start": 8.08,
+   "end": 8.32,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 1,
+   "start": 8.64,
+   "end": 8.68,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 8.72,
+   "end": 8.8,
+   "key": false
+  },
+  {
+   "text": "Tremor-Tremor",
+   "line": 1,
+   "start": 8.88,
+   "end": 9.6,
+   "key": true
+  },
+  {
+   "text": "Fruit,",
+   "line": 1,
+   "start": 9.68,
+   "end": 10.24,
+   "key": true
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 10.28,
+   "end": 10.32,
+   "key": false
+  },
+  {
+   "text": "Paramecia-type",
+   "line": 1,
+   "start": 10.4,
+   "end": 11.28,
+   "key": true
+  },
+  {
+   "text": "Devil",
+   "line": 1,
+   "start": 11.36,
+   "end": 11.52,
+   "key": false
+  },
+  {
+   "text": "Fruit.",
+   "line": 1,
+   "start": 11.6,
+   "end": 12.32,
+   "key": false
+  },
+  {
+   "text": "Its",
+   "line": 2,
+   "start": 12.4,
+   "end": 12.48,
+   "key": false
+  },
+  {
+   "text": "former",
+   "line": 2,
+   "start": 12.56,
+   "end": 12.88,
+   "key": false
+  },
+  {
+   "text": "user",
+   "line": 2,
+   "start": 12.96,
+   "end": 13.2,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 2,
+   "start": 13.28,
+   "end": 13.52,
+   "key": false
+  },
+  {
+   "text": "Edward",
+   "line": 2,
+   "start": 13.6,
+   "end": 13.92,
+   "key": true
+  },
+  {
+   "text": "Newgate,",
+   "line": 2,
+   "start": 14,
+   "end": 14.72,
+   "key": true
+  },
+  {
+   "text": "better",
+   "line": 2,
+   "start": 14.84,
+   "end": 14.96,
+   "key": false
+  },
+  {
+   "text": "known",
+   "line": 2,
+   "start": 15.04,
+   "end": 15.28,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 2,
+   "start": 15.36,
+   "end": 15.44,
+   "key": false
+  },
+  {
+   "text": "Whitebeard.",
+   "line": 2,
+   "start": 15.6,
+   "end": 16.64,
+   "key": true
+  },
+  {
+   "text": "This",
+   "line": 3,
+   "start": 16.76,
+   "end": 16.88,
+   "key": false
+  },
+  {
+   "text": "fruit",
+   "line": 3,
+   "start": 17,
+   "end": 17.12,
+   "key": false
+  },
+  {
+   "text": "allows",
+   "line": 3,
+   "start": 17.2,
+   "end": 17.52,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 3,
+   "start": 17.6,
+   "end": 17.68,
+   "key": false
+  },
+  {
+   "text": "user",
+   "line": 3,
+   "start": 17.76,
+   "end": 18,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 3,
+   "start": 18.08,
+   "end": 18.16,
+   "key": false
+  },
+  {
+   "text": "create",
+   "line": 3,
+   "start": 18.36,
+   "end": 18.56,
+   "key": false
+  },
+  {
+   "text": "devastating",
+   "line": 3,
+   "start": 18.64,
+   "end": 19.2,
+   "key": false
+  },
+  {
+   "text": "vibrations",
+   "line": 3,
+   "start": 19.28,
+   "end": 20,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 20.08,
+   "end": 20.16,
+   "key": false
+  },
+  {
+   "text": "shockwaves.",
+   "line": 3,
+   "start": 20.24,
+   "end": 21.36,
+   "key": true
+  },
+  {
+   "text": "Whitebeard",
+   "line": 4,
+   "start": 21.52,
+   "end": 21.92,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 4,
+   "start": 22.04,
+   "end": 22.16,
+   "key": false
+  },
+  {
+   "text": "literally",
+   "line": 4,
+   "start": 22.24,
+   "end": 22.72,
+   "key": false
+  },
+  {
+   "text": "crack",
+   "line": 4,
+   "start": 22.8,
+   "end": 23.12,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 23.24,
+   "end": 23.36,
+   "key": true
+  },
+  {
+   "text": "air",
+   "line": 4,
+   "start": 23.48,
+   "end": 23.6,
+   "key": true
+  },
+  {
+   "text": "with",
+   "line": 4,
+   "start": 23.68,
+   "end": 23.76,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 4,
+   "start": 23.88,
+   "end": 24,
+   "key": false
+  },
+  {
+   "text": "fists,",
+   "line": 4,
+   "start": 24.08,
+   "end": 24.72,
+   "key": false
+  },
+  {
+   "text": "releasing",
+   "line": 4,
+   "start": 24.8,
+   "end": 25.2,
+   "key": false
+  },
+  {
+   "text": "shockwaves",
+   "line": 4,
+   "start": 25.28,
+   "end": 25.84,
+   "key": false
+  },
+  {
+   "text": "powerful",
+   "line": 4,
+   "start": 26.04,
+   "end": 26.32,
+   "key": false
+  },
+  {
+   "text": "enough",
+   "line": 4,
+   "start": 26.4,
+   "end": 26.64,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 4,
+   "start": 26.68,
+   "end": 26.72,
+   "key": false
+  },
+  {
+   "text": "cause",
+   "line": 4,
+   "start": 26.8,
+   "end": 27.12,
+   "key": false
+  },
+  {
+   "text": "massive",
+   "line": 4,
+   "start": 27.2,
+   "end": 27.6,
+   "key": false
+  },
+  {
+   "text": "destruction.",
+   "line": 4,
+   "start": 27.68,
+   "end": 28.64,
+   "key": false
+  },
+  {
+   "text": "He",
+   "line": 5,
+   "start": 28.72,
+   "end": 28.8,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 5,
+   "start": 28.92,
+   "end": 29.04,
+   "key": false
+  },
+  {
+   "text": "shake",
+   "line": 5,
+   "start": 29.16,
+   "end": 29.28,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 29.32,
+   "end": 29.36,
+   "key": false
+  },
+  {
+   "text": "ground,",
+   "line": 5,
+   "start": 29.44,
+   "end": 30.08,
+   "key": true
+  },
+  {
+   "text": "trigger",
+   "line": 5,
+   "start": 30.16,
+   "end": 30.4,
+   "key": false
+  },
+  {
+   "text": "enormous",
+   "line": 5,
+   "start": 30.48,
+   "end": 31.12,
+   "key": false
+  },
+  {
+   "text": "seaquakes,",
+   "line": 5,
+   "start": 31.24,
+   "end": 31.92,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 5,
+   "start": 32,
+   "end": 32.08,
+   "key": false
+  },
+  {
+   "text": "create",
+   "line": 5,
+   "start": 32.28,
+   "end": 32.48,
+   "key": false
+  },
+  {
+   "text": "devastating",
+   "line": 5,
+   "start": 32.56,
+   "end": 33.2,
+   "key": false
+  },
+  {
+   "text": "tsunamis.",
+   "line": 5,
+   "start": 33.24,
+   "end": 34.24,
+   "key": true
+  },
+  {
+   "text": "He",
+   "line": 6,
+   "start": 34.32,
+   "end": 34.4,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 6,
+   "start": 34.48,
+   "end": 34.56,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 6,
+   "start": 34.64,
+   "end": 34.96,
+   "key": false
+  },
+  {
+   "text": "tilt",
+   "line": 6,
+   "start": 35.04,
+   "end": 35.2,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 6,
+   "start": 35.28,
+   "end": 35.36,
+   "key": false
+  },
+  {
+   "text": "entire",
+   "line": 6,
+   "start": 35.52,
+   "end": 36,
+   "key": false
+  },
+  {
+   "text": "island",
+   "line": 6,
+   "start": 36.12,
+   "end": 36.48,
+   "key": true
+  },
+  {
+   "text": "by",
+   "line": 6,
+   "start": 36.56,
+   "end": 36.64,
+   "key": false
+  },
+  {
+   "text": "manipulating",
+   "line": 6,
+   "start": 36.72,
+   "end": 37.28,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 37.36,
+   "end": 37.44,
+   "key": false
+  },
+  {
+   "text": "surrounding",
+   "line": 6,
+   "start": 37.52,
+   "end": 37.92,
+   "key": false
+  },
+  {
+   "text": "air.",
+   "line": 6,
+   "start": 38,
+   "end": 38.64,
+   "key": false
+  },
+  {
+   "text": "And",
+   "line": 7,
+   "start": 38.72,
+   "end": 38.8,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 7,
+   "start": 38.92,
+   "end": 39.04,
+   "key": false
+  },
+  {
+   "text": "weapon,",
+   "line": 7,
+   "start": 39.24,
+   "end": 39.68,
+   "key": false
+  },
+  {
+   "text": "Murakumogiri,",
+   "line": 7,
+   "start": 39.84,
+   "end": 41.04,
+   "key": true
+  },
+  {
+   "text": "could",
+   "line": 7,
+   "start": 41.12,
+   "end": 41.2,
+   "key": false
+  },
+  {
+   "text": "be",
+   "line": 7,
+   "start": 41.28,
+   "end": 41.36,
+   "key": false
+  },
+  {
+   "text": "coated",
+   "line": 7,
+   "start": 41.44,
+   "end": 41.68,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 7,
+   "start": 41.76,
+   "end": 41.92,
+   "key": false
+  },
+  {
+   "text": "concentrated",
+   "line": 7,
+   "start": 42,
+   "end": 42.64,
+   "key": false
+  },
+  {
+   "text": "quake",
+   "line": 7,
+   "start": 42.72,
+   "end": 42.96,
+   "key": false
+  },
+  {
+   "text": "power,",
+   "line": 7,
+   "start": 43.04,
+   "end": 43.6,
+   "key": false
+  },
+  {
+   "text": "making",
+   "line": 7,
+   "start": 43.68,
+   "end": 44,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 7,
+   "start": 44.08,
+   "end": 44.32,
+   "key": false
+  },
+  {
+   "text": "strike",
+   "line": 7,
+   "start": 44.4,
+   "end": 44.8,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 7,
+   "start": 44.96,
+   "end": 45.2,
+   "key": false
+  },
+  {
+   "text": "more",
+   "line": 7,
+   "start": 45.28,
+   "end": 45.44,
+   "key": false
+  },
+  {
+   "text": "destructive.",
+   "line": 7,
+   "start": 45.68,
+   "end": 46.56,
+   "key": false
+  },
+  {
+   "text": "It's",
+   "line": 8,
+   "start": 46.64,
+   "end": 46.8,
+   "key": false
+  },
+  {
+   "text": "no",
+   "line": 8,
+   "start": 46.92,
+   "end": 47.04,
+   "key": false
+  },
+  {
+   "text": "wonder",
+   "line": 8,
+   "start": 47.08,
+   "end": 47.36,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 8,
+   "start": 47.44,
+   "end": 47.52,
+   "key": false
+  },
+  {
+   "text": "fruit",
+   "line": 8,
+   "start": 47.6,
+   "end": 47.76,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 8,
+   "start": 47.84,
+   "end": 48,
+   "key": false
+  },
+  {
+   "text": "feared",
+   "line": 8,
+   "start": 48.04,
+   "end": 48.24,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 8,
+   "start": 48.32,
+   "end": 48.4,
+   "key": false
+  },
+  {
+   "text": "having",
+   "line": 8,
+   "start": 48.48,
+   "end": 48.64,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 48.72,
+   "end": 48.8,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 8,
+   "start": 48.96,
+   "end": 49.12,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 8,
+   "start": 49.2,
+   "end": 49.28,
+   "key": false
+  },
+  {
+   "text": "destroy",
+   "line": 8,
+   "start": 49.56,
+   "end": 49.84,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 49.92,
+   "end": 50,
+   "key": true
+  },
+  {
+   "text": "world.",
+   "line": 8,
+   "start": 50.44,
+   "end": 50.96,
+   "key": true
+  },
+  {
+   "text": "Would",
+   "line": 9,
+   "start": 51.04,
+   "end": 51.12,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 9,
+   "start": 51.2,
+   "end": 51.36,
+   "key": false
+  },
+  {
+   "text": "dare",
+   "line": 9,
+   "start": 51.4,
+   "end": 51.52,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 9,
+   "start": 51.6,
+   "end": 51.68,
+   "key": false
+  },
+  {
+   "text": "eat",
+   "line": 9,
+   "start": 51.76,
+   "end": 51.84,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 51.88,
+   "end": 51.92,
+   "key": false
+  },
+  {
+   "text": "Tremor-Tremor",
+   "line": 9,
+   "start": 52,
+   "end": 52.56,
+   "key": true
+  },
+  {
+   "text": "Fruit?",
+   "line": 9,
+   "start": 52.64,
+   "end": 53.2,
+   "key": true
+  }
+ ]
+}

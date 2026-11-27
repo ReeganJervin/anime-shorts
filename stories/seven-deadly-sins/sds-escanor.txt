@@ -1,0 +1,76 @@
+# ============================================================
+#  The Seven Deadly Sins: Escanor   (~55 s, vertical, manga style)
+#  A character introduction, not a power list: "At noon, even the gods should fear the Lion Sin of Pride."
+#  Weak man at night -> the sun rises -> Escanor, Lion Sin of Pride -> Sunshine (stronger as the sun climbs)
+#  -> body grows, others fear him -> Divine Axe Rhitta -> Cruel Sun -> high noon -> The One (one minute)
+#  -> beat Assault Mode Meliodas -> Pride -> "Who decided that?"
+#  Fact-check: by night Escanor is thin and timid; by day his Grace, Sunshine, makes him stronger as the sun rises,
+#  peaking at noon. (Sunshine originally belonged to the Archangel Mael; not said in the script.) His weapon is
+#  the Divine Axe Rhitta, a Sacred Treasure. Cruel Sun is a miniature sun he throws. At exact high noon he becomes
+#  The One for about one minute; in that form he defeated Meliodas in Assault Mode (sources agree he won).
+#  SPOILERS: The One and the fight with Assault Mode Meliodas. The description warns viewers.
+#  Visual direction: quiet night opening while the music builds; the body grows as sunlight fills the screen;
+#  Cruel Sun forms in his hand, then explodes; the music cuts out just before The One, then the biggest hit.
+#  The last ~15 s should feel like he isn't even fighting, just showing the gap in power.
+#
+#  Narrator: ElevenLabs "steven" on v4 (no speed setting on v4). Feel: intense.
+#  Music: action (Battle Drums Action) until an epic orchestral / dark heroic track is added.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\seven-deadly-sins\sds-escanor.txt
+#    Watch it:            preview.bat stories\seven-deadly-sins\sds-escanor.txt
+#    Make everything:     make-video.bat stories\seven-deadly-sins\sds-escanor.txt
+#    Only covers + text:  make-video.bat stories\seven-deadly-sins\sds-escanor.txt --no-video
+# ============================================================
+
+title: Escanor: The Strongest Sin of Pride
+anime: The Seven Deadly Sins
+scenes: sds-escanor
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: action
+cover: "begin" in line 5
+cover text: "ESCANOR, THE *STRONGEST* SIN"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+At night, he's a weak and timid *man.*
+But when the *sun* rises, a monster *awakens.*
+This is *Escanor,* the Lion Sin of *Pride* from The Seven Deadly Sins.
+His power is called *Sunshine.* The higher the sun climbs, the stronger he *becomes.*
+His body grows, his confidence explodes, and even the strongest begin to *fear* him.
+With his Divine Axe, *Rhitta,* he unleashes devastating solar *heat.*
+And his signature attack? *Cruel Sun.* A miniature sun that burns his enemies to *ashes.*
+But at *high noon,* he reaches a whole new *level.*
+For one minute, he becomes *The One,* the incarnation of overwhelming *power.*
+Even Meliodas in Assault Mode couldn't stand against *him.*
+He isn't called the Lion Sin of Pride for *nothing.*
+Who decided *that?*
+
+youtube title: Escanor: The Strongest Sin of Pride ☀️ Seven Deadly Sins #shorts
+
+youtube description:
+⚠️ Spoilers: Escanor's The One and his fight with Assault Mode Meliodas.
+
+Who is Escanor in The Seven Deadly Sins? At night he's a weak and timid man, but his power, Sunshine, makes him stronger the higher the sun climbs. With the Divine Axe Rhitta and his Cruel Sun, a miniature sun that burns enemies to ashes, he becomes the Lion Sin of Pride. At high noon, for one minute, he becomes The One, strong enough to beat Meliodas in Assault Mode.
+
+Who decided that? Tell us your favourite Escanor moment in the comments.
+
+Follow {handle} for more anime powers, explained.
+
+#sevendeadlysins #escanor #nanatsunotaizai #anime #shorts
+
+{music credit}
+
+youtube tags: seven deadly sins, nanatsu no taizai, escanor, the one escanor, lion sin of pride, sunshine, cruel sun, divine axe rhitta, rhitta, escanor vs meliodas, assault mode meliodas, who decided that, anime explained, anime shorts
+
+instagram caption:
+At noon, even the gods should fear the Lion Sin of Pride. ☀️
+
+Who decided that? 👇
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #sevendeadlysins #escanor #nanatsunotaizai #lionsinofpride #animeexplained

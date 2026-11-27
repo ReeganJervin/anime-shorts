@@ -1,0 +1,879 @@
+{
+ "duration": 48.73,
+ "voiceKey": "9c09525e",
+ "lines": [
+  "How do ninja walk straight up a tree, without using their hands?",
+  "The secret is chakra control.",
+  "A ninja sends chakra to the soles of their feet, allowing them to stick to the surface.",
+  "But the amount has to be exact.",
+  "Too little, and you slip off. Too much, and you're pushed away from the tree.",
+  "Kakashi used this training to teach Team Seven. Sakura mastered it first, thanks to her precise chakra control.",
+  "Walking on water is even harder, because the surface keeps moving.",
+  "The ninja must release a steady flow of chakra and adjust it constantly to stay afloat.",
+  "Mastering this control helps ninja waste less chakra and use their techniques more efficiently.",
+  "Next: why every ninja has a chakra nature."
+ ],
+ "words": [
+  {
+   "text": "How",
+   "line": 0,
+   "start": 0,
+   "end": 0.236,
+   "key": false
+  },
+  {
+   "text": "do",
+   "line": 0,
+   "start": 0.236,
+   "end": 0.426,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 0,
+   "start": 0.426,
+   "end": 0.757,
+   "key": false
+  },
+  {
+   "text": "walk",
+   "line": 0,
+   "start": 0.757,
+   "end": 1.04,
+   "key": false
+  },
+  {
+   "text": "straight",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.513,
+   "key": false
+  },
+  {
+   "text": "up",
+   "line": 0,
+   "start": 1.513,
+   "end": 1.702,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 1.702,
+   "end": 1.844,
+   "key": false
+  },
+  {
+   "text": "tree,",
+   "line": 0,
+   "start": 1.844,
+   "end": 2.27,
+   "key": true
+  },
+  {
+   "text": "without",
+   "line": 0,
+   "start": 2.27,
+   "end": 2.695,
+   "key": false
+  },
+  {
+   "text": "using",
+   "line": 0,
+   "start": 2.695,
+   "end": 3.026,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 0,
+   "start": 3.026,
+   "end": 3.357,
+   "key": false
+  },
+  {
+   "text": "hands?",
+   "line": 0,
+   "start": 3.357,
+   "end": 3.688,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 1,
+   "start": 4.238,
+   "end": 4.565,
+   "key": false
+  },
+  {
+   "text": "secret",
+   "line": 1,
+   "start": 4.565,
+   "end": 5.087,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 1,
+   "start": 5.087,
+   "end": 5.348,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 1,
+   "start": 5.348,
+   "end": 5.871,
+   "key": true
+  },
+  {
+   "text": "control.",
+   "line": 1,
+   "start": 5.871,
+   "end": 6.459,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 2,
+   "start": 7.009,
+   "end": 7.156,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 2,
+   "start": 7.156,
+   "end": 7.5,
+   "key": false
+  },
+  {
+   "text": "sends",
+   "line": 2,
+   "start": 7.5,
+   "end": 7.843,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 2,
+   "start": 7.843,
+   "end": 8.236,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 8.236,
+   "end": 8.432,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 8.432,
+   "end": 8.678,
+   "key": false
+  },
+  {
+   "text": "soles",
+   "line": 2,
+   "start": 8.678,
+   "end": 9.021,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 9.021,
+   "end": 9.218,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 2,
+   "start": 9.218,
+   "end": 9.561,
+   "key": false
+  },
+  {
+   "text": "feet,",
+   "line": 2,
+   "start": 9.561,
+   "end": 10.003,
+   "key": true
+  },
+  {
+   "text": "allowing",
+   "line": 2,
+   "start": 10.003,
+   "end": 10.494,
+   "key": false
+  },
+  {
+   "text": "them",
+   "line": 2,
+   "start": 10.494,
+   "end": 10.789,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 10.789,
+   "end": 10.985,
+   "key": false
+  },
+  {
+   "text": "stick",
+   "line": 2,
+   "start": 10.985,
+   "end": 11.328,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 11.328,
+   "end": 11.525,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 11.525,
+   "end": 11.77,
+   "key": false
+  },
+  {
+   "text": "surface.",
+   "line": 2,
+   "start": 11.77,
+   "end": 12.212,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 3,
+   "start": 12.761,
+   "end": 13.043,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 13.043,
+   "end": 13.326,
+   "key": false
+  },
+  {
+   "text": "amount",
+   "line": 3,
+   "start": 13.326,
+   "end": 13.778,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 3,
+   "start": 13.778,
+   "end": 14.06,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 3,
+   "start": 14.06,
+   "end": 14.286,
+   "key": false
+  },
+  {
+   "text": "be",
+   "line": 3,
+   "start": 14.286,
+   "end": 14.512,
+   "key": false
+  },
+  {
+   "text": "exact.",
+   "line": 3,
+   "start": 14.512,
+   "end": 14.907,
+   "key": true
+  },
+  {
+   "text": "Too",
+   "line": 4,
+   "start": 15.457,
+   "end": 15.677,
+   "key": false
+  },
+  {
+   "text": "little,",
+   "line": 4,
+   "start": 15.677,
+   "end": 16.161,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 16.161,
+   "end": 16.382,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 4,
+   "start": 16.382,
+   "end": 16.602,
+   "key": false
+  },
+  {
+   "text": "slip",
+   "line": 4,
+   "start": 16.602,
+   "end": 16.866,
+   "key": true
+  },
+  {
+   "text": "off.",
+   "line": 4,
+   "start": 16.866,
+   "end": 17.086,
+   "key": false
+  },
+  {
+   "text": "Too",
+   "line": 4,
+   "start": 17.386,
+   "end": 17.603,
+   "key": false
+  },
+  {
+   "text": "much,",
+   "line": 4,
+   "start": 17.603,
+   "end": 17.992,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 17.992,
+   "end": 18.209,
+   "key": false
+  },
+  {
+   "text": "you're",
+   "line": 4,
+   "start": 18.209,
+   "end": 18.512,
+   "key": false
+  },
+  {
+   "text": "pushed",
+   "line": 4,
+   "start": 18.512,
+   "end": 18.859,
+   "key": true
+  },
+  {
+   "text": "away",
+   "line": 4,
+   "start": 18.859,
+   "end": 19.119,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 4,
+   "start": 19.119,
+   "end": 19.379,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 19.379,
+   "end": 19.595,
+   "key": false
+  },
+  {
+   "text": "tree.",
+   "line": 4,
+   "start": 19.595,
+   "end": 19.855,
+   "key": false
+  },
+  {
+   "text": "Kakashi",
+   "line": 5,
+   "start": 20.405,
+   "end": 20.918,
+   "key": false
+  },
+  {
+   "text": "used",
+   "line": 5,
+   "start": 20.918,
+   "end": 21.261,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 5,
+   "start": 21.261,
+   "end": 21.603,
+   "key": false
+  },
+  {
+   "text": "training",
+   "line": 5,
+   "start": 21.603,
+   "end": 22.173,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 5,
+   "start": 22.173,
+   "end": 22.401,
+   "key": false
+  },
+  {
+   "text": "teach",
+   "line": 5,
+   "start": 22.401,
+   "end": 22.801,
+   "key": false
+  },
+  {
+   "text": "Team",
+   "line": 5,
+   "start": 22.801,
+   "end": 23.143,
+   "key": false
+  },
+  {
+   "text": "Seven.",
+   "line": 5,
+   "start": 23.143,
+   "end": 23.542,
+   "key": true
+  },
+  {
+   "text": "Sakura",
+   "line": 5,
+   "start": 23.842,
+   "end": 24.282,
+   "key": false
+  },
+  {
+   "text": "mastered",
+   "line": 5,
+   "start": 24.282,
+   "end": 24.831,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 5,
+   "start": 24.831,
+   "end": 25.051,
+   "key": false
+  },
+  {
+   "text": "first,",
+   "line": 5,
+   "start": 25.051,
+   "end": 25.6,
+   "key": true
+  },
+  {
+   "text": "thanks",
+   "line": 5,
+   "start": 25.6,
+   "end": 26.04,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 5,
+   "start": 26.04,
+   "end": 26.26,
+   "key": false
+  },
+  {
+   "text": "her",
+   "line": 5,
+   "start": 26.26,
+   "end": 26.534,
+   "key": false
+  },
+  {
+   "text": "precise",
+   "line": 5,
+   "start": 26.534,
+   "end": 27.029,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 5,
+   "start": 27.029,
+   "end": 27.468,
+   "key": false
+  },
+  {
+   "text": "control.",
+   "line": 5,
+   "start": 27.468,
+   "end": 27.963,
+   "key": true
+  },
+  {
+   "text": "Walking",
+   "line": 6,
+   "start": 28.513,
+   "end": 28.983,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 6,
+   "start": 28.983,
+   "end": 29.192,
+   "key": false
+  },
+  {
+   "text": "water",
+   "line": 6,
+   "start": 29.192,
+   "end": 29.557,
+   "key": true
+  },
+  {
+   "text": "is",
+   "line": 6,
+   "start": 29.557,
+   "end": 29.766,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 6,
+   "start": 29.766,
+   "end": 30.079,
+   "key": false
+  },
+  {
+   "text": "harder,",
+   "line": 6,
+   "start": 30.079,
+   "end": 30.654,
+   "key": false
+  },
+  {
+   "text": "because",
+   "line": 6,
+   "start": 30.654,
+   "end": 31.124,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 31.124,
+   "end": 31.385,
+   "key": false
+  },
+  {
+   "text": "surface",
+   "line": 6,
+   "start": 31.385,
+   "end": 31.855,
+   "key": false
+  },
+  {
+   "text": "keeps",
+   "line": 6,
+   "start": 31.855,
+   "end": 32.22,
+   "key": false
+  },
+  {
+   "text": "moving.",
+   "line": 6,
+   "start": 32.22,
+   "end": 32.638,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 7,
+   "start": 33.188,
+   "end": 33.46,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 7,
+   "start": 33.46,
+   "end": 33.84,
+   "key": false
+  },
+  {
+   "text": "must",
+   "line": 7,
+   "start": 33.84,
+   "end": 34.166,
+   "key": false
+  },
+  {
+   "text": "release",
+   "line": 7,
+   "start": 34.166,
+   "end": 34.655,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 34.655,
+   "end": 34.818,
+   "key": false
+  },
+  {
+   "text": "steady",
+   "line": 7,
+   "start": 34.818,
+   "end": 35.253,
+   "key": true
+  },
+  {
+   "text": "flow",
+   "line": 7,
+   "start": 35.253,
+   "end": 35.579,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 7,
+   "start": 35.579,
+   "end": 35.796,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 7,
+   "start": 35.796,
+   "end": 36.231,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 36.231,
+   "end": 36.503,
+   "key": false
+  },
+  {
+   "text": "adjust",
+   "line": 7,
+   "start": 36.503,
+   "end": 36.937,
+   "key": true
+  },
+  {
+   "text": "it",
+   "line": 7,
+   "start": 36.937,
+   "end": 37.155,
+   "key": false
+  },
+  {
+   "text": "constantly",
+   "line": 7,
+   "start": 37.155,
+   "end": 37.807,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 37.807,
+   "end": 38.024,
+   "key": false
+  },
+  {
+   "text": "stay",
+   "line": 7,
+   "start": 38.024,
+   "end": 38.35,
+   "key": false
+  },
+  {
+   "text": "afloat.",
+   "line": 7,
+   "start": 38.35,
+   "end": 38.785,
+   "key": false
+  },
+  {
+   "text": "Mastering",
+   "line": 8,
+   "start": 39.335,
+   "end": 39.917,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 8,
+   "start": 39.917,
+   "end": 40.234,
+   "key": false
+  },
+  {
+   "text": "control",
+   "line": 8,
+   "start": 40.234,
+   "end": 40.711,
+   "key": false
+  },
+  {
+   "text": "helps",
+   "line": 8,
+   "start": 40.711,
+   "end": 41.081,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 8,
+   "start": 41.081,
+   "end": 41.451,
+   "key": false
+  },
+  {
+   "text": "waste",
+   "line": 8,
+   "start": 41.451,
+   "end": 41.822,
+   "key": false
+  },
+  {
+   "text": "less",
+   "line": 8,
+   "start": 41.822,
+   "end": 42.139,
+   "key": true
+  },
+  {
+   "text": "chakra",
+   "line": 8,
+   "start": 42.139,
+   "end": 42.562,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 8,
+   "start": 42.562,
+   "end": 42.827,
+   "key": false
+  },
+  {
+   "text": "use",
+   "line": 8,
+   "start": 42.827,
+   "end": 43.091,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 8,
+   "start": 43.091,
+   "end": 43.462,
+   "key": false
+  },
+  {
+   "text": "techniques",
+   "line": 8,
+   "start": 43.462,
+   "end": 44.097,
+   "key": false
+  },
+  {
+   "text": "more",
+   "line": 8,
+   "start": 44.097,
+   "end": 44.414,
+   "key": false
+  },
+  {
+   "text": "efficiently.",
+   "line": 8,
+   "start": 44.414,
+   "end": 45.102,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 45.652,
+   "end": 46.15,
+   "key": false
+  },
+  {
+   "text": "why",
+   "line": 9,
+   "start": 46.15,
+   "end": 46.427,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 9,
+   "start": 46.427,
+   "end": 46.814,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 9,
+   "start": 46.814,
+   "end": 47.202,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 9,
+   "start": 47.202,
+   "end": 47.478,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 9,
+   "start": 47.478,
+   "end": 47.644,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 9,
+   "start": 47.644,
+   "end": 48.087,
+   "key": false
+  },
+  {
+   "text": "nature.",
+   "line": 9,
+   "start": 48.087,
+   "end": 48.53,
+   "key": true
+  }
+ ]
+}

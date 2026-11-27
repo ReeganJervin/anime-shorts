@@ -1,0 +1,991 @@
+{
+ "duration": 55.58,
+ "voiceKey": "aa164067",
+ "lines": [
+  "Naruto's Rasenshuriken was incredibly powerful, but at first it hurt Naruto too.",
+  "It's a Rasengan with Naruto's Wind Release chakra added to it.",
+  "Even Minato, who created the Rasengan, never managed to add a chakra nature to it.",
+  "Naruto completed it by training with hundreds of Shadow Clones, with help from Kakashi and Yamato.",
+  "When it hits, it bursts into countless microscopic wind blades.",
+  "They attack the target's chakra pathways and damage cells at the cellular level.",
+  "But at first, Naruto had to use it at close range, and those blades damaged his own arm.",
+  "Tsunade warned that repeated use could permanently harm him, and forbade him from using it.",
+  "Then Sage Mode let him throw it from a distance, avoiding that damage.",
+  "Next: Sage Mode, and why taking in too much natural energy can turn you to stone."
+ ],
+ "words": [
+  {
+   "text": "Naruto's",
+   "line": 0,
+   "start": 0,
+   "end": 0.563,
+   "key": false
+  },
+  {
+   "text": "Rasenshuriken",
+   "line": 0,
+   "start": 0.563,
+   "end": 1.501,
+   "key": true
+  },
+  {
+   "text": "was",
+   "line": 0,
+   "start": 1.501,
+   "end": 1.814,
+   "key": false
+  },
+  {
+   "text": "incredibly",
+   "line": 0,
+   "start": 1.814,
+   "end": 2.564,
+   "key": false
+  },
+  {
+   "text": "powerful,",
+   "line": 0,
+   "start": 2.564,
+   "end": 3.377,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 0,
+   "start": 3.377,
+   "end": 3.69,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 0,
+   "start": 3.69,
+   "end": 3.94,
+   "key": false
+  },
+  {
+   "text": "first",
+   "line": 0,
+   "start": 3.94,
+   "end": 4.378,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 0,
+   "start": 4.378,
+   "end": 4.628,
+   "key": false
+  },
+  {
+   "text": "hurt",
+   "line": 0,
+   "start": 4.628,
+   "end": 5.003,
+   "key": true
+  },
+  {
+   "text": "Naruto",
+   "line": 0,
+   "start": 5.003,
+   "end": 5.503,
+   "key": false
+  },
+  {
+   "text": "too.",
+   "line": 0,
+   "start": 5.503,
+   "end": 5.816,
+   "key": false
+  },
+  {
+   "text": "It's",
+   "line": 1,
+   "start": 6.226,
+   "end": 6.522,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 6.522,
+   "end": 6.699,
+   "key": false
+  },
+  {
+   "text": "Rasengan",
+   "line": 1,
+   "start": 6.699,
+   "end": 7.291,
+   "key": true
+  },
+  {
+   "text": "with",
+   "line": 1,
+   "start": 7.291,
+   "end": 7.646,
+   "key": false
+  },
+  {
+   "text": "Naruto's",
+   "line": 1,
+   "start": 7.646,
+   "end": 8.178,
+   "key": false
+  },
+  {
+   "text": "Wind",
+   "line": 1,
+   "start": 8.178,
+   "end": 8.533,
+   "key": true
+  },
+  {
+   "text": "Release",
+   "line": 1,
+   "start": 8.533,
+   "end": 9.065,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 1,
+   "start": 9.065,
+   "end": 9.539,
+   "key": false
+  },
+  {
+   "text": "added",
+   "line": 1,
+   "start": 9.539,
+   "end": 9.953,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 1,
+   "start": 9.953,
+   "end": 10.189,
+   "key": false
+  },
+  {
+   "text": "it.",
+   "line": 1,
+   "start": 10.189,
+   "end": 10.426,
+   "key": false
+  },
+  {
+   "text": "Even",
+   "line": 2,
+   "start": 10.836,
+   "end": 11.158,
+   "key": false
+  },
+  {
+   "text": "Minato,",
+   "line": 2,
+   "start": 11.158,
+   "end": 11.75,
+   "key": false
+  },
+  {
+   "text": "who",
+   "line": 2,
+   "start": 11.75,
+   "end": 12.018,
+   "key": false
+  },
+  {
+   "text": "created",
+   "line": 2,
+   "start": 12.018,
+   "end": 12.502,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 12.502,
+   "end": 12.771,
+   "key": false
+  },
+  {
+   "text": "Rasengan,",
+   "line": 2,
+   "start": 12.771,
+   "end": 13.469,
+   "key": false
+  },
+  {
+   "text": "never",
+   "line": 2,
+   "start": 13.469,
+   "end": 13.846,
+   "key": false
+  },
+  {
+   "text": "managed",
+   "line": 2,
+   "start": 13.846,
+   "end": 14.329,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 14.329,
+   "end": 14.544,
+   "key": false
+  },
+  {
+   "text": "add",
+   "line": 2,
+   "start": 14.544,
+   "end": 14.813,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 14.813,
+   "end": 14.974,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 2,
+   "start": 14.974,
+   "end": 15.404,
+   "key": false
+  },
+  {
+   "text": "nature",
+   "line": 2,
+   "start": 15.404,
+   "end": 15.834,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 15.834,
+   "end": 16.049,
+   "key": false
+  },
+  {
+   "text": "it.",
+   "line": 2,
+   "start": 16.049,
+   "end": 16.264,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 3,
+   "start": 16.674,
+   "end": 17.123,
+   "key": false
+  },
+  {
+   "text": "completed",
+   "line": 3,
+   "start": 17.123,
+   "end": 17.74,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 3,
+   "start": 17.74,
+   "end": 17.964,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 3,
+   "start": 17.964,
+   "end": 18.189,
+   "key": false
+  },
+  {
+   "text": "training",
+   "line": 3,
+   "start": 18.189,
+   "end": 18.75,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 3,
+   "start": 18.75,
+   "end": 19.086,
+   "key": false
+  },
+  {
+   "text": "hundreds",
+   "line": 3,
+   "start": 19.086,
+   "end": 19.647,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 3,
+   "start": 19.647,
+   "end": 19.872,
+   "key": false
+  },
+  {
+   "text": "Shadow",
+   "line": 3,
+   "start": 19.872,
+   "end": 20.321,
+   "key": false
+  },
+  {
+   "text": "Clones,",
+   "line": 3,
+   "start": 20.321,
+   "end": 20.938,
+   "key": true
+  },
+  {
+   "text": "with",
+   "line": 3,
+   "start": 20.938,
+   "end": 21.274,
+   "key": false
+  },
+  {
+   "text": "help",
+   "line": 3,
+   "start": 21.274,
+   "end": 21.611,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 3,
+   "start": 21.611,
+   "end": 21.948,
+   "key": false
+  },
+  {
+   "text": "Kakashi",
+   "line": 3,
+   "start": 21.948,
+   "end": 22.453,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 22.453,
+   "end": 22.733,
+   "key": false
+  },
+  {
+   "text": "Yamato.",
+   "line": 3,
+   "start": 22.733,
+   "end": 23.182,
+   "key": true
+  },
+  {
+   "text": "When",
+   "line": 4,
+   "start": 23.592,
+   "end": 23.909,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 4,
+   "start": 23.909,
+   "end": 24.121,
+   "key": false
+  },
+  {
+   "text": "hits,",
+   "line": 4,
+   "start": 24.121,
+   "end": 24.597,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 4,
+   "start": 24.597,
+   "end": 24.808,
+   "key": false
+  },
+  {
+   "text": "bursts",
+   "line": 4,
+   "start": 24.808,
+   "end": 25.231,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 4,
+   "start": 25.231,
+   "end": 25.549,
+   "key": false
+  },
+  {
+   "text": "countless",
+   "line": 4,
+   "start": 25.549,
+   "end": 26.13,
+   "key": false
+  },
+  {
+   "text": "microscopic",
+   "line": 4,
+   "start": 26.13,
+   "end": 26.818,
+   "key": false
+  },
+  {
+   "text": "wind",
+   "line": 4,
+   "start": 26.818,
+   "end": 27.135,
+   "key": false
+  },
+  {
+   "text": "blades.",
+   "line": 4,
+   "start": 27.135,
+   "end": 27.558,
+   "key": true
+  },
+  {
+   "text": "They",
+   "line": 5,
+   "start": 27.968,
+   "end": 28.277,
+   "key": false
+  },
+  {
+   "text": "attack",
+   "line": 5,
+   "start": 28.277,
+   "end": 28.689,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 28.689,
+   "end": 28.947,
+   "key": false
+  },
+  {
+   "text": "target's",
+   "line": 5,
+   "start": 28.947,
+   "end": 29.411,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 5,
+   "start": 29.411,
+   "end": 29.823,
+   "key": false
+  },
+  {
+   "text": "pathways",
+   "line": 5,
+   "start": 29.823,
+   "end": 30.339,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 5,
+   "start": 30.339,
+   "end": 30.596,
+   "key": false
+  },
+  {
+   "text": "damage",
+   "line": 5,
+   "start": 30.596,
+   "end": 31.008,
+   "key": false
+  },
+  {
+   "text": "cells",
+   "line": 5,
+   "start": 31.008,
+   "end": 31.369,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 5,
+   "start": 31.369,
+   "end": 31.575,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 31.575,
+   "end": 31.833,
+   "key": false
+  },
+  {
+   "text": "cellular",
+   "line": 5,
+   "start": 31.833,
+   "end": 32.348,
+   "key": true
+  },
+  {
+   "text": "level.",
+   "line": 5,
+   "start": 32.348,
+   "end": 32.709,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 6,
+   "start": 33.119,
+   "end": 33.377,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 6,
+   "start": 33.377,
+   "end": 33.583,
+   "key": false
+  },
+  {
+   "text": "first,",
+   "line": 6,
+   "start": 33.583,
+   "end": 34.099,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 6,
+   "start": 34.099,
+   "end": 34.512,
+   "key": false
+  },
+  {
+   "text": "had",
+   "line": 6,
+   "start": 34.512,
+   "end": 34.77,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 34.77,
+   "end": 34.977,
+   "key": false
+  },
+  {
+   "text": "use",
+   "line": 6,
+   "start": 34.977,
+   "end": 35.235,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 35.235,
+   "end": 35.441,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 6,
+   "start": 35.441,
+   "end": 35.647,
+   "key": false
+  },
+  {
+   "text": "close",
+   "line": 6,
+   "start": 35.647,
+   "end": 36.009,
+   "key": false
+  },
+  {
+   "text": "range,",
+   "line": 6,
+   "start": 36.009,
+   "end": 36.525,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 6,
+   "start": 36.525,
+   "end": 36.783,
+   "key": false
+  },
+  {
+   "text": "those",
+   "line": 6,
+   "start": 36.783,
+   "end": 37.144,
+   "key": false
+  },
+  {
+   "text": "blades",
+   "line": 6,
+   "start": 37.144,
+   "end": 37.557,
+   "key": false
+  },
+  {
+   "text": "damaged",
+   "line": 6,
+   "start": 37.557,
+   "end": 38.021,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 6,
+   "start": 38.021,
+   "end": 38.279,
+   "key": false
+  },
+  {
+   "text": "own",
+   "line": 6,
+   "start": 38.279,
+   "end": 38.537,
+   "key": false
+  },
+  {
+   "text": "arm.",
+   "line": 6,
+   "start": 38.537,
+   "end": 38.795,
+   "key": true
+  },
+  {
+   "text": "Tsunade",
+   "line": 7,
+   "start": 39.205,
+   "end": 39.675,
+   "key": false
+  },
+  {
+   "text": "warned",
+   "line": 7,
+   "start": 39.675,
+   "end": 40.092,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 7,
+   "start": 40.092,
+   "end": 40.405,
+   "key": false
+  },
+  {
+   "text": "repeated",
+   "line": 7,
+   "start": 40.405,
+   "end": 40.927,
+   "key": false
+  },
+  {
+   "text": "use",
+   "line": 7,
+   "start": 40.927,
+   "end": 41.188,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 7,
+   "start": 41.188,
+   "end": 41.554,
+   "key": false
+  },
+  {
+   "text": "permanently",
+   "line": 7,
+   "start": 41.554,
+   "end": 42.232,
+   "key": false
+  },
+  {
+   "text": "harm",
+   "line": 7,
+   "start": 42.232,
+   "end": 42.545,
+   "key": false
+  },
+  {
+   "text": "him,",
+   "line": 7,
+   "start": 42.545,
+   "end": 42.963,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 42.963,
+   "end": 43.224,
+   "key": false
+  },
+  {
+   "text": "forbade",
+   "line": 7,
+   "start": 43.224,
+   "end": 43.694,
+   "key": true
+  },
+  {
+   "text": "him",
+   "line": 7,
+   "start": 43.694,
+   "end": 43.955,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 7,
+   "start": 43.955,
+   "end": 44.268,
+   "key": false
+  },
+  {
+   "text": "using",
+   "line": 7,
+   "start": 44.268,
+   "end": 44.633,
+   "key": false
+  },
+  {
+   "text": "it.",
+   "line": 7,
+   "start": 44.633,
+   "end": 44.842,
+   "key": false
+  },
+  {
+   "text": "Then",
+   "line": 8,
+   "start": 45.252,
+   "end": 45.566,
+   "key": false
+  },
+  {
+   "text": "Sage",
+   "line": 8,
+   "start": 45.566,
+   "end": 45.88,
+   "key": true
+  },
+  {
+   "text": "Mode",
+   "line": 8,
+   "start": 45.88,
+   "end": 46.193,
+   "key": false
+  },
+  {
+   "text": "let",
+   "line": 8,
+   "start": 46.193,
+   "end": 46.455,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 8,
+   "start": 46.455,
+   "end": 46.716,
+   "key": false
+  },
+  {
+   "text": "throw",
+   "line": 8,
+   "start": 46.716,
+   "end": 47.082,
+   "key": true
+  },
+  {
+   "text": "it",
+   "line": 8,
+   "start": 47.082,
+   "end": 47.291,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 8,
+   "start": 47.291,
+   "end": 47.605,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 47.605,
+   "end": 47.762,
+   "key": false
+  },
+  {
+   "text": "distance,",
+   "line": 8,
+   "start": 47.762,
+   "end": 48.442,
+   "key": false
+  },
+  {
+   "text": "avoiding",
+   "line": 8,
+   "start": 48.442,
+   "end": 48.965,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 8,
+   "start": 48.965,
+   "end": 49.279,
+   "key": false
+  },
+  {
+   "text": "damage.",
+   "line": 8,
+   "start": 49.279,
+   "end": 49.697,
+   "key": false
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 50.107,
+   "end": 50.577,
+   "key": false
+  },
+  {
+   "text": "Sage",
+   "line": 9,
+   "start": 50.577,
+   "end": 50.89,
+   "key": false
+  },
+  {
+   "text": "Mode,",
+   "line": 9,
+   "start": 50.89,
+   "end": 51.36,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 9,
+   "start": 51.36,
+   "end": 51.621,
+   "key": false
+  },
+  {
+   "text": "why",
+   "line": 9,
+   "start": 51.621,
+   "end": 51.882,
+   "key": false
+  },
+  {
+   "text": "taking",
+   "line": 9,
+   "start": 51.882,
+   "end": 52.3,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 9,
+   "start": 52.3,
+   "end": 52.509,
+   "key": false
+  },
+  {
+   "text": "too",
+   "line": 9,
+   "start": 52.509,
+   "end": 52.77,
+   "key": false
+  },
+  {
+   "text": "much",
+   "line": 9,
+   "start": 52.77,
+   "end": 53.083,
+   "key": false
+  },
+  {
+   "text": "natural",
+   "line": 9,
+   "start": 53.083,
+   "end": 53.553,
+   "key": false
+  },
+  {
+   "text": "energy",
+   "line": 9,
+   "start": 53.553,
+   "end": 53.97,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 9,
+   "start": 53.97,
+   "end": 54.231,
+   "key": false
+  },
+  {
+   "text": "turn",
+   "line": 9,
+   "start": 54.231,
+   "end": 54.545,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 9,
+   "start": 54.545,
+   "end": 54.806,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 9,
+   "start": 54.806,
+   "end": 55.015,
+   "key": false
+  },
+  {
+   "text": "stone.",
+   "line": 9,
+   "start": 55.015,
+   "end": 55.38,
+   "key": true
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "anime-shorts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new": "node scripts/new.mjs",
+    "voice": "node scripts/voice.mjs",
+    "render": "node scripts/render.mjs",
+    "make": "node scripts/make.mjs",
+    "studio": "node scripts/registry.mjs && remotion studio",
+    "sounds": "node scripts/sounds.mjs",
+    "check": "tsc -p .",
+    "setup-kokoro": "node scripts/setup-kokoro.mjs",
+    "music": "node scripts/music.mjs",
+    "cta": "node scripts/cta.mjs",
+    "story": "node scripts/story.mjs",
+    "brand": "node scripts/brand.mjs",
+    "characters": "node scripts/export-characters.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@react-three/postprocessing": "^2.16.3",
+    "@remotion/cli": "4.0.242",
+    "@remotion/google-fonts": "^4.0.242",
+    "@remotion/three": "^4.0.242",
+    "postprocessing": "^6.36.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/three": "^0.169.0",
+    "typescript": "5.6.3"
+  }
+}

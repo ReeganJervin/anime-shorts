@@ -1,0 +1,48 @@
+# ============================================================
+#  {anime}: {title}   (~30 s, vertical, manga style)
+#  One line about what this video explains.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat {path}
+#    Watch it:            preview.bat {path}
+#    Make everything:     make-video.bat {path}
+#    Only covers + text:  make-video.bat {path} --no-video
+# ============================================================
+
+title: {title}
+anime: {anime}
+scenes: {slug}
+style: manga
+voice: george
+speed: 1.0
+music: suspense
+cover: "payoff" in line 3
+cover text: "Big *cover* title"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+Here is the *hook* that stops the scroll.
+Then a *fact* with a counter going up.
+And finally, the *payoff.*
+
+youtube title: {title} 🔥 {anime} Explained #shorts
+
+youtube description:
+One or two sentences about what the video explains.
+
+Follow {handle} for more anime powers, explained.
+
+#anime #shorts
+
+{music credit}
+
+youtube tags: anime, anime explained, anime shorts, manga
+
+instagram caption:
+The hook question again? 🔥
+
+One line that makes people want to watch.
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #anime #animeexplained #manga

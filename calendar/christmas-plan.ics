@@ -1,0 +1,858 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hissatsu Anime//Christmas plan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hissatsu Christmas
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:346c9129cf1d9ff8@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261119T220000
+DTEND;TZID=Asia/Kolkata:20261119T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. Nothing to make tonight.\n\n2. REPLY: check today's videos w
+ ent live (P1-01 Sharingan). Pin the comment from UPLOAD.txt\, answer every
+  comment\, share the Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTu
+ be and Instagram: 1:00 PM Fullmetal Alchemist: Equivalent Exchange\, 7:00 
+ PM JJK: Domain Expansion.\n\n4. Nothing to test tonight.\n\n5. Move today'
+ s story files into the uploaded folder and tick Done.\n\nTONIGHT ALSO: P1-
+ 01 went up ✔. Confirm batch 1 (section 7).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7f2ed61180a6c9dd@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261120T220000
+DTEND;TZID=Asia/Kolkata:20261120T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. Nothing to make tonight.\n\n2. REPLY: check today's videos w
+ ent live (Fullmetal Alchemist: Equivalent Exchange\, JJK: Domain Expansion
+ ). Pin the comment from UPLOAD.txt\, answer every comment\, share the Reel
+ s to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM
+  L1 Naruto's Power System (long video: YouTube only)\, 7:00 PM One Piece: 
+ The Power System.\n\n4. Nothing to test tonight.\n\n5. Move today's story 
+ files into the uploaded folder and tick Done.\n\nTONIGHT ALSO: Domain Expa
+ nsion and Fullmetal Alchemist went up ✔. L1 and the One Piece Shorts mov
+ ed a day later.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3e839cfcfaf890ca@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261121T220000
+DTEND;TZID=Asia/Kolkata:20261121T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- P1-02 Mangekyō: make-video.bat stories\\na
+ ruto\\naruto-p1-02-mangekyo.txt\n\n2. REPLY: check today's videos went liv
+ e (L1 Naruto's Power System\, One Piece: The Power System). Pin the commen
+ t from UPLOAD.txt\, answer every comment\, share the Reels to your Story.\
+ n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Bleach: Shikai v
+ s Bankai.\n\n4. TEST tonight's videos (calendar\\christmas-plan.md section
+  3). A problem? Tell Claude Code the video\, the second and what looks wro
+ ng.\n\n5. Move today's story files into the uploaded folder and tick Done.
+ \n\nTONIGHT ALSO: L1 and One Piece: The Power System went up ✔. Confirm 
+ batch 2. Set L1 as the Related video on the Naruto Shorts.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed9b7adb06492860@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261122T220000
+DTEND;TZID=Asia/Kolkata:20261122T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. Nothing to make tonight.\n\n2. REPLY: check today's videos w
+ ent live (Bleach: Shikai vs Bankai). Pin the comment from UPLOAD.txt\, ans
+ wer every comment\, share the Reels to your Story.\n\n3. SCHEDULE TOMORROW
+  on YouTube and Instagram: 7:00 PM One Piece: The Three Kinds of Haki.\n\n
+ 4. Nothing to test tonight.\n\n5. Move today's story files into the upload
+ ed folder and tick Done.\n\nTONIGHT ALSO: Bleach: Shikai vs Bankai went up
+  ✔ (instead of P1-02\, which moves to 25 Nov).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45e0d8ffc31ab400@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261123T220000
+DTEND;TZID=Asia/Kolkata:20261123T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- One Piece: Gear Second: make-video.bat with
+  the story file from Claude Code\n\n2. REPLY: check today's videos went li
+ ve (One Piece: The Three Kinds of Haki). Pin the comment from UPLOAD.txt\,
+  answer every comment\, share the Reels to your Story.\n\n3. SCHEDULE TOMO
+ RROW on YouTube and Instagram: 1:00 PM Seven Deadly Sins: Escanor\, 7:00 P
+ M One Piece: Luffy's Gears.\n\n4. TEST tonight's videos (calendar\\christm
+ as-plan.md section 3). A problem? Tell Claude Code the video\, the second 
+ and what looks wrong.\n\n5. Move today's story files into the uploaded fol
+ der and tick Done.\n\nTONIGHT ALSO: Three Kinds of Haki went up this morni
+ ng ✔. Monday check (target: 84 subscribers\; about 32-35 now). Confirm b
+ atch 3. Escanor and Luffy's Gears are made for tomorrow.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b6c0511956bde04@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261124T220000
+DTEND;TZID=Asia/Kolkata:20261124T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Black Clover: Asta's Anti-Magic: make-video
+ .bat with the story file from Claude Code\n- One Piece: Gear Third: make-v
+ ideo.bat with the story file from Claude Code\n\n2. REPLY: check today's v
+ ideos went live (Seven Deadly Sins: Escanor\, One Piece: Luffy's Gears). P
+ in the comment from UPLOAD.txt\, answer every comment\, share the Reels to
+  your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM P1-
+ 02 Mangekyō\, 7:00 PM One Piece: Gear Second.\n\n4. TEST tonight's videos
+  (calendar\\christmas-plan.md section 3). A problem? Tell Claude Code the 
+ video\, the second and what looks wrong.\n\n5. Move today's story files in
+ to the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1592b410321216d3@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261125T220000
+DTEND;TZID=Asia/Kolkata:20261125T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Bleach: Every Zanpakuto Has a Spirit: make-
+ video.bat with the story file from Claude Code\n- One Piece: Gear Fourth: 
+ make-video.bat with the story file from Claude Code\n\n2. REPLY: check tod
+ ay's videos went live (P1-02 Mangekyō\, One Piece: Gear Second). Pin the 
+ comment from UPLOAD.txt\, answer every comment\, share the Reels to your S
+ tory.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Black Clov
+ er: Asta's Anti-Magic\, 7:00 PM One Piece: Gear Third.\n\n4. TEST tonight'
+ s videos (calendar\\christmas-plan.md section 3). A problem? Tell Claude C
+ ode the video\, the second and what looks wrong.\n\n5. Move today's story 
+ files into the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9c7f0245f181bcfa@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261126T220000
+DTEND;TZID=Asia/Kolkata:20261126T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- L2 Every Sharingan Power: make-video.bat st
+ ories\\naruto-long\\naruto-long-02-sharingan.txt\n- One Piece: Gear Fifth:
+  make-video.bat with the story file from Claude Code\n\n2. REPLY: check to
+ day's videos went live (Black Clover: Asta's Anti-Magic\, One Piece: Gear 
+ Third). Pin the comment from UPLOAD.txt\, answer every comment\, share the
+  Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:
+ 00 PM Bleach: Every Zanpakuto Has a Spirit\, 7:00 PM One Piece: Gear Fourt
+ h.\n\n4. TEST tonight's videos (calendar\\christmas-plan.md section 3). A 
+ problem? Tell Claude Code the video\, the second and what looks wrong.\n\n
+ 5. Move today's story files into the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a9eda115a5a0317a@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261127T220000
+DTEND;TZID=Asia/Kolkata:20261127T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Dragon Ball: Beerus: make-video.bat with th
+ e story file from Claude Code\n- One Piece: Observation Haki: make-video.b
+ at with the story file from Claude Code\n\n2. REPLY: check today's videos 
+ went live (Bleach: Every Zanpakuto Has a Spirit\, One Piece: Gear Fourth).
+  Pin the comment from UPLOAD.txt\, answer every comment\, share the Reels 
+ to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM L
+ 2 Every Sharingan Power (long video: YouTube only)\, 7:00 PM One Piece: Ge
+ ar Fifth.\n\n4. TEST tonight's videos (calendar\\christmas-plan.md section
+  3). A problem? Tell Claude Code the video\, the second and what looks wro
+ ng.\n\n5. Move today's story files into the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:57abf3dbe8db759d@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261128T220000
+DTEND;TZID=Asia/Kolkata:20261128T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- One Piece: Armament Haki: make-video.bat wi
+ th the story file from Claude Code\n\n2. REPLY: check today's videos went 
+ live (L2 Every Sharingan Power\, One Piece: Gear Fifth). Pin the comment f
+ rom UPLOAD.txt\, answer every comment\, share the Reels to your Story.\n\n
+ 3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Dragon Ball: Beerus
+ \, 7:00 PM One Piece: Observation Haki.\n\n4. TEST tonight's videos (calen
+ dar\\christmas-plan.md section 3). A problem? Tell Claude Code the video\,
+  the second and what looks wrong.\n\n5. Move today's story files into the 
+ uploaded folder and tick Done.\n\nTONIGHT ALSO: Set L2 as the Related vide
+ o on the Naruto Shorts.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5467027bedeaebc@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261129T220000
+DTEND;TZID=Asia/Kolkata:20261129T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- P1-03 Amaterasu: make-video.bat stories\\na
+ ruto\\naruto-p1-03-amaterasu.txt\n- One Piece: Conqueror's Haki: make-vide
+ o.bat with the story file from Claude Code\n\n2. REPLY: check today's vide
+ os went live (Dragon Ball: Beerus\, One Piece: Observation Haki). Pin the 
+ comment from UPLOAD.txt\, answer every comment\, share the Reels to your S
+ tory.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Why Gojo C
+ overs His Eyes\, 7:00 PM One Piece: Armament Haki.\n\n4. TEST tonight's vi
+ deos (calendar\\christmas-plan.md section 3). A problem? Tell Claude Code 
+ the video\, the second and what looks wrong.\n\n5. Move today's story file
+ s into the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a304afec8ea39fd@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261130T220000
+DTEND;TZID=Asia/Kolkata:20261130T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Black Clover: The Five-Leaf Grimoire: make-
+ video.bat with the story file from Claude Code\n- One Piece: The Three Typ
+ es of Devil Fruit: make-video.bat with the story file from Claude Code\n\n
+ 2. REPLY: check today's videos went live (Why Gojo Covers His Eyes\, One P
+ iece: Armament Haki). Pin the comment from UPLOAD.txt\, answer every comme
+ nt\, share the Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and
+  Instagram: 1:00 PM P1-03 Amaterasu\, 7:00 PM One Piece: Conqueror's Haki.
+ \n\n4. TEST tonight's videos (calendar\\christmas-plan.md section 3). A pr
+ oblem? Tell Claude Code the video\, the second and what looks wrong.\n\n5.
+  Move today's story files into the uploaded folder and tick Done.\n\nTONIG
+ HT ALSO: Monday check (target: 175 subscribers\, 50 long-video hours). Con
+ firm batch 4. Finish the L3 fact-check.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f61d06fb6437ba97@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261201T220000
+DTEND;TZID=Asia/Kolkata:20261201T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Bleach: Ichigo's Hollow Mask: make-video.ba
+ t with the story file from Claude Code\n- One Piece: Why Devil Fruit Users
+  Can't Swim: make-video.bat with the story file from Claude Code\n\n2. REP
+ LY: check today's videos went live (P1-03 Amaterasu\, One Piece: Conqueror
+ 's Haki). Pin the comment from UPLOAD.txt\, answer every comment\, share t
+ he Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 
+ 1:00 PM Black Clover: The Five-Leaf Grimoire\, 7:00 PM One Piece: The Thre
+ e Types of Devil Fruit.\n\n4. TEST tonight's videos (calendar\\christmas-p
+ lan.md section 3). A problem? Tell Claude Code the video\, the second and 
+ what looks wrong.\n\n5. Move today's story files into the uploaded folder 
+ and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4499ab925ddd960f@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261202T220000
+DTEND;TZID=Asia/Kolkata:20261202T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Dragon Ball: Super Saiyan God: make-video.b
+ at with the story file from Claude Code\n- One Piece: Mythical Zoans: make
+ -video.bat with the story file from Claude Code\n\n2. REPLY: check today's
+  videos went live (Black Clover: The Five-Leaf Grimoire\, One Piece: The T
+ hree Types of Devil Fruit). Pin the comment from UPLOAD.txt\, answer every
+  comment\, share the Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTu
+ be and Instagram: 1:00 PM Bleach: Ichigo's Hollow Mask\, 7:00 PM One Piece
+ : Why Devil Fruit Users Can't Swim.\n\n4. TEST tonight's videos (calendar\
+ \christmas-plan.md section 3). A problem? Tell Claude Code the video\, the
+  second and what looks wrong.\n\n5. Move today's story files into the uplo
+ aded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4c6432d7e814cad4@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261203T220000
+DTEND;TZID=Asia/Kolkata:20261203T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- OP1 One Piece's Power System\, Fully Explai
+ ned: make-video.bat with the story file from Claude Code\n- One Piece: SMI
+ LE Fruits: make-video.bat with the story file from Claude Code\n\n2. REPLY
+ : check today's videos went live (Bleach: Ichigo's Hollow Mask\, One Piece
+ : Why Devil Fruit Users Can't Swim). Pin the comment from UPLOAD.txt\, ans
+ wer every comment\, share the Reels to your Story.\n\n3. SCHEDULE TOMORROW
+  on YouTube and Instagram: 1:00 PM Dragon Ball: Super Saiyan God\, 7:00 PM
+  One Piece: Mythical Zoans.\n\n4. TEST tonight's videos (calendar\\christm
+ as-plan.md section 3). A problem? Tell Claude Code the video\, the second 
+ and what looks wrong.\n\n5. Move today's story files into the uploaded fol
+ der and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:44918fffcf0cb259@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261204T220000
+DTEND;TZID=Asia/Kolkata:20261204T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- JJK: Gojo's Infinity: make-video.bat with t
+ he story file from Claude Code\n- One Piece: Devil Fruit Awakening: make-v
+ ideo.bat with the story file from Claude Code\n\n2. REPLY: check today's v
+ ideos went live (Dragon Ball: Super Saiyan God\, One Piece: Mythical Zoans
+ ). Pin the comment from UPLOAD.txt\, answer every comment\, share the Reel
+ s to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM
+  OP1 One Piece's Power System\, Fully Explained (long video: YouTube only)
+ \, 7:00 PM One Piece: SMILE Fruits.\n\n4. TEST tonight's videos (calendar\
+ \christmas-plan.md section 3). A problem? Tell Claude Code the video\, the
+  second and what looks wrong.\n\n5. Move today's story files into the uplo
+ aded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:68a0a8814938c091@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261205T220000
+DTEND;TZID=Asia/Kolkata:20261205T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- P1-04 Tsukuyomi: make-video.bat stories\\na
+ ruto\\naruto-p1-04-tsukuyomi.txt\n- One Piece: The Legendary Swords: make-
+ video.bat with the story file from Claude Code\n\n2. REPLY: check today's 
+ videos went live (OP1 One Piece's Power System\, Fully Explained\, One Pie
+ ce: SMILE Fruits). Pin the comment from UPLOAD.txt\, answer every comment\
+ , share the Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and In
+ stagram: 1:00 PM JJK: Gojo's Infinity\, 7:00 PM One Piece: Devil Fruit Awa
+ kening.\n\n4. TEST tonight's videos (calendar\\christmas-plan.md section 3
+ ). A problem? Tell Claude Code the video\, the second and what looks wrong
+ .\n\n5. Move today's story files into the uploaded folder and tick Done.\n
+ \nTONIGHT ALSO: Set OP1 as the Related video on every One Piece Short.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8e4a88bc21bdb46@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261206T220000
+DTEND;TZID=Asia/Kolkata:20261206T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Black Clover: Yuno's Four-Leaf Grimoire: ma
+ ke-video.bat with the story file from Claude Code\n- One Piece: Mihawk's Y
+ oru: make-video.bat with the story file from Claude Code\n\n2. REPLY: chec
+ k today's videos went live (JJK: Gojo's Infinity\, One Piece: Devil Fruit 
+ Awakening). Pin the comment from UPLOAD.txt\, answer every comment\, share
+  the Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram
+ : 1:00 PM P1-04 Tsukuyomi\, 7:00 PM One Piece: The Legendary Swords.\n\n4.
+  TEST tonight's videos (calendar\\christmas-plan.md section 3). A problem?
+  Tell Claude Code the video\, the second and what looks wrong.\n\n5. Move 
+ today's story files into the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:786a102e8890d4ea@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261207T220000
+DTEND;TZID=Asia/Kolkata:20261207T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Bleach: Getsuga Tensho: make-video.bat with
+  the story file from Claude Code\n- One Piece: Zoro's Enma: make-video.bat
+  with the story file from Claude Code\n\n2. REPLY: check today's videos we
+ nt live (P1-04 Tsukuyomi\, One Piece: The Legendary Swords). Pin the comme
+ nt from UPLOAD.txt\, answer every comment\, share the Reels to your Story.
+ \n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Black Clover: Y
+ uno's Four-Leaf Grimoire\, 7:00 PM One Piece: Mihawk's Yoru.\n\n4. TEST to
+ night's videos (calendar\\christmas-plan.md section 3). A problem? Tell Cl
+ aude Code the video\, the second and what looks wrong.\n\n5. Move today's 
+ story files into the uploaded folder and tick Done.\n\nTONIGHT ALSO: Monda
+ y check (target: 266 subscribers\, 200 long-video hours). Confirm batch 5.
+  Choose Latest pick 1.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:74363f4c624ec8da@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261208T220000
+DTEND;TZID=Asia/Kolkata:20261208T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Dragon Ball: Golden Frieza: make-video.bat 
+ with the story file from Claude Code\n- Devil Fruit: Luffy's Gomu Gomu no 
+ Mi (Gum-Gum Fruit): make-video.bat with the story file from Claude Code\n\
+ n2. REPLY: check today's videos went live (Black Clover: Yuno's Four-Leaf 
+ Grimoire\, One Piece: Mihawk's Yoru). Pin the comment from UPLOAD.txt\, an
+ swer every comment\, share the Reels to your Story.\n\n3. SCHEDULE TOMORRO
+ W on YouTube and Instagram: 1:00 PM Bleach: Getsuga Tensho\, 7:00 PM One P
+ iece: Zoro's Enma.\n\n4. TEST tonight's videos (calendar\\christmas-plan.m
+ d section 3). A problem? Tell Claude Code the video\, the second and what 
+ looks wrong.\n\n5. Move today's story files into the uploaded folder and t
+ ick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6477ecb47640f3dd@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261209T220000
+DTEND;TZID=Asia/Kolkata:20261209T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- JJK: Hollow Purple: make-video.bat with the
+  story file from Claude Code\n- Devil Fruit: Ace's Mera Mera no Mi (Flame-
+ Flame Fruit): make-video.bat with the story file from Claude Code\n\n2. RE
+ PLY: check today's videos went live (Bleach: Getsuga Tensho\, One Piece: Z
+ oro's Enma). Pin the comment from UPLOAD.txt\, answer every comment\, shar
+ e the Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagra
+ m: 1:00 PM Dragon Ball: Golden Frieza\, 7:00 PM Devil Fruit: Luffy's Gomu 
+ Gomu no Mi (Gum-Gum Fruit).\n\n4. TEST tonight's videos (calendar\\christm
+ as-plan.md section 3). A problem? Tell Claude Code the video\, the second 
+ and what looks wrong.\n\n5. Move today's story files into the uploaded fol
+ der and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:098d9830af561bed@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261210T220000
+DTEND;TZID=Asia/Kolkata:20261210T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- L3 Most Powerful Techniques: make-video.bat
+  stories\\naruto-long\\naruto-long-03-powerful-techniques.txt\n- Devil Fru
+ it: Whitebeard's Gura Gura no Mi (Tremor-Tremor Fruit): make-video.bat wit
+ h the story file from Claude Code\n\n2. REPLY: check today's videos went l
+ ive (Dragon Ball: Golden Frieza\, Devil Fruit: Luffy's Gomu Gomu no Mi (Gu
+ m-Gum Fruit)). Pin the comment from UPLOAD.txt\, answer every comment\, sh
+ are the Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instag
+ ram: 1:00 PM JJK: Hollow Purple\, 7:00 PM Devil Fruit: Ace's Mera Mera no 
+ Mi (Flame-Flame Fruit).\n\n4. TEST tonight's videos (calendar\\christmas-p
+ lan.md section 3). A problem? Tell Claude Code the video\, the second and 
+ what looks wrong.\n\n5. Move today's story files into the uploaded folder 
+ and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffdf96f41eb2f3db@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261211T220000
+DTEND;TZID=Asia/Kolkata:20261211T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- P1-05 Susanoo: make-video.bat stories\\naru
+ to\\naruto-p1-05-susanoo.txt\n- Devil Fruit: Law's Ope Ope no Mi (Op-Op Fr
+ uit): make-video.bat with the story file from Claude Code\n\n2. REPLY: che
+ ck today's videos went live (JJK: Hollow Purple\, Devil Fruit: Ace's Mera 
+ Mera no Mi (Flame-Flame Fruit)). Pin the comment from UPLOAD.txt\, answer 
+ every comment\, share the Reels to your Story.\n\n3. SCHEDULE TOMORROW on 
+ YouTube and Instagram: 1:00 PM L3 Most Powerful Techniques (long video: Yo
+ uTube only)\, 7:00 PM Devil Fruit: Whitebeard's Gura Gura no Mi (Tremor-Tr
+ emor Fruit).\n\n4. TEST tonight's videos (calendar\\christmas-plan.md sect
+ ion 3). A problem? Tell Claude Code the video\, the second and what looks 
+ wrong.\n\n5. Move today's story files into the uploaded folder and tick Do
+ ne.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b0d3118e690a77fb@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261212T220000
+DTEND;TZID=Asia/Kolkata:20261212T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Black Clover: Liebe: make-video.bat with th
+ e story file from Claude Code\n- Devil Fruit: Blackbeard's Yami Yami no Mi
+  (Dark-Dark Fruit): make-video.bat with the story file from Claude Code\n\
+ n2. REPLY: check today's videos went live (L3 Most Powerful Techniques\, D
+ evil Fruit: Whitebeard's Gura Gura no Mi (Tremor-Tremor Fruit)). Pin the c
+ omment from UPLOAD.txt\, answer every comment\, share the Reels to your St
+ ory.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM P1-05 Susan
+ oo\, 7:00 PM Devil Fruit: Law's Ope Ope no Mi (Op-Op Fruit).\n\n4. TEST to
+ night's videos (calendar\\christmas-plan.md section 3). A problem? Tell Cl
+ aude Code the video\, the second and what looks wrong.\n\n5. Move today's 
+ story files into the uploaded folder and tick Done.\n\nTONIGHT ALSO: Set L
+ 3 as the Related video on the Naruto Shorts.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c31bbb07bf0052e1@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261213T220000
+DTEND;TZID=Asia/Kolkata:20261213T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Bleach: Aizen's Kyoka Suigetsu: make-video.
+ bat with the story file from Claude Code\n- Devil Fruit: Akainu's Magu Mag
+ u no Mi (Mag-Mag Fruit): make-video.bat with the story file from Claude Co
+ de\n\n2. REPLY: check today's videos went live (P1-05 Susanoo\, Devil Frui
+ t: Law's Ope Ope no Mi (Op-Op Fruit)). Pin the comment from UPLOAD.txt\, a
+ nswer every comment\, share the Reels to your Story.\n\n3. SCHEDULE TOMORR
+ OW on YouTube and Instagram: 1:00 PM Black Clover: Liebe\, 7:00 PM Devil F
+ ruit: Blackbeard's Yami Yami no Mi (Dark-Dark Fruit).\n\n4. TEST tonight's
+  videos (calendar\\christmas-plan.md section 3). A problem? Tell Claude Co
+ de the video\, the second and what looks wrong.\n\n5. Move today's story f
+ iles into the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:27bddd05c47b2e27@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261214T220000
+DTEND;TZID=Asia/Kolkata:20261214T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Tokyo Revengers: Takemichi's Time Leaps: ma
+ ke-video.bat with the story file from Claude Code\n- Devil Fruit: Kizaru's
+  Pika Pika no Mi (Glint-Glint Fruit): make-video.bat with the story file f
+ rom Claude Code\n\n2. REPLY: check today's videos went live (Black Clover:
+  Liebe\, Devil Fruit: Blackbeard's Yami Yami no Mi (Dark-Dark Fruit)). Pin
+  the comment from UPLOAD.txt\, answer every comment\, share the Reels to y
+ our Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Bleac
+ h: Aizen's Kyoka Suigetsu\, 7:00 PM Devil Fruit: Akainu's Magu Magu no Mi 
+ (Mag-Mag Fruit).\n\n4. TEST tonight's videos (calendar\\christmas-plan.md 
+ section 3). A problem? Tell Claude Code the video\, the second and what lo
+ oks wrong.\n\n5. Move today's story files into the uploaded folder and tic
+ k Done.\n\nTONIGHT ALSO: Monday check (target: 357 subscribers\, 500 long-
+ video hours). Confirm batch 6.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:98d913d8ee197b62@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261215T220000
+DTEND;TZID=Asia/Kolkata:20261215T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- JJK: Black Flash: make-video.bat with the s
+ tory file from Claude Code\n- Devil Fruit: Aokiji's Hie Hie no Mi (Chilly-
+ Chilly Fruit): make-video.bat with the story file from Claude Code\n\n2. R
+ EPLY: check today's videos went live (Bleach: Aizen's Kyoka Suigetsu\, Dev
+ il Fruit: Akainu's Magu Magu no Mi (Mag-Mag Fruit)). Pin the comment from 
+ UPLOAD.txt\, answer every comment\, share the Reels to your Story.\n\n3. S
+ CHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Tokyo Revengers: Takemi
+ chi's Time Leaps\, 7:00 PM Devil Fruit: Kizaru's Pika Pika no Mi (Glint-Gl
+ int Fruit).\n\n4. TEST tonight's videos (calendar\\christmas-plan.md secti
+ on 3). A problem? Tell Claude Code the video\, the second and what looks w
+ rong.\n\n5. Move today's story files into the uploaded folder and tick Don
+ e.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:650cea7b903538f3@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261216T220000
+DTEND;TZID=Asia/Kolkata:20261216T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- P1-06 Chidori: make-video.bat stories\\naru
+ to\\naruto-p1-06-chidori.txt\n- Devil Fruit: Enel's Goro Goro no Mi (Rumbl
+ e-Rumble Fruit): make-video.bat with the story file from Claude Code\n\n2.
+  REPLY: check today's videos went live (Tokyo Revengers: Takemichi's Time 
+ Leaps\, Devil Fruit: Kizaru's Pika Pika no Mi (Glint-Glint Fruit)). Pin th
+ e comment from UPLOAD.txt\, answer every comment\, share the Reels to your
+  Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM JJK: Bla
+ ck Flash\, 7:00 PM Devil Fruit: Aokiji's Hie Hie no Mi (Chilly-Chilly Frui
+ t).\n\n4. TEST tonight's videos (calendar\\christmas-plan.md section 3). A
+  problem? Tell Claude Code the video\, the second and what looks wrong.\n\
+ n5. Move today's story files into the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6cb52715db2f1cdc@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261217T220000
+DTEND;TZID=Asia/Kolkata:20261217T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- OP2 Every One Piece Arc\, Part 1: make-vide
+ o.bat with the story file from Claude Code\n- Devil Fruit: Crocodile's Sun
+ a Suna no Mi (Sand-Sand Fruit): make-video.bat with the story file from Cl
+ aude Code\n\n2. REPLY: check today's videos went live (JJK: Black Flash\, 
+ Devil Fruit: Aokiji's Hie Hie no Mi (Chilly-Chilly Fruit)). Pin the commen
+ t from UPLOAD.txt\, answer every comment\, share the Reels to your Story.\
+ n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM P1-06 Chidori\, 
+ 7:00 PM Devil Fruit: Enel's Goro Goro no Mi (Rumble-Rumble Fruit).\n\n4. T
+ EST tonight's videos (calendar\\christmas-plan.md section 3). A problem? T
+ ell Claude Code the video\, the second and what looks wrong.\n\n5. Move to
+ day's story files into the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82f8eedd653c0da4@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261218T220000
+DTEND;TZID=Asia/Kolkata:20261218T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Black Clover: The Dark Triad: make-video.ba
+ t with the story file from Claude Code\n- Devil Fruit: Smoker's Moku Moku 
+ no Mi (Smoke-Smoke Fruit): make-video.bat with the story file from Claude 
+ Code\n\n2. REPLY: check today's videos went live (P1-06 Chidori\, Devil Fr
+ uit: Enel's Goro Goro no Mi (Rumble-Rumble Fruit)). Pin the comment from U
+ PLOAD.txt\, answer every comment\, share the Reels to your Story.\n\n3. SC
+ HEDULE TOMORROW on YouTube and Instagram: 1:00 PM OP2 Every One Piece Arc\
+ , Part 1 (long video: YouTube only)\, 7:00 PM Devil Fruit: Crocodile's Sun
+ a Suna no Mi (Sand-Sand Fruit).\n\n4. TEST tonight's videos (calendar\\chr
+ istmas-plan.md section 3). A problem? Tell Claude Code the video\, the sec
+ ond and what looks wrong.\n\n5. Move today's story files into the uploaded
+  folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:91ba5a8fd51e0785@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261219T220000
+DTEND;TZID=Asia/Kolkata:20261219T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Bleach: Byakuya's Senbonzakura: make-video.
+ bat with the story file from Claude Code\n- Devil Fruit: Buggy's Bara Bara
+  no Mi (Chop-Chop Fruit): make-video.bat with the story file from Claude C
+ ode\n\n2. REPLY: check today's videos went live (OP2 Every One Piece Arc\,
+  Part 1\, Devil Fruit: Crocodile's Suna Suna no Mi (Sand-Sand Fruit)). Pin
+  the comment from UPLOAD.txt\, answer every comment\, share the Reels to y
+ our Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Black
+  Clover: The Dark Triad\, 7:00 PM Devil Fruit: Smoker's Moku Moku no Mi (S
+ moke-Smoke Fruit).\n\n4. TEST tonight's videos (calendar\\christmas-plan.m
+ d section 3). A problem? Tell Claude Code the video\, the second and what 
+ looks wrong.\n\n5. Move today's story files into the uploaded folder and t
+ ick Done.\n\nTONIGHT ALSO: Set OP2 as the Related video on the One Piece S
+ horts.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22b43e1a058f2c0c@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261220T220000
+DTEND;TZID=Asia/Kolkata:20261220T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- Latest pick 1: make-video.bat with the stor
+ y file from Claude Code\n- Devil Fruit: Robin's Hana Hana no Mi (Flower-Fl
+ ower Fruit): make-video.bat with the story file from Claude Code\n\n2. REP
+ LY: check today's videos went live (Black Clover: The Dark Triad\, Devil F
+ ruit: Smoker's Moku Moku no Mi (Smoke-Smoke Fruit)). Pin the comment from 
+ UPLOAD.txt\, answer every comment\, share the Reels to your Story.\n\n3. S
+ CHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Bleach: Byakuya's Senbo
+ nzakura\, 7:00 PM Devil Fruit: Buggy's Bara Bara no Mi (Chop-Chop Fruit).\
+ n\n4. TEST tonight's videos (calendar\\christmas-plan.md section 3). A pro
+ blem? Tell Claude Code the video\, the second and what looks wrong.\n\n5. 
+ Move today's story files into the uploaded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2f2a8086210b752e@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261221T220000
+DTEND;TZID=Asia/Kolkata:20261221T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- JJK: Sukuna's Twenty Fingers: make-video.ba
+ t with the story file from Claude Code\n- Devil Fruit: Chopper's Hito Hito
+  no Mi (Human-Human Fruit): make-video.bat with the story file from Claude
+  Code\n\n2. REPLY: check today's videos went live (Bleach: Byakuya's Senbo
+ nzakura\, Devil Fruit: Buggy's Bara Bara no Mi (Chop-Chop Fruit)). Pin the
+  comment from UPLOAD.txt\, answer every comment\, share the Reels to your 
+ Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram: 1:00 PM Latest pi
+ ck 1\, 7:00 PM Devil Fruit: Robin's Hana Hana no Mi (Flower-Flower Fruit).
+ \n\n4. TEST tonight's videos (calendar\\christmas-plan.md section 3). A pr
+ oblem? Tell Claude Code the video\, the second and what looks wrong.\n\n5.
+  Move today's story files into the uploaded folder and tick Done.\n\nTONIG
+ HT ALSO: Monday check (target: 448 subscribers\, 1\,000 long-video hours).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3f9c82fc9842e101@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261222T220000
+DTEND;TZID=Asia/Kolkata:20261222T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- P1-07 Sharingan vs Byakugan: make-video.bat
+  stories\\naruto\\naruto-p1-07-sharingan-vs-byakugan.txt\n- Devil Fruit: M
+ arco's Tori Tori no Mi\, Model: Phoenix (Bird-Bird Fruit): make-video.bat 
+ with the story file from Claude Code\n\n2. REPLY: check today's videos wen
+ t live (Latest pick 1\, Devil Fruit: Robin's Hana Hana no Mi (Flower-Flowe
+ r Fruit)). Pin the comment from UPLOAD.txt\, answer every comment\, share 
+ the Reels to your Story.\n\n3. SCHEDULE TOMORROW on YouTube and Instagram:
+  1:00 PM JJK: Sukuna's Twenty Fingers\, 7:00 PM Devil Fruit: Chopper's Hit
+ o Hito no Mi (Human-Human Fruit).\n\n4. TEST tonight's videos (calendar\\c
+ hristmas-plan.md section 3). A problem? Tell Claude Code the video\, the s
+ econd and what looks wrong.\n\n5. Move today's story files into the upload
+ ed folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5af0198ae9b87783@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261223T220000
+DTEND;TZID=Asia/Kolkata:20261223T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. START MAKING:\n- OP3 Every One Piece Arc\, Part 2: make-vide
+ o.bat with the story file from Claude Code\n- One Piece: The Strongest Dev
+ il Fruit: make-video.bat with the story file from Claude Code\n\n2. REPLY:
+  check today's videos went live (JJK: Sukuna's Twenty Fingers\, Devil Frui
+ t: Chopper's Hito Hito no Mi (Human-Human Fruit)). Pin the comment from UP
+ LOAD.txt\, answer every comment\, share the Reels to your Story.\n\n3. SCH
+ EDULE TOMORROW on YouTube and Instagram: 1:00 PM P1-07 Sharingan vs Byakug
+ an\, 7:00 PM Devil Fruit: Marco's Tori Tori no Mi\, Model: Phoenix (Bird-B
+ ird Fruit).\n\n4. TEST tonight's videos (calendar\\christmas-plan.md secti
+ on 3). A problem? Tell Claude Code the video\, the second and what looks w
+ rong.\n\n5. Move today's story files into the uploaded folder and tick Don
+ e.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34f414944e6ec0fd@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261224T220000
+DTEND;TZID=Asia/Kolkata:20261224T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. Nothing to make tonight.\n\n2. REPLY: check today's videos w
+ ent live (P1-07 Sharingan vs Byakugan\, Devil Fruit: Marco's Tori Tori no 
+ Mi\, Model: Phoenix (Bird-Bird Fruit)). Pin the comment from UPLOAD.txt\, 
+ answer every comment\, share the Reels to your Story.\n\n3. SCHEDULE TOMOR
+ ROW on YouTube and Instagram: 1:00 PM OP3 Every One Piece Arc\, Part 2 (lo
+ ng video: YouTube only)\, 7:00 PM One Piece: The Strongest Devil Fruit.\n\
+ n4. Nothing to test tonight.\n\n5. Move today's story files into the uploa
+ ded folder and tick Done.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f11f95d5c486932d@hissatsu-xmas
+DTSTAMP:20261119T060000Z
+DTSTART;TZID=Asia/Kolkata:20261225T220000
+DTEND;TZID=Asia/Kolkata:20261225T230000
+SUMMARY:Hissatsu Anime night routine
+DESCRIPTION:1. Nothing to make tonight.\n\n2. REPLY: check today's videos w
+ ent live (OP3 Every One Piece Arc\, Part 2\, One Piece: The Strongest Devi
+ l Fruit). Pin the comment from UPLOAD.txt\, answer every comment\, share t
+ he Reels to your Story.\n\n3. Nothing to schedule: the Christmas plan is f
+ inished.\n\n4. Nothing to test tonight.\n\n5. Move today's story files int
+ o the uploaded folder and tick Done.\n\nTONIGHT ALSO: Christmas check (tar
+ get: 500 subscribers\, 1\,500 long-video hours). Set OP3 as the Related vi
+ deo on the One Piece Shorts.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hissatsu Anime night routine
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

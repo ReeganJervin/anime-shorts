@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Genryūsai Yamamoto (Bleach). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="yamamoto">
+  <title>Genryūsai Yamamoto</title>
+  <g inkscape:groupmode="layer" inkscape:label="Body 1 (back)" id="layer-body-1-back">
+    <g><path d="M 30 720 Q 50 580 200 548 L 400 548 Q 550 580 570 720 Z" fill="#f4f1ea" stroke="#111111" stroke-width="7" stroke-linejoin="round"></path><path d="M 196 552 L 262 720 L 338 720 L 404 552 Z" fill="#111111" stroke="#111111" stroke-width="6" stroke-linejoin="round"></path><path d="M 150 600 L 170 720 M 450 600 L 430 720" stroke="#d9d9de" stroke-width="6"></path><path d="M 236 548 L 300 660 L 364 548 Z" fill="#f3e2cf" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path><path d="M 226 548 L 300 676 L 374 548" fill="none" stroke="#f4f1ea" stroke-width="9" stroke-linejoin="round"></path><path d="M 214 548 L 300 696 L 386 548" fill="none" stroke="#111111" stroke-width="4" stroke-linejoin="round"></path></g>
+    <path d="M 184 360 Q 156 354 158 390 Q 162 420 188 414 Z M 416 360 Q 444 354 442 390 Q 438 420 412 414 Z" fill="#f3e2cf" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 184 330 Q 178 168 300 162 Q 422 168 416 330 Q 416 430 350 474 Q 300 494 250 474 Q 184 430 184 330 Z" fill="#f3e2cf" stroke="#111111" stroke-width="6"></path>
+    <path d="M 236 270 Q 300 258 364 270 M 244 292 Q 300 282 356 292" fill="none" stroke="#cdb39a" stroke-width="4" stroke-linecap="round"></path>
+    <path d="M 246 192 L 300 240 M 300 192 L 248 238" stroke="#cdb39a" stroke-width="7" stroke-linecap="round"></path>
+    <path d="M 196 330 Q 232 300 286 322 Q 262 334 240 360 Q 222 340 196 352 Z M 404 330 Q 368 300 314 322 Q 338 334 360 360 Q 378 340 404 352 Z" fill="#f4f1ea" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Open" id="layer-open" data-group="open#1">
+    <g inkscape:groupmode="layer" inkscape:label="open=false" id="layer-open--open-false" data-combo="[{&quot;open&quot;:false}]">
+      <path d="M 236 370 Q 252 376 270 370 M 330 370 Q 348 376 364 370" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="open=true" id="layer-open--open-true" data-combo="[{&quot;open&quot;:true}]" style="display:none">
+      <g><ellipse cx="252" cy="368" rx="14" ry="9" fill="#ffffff" stroke="#111111" stroke-width="4"></ellipse><circle cx="252" cy="368" r="5" fill="#111111"></circle></g>
+      <g><ellipse cx="348" cy="368" rx="14" ry="9" fill="#ffffff" stroke="#111111" stroke-width="4"></ellipse><circle cx="348" cy="368" r="5" fill="#111111"></circle></g>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Body 2 (front)" id="layer-body-2-front">
+    <path d="M 300 380 L 292 414 L 308 416" fill="none" stroke="#cdb39a" stroke-width="5" stroke-linecap="round"></path>
+    <path d="M 300 426 Q 252 420 222 450 Q 196 560 236 650 Q 260 700 300 716 Q 340 700 364 650 Q 404 560 378 450 Q 348 420 300 426 Z" fill="#f4f1ea" stroke="#111111" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M 262 470 Q 268 560 284 660 M 300 460 L 300 690 M 338 470 Q 332 560 316 660" fill="none" stroke="#d9d9de" stroke-width="5" stroke-linecap="round"></path>
+    <rect x="262" y="610" width="76" height="22" rx="8" fill="#111111"></rect>
+    <path d="M 300 432 Q 262 428 244 452 Q 272 446 300 452 Q 328 446 356 452 Q 338 428 300 432 Z" fill="#d9d9de" stroke="#111111" stroke-width="4" stroke-linejoin="round"></path>
+  </g>
+</svg>

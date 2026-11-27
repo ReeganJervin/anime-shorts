@@ -1,0 +1,60 @@
+# ============================================================
+#  Naruto Basics #6: Which Element Beats Which?   (~50 s, vertical, manga style)
+#  The five-element advantage cycle, one quick battle per match-up, and why it's an advantage, not a guarantee.
+#  Follows Basics #5 (chakra natures); ends by teasing Basics #7 (shape vs nature / Rasengan).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-b6-element-cycle.txt
+#    Watch it:            preview.bat stories\naruto\naruto-b6-element-cycle.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-b6-element-cycle.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-b6-element-cycle.txt --no-video
+# ============================================================
+
+title: Which Naruto Element Wins?
+anime: Naruto
+scenes: naruto-b6-element-cycle
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "five" in line 2
+cover text: "Which *element* wins?"
+
+# Confirmed script (user's corrected version; keywords in *asterisks*).
+script:
+In Naruto, every element has one it *beats,* and one it *loses* to.
+Together, they form a circle of *five.*
+*Fire* beats *wind,* because wind only *feeds* the flames.
+*Wind* beats *lightning.*
+*Lightning* beats *earth,* because lightning can *pierce* and break through earth-based defences.
+*Earth* beats *water,* like a wall holding back a *flood.*
+And *water* beats *fire,* putting out the *flames.*
+But this is only the *basic* advantage. Stronger *chakra* and better *skill* can still win.
+That's why skilled teams *combine* different elemental abilities, creating more *options* in battle.
+Next: why the *Rasengan* has no element at all.
+
+youtube title: Which Naruto Element Wins? 🍥 Naruto Basics #6 #shorts
+
+youtube description:
+Naruto Basics #6: the elemental advantage cycle. Fire beats wind, wind beats lightning, lightning beats earth, earth beats water, and water beats fire. Plus why it's only an advantage, not a guaranteed win.
+
+Which element would you pick? 👇
+
+Next episode: why the Rasengan has no element at all.
+
+Follow {handle} for the whole Naruto Basics series, one power at a time.
+
+#naruto #narutoshippuden #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, chakra nature, element cycle, nature transformation, fire release, wind release, lightning release, earth release, water release, naruto explained, naruto basics, anime explained, anime shorts
+
+instagram caption:
+Fire, wind, lightning, earth, water: which one wins? 🍥👇
+
+The elemental advantage cycle in 50 seconds. Part 6 of Naruto Basics.
+
+Follow {handle} for the whole series.
+
+instagram hashtags: #naruto #narutoshippuden #chakra #anime #animeexplained

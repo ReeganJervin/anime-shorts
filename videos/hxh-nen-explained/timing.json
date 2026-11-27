@@ -1,0 +1,1028 @@
+{
+ "duration": 65.495,
+ "voiceKey": "80eca8f8",
+ "lines": [
+  "In Hunter x Hunter, your power isn't determined by how much energy you have, but by how you use it.",
+  "Almost every powerful fighter uses a mysterious energy called Nen.",
+  "Nen allows you to control your life energy, known as Aura.",
+  "But Nen isn't just one power. It has six different types!",
+  "Enhancement strengthens your body or objects.",
+  "Emission allows you to project aura away from your body.",
+  "Manipulation lets you control people or objects.",
+  "Transmutation changes the properties of your aura.",
+  "Conjuration creates objects using aura.",
+  "And Specialization includes abilities that don't fit into the other five categories.",
+  "But here's what makes Nen truly dangerous. A fighter can create personal restrictions and conditions to make their ability much more powerful.",
+  "In Hunter x Hunter, the strongest ability isn't always the one with the most energy. It's the one used with the greatest strategy!"
+ ],
+ "words": [
+  {
+   "text": "In",
+   "line": 0,
+   "start": 0,
+   "end": 0.215,
+   "key": false
+  },
+  {
+   "text": "Hunter",
+   "line": 0,
+   "start": 0.215,
+   "end": 0.646,
+   "key": false
+  },
+  {
+   "text": "x",
+   "line": 0,
+   "start": 0.646,
+   "end": 0.807,
+   "key": false
+  },
+  {
+   "text": "Hunter,",
+   "line": 0,
+   "start": 0.807,
+   "end": 1.4,
+   "key": false
+  },
+  {
+   "text": "your",
+   "line": 0,
+   "start": 1.4,
+   "end": 1.722,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 0,
+   "start": 1.722,
+   "end": 2.099,
+   "key": true
+  },
+  {
+   "text": "isn't",
+   "line": 0,
+   "start": 2.099,
+   "end": 2.422,
+   "key": false
+  },
+  {
+   "text": "determined",
+   "line": 0,
+   "start": 2.422,
+   "end": 3.068,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 0,
+   "start": 3.068,
+   "end": 3.284,
+   "key": false
+  },
+  {
+   "text": "how",
+   "line": 0,
+   "start": 3.284,
+   "end": 3.553,
+   "key": false
+  },
+  {
+   "text": "much",
+   "line": 0,
+   "start": 3.553,
+   "end": 3.876,
+   "key": false
+  },
+  {
+   "text": "energy",
+   "line": 0,
+   "start": 3.876,
+   "end": 4.306,
+   "key": true
+  },
+  {
+   "text": "you",
+   "line": 0,
+   "start": 4.306,
+   "end": 4.575,
+   "key": false
+  },
+  {
+   "text": "have,",
+   "line": 0,
+   "start": 4.575,
+   "end": 5.06,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 0,
+   "start": 5.06,
+   "end": 5.329,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 0,
+   "start": 5.329,
+   "end": 5.544,
+   "key": false
+  },
+  {
+   "text": "how",
+   "line": 0,
+   "start": 5.544,
+   "end": 5.813,
+   "key": true
+  },
+  {
+   "text": "you",
+   "line": 0,
+   "start": 5.813,
+   "end": 6.083,
+   "key": false
+  },
+  {
+   "text": "use",
+   "line": 0,
+   "start": 6.083,
+   "end": 6.352,
+   "key": false
+  },
+  {
+   "text": "it.",
+   "line": 0,
+   "start": 6.352,
+   "end": 6.567,
+   "key": false
+  },
+  {
+   "text": "Almost",
+   "line": 1,
+   "start": 7.117,
+   "end": 7.612,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 1,
+   "start": 7.612,
+   "end": 8.045,
+   "key": false
+  },
+  {
+   "text": "powerful",
+   "line": 1,
+   "start": 8.045,
+   "end": 8.664,
+   "key": false
+  },
+  {
+   "text": "fighter",
+   "line": 1,
+   "start": 8.664,
+   "end": 9.221,
+   "key": false
+  },
+  {
+   "text": "uses",
+   "line": 1,
+   "start": 9.221,
+   "end": 9.593,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 9.593,
+   "end": 9.778,
+   "key": false
+  },
+  {
+   "text": "mysterious",
+   "line": 1,
+   "start": 9.778,
+   "end": 10.521,
+   "key": false
+  },
+  {
+   "text": "energy",
+   "line": 1,
+   "start": 10.521,
+   "end": 11.016,
+   "key": false
+  },
+  {
+   "text": "called",
+   "line": 1,
+   "start": 11.016,
+   "end": 11.512,
+   "key": false
+  },
+  {
+   "text": "Nen.",
+   "line": 1,
+   "start": 11.512,
+   "end": 11.821,
+   "key": true
+  },
+  {
+   "text": "Nen",
+   "line": 2,
+   "start": 12.371,
+   "end": 12.631,
+   "key": false
+  },
+  {
+   "text": "allows",
+   "line": 2,
+   "start": 12.631,
+   "end": 13.046,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 2,
+   "start": 13.046,
+   "end": 13.305,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 13.305,
+   "end": 13.513,
+   "key": false
+  },
+  {
+   "text": "control",
+   "line": 2,
+   "start": 13.513,
+   "end": 13.98,
+   "key": false
+  },
+  {
+   "text": "your",
+   "line": 2,
+   "start": 13.98,
+   "end": 14.291,
+   "key": false
+  },
+  {
+   "text": "life",
+   "line": 2,
+   "start": 14.291,
+   "end": 14.603,
+   "key": true
+  },
+  {
+   "text": "energy,",
+   "line": 2,
+   "start": 14.603,
+   "end": 15.174,
+   "key": false
+  },
+  {
+   "text": "known",
+   "line": 2,
+   "start": 15.174,
+   "end": 15.537,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 2,
+   "start": 15.537,
+   "end": 15.745,
+   "key": false
+  },
+  {
+   "text": "Aura.",
+   "line": 2,
+   "start": 15.745,
+   "end": 16.056,
+   "key": true
+  },
+  {
+   "text": "But",
+   "line": 3,
+   "start": 16.606,
+   "end": 16.929,
+   "key": false
+  },
+  {
+   "text": "Nen",
+   "line": 3,
+   "start": 16.929,
+   "end": 17.252,
+   "key": false
+  },
+  {
+   "text": "isn't",
+   "line": 3,
+   "start": 17.252,
+   "end": 17.64,
+   "key": false
+  },
+  {
+   "text": "just",
+   "line": 3,
+   "start": 17.64,
+   "end": 18.028,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 3,
+   "start": 18.028,
+   "end": 18.351,
+   "key": false
+  },
+  {
+   "text": "power.",
+   "line": 3,
+   "start": 18.351,
+   "end": 18.803,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 3,
+   "start": 19.103,
+   "end": 19.311,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 3,
+   "start": 19.311,
+   "end": 19.571,
+   "key": false
+  },
+  {
+   "text": "six",
+   "line": 3,
+   "start": 19.571,
+   "end": 19.831,
+   "key": true
+  },
+  {
+   "text": "different",
+   "line": 3,
+   "start": 19.831,
+   "end": 20.403,
+   "key": false
+  },
+  {
+   "text": "types!",
+   "line": 3,
+   "start": 20.403,
+   "end": 20.767,
+   "key": true
+  },
+  {
+   "text": "Enhancement",
+   "line": 4,
+   "start": 21.317,
+   "end": 22.069,
+   "key": true
+  },
+  {
+   "text": "strengthens",
+   "line": 4,
+   "start": 22.069,
+   "end": 22.821,
+   "key": false
+  },
+  {
+   "text": "your",
+   "line": 4,
+   "start": 22.821,
+   "end": 23.169,
+   "key": false
+  },
+  {
+   "text": "body",
+   "line": 4,
+   "start": 23.169,
+   "end": 23.516,
+   "key": true
+  },
+  {
+   "text": "or",
+   "line": 4,
+   "start": 23.516,
+   "end": 23.747,
+   "key": false
+  },
+  {
+   "text": "objects.",
+   "line": 4,
+   "start": 23.747,
+   "end": 24.268,
+   "key": false
+  },
+  {
+   "text": "Emission",
+   "line": 5,
+   "start": 24.818,
+   "end": 25.386,
+   "key": true
+  },
+  {
+   "text": "allows",
+   "line": 5,
+   "start": 25.386,
+   "end": 25.84,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 5,
+   "start": 25.84,
+   "end": 26.124,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 5,
+   "start": 26.124,
+   "end": 26.351,
+   "key": false
+  },
+  {
+   "text": "project",
+   "line": 5,
+   "start": 26.351,
+   "end": 26.862,
+   "key": true
+  },
+  {
+   "text": "aura",
+   "line": 5,
+   "start": 26.862,
+   "end": 27.203,
+   "key": false
+  },
+  {
+   "text": "away",
+   "line": 5,
+   "start": 27.203,
+   "end": 27.544,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 5,
+   "start": 27.544,
+   "end": 27.885,
+   "key": false
+  },
+  {
+   "text": "your",
+   "line": 5,
+   "start": 27.885,
+   "end": 28.225,
+   "key": false
+  },
+  {
+   "text": "body.",
+   "line": 5,
+   "start": 28.225,
+   "end": 28.566,
+   "key": false
+  },
+  {
+   "text": "Manipulation",
+   "line": 6,
+   "start": 29.116,
+   "end": 30.006,
+   "key": true
+  },
+  {
+   "text": "lets",
+   "line": 6,
+   "start": 30.006,
+   "end": 30.387,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 6,
+   "start": 30.387,
+   "end": 30.705,
+   "key": false
+  },
+  {
+   "text": "control",
+   "line": 6,
+   "start": 30.705,
+   "end": 31.277,
+   "key": true
+  },
+  {
+   "text": "people",
+   "line": 6,
+   "start": 31.277,
+   "end": 31.786,
+   "key": false
+  },
+  {
+   "text": "or",
+   "line": 6,
+   "start": 31.786,
+   "end": 32.04,
+   "key": false
+  },
+  {
+   "text": "objects.",
+   "line": 6,
+   "start": 32.04,
+   "end": 32.612,
+   "key": false
+  },
+  {
+   "text": "Transmutation",
+   "line": 7,
+   "start": 33.162,
+   "end": 34.08,
+   "key": true
+  },
+  {
+   "text": "changes",
+   "line": 7,
+   "start": 34.08,
+   "end": 34.631,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 34.631,
+   "end": 34.937,
+   "key": false
+  },
+  {
+   "text": "properties",
+   "line": 7,
+   "start": 34.937,
+   "end": 35.672,
+   "key": true
+  },
+  {
+   "text": "of",
+   "line": 7,
+   "start": 35.672,
+   "end": 35.916,
+   "key": false
+  },
+  {
+   "text": "your",
+   "line": 7,
+   "start": 35.916,
+   "end": 36.284,
+   "key": false
+  },
+  {
+   "text": "aura.",
+   "line": 7,
+   "start": 36.284,
+   "end": 36.651,
+   "key": false
+  },
+  {
+   "text": "Conjuration",
+   "line": 8,
+   "start": 37.201,
+   "end": 38.04,
+   "key": true
+  },
+  {
+   "text": "creates",
+   "line": 8,
+   "start": 38.04,
+   "end": 38.62,
+   "key": true
+  },
+  {
+   "text": "objects",
+   "line": 8,
+   "start": 38.62,
+   "end": 39.201,
+   "key": false
+  },
+  {
+   "text": "using",
+   "line": 8,
+   "start": 39.201,
+   "end": 39.653,
+   "key": false
+  },
+  {
+   "text": "aura.",
+   "line": 8,
+   "start": 39.653,
+   "end": 40.04,
+   "key": false
+  },
+  {
+   "text": "And",
+   "line": 9,
+   "start": 40.59,
+   "end": 40.879,
+   "key": false
+  },
+  {
+   "text": "Specialization",
+   "line": 9,
+   "start": 40.879,
+   "end": 41.802,
+   "key": true
+  },
+  {
+   "text": "includes",
+   "line": 9,
+   "start": 41.802,
+   "end": 42.379,
+   "key": false
+  },
+  {
+   "text": "abilities",
+   "line": 9,
+   "start": 42.379,
+   "end": 43.014,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 9,
+   "start": 43.014,
+   "end": 43.36,
+   "key": false
+  },
+  {
+   "text": "don't",
+   "line": 9,
+   "start": 43.36,
+   "end": 43.707,
+   "key": false
+  },
+  {
+   "text": "fit",
+   "line": 9,
+   "start": 43.707,
+   "end": 43.995,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 9,
+   "start": 43.995,
+   "end": 44.342,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 44.342,
+   "end": 44.63,
+   "key": false
+  },
+  {
+   "text": "other",
+   "line": 9,
+   "start": 44.63,
+   "end": 45.034,
+   "key": false
+  },
+  {
+   "text": "five",
+   "line": 9,
+   "start": 45.034,
+   "end": 45.38,
+   "key": true
+  },
+  {
+   "text": "categories.",
+   "line": 9,
+   "start": 45.38,
+   "end": 46.073,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 10,
+   "start": 46.623,
+   "end": 46.916,
+   "key": false
+  },
+  {
+   "text": "here's",
+   "line": 10,
+   "start": 46.916,
+   "end": 47.326,
+   "key": false
+  },
+  {
+   "text": "what",
+   "line": 10,
+   "start": 47.326,
+   "end": 47.678,
+   "key": false
+  },
+  {
+   "text": "makes",
+   "line": 10,
+   "start": 47.678,
+   "end": 48.089,
+   "key": false
+  },
+  {
+   "text": "Nen",
+   "line": 10,
+   "start": 48.089,
+   "end": 48.382,
+   "key": false
+  },
+  {
+   "text": "truly",
+   "line": 10,
+   "start": 48.382,
+   "end": 48.792,
+   "key": false
+  },
+  {
+   "text": "dangerous.",
+   "line": 10,
+   "start": 48.792,
+   "end": 49.437,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 10,
+   "start": 49.737,
+   "end": 49.903,
+   "key": false
+  },
+  {
+   "text": "fighter",
+   "line": 10,
+   "start": 49.903,
+   "end": 50.403,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 10,
+   "start": 50.403,
+   "end": 50.68,
+   "key": false
+  },
+  {
+   "text": "create",
+   "line": 10,
+   "start": 50.68,
+   "end": 51.124,
+   "key": false
+  },
+  {
+   "text": "personal",
+   "line": 10,
+   "start": 51.124,
+   "end": 51.679,
+   "key": false
+  },
+  {
+   "text": "restrictions",
+   "line": 10,
+   "start": 51.679,
+   "end": 52.456,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 10,
+   "start": 52.456,
+   "end": 52.733,
+   "key": false
+  },
+  {
+   "text": "conditions",
+   "line": 10,
+   "start": 52.733,
+   "end": 53.399,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 10,
+   "start": 53.399,
+   "end": 53.621,
+   "key": false
+  },
+  {
+   "text": "make",
+   "line": 10,
+   "start": 53.621,
+   "end": 53.954,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 10,
+   "start": 53.954,
+   "end": 54.342,
+   "key": false
+  },
+  {
+   "text": "ability",
+   "line": 10,
+   "start": 54.342,
+   "end": 54.841,
+   "key": false
+  },
+  {
+   "text": "much",
+   "line": 10,
+   "start": 54.841,
+   "end": 55.174,
+   "key": false
+  },
+  {
+   "text": "more",
+   "line": 10,
+   "start": 55.174,
+   "end": 55.507,
+   "key": false
+  },
+  {
+   "text": "powerful.",
+   "line": 10,
+   "start": 55.507,
+   "end": 56.062,
+   "key": true
+  },
+  {
+   "text": "In",
+   "line": 11,
+   "start": 56.612,
+   "end": 56.836,
+   "key": false
+  },
+  {
+   "text": "Hunter",
+   "line": 11,
+   "start": 56.836,
+   "end": 57.284,
+   "key": false
+  },
+  {
+   "text": "x",
+   "line": 11,
+   "start": 57.284,
+   "end": 57.452,
+   "key": false
+  },
+  {
+   "text": "Hunter,",
+   "line": 11,
+   "start": 57.452,
+   "end": 58.067,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 11,
+   "start": 58.067,
+   "end": 58.347,
+   "key": false
+  },
+  {
+   "text": "strongest",
+   "line": 11,
+   "start": 58.347,
+   "end": 58.963,
+   "key": true
+  },
+  {
+   "text": "ability",
+   "line": 11,
+   "start": 58.963,
+   "end": 59.466,
+   "key": false
+  },
+  {
+   "text": "isn't",
+   "line": 11,
+   "start": 59.466,
+   "end": 59.802,
+   "key": false
+  },
+  {
+   "text": "always",
+   "line": 11,
+   "start": 59.802,
+   "end": 60.25,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 11,
+   "start": 60.25,
+   "end": 60.53,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 11,
+   "start": 60.53,
+   "end": 60.81,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 11,
+   "start": 60.81,
+   "end": 61.146,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 11,
+   "start": 61.146,
+   "end": 61.425,
+   "key": false
+  },
+  {
+   "text": "most",
+   "line": 11,
+   "start": 61.425,
+   "end": 61.761,
+   "key": false
+  },
+  {
+   "text": "energy.",
+   "line": 11,
+   "start": 61.761,
+   "end": 62.209,
+   "key": true
+  },
+  {
+   "text": "It's",
+   "line": 11,
+   "start": 62.509,
+   "end": 62.777,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 11,
+   "start": 62.777,
+   "end": 63.045,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 11,
+   "start": 63.045,
+   "end": 63.313,
+   "key": false
+  },
+  {
+   "text": "used",
+   "line": 11,
+   "start": 63.313,
+   "end": 63.634,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 11,
+   "start": 63.634,
+   "end": 63.956,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 11,
+   "start": 63.956,
+   "end": 64.223,
+   "key": false
+  },
+  {
+   "text": "greatest",
+   "line": 11,
+   "start": 64.223,
+   "end": 64.759,
+   "key": false
+  },
+  {
+   "text": "strategy!",
+   "line": 11,
+   "start": 64.759,
+   "end": 65.295,
+   "key": true
+  }
+ ]
+}

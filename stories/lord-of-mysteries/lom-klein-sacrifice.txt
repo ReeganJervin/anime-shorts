@@ -1,0 +1,70 @@
+# ============================================================
+#  Lord of Mysteries: Klein Moretti's Sacrifice   (~50 s, vertical, manga style)
+#  Klein's pain, loneliness, choices and sacrifices: a stranger in another man's body ->
+#  pretending to be The Fool -> Dunn Smith's sacrifice -> Klein's death -> letting his family think he's gone.
+#  SPOILERS: end of the Tingen arc (novel volume one). Say so in the description.
+#  Fact-check: Zhou Mingrui wakes in Klein Moretti's body after the original Klein's death (a bullet wound
+#  in the head). Dunn Smith, captain of the Tingen Nighthawks, died using a sealed artifact to stop the
+#  True Creator's descent and save Tingen. Klein is killed, comes back, and leaves Tingen while Benson and
+#  Melissa believe he is dead.
+#
+#  Narrator: ElevenLabs "jacob" (British, dark, melancholic). Feel: emotional. Slightly slower than normal.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\lord-of-mysteries\lom-klein-sacrifice.txt
+#    Watch it:            preview.bat stories\lord-of-mysteries\lom-klein-sacrifice.txt
+#    Make everything:     make-video.bat stories\lord-of-mysteries\lom-klein-sacrifice.txt
+#    Only covers + text:  make-video.bat stories\lord-of-mysteries\lom-klein-sacrifice.txt --no-video
+# ============================================================
+
+title: Klein Moretti's Sacrifice
+anime: Lord of Mysteries
+scenes: lom-klein-sacrifice
+style: manga
+voice: eleven jacob
+voice feel: emotional
+speed: 0.95
+music: emotional
+cover: "gone" in line 9
+cover text: "HIS FAMILY THINKS HE'S *DEAD*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+He saved an entire city. And his own family thinks he's *dead.*
+This is *Klein Moretti,* from *Lord of Mysteries.*
+He was born *Zhou Mingrui,* an ordinary man from Earth, who woke up in a stranger's *body,* with a bullet wound in his *head.*
+No way *home.* No one he could ever *tell.*
+To survive, he became *The Fool,* a mysterious god above the gray *fog.*
+But behind the mask, he was just a frightened young man, *pretending.*
+Then Captain *Dunn Smith,* the man who took him in, gave his life to save *Tingen.*
+And Klein *died* too.
+When he came back, he made the hardest choice of all. He let his brother *Benson* and his sister *Melissa* believe he was *gone.*
+Because the closer they stood to him, the more *danger* they were in.
+He protects the world from the *shadows,* and the people he loves will never know he's *alive.*
+Could you give up everyone you love, just to keep them *safe?*
+
+youtube title: Klein Moretti's Saddest Sacrifice 🎩 Lord of Mysteries #shorts
+
+youtube description:
+⚠️ Spoilers for the end of the Tingen arc.
+
+Klein Moretti from Lord of Mysteries woke up in a stranger's body with no way home. He hid behind the mask of The Fool, watched Captain Dunn Smith give his life for Tingen, and after his own death he made the hardest choice of all: letting Benson and Melissa believe he was gone, to keep them safe.
+
+Could you give up everyone you love, just to keep them safe? Tell us in the comments.
+
+Follow {handle} for more anime stories, explained.
+
+#lordofmysteries #kleinmoretti #thefool #donghua #shorts
+
+{music credit}
+
+youtube tags: lord of mysteries, lord of the mysteries, klein moretti, the fool, dunn smith, tarot club, nighthawks, tingen, donghua, lord of mysteries explained, anime shorts, sad anime
+
+instagram caption:
+He saved a city. His family still thinks he's dead. 🎩
+
+Could you give up everyone you love, just to keep them safe? 👇
+
+Follow {handle} for more anime stories, explained.
+
+instagram hashtags: #lordofmysteries #kleinmoretti #thefool #donghua #animeedit

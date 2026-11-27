@@ -1,0 +1,17 @@
+{
+  "title": "Naruto P1 08 Shadow Clones",
+  "style": "manga",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "bm_george",
+    "speed": 1.2,
+    "linePause": 0.365
+  },
+  "music": {
+    "track": "music/suspense/dark-cinematic.mp3",
+    "volume": 0.5,
+    "duck": 0.4,
+    "start": 0
+  }
+}

@@ -1,0 +1,823 @@
+{
+ "duration": 53.941,
+ "voiceKey": "a72b7584",
+ "lines": [
+  "Why does the Rasengan have no element at all?",
+  "Because chakra can be transformed in two different ways.",
+  "Nature transformation changes chakra's properties, turning it into fire, wind, or another element.",
+  "Shape transformation changes chakra's form, controlling its movement and concentration.",
+  "The Rasengan is an advanced example of shape transformation: spinning chakra, compressed into a sphere.",
+  "It was created by the Fourth Hokage, Minato, and requires no hand signs.",
+  "Minato wanted to add a chakra nature to it, but he never completed that goal.",
+  "Naruto did. He added his wind nature, creating the Wind Release: Rasenshuriken.",
+  "Combining shape and nature transformation is one of the hardest skills in Naruto.",
+  "Next: powers passed down through bloodlines."
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "line": 0,
+   "start": 0,
+   "end": 0.278,
+   "key": false
+  },
+  {
+   "text": "does",
+   "line": 0,
+   "start": 0.278,
+   "end": 0.611,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 0.611,
+   "end": 0.889,
+   "key": false
+  },
+  {
+   "text": "Rasengan",
+   "line": 0,
+   "start": 0.889,
+   "end": 1.444,
+   "key": true
+  },
+  {
+   "text": "have",
+   "line": 0,
+   "start": 1.444,
+   "end": 1.778,
+   "key": false
+  },
+  {
+   "text": "no",
+   "line": 0,
+   "start": 1.778,
+   "end": 2,
+   "key": false
+  },
+  {
+   "text": "element",
+   "line": 0,
+   "start": 2,
+   "end": 2.5,
+   "key": true
+  },
+  {
+   "text": "at",
+   "line": 0,
+   "start": 2.5,
+   "end": 2.722,
+   "key": false
+  },
+  {
+   "text": "all?",
+   "line": 0,
+   "start": 2.722,
+   "end": 3,
+   "key": false
+  },
+  {
+   "text": "Because",
+   "line": 1,
+   "start": 3.55,
+   "end": 4.025,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 1,
+   "start": 4.025,
+   "end": 4.448,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 1,
+   "start": 4.448,
+   "end": 4.712,
+   "key": false
+  },
+  {
+   "text": "be",
+   "line": 1,
+   "start": 4.712,
+   "end": 4.923,
+   "key": false
+  },
+  {
+   "text": "transformed",
+   "line": 1,
+   "start": 4.923,
+   "end": 5.609,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 1,
+   "start": 5.609,
+   "end": 5.82,
+   "key": false
+  },
+  {
+   "text": "two",
+   "line": 1,
+   "start": 5.82,
+   "end": 6.084,
+   "key": true
+  },
+  {
+   "text": "different",
+   "line": 1,
+   "start": 6.084,
+   "end": 6.665,
+   "key": false
+  },
+  {
+   "text": "ways.",
+   "line": 1,
+   "start": 6.665,
+   "end": 6.982,
+   "key": false
+  },
+  {
+   "text": "Nature",
+   "line": 2,
+   "start": 7.532,
+   "end": 7.977,
+   "key": true
+  },
+  {
+   "text": "transformation",
+   "line": 2,
+   "start": 7.977,
+   "end": 8.867,
+   "key": false
+  },
+  {
+   "text": "changes",
+   "line": 2,
+   "start": 8.867,
+   "end": 9.368,
+   "key": false
+  },
+  {
+   "text": "chakra's",
+   "line": 2,
+   "start": 9.368,
+   "end": 9.869,
+   "key": false
+  },
+  {
+   "text": "properties,",
+   "line": 2,
+   "start": 9.869,
+   "end": 10.703,
+   "key": true
+  },
+  {
+   "text": "turning",
+   "line": 2,
+   "start": 10.703,
+   "end": 11.204,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 2,
+   "start": 11.204,
+   "end": 11.427,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 2,
+   "start": 11.427,
+   "end": 11.76,
+   "key": false
+  },
+  {
+   "text": "fire,",
+   "line": 2,
+   "start": 11.76,
+   "end": 12.261,
+   "key": false
+  },
+  {
+   "text": "wind,",
+   "line": 2,
+   "start": 12.261,
+   "end": 12.762,
+   "key": false
+  },
+  {
+   "text": "or",
+   "line": 2,
+   "start": 12.762,
+   "end": 12.985,
+   "key": false
+  },
+  {
+   "text": "another",
+   "line": 2,
+   "start": 12.985,
+   "end": 13.485,
+   "key": false
+  },
+  {
+   "text": "element.",
+   "line": 2,
+   "start": 13.485,
+   "end": 13.986,
+   "key": false
+  },
+  {
+   "text": "Shape",
+   "line": 3,
+   "start": 14.536,
+   "end": 14.939,
+   "key": true
+  },
+  {
+   "text": "transformation",
+   "line": 3,
+   "start": 14.939,
+   "end": 15.861,
+   "key": false
+  },
+  {
+   "text": "changes",
+   "line": 3,
+   "start": 15.861,
+   "end": 16.38,
+   "key": false
+  },
+  {
+   "text": "chakra's",
+   "line": 3,
+   "start": 16.38,
+   "end": 16.899,
+   "key": false
+  },
+  {
+   "text": "form,",
+   "line": 3,
+   "start": 16.899,
+   "end": 17.417,
+   "key": true
+  },
+  {
+   "text": "controlling",
+   "line": 3,
+   "start": 17.417,
+   "end": 18.166,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 3,
+   "start": 18.166,
+   "end": 18.454,
+   "key": false
+  },
+  {
+   "text": "movement",
+   "line": 3,
+   "start": 18.454,
+   "end": 19.031,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 19.031,
+   "end": 19.319,
+   "key": false
+  },
+  {
+   "text": "concentration.",
+   "line": 3,
+   "start": 19.319,
+   "end": 20.183,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 4,
+   "start": 20.733,
+   "end": 21.007,
+   "key": false
+  },
+  {
+   "text": "Rasengan",
+   "line": 4,
+   "start": 21.007,
+   "end": 21.555,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 4,
+   "start": 21.555,
+   "end": 21.774,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 4,
+   "start": 21.774,
+   "end": 21.993,
+   "key": false
+  },
+  {
+   "text": "advanced",
+   "line": 4,
+   "start": 21.993,
+   "end": 22.54,
+   "key": false
+  },
+  {
+   "text": "example",
+   "line": 4,
+   "start": 22.54,
+   "end": 23.033,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 4,
+   "start": 23.033,
+   "end": 23.252,
+   "key": false
+  },
+  {
+   "text": "shape",
+   "line": 4,
+   "start": 23.252,
+   "end": 23.636,
+   "key": false
+  },
+  {
+   "text": "transformation:",
+   "line": 4,
+   "start": 23.636,
+   "end": 24.676,
+   "key": false
+  },
+  {
+   "text": "spinning",
+   "line": 4,
+   "start": 24.676,
+   "end": 25.224,
+   "key": true
+  },
+  {
+   "text": "chakra,",
+   "line": 4,
+   "start": 25.224,
+   "end": 25.827,
+   "key": false
+  },
+  {
+   "text": "compressed",
+   "line": 4,
+   "start": 25.827,
+   "end": 26.484,
+   "key": true
+  },
+  {
+   "text": "into",
+   "line": 4,
+   "start": 26.484,
+   "end": 26.813,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 26.813,
+   "end": 26.977,
+   "key": false
+  },
+  {
+   "text": "sphere.",
+   "line": 4,
+   "start": 26.977,
+   "end": 27.415,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 5,
+   "start": 27.965,
+   "end": 28.186,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 5,
+   "start": 28.186,
+   "end": 28.462,
+   "key": false
+  },
+  {
+   "text": "created",
+   "line": 5,
+   "start": 28.462,
+   "end": 28.96,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 5,
+   "start": 28.96,
+   "end": 29.181,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 29.181,
+   "end": 29.457,
+   "key": false
+  },
+  {
+   "text": "Fourth",
+   "line": 5,
+   "start": 29.457,
+   "end": 29.899,
+   "key": false
+  },
+  {
+   "text": "Hokage,",
+   "line": 5,
+   "start": 29.899,
+   "end": 30.507,
+   "key": false
+  },
+  {
+   "text": "Minato,",
+   "line": 5,
+   "start": 30.507,
+   "end": 31.115,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 5,
+   "start": 31.115,
+   "end": 31.392,
+   "key": false
+  },
+  {
+   "text": "requires",
+   "line": 5,
+   "start": 31.392,
+   "end": 31.944,
+   "key": false
+  },
+  {
+   "text": "no",
+   "line": 5,
+   "start": 31.944,
+   "end": 32.165,
+   "key": false
+  },
+  {
+   "text": "hand",
+   "line": 5,
+   "start": 32.165,
+   "end": 32.497,
+   "key": true
+  },
+  {
+   "text": "signs.",
+   "line": 5,
+   "start": 32.497,
+   "end": 32.884,
+   "key": false
+  },
+  {
+   "text": "Minato",
+   "line": 6,
+   "start": 33.434,
+   "end": 33.834,
+   "key": false
+  },
+  {
+   "text": "wanted",
+   "line": 6,
+   "start": 33.834,
+   "end": 34.233,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 34.233,
+   "end": 34.433,
+   "key": false
+  },
+  {
+   "text": "add",
+   "line": 6,
+   "start": 34.433,
+   "end": 34.683,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 34.683,
+   "end": 34.833,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 6,
+   "start": 34.833,
+   "end": 35.232,
+   "key": false
+  },
+  {
+   "text": "nature",
+   "line": 6,
+   "start": 35.232,
+   "end": 35.632,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 35.632,
+   "end": 35.832,
+   "key": false
+  },
+  {
+   "text": "it,",
+   "line": 6,
+   "start": 35.832,
+   "end": 36.182,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 6,
+   "start": 36.182,
+   "end": 36.431,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 6,
+   "start": 36.431,
+   "end": 36.631,
+   "key": false
+  },
+  {
+   "text": "never",
+   "line": 6,
+   "start": 36.631,
+   "end": 36.981,
+   "key": false
+  },
+  {
+   "text": "completed",
+   "line": 6,
+   "start": 36.981,
+   "end": 37.531,
+   "key": true
+  },
+  {
+   "text": "that",
+   "line": 6,
+   "start": 37.531,
+   "end": 37.83,
+   "key": false
+  },
+  {
+   "text": "goal.",
+   "line": 6,
+   "start": 37.83,
+   "end": 38.13,
+   "key": false
+  },
+  {
+   "text": "Naruto",
+   "line": 7,
+   "start": 38.68,
+   "end": 39.382,
+   "key": false
+  },
+  {
+   "text": "did.",
+   "line": 7,
+   "start": 39.382,
+   "end": 39.82,
+   "key": false
+  },
+  {
+   "text": "He",
+   "line": 7,
+   "start": 40.12,
+   "end": 40.344,
+   "key": false
+  },
+  {
+   "text": "added",
+   "line": 7,
+   "start": 40.344,
+   "end": 40.737,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 7,
+   "start": 40.737,
+   "end": 41.018,
+   "key": false
+  },
+  {
+   "text": "wind",
+   "line": 7,
+   "start": 41.018,
+   "end": 41.355,
+   "key": true
+  },
+  {
+   "text": "nature,",
+   "line": 7,
+   "start": 41.355,
+   "end": 41.972,
+   "key": false
+  },
+  {
+   "text": "creating",
+   "line": 7,
+   "start": 41.972,
+   "end": 42.533,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 42.533,
+   "end": 42.814,
+   "key": false
+  },
+  {
+   "text": "Wind",
+   "line": 7,
+   "start": 42.814,
+   "end": 43.151,
+   "key": false
+  },
+  {
+   "text": "Release:",
+   "line": 7,
+   "start": 43.151,
+   "end": 43.824,
+   "key": false
+  },
+  {
+   "text": "Rasenshuriken.",
+   "line": 7,
+   "start": 43.824,
+   "end": 44.666,
+   "key": true
+  },
+  {
+   "text": "Combining",
+   "line": 8,
+   "start": 45.216,
+   "end": 45.849,
+   "key": false
+  },
+  {
+   "text": "shape",
+   "line": 8,
+   "start": 45.849,
+   "end": 46.252,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 8,
+   "start": 46.252,
+   "end": 46.54,
+   "key": false
+  },
+  {
+   "text": "nature",
+   "line": 8,
+   "start": 46.54,
+   "end": 47.001,
+   "key": false
+  },
+  {
+   "text": "transformation",
+   "line": 8,
+   "start": 47.001,
+   "end": 47.922,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 8,
+   "start": 47.922,
+   "end": 48.152,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 8,
+   "start": 48.152,
+   "end": 48.44,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 8,
+   "start": 48.44,
+   "end": 48.67,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 48.67,
+   "end": 48.958,
+   "key": false
+  },
+  {
+   "text": "hardest",
+   "line": 8,
+   "start": 48.958,
+   "end": 49.477,
+   "key": true
+  },
+  {
+   "text": "skills",
+   "line": 8,
+   "start": 49.477,
+   "end": 49.937,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 8,
+   "start": 49.937,
+   "end": 50.167,
+   "key": false
+  },
+  {
+   "text": "Naruto.",
+   "line": 8,
+   "start": 50.167,
+   "end": 50.628,
+   "key": false
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 51.178,
+   "end": 51.622,
+   "key": false
+  },
+  {
+   "text": "powers",
+   "line": 9,
+   "start": 51.622,
+   "end": 52.016,
+   "key": false
+  },
+  {
+   "text": "passed",
+   "line": 9,
+   "start": 52.016,
+   "end": 52.41,
+   "key": false
+  },
+  {
+   "text": "down",
+   "line": 9,
+   "start": 52.41,
+   "end": 52.706,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 9,
+   "start": 52.706,
+   "end": 53.15,
+   "key": false
+  },
+  {
+   "text": "bloodlines.",
+   "line": 9,
+   "start": 53.15,
+   "end": 53.741,
+   "key": true
+  }
+ ]
+}

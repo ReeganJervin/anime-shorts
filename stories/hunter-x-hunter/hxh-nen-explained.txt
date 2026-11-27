@@ -1,0 +1,65 @@
+# ============================================================
+#  Hunter x Hunter: Nen Explained   (~60 s, vertical, manga style)
+#  Hook -> Nen & Aura -> Six Nen Types -> Restrictions & Conditions -> Strategy.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\hunter-x-hunter\hxh-nen-explained.txt
+#    Watch it:            preview.bat stories\hunter-x-hunter\hxh-nen-explained.txt
+#    Make everything:     make-video.bat stories\hunter-x-hunter\hxh-nen-explained.txt
+#    Only covers + text:  make-video.bat stories\hunter-x-hunter\hxh-nen-explained.txt --no-video
+# ============================================================
+
+title: Hunter x Hunter's Nen System Explained in 60 Seconds
+anime: Hunter x Hunter
+scenes: hxh-nen-explained
+style: manga
+voice: george
+speed: 1.05
+music: Keep Climbing
+cover: "six" in line 4
+cover text: "Hunter x Hunter's *Nen* System Explained"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+# The scenes react to these exact words, so check-story.bat warns you if an edit breaks one.
+script:
+In Hunter x Hunter, your *power* isn't determined by how much *energy* you have, but by *how* you use it.
+Almost every powerful fighter uses a mysterious energy called *Nen.*
+Nen allows you to control your *life* energy, known as *Aura.*
+But Nen isn't just one power. It has *six* different *types!*
+*Enhancement* strengthens your *body* or objects.
+*Emission* allows you to *project* aura away from your body.
+*Manipulation* lets you *control* people or objects.
+*Transmutation* changes the *properties* of your aura.
+*Conjuration* *creates* objects using aura.
+And *Specialization* includes abilities that don't fit into the other *five* categories.
+But here's what makes Nen truly *dangerous.* A fighter can create personal *restrictions* and *conditions* to make their ability much more *powerful.*
+In Hunter x Hunter, the *strongest* ability isn't always the one with the most *energy.* It's the one used with the greatest *strategy!*
+
+youtube title: Hunter x Hunter's Nen System Explained in 60 Seconds #shorts
+
+youtube description:
+Nen is the foundation of almost every major battle in Hunter x Hunter. Here is how Aura, the six Nen types, and personal restrictions work in 60 seconds:
+
+1. Enhancement - strengthens your body or objects
+2. Emission - projects aura away from your body
+3. Manipulation - controls people or objects
+4. Transmutation - changes the properties of your aura
+5. Conjuration - creates objects using aura
+6. Specialization - unique abilities outside the other five
+
+Follow {handle} for more anime power systems, explained.
+
+#hunterxhunter #nen #anime #shorts
+
+{music credit}
+
+youtube tags: hunter x hunter, hxh, nen, nen explained, aura, enhancement, emission, manipulation, transmutation, conjuration, specialization, hunter x hunter power system, anime explained, anime shorts, manga
+
+instagram caption:
+In Hunter x Hunter, your power isn't about how much energy you have... it's about how you use it.
+
+All six Nen types, personal restrictions, and why strategy beats raw power — explained in 60 seconds.
+
+Follow {handle} for more anime power systems, explained.
+
+instagram hashtags: #hunterxhunter #nen #animeexplained #anime #manga

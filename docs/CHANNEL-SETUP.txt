@@ -1,0 +1,238 @@
+HISSATSU ANIME: CHANNEL SETUP
+=============================
+Hissatsu = a hero's signature finishing move.
+Promise: every anime power, explained one move at a time, in manga panels.
+Last updated: 2026-11-20 (Account safety section added after the Ren & Yuki Instagram ban).
+
+Artwork (run "npm run brand" to remake it): out\brand\
+  profile-picture.png            main logo: HISSATSU / ANIME wordmark on red (fits the circle crop)
+  profile-picture-monogram.png   alternative: "HA" on a red impact burst
+  youtube-banner.jpg             2560x1440; wordmark, fist and katana panels sit inside YouTube's mobile-safe area
+  youtube-watermark.png          150x150 transparent "HA" burst
+  instagram-intro-post.jpg       1080x1350 "Welcome" post, pin it first
+  instagram-highlights\          about (HA), new, naruto, jjk, hxh, vs covers
+
+
+============================================================
+YOUTUBE   (studio.youtube.com > Customization)
+============================================================
+
+PROFILE
+  Name:     Hissatsu Anime
+  Handle:   @HissatsuAnime
+  Picture:  out\brand\profile-picture.png
+  Banner:   out\brand\youtube-banner.jpg  (accept the default crop; the important part is already in the safe area)
+  Watermark: out\brand\youtube-watermark.png  -> Display time: Entire video
+
+DESCRIPTION  (copy everything between the lines)
+------------------------------------------------------------
+Every anime power, explained one move at a time.
+
+What is chakra? What makes the Sharingan so dangerous? How does Gon's Jajanken work? Hissatsu Anime breaks down the powers, techniques and hidden rules of your favourite anime in quick manga-style Shorts: original art, no clips.
+
+🍥 Naruto Basics: start from zero, one Short at a time
+👊 Powers explained
+⚔️ Power vs Power
+🕳️ Hidden weaknesses
+
+Naruto • Jujutsu Kaisen • Hunter x Hunter • One Piece • Demon Slayer • My Hero Academia and more.
+
+Subscribe and comment the next power you want explained.
+------------------------------------------------------------
+
+LINKS
+  Instagram -> https://www.instagram.com/hissatsuanime   (change it if you got a different username)
+
+KEYWORDS  (Settings > Channel > Basic info > Keywords)
+  anime, anime explained, anime powers, anime shorts, manga, shonen, hissatsu, naruto, naruto explained, sharingan, jujutsu kaisen, hunter x hunter, one piece, demon slayer, my hero academia, anime theory
+
+SETTINGS
+  Settings > Channel > Advanced: Audience = "No, set this channel as not made for kids"
+  Settings > Channel > Basic info: Country = your country (affects monetization)
+
+UPLOAD DEFAULTS  (Settings > Upload defaults; saves time on every upload)
+  Description:
+------------------------------------------------------------
+Follow @HissatsuAnime for more anime powers, explained one move at a time.
+
+#anime #animeexplained #shorts
+------------------------------------------------------------
+  Tags:      anime, anime explained, anime powers, anime shorts, manga, shonen
+  Visibility: Public
+  Category:  Film & Animation
+  Language:  English     Caption certification: "This content has never aired on television in the U.S."
+  Comments:  On (comments help Shorts get recommended)
+  (Each video's own UPLOAD.txt replaces the description, tags and title; the defaults just fill the gaps.)
+
+PLAYLISTS  (create them now, add each video when you upload)
+  Naruto Basics (Start Here)   Chakra, hand signs, natures and bloodlines: watch in order, B1 to B8.
+  Naruto Powers Explained      Sharingan, Mangekyō, Amaterasu, Susanoo, Shadow Clones and more, in order.
+  Anime Powers Explained       Every power breakdown, newest first.
+  Jujutsu Kaisen Explained     Six Eyes, Domain Expansion, cursed techniques and more.
+  Hunter x Hunter Explained    Nen, Jajanken, Godspeed and more.
+  Power vs Power               Two powers, one winner. You decide in the comments.   (Sharingan vs Byakugan goes here)
+  Hidden Weaknesses            The catch behind every overpowered ability.   (Mangekyō, Chidori and Shadow Clones go here too)
+  Tip: in each playlist, set "Order" to "Date added (oldest)" so a new viewer meets episode 1 first.
+
+LAYOUT  (Customization > Layout)
+  Featured section 1: Shorts
+  Featured section 2: Naruto Basics (Start Here)
+  Featured section 3: Naruto Powers Explained
+  Then Power vs Power and one section per anime playlist.
+
+LINKING THE EPISODES  (every Naruto Short ends with "Next: ...", so help viewers follow the chain)
+  When you upload episode N, open the PREVIOUS episode in Studio and set its "Related video" to episode N.
+  Then the "Next: ..." line at the end of every Short has a tappable link to the video it promises.
+
+MONETIZATION (for later)
+  YouTube Partner Program: 1,000 subscribers + 10 million Shorts views in 90 days (or 4,000 watch hours).
+  An earlier level (fan funding) opens at 500 subscribers. Original art and music from the library keep the channel eligible.
+
+
+============================================================
+INSTAGRAM   (Instagram app > Profile > Edit profile)
+============================================================
+
+  Name:      Hissatsu Anime | Anime Powers      (the Name field is searchable: keep "Anime" in it)
+  Username:  hissatsuanime      (if taken: hissatsu.anime). Tell Claude so channel.txt and the captions use the right one.
+  Picture:   out\brand\profile-picture.png (Instagram shows a circle; the wordmark fits it)
+
+BIO  (max 150 characters; this one is about 110)
+------------------------------------------------------------
+⚡ Every anime power, explained one move at a time.
+🎌 Manga-style breakdowns, original art
+👇 More on YouTube
+------------------------------------------------------------
+  Link:      https://www.youtube.com/@HissatsuAnime
+
+PROFESSIONAL ACCOUNT  (Settings > Account type and tools > Switch to professional account)
+  Type: Creator     Category: Digital creator     (gives you Reel insights)
+
+FIRST POSTS
+  1. Post out\brand\instagram-intro-post.jpg as a normal post (4:5), caption:
+       Welcome to Hissatsu Anime ⚡
+       Every anime power, explained one move at a time. Comment the power you want next 👇
+       #anime #manga #animeexplained
+     Then pin it (••• > Pin to profile).
+  2. Post the Reels in the UPLOAD ORDER below, starting with B1 (What is chakra?), and pin B1 as well,
+     so new followers know where the series starts.
+  3. On every Reel use the Instagram "cover.jpg" from that video's folder, and "grid-4x5.jpg" if Instagram asks for a profile-grid crop.
+
+HIGHLIGHTS  (Profile > + New highlight > Edit cover > pick the image)
+  About    -> instagram-highlights\about.jpg   (story: the intro post)
+  New      -> instagram-highlights\new.jpg     (share each new Reel to your story, then add it here)
+  Naruto   -> instagram-highlights\naruto.jpg  (add every Naruto Reel, in order)
+  JJK      -> instagram-highlights\jjk.jpg
+  HxH      -> instagram-highlights\hxh.jpg
+  VS       -> instagram-highlights\vs.jpg      (Sharingan vs Byakugan)
+
+
+============================================================
+ACCOUNT SAFETY   (keep both accounts alive: a ban loses every follower)
+============================================================
+Why this section exists: the Ren & Yuki Instagram account was permanently banned (Nov 2026).
+Meta links accounts that share a phone, email, device or Accounts Center, so a ban on one
+account can spill over to another. Follow these rules on Hissatsu Anime from day one.
+
+INSTAGRAM
+  Security    Accounts Center > Password and security > Two-factor authentication: ON.
+              Email and phone number confirmed. Birthday correct (18+).
+  Check       Settings > Account Status, once a week. Warnings show here before a ban does.
+  Posting     Post only from the Instagram app or Meta Business Suite (Meta's own scheduler).
+              No other auto-posting, "growth", follower or analytics apps. Never give anyone your password.
+              No VPN. Log in from your own phone and computer only.
+              One Reel a day is fine. Don't mass-follow, mass-like or mass-unfollow.
+              Don't paste the exact same caption and hashtags on every post: change them a little each time.
+  New account First week: complete the profile, then use it like a person (watch, a few comments) before posting.
+  Music       Don't add Instagram music. Use only library tracks whose licence allows Instagram.
+  AI label    The narration is a computer voice. On each Reel: Advanced settings > Add AI label (safe choice).
+  Never       Make a new account to replace a banned one (ban evasion can take down linked accounts).
+              Run several new accounts from the same phone, email, number or Wi-Fi at once.
+              Post anime clips, official art or anime soundtrack music.
+
+YOUTUBE
+  Security    Google account > Security > 2-Step Verification: ON.
+  Features    Settings > Channel > Feature eligibility > verify your phone (custom thumbnails, longer videos).
+  Audience    Channel AND every video: "No, it's not made for kids".
+  Synthetic   "Altered or synthetic content: No" is right: animated explainer, voice doesn't copy a real person.
+  Copyright   Original art + library music only. Check Studio > Copyright every week.
+  Monetization  YouTube's "inauthentic content" rule targets mass-produced, same-template videos.
+              Vary the hooks, scenes and formats (Basics, How X works, Power vs Power, Hidden weakness)
+              so the channel passes the Partner Program review.
+
+IF AN ACCOUNT IS BANNED OR STRUCK
+  1. Read the notice: it names the reason (spam, intellectual property, account integrity...). Send it to Claude.
+  2. Instagram: tap "Disagree with decision" to appeal, and download your data from the notice while you can.
+     YouTube: appeal from Studio; a copyright strike can also be cleared by asking the claimant for a retraction.
+  3. Don't open a replacement account while the appeal is open.
+
+
+============================================================
+ALSO CLAIM (even if you don't post there yet)
+============================================================
+  TikTok @hissatsuanime  (same picture + bio). Every make-video build already works for TikTok too.
+
+
+============================================================
+UPLOAD ORDER  (post in this order: each episode's last line promises the next one)
+============================================================
+Make each one with:  make-video.bat stories\naruto\<file>.txt
+It lands in out\<file>\ : the video, youtube\ (thumbnail, captions.srt, youtube.txt), instagram\ (cover, grid, caption.txt)
+and UPLOAD.txt, a checklist with the title, description, tags and caption ready to paste.
+
+  NARUTO BASICS  (playlist: Naruto Basics)
+    B1   What is chakra?                              naruto-b1-chakra.txt
+    B2   How chakra becomes a jutsu                   naruto-b2-hand-signs.txt
+    B3   The three kinds of jutsu                     naruto-b3-jutsu-types.txt
+    B4   Chakra control: walking on walls and water   naruto-b4-chakra-control.txt
+    B5   The five chakra natures                      naruto-b5-chakra-natures.txt
+    B6   Which element beats which                    naruto-b6-element-cycle.txt
+    B7   Shape vs nature                              naruto-b7-shape-nature.txt
+    B8   Kekkei Genkai: powers you're born with       naruto-b8-kekkei-genkai.txt   (ends: "Next: the Sharingan.")
+
+  NARUTO POWERS, PHASE 1  (playlist: Naruto Powers Explained)
+    1    What the Sharingan actually does             naruto-p1-01-sharingan.txt
+    2    The price of the Mangekyō Sharingan          naruto-p1-02-mangekyo.txt
+    3    Amaterasu                                    naruto-p1-03-amaterasu.txt
+    4    Tsukuyomi                                    naruto-p1-04-tsukuyomi.txt
+    5    Susanoo                                      naruto-p1-05-susanoo.txt
+    6    Why Kakashi needed the Sharingan for Chidori naruto-p1-06-chidori.txt
+    7    Sharingan vs Byakugan                        naruto-p1-07-sharingan-vs-byakugan.txt   (also add to Power vs Power)
+    8    Shadow Clones                                naruto-p1-08-shadow-clones.txt
+    9    Flying Thunder God                           naruto-p1-09-flying-thunder-god.txt
+    10   The Eight Gates                              naruto-p1-10-eight-gates.txt   (ends Phase 1; next: Rasenshuriken)
+
+  NARUTO POWERS, PHASE 2  (same playlist: Naruto Powers Explained)
+    11   Rasenshuriken: the jutsu that hurt Naruto     naruto-p2-11-rasenshuriken.txt   (also add to Hidden Weaknesses)
+    12   Sage Mode                                     next to write
+
+  STANDALONE  (not part of the chain: post any time, e.g. on a rest day from the Naruto series)
+    Gon's Jajanken (Hunter x Hunter)                  stories\hunter-x-hunter\gon-jajanken.txt
+    Why Gojo covers his eyes (Jujutsu Kaisen)         stories\jujutsu-kaisen\gojo-blindfold.txt
+
+  The full Naruto plan, with Phase 2 ideas, is in plans\naruto-plan.txt.
+
+
+============================================================
+CONTENT PLAN
+============================================================
+Series formats:
+  Basics series       "What is chakra?" (numbered, beginner-first, each one teases the next)
+  How X works         "How does Gon's power actually work?"
+  Why X ...           "Why did Kakashi need the Sharingan for Chidori?"
+  X's hidden weakness "The price of the Mangekyō Sharingan"
+  Power vs Power      "Sharingan vs Byakugan: which eye sees more?"   (most comments)
+
+Next ideas after Naruto Phase 1 (send one to Claude to start step 1):
+   1. One Piece: the three kinds of Haki
+   2. Jujutsu Kaisen: what a Domain Expansion actually does
+   3. Demon Slayer: how Total Concentration Breathing works
+   4. Hunter x Hunter: Killua's Godspeed
+   5. One Piece: how Gear Second works (and what it costs Luffy)
+   6. My Hero Academia: how One For All stacks its quirks
+   7. Jujutsu Kaisen: why Sukuna has twenty fingers
+   8. Bleach: what a Bankai is
+
+Rhythm: post the same video to YouTube Shorts and Instagram Reels on the same day, at the same time each day.
+One Naruto episode a day keeps the "Next: ..." promises fresh; don't skip or reorder them.
+After 2 weeks, look at which video kept viewers longest (YouTube Studio > Analytics) and make more like it.

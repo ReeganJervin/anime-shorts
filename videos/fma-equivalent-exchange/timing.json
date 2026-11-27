@@ -1,0 +1,653 @@
+{
+ "duration": 33.18,
+ "voiceKey": "2fb41b1f",
+ "lines": [
+  "One rule took a leg, an arm, and a body.",
+  "It's Fullmetal Alchemist's law of Equivalent Exchange.",
+  "To gain anything, you must give up something of equal value.",
+  "Edward and Alphonse Elric broke the ultimate taboo. They used forbidden alchemy to bring their mother back.",
+  "But it failed.",
+  "Edward lost his leg. Alphonse lost his entire body.",
+  "And to save his brother, Edward sacrificed his right arm to bind Alphonse's soul to a suit of armor.",
+  "If you could bring back one thing you lost, what would you give for it?"
+ ],
+ "words": [
+  {
+   "text": "One",
+   "line": 0,
+   "start": 0,
+   "end": 0.241,
+   "key": false
+  },
+  {
+   "text": "rule",
+   "line": 0,
+   "start": 0.241,
+   "end": 0.529,
+   "key": false
+  },
+  {
+   "text": "took",
+   "line": 0,
+   "start": 0.529,
+   "end": 0.818,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 0.818,
+   "end": 0.963,
+   "key": false
+  },
+  {
+   "text": "leg,",
+   "line": 0,
+   "start": 0.963,
+   "end": 1.348,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 0,
+   "start": 1.348,
+   "end": 1.54,
+   "key": false
+  },
+  {
+   "text": "arm,",
+   "line": 0,
+   "start": 1.54,
+   "end": 1.925,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 0,
+   "start": 1.925,
+   "end": 2.166,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 2.166,
+   "end": 2.31,
+   "key": false
+  },
+  {
+   "text": "body.",
+   "line": 0,
+   "start": 2.31,
+   "end": 2.599,
+   "key": true
+  },
+  {
+   "text": "It's",
+   "line": 1,
+   "start": 3.049,
+   "end": 3.323,
+   "key": false
+  },
+  {
+   "text": "Fullmetal",
+   "line": 1,
+   "start": 3.323,
+   "end": 3.925,
+   "key": true
+  },
+  {
+   "text": "Alchemist's",
+   "line": 1,
+   "start": 3.925,
+   "end": 4.583,
+   "key": true
+  },
+  {
+   "text": "law",
+   "line": 1,
+   "start": 4.583,
+   "end": 4.857,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 1,
+   "start": 4.857,
+   "end": 5.076,
+   "key": false
+  },
+  {
+   "text": "Equivalent",
+   "line": 1,
+   "start": 5.076,
+   "end": 5.733,
+   "key": true
+  },
+  {
+   "text": "Exchange.",
+   "line": 1,
+   "start": 5.733,
+   "end": 6.281,
+   "key": true
+  },
+  {
+   "text": "To",
+   "line": 2,
+   "start": 6.731,
+   "end": 6.92,
+   "key": false
+  },
+  {
+   "text": "gain",
+   "line": 2,
+   "start": 6.92,
+   "end": 7.203,
+   "key": true
+  },
+  {
+   "text": "anything,",
+   "line": 2,
+   "start": 7.203,
+   "end": 7.817,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 2,
+   "start": 7.817,
+   "end": 8.054,
+   "key": false
+  },
+  {
+   "text": "must",
+   "line": 2,
+   "start": 8.054,
+   "end": 8.337,
+   "key": false
+  },
+  {
+   "text": "give",
+   "line": 2,
+   "start": 8.337,
+   "end": 8.62,
+   "key": false
+  },
+  {
+   "text": "up",
+   "line": 2,
+   "start": 8.62,
+   "end": 8.809,
+   "key": false
+  },
+  {
+   "text": "something",
+   "line": 2,
+   "start": 8.809,
+   "end": 9.329,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 9.329,
+   "end": 9.518,
+   "key": false
+  },
+  {
+   "text": "equal",
+   "line": 2,
+   "start": 9.518,
+   "end": 9.848,
+   "key": true
+  },
+  {
+   "text": "value.",
+   "line": 2,
+   "start": 9.848,
+   "end": 10.179,
+   "key": true
+  },
+  {
+   "text": "Edward",
+   "line": 3,
+   "start": 10.629,
+   "end": 11.057,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 11.057,
+   "end": 11.324,
+   "key": false
+  },
+  {
+   "text": "Alphonse",
+   "line": 3,
+   "start": 11.324,
+   "end": 11.859,
+   "key": false
+  },
+  {
+   "text": "Elric",
+   "line": 3,
+   "start": 11.859,
+   "end": 12.233,
+   "key": false
+  },
+  {
+   "text": "broke",
+   "line": 3,
+   "start": 12.233,
+   "end": 12.608,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 12.608,
+   "end": 12.875,
+   "key": false
+  },
+  {
+   "text": "ultimate",
+   "line": 3,
+   "start": 12.875,
+   "end": 13.41,
+   "key": false
+  },
+  {
+   "text": "taboo.",
+   "line": 3,
+   "start": 13.41,
+   "end": 13.784,
+   "key": true
+  },
+  {
+   "text": "They",
+   "line": 3,
+   "start": 14.084,
+   "end": 14.373,
+   "key": false
+  },
+  {
+   "text": "used",
+   "line": 3,
+   "start": 14.373,
+   "end": 14.663,
+   "key": false
+  },
+  {
+   "text": "forbidden",
+   "line": 3,
+   "start": 14.663,
+   "end": 15.194,
+   "key": false
+  },
+  {
+   "text": "alchemy",
+   "line": 3,
+   "start": 15.194,
+   "end": 15.628,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 3,
+   "start": 15.628,
+   "end": 15.821,
+   "key": false
+  },
+  {
+   "text": "bring",
+   "line": 3,
+   "start": 15.821,
+   "end": 16.159,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 3,
+   "start": 16.159,
+   "end": 16.497,
+   "key": false
+  },
+  {
+   "text": "mother",
+   "line": 3,
+   "start": 16.497,
+   "end": 16.883,
+   "key": false
+  },
+  {
+   "text": "back.",
+   "line": 3,
+   "start": 16.883,
+   "end": 17.172,
+   "key": true
+  },
+  {
+   "text": "But",
+   "line": 4,
+   "start": 17.622,
+   "end": 17.899,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 4,
+   "start": 17.899,
+   "end": 18.121,
+   "key": false
+  },
+  {
+   "text": "failed.",
+   "line": 4,
+   "start": 18.121,
+   "end": 18.564,
+   "key": true
+  },
+  {
+   "text": "Edward",
+   "line": 5,
+   "start": 19.014,
+   "end": 19.453,
+   "key": false
+  },
+  {
+   "text": "lost",
+   "line": 5,
+   "start": 19.453,
+   "end": 19.783,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 5,
+   "start": 19.783,
+   "end": 20.057,
+   "key": false
+  },
+  {
+   "text": "leg.",
+   "line": 5,
+   "start": 20.057,
+   "end": 20.332,
+   "key": true
+  },
+  {
+   "text": "Alphonse",
+   "line": 5,
+   "start": 20.632,
+   "end": 21.241,
+   "key": false
+  },
+  {
+   "text": "lost",
+   "line": 5,
+   "start": 21.241,
+   "end": 21.607,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 5,
+   "start": 21.607,
+   "end": 21.912,
+   "key": false
+  },
+  {
+   "text": "entire",
+   "line": 5,
+   "start": 21.912,
+   "end": 22.399,
+   "key": false
+  },
+  {
+   "text": "body.",
+   "line": 5,
+   "start": 22.399,
+   "end": 22.765,
+   "key": true
+  },
+  {
+   "text": "And",
+   "line": 6,
+   "start": 23.215,
+   "end": 23.465,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 23.465,
+   "end": 23.666,
+   "key": false
+  },
+  {
+   "text": "save",
+   "line": 6,
+   "start": 23.666,
+   "end": 23.966,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 6,
+   "start": 23.966,
+   "end": 24.216,
+   "key": false
+  },
+  {
+   "text": "brother,",
+   "line": 6,
+   "start": 24.216,
+   "end": 24.817,
+   "key": false
+  },
+  {
+   "text": "Edward",
+   "line": 6,
+   "start": 24.817,
+   "end": 25.217,
+   "key": false
+  },
+  {
+   "text": "sacrificed",
+   "line": 6,
+   "start": 25.217,
+   "end": 25.818,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 6,
+   "start": 25.818,
+   "end": 26.068,
+   "key": false
+  },
+  {
+   "text": "right",
+   "line": 6,
+   "start": 26.068,
+   "end": 26.419,
+   "key": false
+  },
+  {
+   "text": "arm",
+   "line": 6,
+   "start": 26.419,
+   "end": 26.669,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 26.669,
+   "end": 26.869,
+   "key": false
+  },
+  {
+   "text": "bind",
+   "line": 6,
+   "start": 26.869,
+   "end": 27.17,
+   "key": false
+  },
+  {
+   "text": "Alphonse's",
+   "line": 6,
+   "start": 27.17,
+   "end": 27.72,
+   "key": false
+  },
+  {
+   "text": "soul",
+   "line": 6,
+   "start": 27.72,
+   "end": 28.021,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 28.021,
+   "end": 28.221,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 28.221,
+   "end": 28.371,
+   "key": false
+  },
+  {
+   "text": "suit",
+   "line": 6,
+   "start": 28.371,
+   "end": 28.671,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 6,
+   "start": 28.671,
+   "end": 28.872,
+   "key": false
+  },
+  {
+   "text": "armor.",
+   "line": 6,
+   "start": 28.872,
+   "end": 29.222,
+   "key": true
+  },
+  {
+   "text": "If",
+   "line": 7,
+   "start": 29.672,
+   "end": 29.822,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 7,
+   "start": 29.822,
+   "end": 30.01,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 7,
+   "start": 30.01,
+   "end": 30.273,
+   "key": false
+  },
+  {
+   "text": "bring",
+   "line": 7,
+   "start": 30.273,
+   "end": 30.537,
+   "key": false
+  },
+  {
+   "text": "back",
+   "line": 7,
+   "start": 30.537,
+   "end": 30.762,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 7,
+   "start": 30.762,
+   "end": 30.95,
+   "key": false
+  },
+  {
+   "text": "thing",
+   "line": 7,
+   "start": 30.95,
+   "end": 31.213,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 7,
+   "start": 31.213,
+   "end": 31.401,
+   "key": false
+  },
+  {
+   "text": "lost,",
+   "line": 7,
+   "start": 31.401,
+   "end": 31.739,
+   "key": false
+  },
+  {
+   "text": "what",
+   "line": 7,
+   "start": 31.739,
+   "end": 31.965,
+   "key": false
+  },
+  {
+   "text": "would",
+   "line": 7,
+   "start": 31.965,
+   "end": 32.228,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 7,
+   "start": 32.228,
+   "end": 32.416,
+   "key": false
+  },
+  {
+   "text": "give",
+   "line": 7,
+   "start": 32.416,
+   "end": 32.642,
+   "key": true
+  },
+  {
+   "text": "for",
+   "line": 7,
+   "start": 32.642,
+   "end": 32.83,
+   "key": false
+  },
+  {
+   "text": "it?",
+   "line": 7,
+   "start": 32.83,
+   "end": 32.98,
+   "key": false
+  }
+ ]
+}

@@ -1,0 +1,921 @@
+{
+ "duration": 46.56,
+ "voiceKey": "ba9b4c1b",
+ "lines": [
+  "This hat has been to the end of the world… and back.",
+  "So before I fix a single straw, let me tell you whose it is.",
+  "Its first owner was Gol D. Roger, the King of the Pirates.",
+  "Roger placed it on the head of his young apprentice, Red-Haired Shanks.",
+  "Years later, Shanks lost his left arm saving a little boy from a Sea King…",
+  "and gave that boy this hat. Monkey D. Luffy.",
+  "Shanks made him promise to bring it back… once he became a great pirate.",
+  "Since then it's been torn, stabbed and soaked in the sea… and every time, Monkey D. Luffy came back for it.",
+  "There. I only fixed the straw. The promise was never broken.",
+  "Which broken treasure should come into my shop next?"
+ ],
+ "words": [
+  {
+   "text": "This",
+   "line": 0,
+   "start": 0,
+   "end": 0.24,
+   "key": false
+  },
+  {
+   "text": "hat",
+   "line": 0,
+   "start": 0.32,
+   "end": 0.56,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 0,
+   "start": 0.64,
+   "end": 0.72,
+   "key": false
+  },
+  {
+   "text": "been",
+   "line": 0,
+   "start": 0.8,
+   "end": 0.96,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.12,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 1.16,
+   "end": 1.2,
+   "key": false
+  },
+  {
+   "text": "end",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.6,
+   "key": true
+  },
+  {
+   "text": "of",
+   "line": 0,
+   "start": 1.68,
+   "end": 1.76,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 1.8,
+   "end": 1.84,
+   "key": true
+  },
+  {
+   "text": "world…",
+   "line": 0,
+   "start": 2,
+   "end": 2.96,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 0,
+   "start": 3.04,
+   "end": 3.12,
+   "key": true
+  },
+  {
+   "text": "back.",
+   "line": 0,
+   "start": 3.28,
+   "end": 3.76,
+   "key": true
+  },
+  {
+   "text": "So",
+   "line": 1,
+   "start": 4.4,
+   "end": 4.48,
+   "key": false
+  },
+  {
+   "text": "before",
+   "line": 1,
+   "start": 4.56,
+   "end": 4.8,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 1,
+   "start": 4.88,
+   "end": 4.96,
+   "key": false
+  },
+  {
+   "text": "fix",
+   "line": 1,
+   "start": 5.04,
+   "end": 5.28,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 5.36,
+   "end": 5.44,
+   "key": false
+  },
+  {
+   "text": "single",
+   "line": 1,
+   "start": 5.52,
+   "end": 5.84,
+   "key": false
+  },
+  {
+   "text": "straw,",
+   "line": 1,
+   "start": 6,
+   "end": 6.72,
+   "key": false
+  },
+  {
+   "text": "let",
+   "line": 1,
+   "start": 6.8,
+   "end": 6.88,
+   "key": false
+  },
+  {
+   "text": "me",
+   "line": 1,
+   "start": 6.96,
+   "end": 7.04,
+   "key": false
+  },
+  {
+   "text": "tell",
+   "line": 1,
+   "start": 7.12,
+   "end": 7.28,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 1,
+   "start": 7.36,
+   "end": 7.44,
+   "key": false
+  },
+  {
+   "text": "whose",
+   "line": 1,
+   "start": 7.56,
+   "end": 7.68,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 1,
+   "start": 7.72,
+   "end": 7.76,
+   "key": false
+  },
+  {
+   "text": "is.",
+   "line": 1,
+   "start": 7.84,
+   "end": 8.48,
+   "key": false
+  },
+  {
+   "text": "Its",
+   "line": 2,
+   "start": 8.8,
+   "end": 9.04,
+   "key": false
+  },
+  {
+   "text": "first",
+   "line": 2,
+   "start": 9.12,
+   "end": 9.36,
+   "key": false
+  },
+  {
+   "text": "owner",
+   "line": 2,
+   "start": 9.44,
+   "end": 9.76,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 2,
+   "start": 9.88,
+   "end": 10,
+   "key": false
+  },
+  {
+   "text": "Gol",
+   "line": 2,
+   "start": 10.08,
+   "end": 10.4,
+   "key": true
+  },
+  {
+   "text": "D.",
+   "line": 2,
+   "start": 10.48,
+   "end": 10.72,
+   "key": true
+  },
+  {
+   "text": "Roger,",
+   "line": 2,
+   "start": 10.8,
+   "end": 11.44,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 11.52,
+   "end": 11.6,
+   "key": false
+  },
+  {
+   "text": "King",
+   "line": 2,
+   "start": 11.68,
+   "end": 11.84,
+   "key": true
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 11.92,
+   "end": 11.96,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 12,
+   "end": 12.08,
+   "key": true
+  },
+  {
+   "text": "Pirates.",
+   "line": 2,
+   "start": 12.16,
+   "end": 13.04,
+   "key": true
+  },
+  {
+   "text": "Roger",
+   "line": 3,
+   "start": 13.36,
+   "end": 13.68,
+   "key": false
+  },
+  {
+   "text": "placed",
+   "line": 3,
+   "start": 13.84,
+   "end": 14,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 3,
+   "start": 14.04,
+   "end": 14.08,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 3,
+   "start": 14.16,
+   "end": 14.24,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 14.28,
+   "end": 14.32,
+   "key": false
+  },
+  {
+   "text": "head",
+   "line": 3,
+   "start": 14.4,
+   "end": 14.56,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 3,
+   "start": 14.6,
+   "end": 14.64,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 3,
+   "start": 14.72,
+   "end": 14.8,
+   "key": false
+  },
+  {
+   "text": "young",
+   "line": 3,
+   "start": 14.88,
+   "end": 15.04,
+   "key": false
+  },
+  {
+   "text": "apprentice,",
+   "line": 3,
+   "start": 15.12,
+   "end": 15.92,
+   "key": false
+  },
+  {
+   "text": "Red-Haired",
+   "line": 3,
+   "start": 16,
+   "end": 16.48,
+   "key": true
+  },
+  {
+   "text": "Shanks.",
+   "line": 3,
+   "start": 16.64,
+   "end": 17.44,
+   "key": true
+  },
+  {
+   "text": "Years",
+   "line": 4,
+   "start": 17.76,
+   "end": 18,
+   "key": false
+  },
+  {
+   "text": "later,",
+   "line": 4,
+   "start": 18.08,
+   "end": 18.64,
+   "key": false
+  },
+  {
+   "text": "Shanks",
+   "line": 4,
+   "start": 18.72,
+   "end": 19.04,
+   "key": false
+  },
+  {
+   "text": "lost",
+   "line": 4,
+   "start": 19.12,
+   "end": 19.36,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 4,
+   "start": 19.48,
+   "end": 19.6,
+   "key": false
+  },
+  {
+   "text": "left",
+   "line": 4,
+   "start": 19.68,
+   "end": 19.92,
+   "key": true
+  },
+  {
+   "text": "arm",
+   "line": 4,
+   "start": 20,
+   "end": 20.32,
+   "key": true
+  },
+  {
+   "text": "saving",
+   "line": 4,
+   "start": 20.4,
+   "end": 20.72,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 20.76,
+   "end": 20.8,
+   "key": false
+  },
+  {
+   "text": "little",
+   "line": 4,
+   "start": 20.92,
+   "end": 21.04,
+   "key": false
+  },
+  {
+   "text": "boy",
+   "line": 4,
+   "start": 21.12,
+   "end": 21.44,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 4,
+   "start": 21.52,
+   "end": 21.6,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 21.68,
+   "end": 21.76,
+   "key": false
+  },
+  {
+   "text": "Sea",
+   "line": 4,
+   "start": 21.84,
+   "end": 21.92,
+   "key": true
+  },
+  {
+   "text": "King…",
+   "line": 4,
+   "start": 22,
+   "end": 22.72,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 5,
+   "start": 22.84,
+   "end": 22.96,
+   "key": false
+  },
+  {
+   "text": "gave",
+   "line": 5,
+   "start": 23,
+   "end": 23.2,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 5,
+   "start": 23.28,
+   "end": 23.44,
+   "key": false
+  },
+  {
+   "text": "boy",
+   "line": 5,
+   "start": 23.52,
+   "end": 23.76,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 5,
+   "start": 23.92,
+   "end": 24.08,
+   "key": false
+  },
+  {
+   "text": "hat.",
+   "line": 5,
+   "start": 24.16,
+   "end": 24.76,
+   "key": false
+  },
+  {
+   "text": "Monkey",
+   "line": 5,
+   "start": 25.04,
+   "end": 25.36,
+   "key": true
+  },
+  {
+   "text": "D.",
+   "line": 5,
+   "start": 25.52,
+   "end": 25.76,
+   "key": true
+  },
+  {
+   "text": "Luffy.",
+   "line": 5,
+   "start": 25.84,
+   "end": 26.56,
+   "key": true
+  },
+  {
+   "text": "Shanks",
+   "line": 6,
+   "start": 26.88,
+   "end": 27.2,
+   "key": false
+  },
+  {
+   "text": "made",
+   "line": 6,
+   "start": 27.28,
+   "end": 27.36,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 6,
+   "start": 27.44,
+   "end": 27.6,
+   "key": false
+  },
+  {
+   "text": "promise",
+   "line": 6,
+   "start": 27.68,
+   "end": 28,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 28.08,
+   "end": 28.16,
+   "key": false
+  },
+  {
+   "text": "bring",
+   "line": 6,
+   "start": 28.24,
+   "end": 28.32,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 28.4,
+   "end": 28.48,
+   "key": false
+  },
+  {
+   "text": "back…",
+   "line": 6,
+   "start": 28.56,
+   "end": 29.12,
+   "key": false
+  },
+  {
+   "text": "once",
+   "line": 6,
+   "start": 29.2,
+   "end": 29.36,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 6,
+   "start": 29.4,
+   "end": 29.44,
+   "key": false
+  },
+  {
+   "text": "became",
+   "line": 6,
+   "start": 29.52,
+   "end": 29.84,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 29.92,
+   "end": 30,
+   "key": false
+  },
+  {
+   "text": "great",
+   "line": 6,
+   "start": 30.16,
+   "end": 30.32,
+   "key": true
+  },
+  {
+   "text": "pirate.",
+   "line": 6,
+   "start": 30.44,
+   "end": 31.36,
+   "key": true
+  },
+  {
+   "text": "Since",
+   "line": 7,
+   "start": 31.52,
+   "end": 31.68,
+   "key": false
+  },
+  {
+   "text": "then",
+   "line": 7,
+   "start": 31.76,
+   "end": 31.92,
+   "key": false
+  },
+  {
+   "text": "it's",
+   "line": 7,
+   "start": 32,
+   "end": 32.08,
+   "key": false
+  },
+  {
+   "text": "been",
+   "line": 7,
+   "start": 32.16,
+   "end": 32.4,
+   "key": false
+  },
+  {
+   "text": "torn,",
+   "line": 7,
+   "start": 32.44,
+   "end": 33.12,
+   "key": false
+  },
+  {
+   "text": "stabbed",
+   "line": 7,
+   "start": 33.32,
+   "end": 33.68,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 33.8,
+   "end": 33.92,
+   "key": false
+  },
+  {
+   "text": "soaked",
+   "line": 7,
+   "start": 34,
+   "end": 34.24,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 7,
+   "start": 34.32,
+   "end": 34.4,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 34.48,
+   "end": 34.56,
+   "key": false
+  },
+  {
+   "text": "sea…",
+   "line": 7,
+   "start": 34.64,
+   "end": 35.36,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 35.48,
+   "end": 35.6,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 7,
+   "start": 35.68,
+   "end": 35.92,
+   "key": false
+  },
+  {
+   "text": "time,",
+   "line": 7,
+   "start": 36.12,
+   "end": 36.56,
+   "key": false
+  },
+  {
+   "text": "Monkey",
+   "line": 7,
+   "start": 36.72,
+   "end": 36.88,
+   "key": false
+  },
+  {
+   "text": "D.",
+   "line": 7,
+   "start": 36.96,
+   "end": 37.12,
+   "key": false
+  },
+  {
+   "text": "Luffy",
+   "line": 7,
+   "start": 37.16,
+   "end": 37.52,
+   "key": false
+  },
+  {
+   "text": "came",
+   "line": 7,
+   "start": 37.68,
+   "end": 37.84,
+   "key": false
+  },
+  {
+   "text": "back",
+   "line": 7,
+   "start": 37.96,
+   "end": 38.08,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 7,
+   "start": 38.16,
+   "end": 38.24,
+   "key": false
+  },
+  {
+   "text": "it.",
+   "line": 7,
+   "start": 38.32,
+   "end": 39.04,
+   "key": false
+  },
+  {
+   "text": "There.",
+   "line": 8,
+   "start": 39.2,
+   "end": 39.84,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 8,
+   "start": 39.92,
+   "end": 40,
+   "key": false
+  },
+  {
+   "text": "only",
+   "line": 8,
+   "start": 40.12,
+   "end": 40.24,
+   "key": false
+  },
+  {
+   "text": "fixed",
+   "line": 8,
+   "start": 40.32,
+   "end": 40.56,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 40.6,
+   "end": 40.64,
+   "key": false
+  },
+  {
+   "text": "straw.",
+   "line": 8,
+   "start": 40.72,
+   "end": 41.52,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 8,
+   "start": 41.6,
+   "end": 41.68,
+   "key": false
+  },
+  {
+   "text": "promise",
+   "line": 8,
+   "start": 41.92,
+   "end": 42.16,
+   "key": true
+  },
+  {
+   "text": "was",
+   "line": 8,
+   "start": 42.28,
+   "end": 42.4,
+   "key": false
+  },
+  {
+   "text": "never",
+   "line": 8,
+   "start": 42.56,
+   "end": 42.72,
+   "key": false
+  },
+  {
+   "text": "broken.",
+   "line": 8,
+   "start": 42.8,
+   "end": 43.52,
+   "key": false
+  },
+  {
+   "text": "Which",
+   "line": 9,
+   "start": 43.84,
+   "end": 44,
+   "key": false
+  },
+  {
+   "text": "broken",
+   "line": 9,
+   "start": 44.08,
+   "end": 44.4,
+   "key": false
+  },
+  {
+   "text": "treasure",
+   "line": 9,
+   "start": 44.48,
+   "end": 44.8,
+   "key": false
+  },
+  {
+   "text": "should",
+   "line": 9,
+   "start": 44.92,
+   "end": 45.04,
+   "key": false
+  },
+  {
+   "text": "come",
+   "line": 9,
+   "start": 45.12,
+   "end": 45.2,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 9,
+   "start": 45.28,
+   "end": 45.36,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 9,
+   "start": 45.44,
+   "end": 45.6,
+   "key": false
+  },
+  {
+   "text": "shop",
+   "line": 9,
+   "start": 45.72,
+   "end": 45.84,
+   "key": false
+  },
+  {
+   "text": "next?",
+   "line": 9,
+   "start": 45.92,
+   "end": 46.64,
+   "key": true
+  }
+ ]
+}

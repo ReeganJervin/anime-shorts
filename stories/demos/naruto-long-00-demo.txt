@@ -1,0 +1,50 @@
+# ============================================================
+#  Naruto: Long Video Engine Demo   (~50 s, wide 16:9, manga style)
+#  A test of the long-video engine: intro, three chapters with title cards, music that changes per chapter,
+#  end screen, 1280x720 thumbnail and chapter timestamps. Not for upload.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\demos\naruto-long-00-demo.txt
+#    Watch it:            preview.bat stories\demos\naruto-long-00-demo.txt
+#    Make everything:     make-video.bat stories\demos\naruto-long-00-demo.txt
+# ============================================================
+
+title: Long Video Engine Demo
+anime: Naruto
+scenes: naruto-long-00-demo
+format: wide
+style: manga
+voice: george
+speed: 1.1
+music: suspense, tense, action
+cover: "chakra" in line 2
+thumbnail text: "The *Power System* of Naruto"
+
+script:
+Every jutsu in Naruto runs on the same hidden *system.*
+Let's build it, one piece at a time, starting with *chakra.*
+
+chapter: What Is Chakra?
+Chakra is two types of energy, *combined.*
+*Physical* energy from the body, and *spiritual* energy from the mind.
+
+chapter: Why Ninja Make Hand Signs
+Hand signs *mould* chakra, almost like entering a secret *code.*
+There are *twelve* basic signs, each named after a zodiac *animal.*
+
+chapter: The Five Chakra Natures
+Chakra can become *fire,* *wind,* *lightning,* *earth,* or *water.*
+Naruto's affinity is *wind.* Next: which element *beats* which.
+
+youtube title: Long Video Engine Demo (test, not for upload)
+
+youtube description:
+A test of the long-video engine.
+
+{chapters}
+
+Follow {handle} for more anime powers, explained.
+
+{music credit}
+
+youtube tags: test

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Kakashi Hatake (Naruto). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="kakashi">
+  <title>Kakashi Hatake</title>
+  <g inkscape:groupmode="layer" inkscape:label="Body 1 (back)" id="layer-body-1-back">
+    <path d="M 60 720 Q 80 590 200 552 L 400 552 Q 520 590 540 720 Z" fill="#2a3350" stroke="#16141f" stroke-width="6"></path>
+    <path d="M 110 720 Q 128 610 214 566 L 290 600 L 290 720 Z M 490 720 Q 472 610 386 566 L 310 600 L 310 720 Z" fill="#6b7f4a" stroke="#16141f" stroke-width="5" stroke-linejoin="round"></path>
+    <rect x="150" y="632" width="70" height="56" rx="8" fill="#556638" stroke="#16141f" stroke-width="4"></rect>
+    <rect x="380" y="632" width="70" height="56" rx="8" fill="#556638" stroke="#16141f" stroke-width="4"></rect>
+    <path d="M 212 506 Q 300 488 388 506 L 404 592 Q 300 618 196 592 Z" fill="#6b7f4a" stroke="#16141f" stroke-width="6" stroke-linejoin="round"></path>
+    <ellipse cx="176" cy="390" rx="18" ry="28" fill="#f3d6bf" stroke="#16141f" stroke-width="5"></ellipse>
+    <ellipse cx="424" cy="390" rx="18" ry="28" fill="#f3d6bf" stroke="#16141f" stroke-width="5"></ellipse>
+    <path d="M 178 330 Q 174 212 300 206 Q 426 212 422 330 Q 422 440 350 484 Q 300 506 250 484 Q 178 440 178 330 Z" fill="#f3d6bf" stroke="#16141f" stroke-width="6"></path>
+    <path d="M 180 380 Q 300 360 420 380 Q 424 446 352 486 Q 300 508 248 486 Q 176 446 180 380 Z" fill="#2a3350" stroke="#16141f" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M 300 372 L 292 410" stroke="#16141f" stroke-width="3" opacity="0.6"></path>
+    <path d="M 172 300 L 120 250 L 176 238 L 128 168 L 206 186 L 194 96 L 262 160 L 290 50 L 330 150 L 400 70 L 392 170 L 488 120 L 444 220 L 520 222 L 432 286 L 430 260 L 170 260 Z" fill="#e9ecf2" stroke="#16141f" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M 206 186 L 236 230 M 290 70 L 296 200 M 400 90 L 360 210 M 488 130 L 420 240" stroke="#b9c0cf" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M 176 262 Q 300 246 424 290 L 424 336 Q 300 290 176 304 Z" fill="#26355f" stroke="#16141f" stroke-width="5"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Sharingan (part 1)" id="layer-sharingan-part-1" data-group="sharingan#1">
+    <g inkscape:groupmode="layer" inkscape:label="sharingan=false" id="layer-sharingan-part-1--sharingan-false" data-combo="[{&quot;sharingan&quot;:false}]">
+      <path d="M 300 262 L 424 300 L 424 372 L 296 318 Z" fill="#cfd5de" stroke="#16141f" stroke-width="5" stroke-linejoin="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="sharingan=true" id="layer-sharingan-part-1--sharingan-true" data-combo="[{&quot;sharingan&quot;:true}]" style="display:none">
+      <path d="M 236 252 L 366 262 L 362 312 L 232 302 Z" fill="#cfd5de" stroke="#16141f" stroke-width="5" stroke-linejoin="round"></path>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Eye" id="layer-eye" data-group="eye#1">
+    <g inkscape:groupmode="layer" inkscape:label="eye=lazy" id="layer-eye--eye-lazy" data-combo="[{&quot;eye&quot;:&quot;lazy&quot;}]">
+      <g><path d="M 218 352 Q 248 334 280 350 Q 260 368 218 352 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="250" cy="351" r="8" fill="#1b1b24"></circle><path d="M 214 346 Q 248 336 284 346" stroke="#16141f" stroke-width="7" stroke-linecap="round" fill="none"></path></g>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="eye=happy" id="layer-eye--eye-happy" data-combo="[{&quot;eye&quot;:&quot;happy&quot;}]" style="display:none">
+      <path d="M 220 352 Q 248 326 276 352" fill="none" stroke="#16141f" stroke-width="7" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="eye=serious" id="layer-eye--eye-serious" data-combo="[{&quot;eye&quot;:&quot;serious&quot;}]" style="display:none">
+      <g><path d="M 218 352 Q 248 334 280 350 Q 260 368 218 352 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="250" cy="351" r="8" fill="#1b1b24"></circle><path d="M 214 340 L 282 344" stroke="#16141f" stroke-width="7" stroke-linecap="round" fill="none"></path></g>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Sharingan (part 2)" id="layer-sharingan-part-2" data-group="sharingan#2">
+    <g inkscape:groupmode="layer" inkscape:label="sharingan=false" id="layer-sharingan-part-2--sharingan-false" data-combo="[{&quot;sharingan&quot;:false}]">
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="sharingan=true" id="layer-sharingan-part-2--sharingan-true" data-combo="[{&quot;sharingan&quot;:true}]" style="display:none">
+      <g><path d="M 320 352 Q 350 334 382 350 Q 362 368 320 352 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="352" cy="351" r="9" fill="#d4141f" stroke="#16141f" stroke-width="2"></circle><circle cx="352" cy="351" r="3" fill="#16141f"></circle><path d="M 340 320 L 350 392" stroke="#16141f" stroke-width="4"></path></g>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Body 2 (front)" id="layer-body-2-front">
+    <path d="M 214 322 L 280 326" stroke="#b9c0cf" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M 300 360 L 296 376" stroke="#ddb79a" stroke-width="3"></path>
+  </g>
+</svg>

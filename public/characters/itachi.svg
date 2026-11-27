@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Itachi Uchiha (Naruto). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="itachi">
+  <title>Itachi Uchiha</title>
+  <g inkscape:groupmode="layer" inkscape:label="Body 1 (back)" id="layer-body-1-back">
+    <path d="M 186 300 Q 176 380 206 430 L 394 430 Q 424 380 414 300 Z" fill="#1b1c26" stroke="#16141f" stroke-width="6"></path>
+    <path d="M 392 420 Q 430 470 420 560 Q 412 600 396 620 Q 404 560 384 470 Z" fill="#1b1c26" stroke="#16141f" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 50 720 Q 70 590 190 548 L 410 548 Q 530 590 550 720 Z" fill="#15151c" stroke="#16141f" stroke-width="6"></path>
+    <path d="M 196 480 L 404 480 L 418 600 Q 300 630 182 600 Z" fill="#15151c" stroke="#3a3a46" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M 300 500 L 300 620" stroke="#3a3a46" stroke-width="5"></path>
+    <g transform="translate(130 660) scale(1)"><path d="M -40 10 Q -46 -14 -22 -14 Q -16 -32 4 -26 Q 22 -38 34 -18 Q 54 -16 46 6 Q 44 18 28 16 L -30 16 Q -42 18 -40 10 Z" fill="#c8243a" stroke="#ffffff" stroke-width="5"></path></g>
+    <g transform="translate(470 650) scale(0.9)"><path d="M -40 10 Q -46 -14 -22 -14 Q -16 -32 4 -26 Q 22 -38 34 -18 Q 54 -16 46 6 Q 44 18 28 16 L -30 16 Q -42 18 -40 10 Z" fill="#c8243a" stroke="#ffffff" stroke-width="5"></path></g>
+    <path d="M 182 330 Q 178 212 300 206 Q 422 212 418 330 Q 418 436 350 480 Q 300 500 250 480 Q 182 436 182 330 Z" fill="#f3dac6" stroke="#16141f" stroke-width="6"></path>
+    <path d="M 180 252 Q 300 230 420 252 L 422 290 Q 300 270 178 290 Z" fill="#26355f" stroke="#16141f" stroke-width="5"></path>
+    <rect x="238" y="240" width="124" height="48" rx="8" fill="#cfd5de" stroke="#16141f" stroke-width="5"></rect>
+    <path d="M 314 252 Q 296 246 286 260 Q 280 274 298 276 Q 310 276 308 264 Q 304 258 298 262 M 314 252 L 326 274 L 300 278" fill="none" stroke="#16141f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M 252 276 L 348 250" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M 176 262 Q 180 196 300 188 Q 420 196 424 262 L 420 240 Q 300 214 180 240 Z" fill="#1b1c26" stroke="#16141f" stroke-width="5"></path>
+    <path d="M 182 280 Q 162 360 182 450 L 204 360 L 214 300 Z" fill="#1b1c26" stroke="#16141f" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 418 280 Q 438 360 418 450 L 396 360 L 386 300 Z" fill="#1b1c26" stroke="#16141f" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 290 286 L 270 340 L 300 300 L 330 340 L 310 286 Z" fill="#1b1c26" stroke="#16141f" stroke-width="4" stroke-linejoin="round"></path>
+    <path d="M 190 300 Q 180 360 192 420" fill="none" stroke="#3a4060" stroke-width="5"></path>
+    <path d="M 220 334 L 276 338" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M 380 334 L 324 338" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Eyes" id="layer-eyes" data-group="eyes#1">
+    <g inkscape:groupmode="layer" inkscape:label="eyes=normal" id="layer-eyes--eyes-normal" data-combo="[{&quot;eyes&quot;:&quot;normal&quot;}]">
+      <g transform="translate(250 372) scale(1 1)"><path d="M -32 6 Q -8 -20 32 -6 Q 16 16 -32 6 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="2" cy="0" r="12" fill="#1b1b24" stroke="#16141f" stroke-width="2"></circle><circle cx="2" cy="0" r="4" fill="#16141f"></circle><path d="M -36 4 Q -8 -26 36 -8" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path></g>
+      <g transform="translate(350 372) scale(-1 1)"><path d="M -32 6 Q -8 -20 32 -6 Q 16 16 -32 6 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="2" cy="0" r="12" fill="#1b1b24" stroke="#16141f" stroke-width="2"></circle><circle cx="2" cy="0" r="4" fill="#16141f"></circle><path d="M -36 4 Q -8 -26 36 -8" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path></g>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="eyes=sharingan" id="layer-eyes--eyes-sharingan" data-combo="[{&quot;eyes&quot;:&quot;sharingan&quot;}]" style="display:none">
+      <g transform="translate(250 372) scale(1 1)"><path d="M -32 6 Q -8 -20 32 -6 Q 16 16 -32 6 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="2" cy="0" r="12" fill="#d4141f" stroke="#16141f" stroke-width="2"></circle><circle cx="2" cy="0" r="4" fill="#16141f"></circle><path d="M -36 4 Q -8 -26 36 -8" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path></g>
+      <g transform="translate(350 372) scale(-1 1)"><path d="M -32 6 Q -8 -20 32 -6 Q 16 16 -32 6 Z" fill="#ffffff" stroke="#16141f" stroke-width="5"></path><circle cx="2" cy="0" r="12" fill="#d4141f" stroke="#16141f" stroke-width="2"></circle><circle cx="2" cy="0" r="4" fill="#16141f"></circle><path d="M -36 4 Q -8 -26 36 -8" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path></g>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="eyes=closed" id="layer-eyes--eyes-closed" data-combo="[{&quot;eyes&quot;:&quot;closed&quot;}]" style="display:none">
+      <path d="M 222 374 Q 250 384 278 374" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path>
+      <path d="M 322 374 Q 350 384 378 374" fill="none" stroke="#16141f" stroke-width="6" stroke-linecap="round"></path>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Body 2 (front)" id="layer-body-2-front">
+    <path d="M 224 392 Q 232 410 226 426 M 376 392 Q 368 410 374 426" fill="none" stroke="#16141f" stroke-width="4" stroke-linecap="round"></path>
+    <path d="M 300 404 L 295 422 L 304 424" fill="none" stroke="#ddb79c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Mouth" id="layer-mouth" data-group="mouth#1">
+    <g inkscape:groupmode="layer" inkscape:label="mouth=neutral" id="layer-mouth--mouth-neutral" data-combo="[{&quot;mouth&quot;:&quot;neutral&quot;}]">
+      <path d="M 282 452 L 318 452" stroke="#16141f" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="mouth=soft" id="layer-mouth--mouth-soft" data-combo="[{&quot;mouth&quot;:&quot;soft&quot;}]" style="display:none">
+      <path d="M 280 450 Q 300 460 320 450" fill="none" stroke="#16141f" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+  </g>
+</svg>

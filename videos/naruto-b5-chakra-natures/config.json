@@ -1,0 +1,16 @@
+{
+  "title": "The 5 Chakra Natures",
+  "style": "manga",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "bm_george",
+    "speed": 1.1
+  },
+  "music": {
+    "volume": 0.5,
+    "duck": 0.4,
+    "start": 0,
+    "track": "music/suspense/keep-climbing.mp3"
+  }
+}

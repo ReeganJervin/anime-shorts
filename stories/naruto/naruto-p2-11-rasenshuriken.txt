@@ -1,0 +1,59 @@
+# ============================================================
+#  Naruto Phase 2, Episode 11: Rasenshuriken, the Jutsu That Hurt Naruto   (~55 s, vertical, manga style)
+#  Rasengan + Wind Release -> Minato never finished it -> Shadow Clone training -> microscopic wind blades
+#  -> damage at the cellular level -> it hurt Naruto's arm -> Tsunade forbids it -> Sage Mode lets him throw it.
+#  Follows P1-10 (ends "Next: the Rasenshuriken, the jutsu so powerful it once hurt Naruto himself."); ends by teasing #12 (Sage Mode).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-p2-11-rasenshuriken.txt
+#    Watch it:            preview.bat stories\naruto\naruto-p2-11-rasenshuriken.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-p2-11-rasenshuriken.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-p2-11-rasenshuriken.txt --no-video
+# ============================================================
+
+title: Rasenshuriken, the Jutsu That Hurt Naruto
+anime: Naruto
+scenes: naruto-p2-11-rasenshuriken
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "hurt" in line 1
+cover text: "The jutsu that *hurt* Naruto"
+
+# Confirmed script (the user's corrected version, word for word; keywords in *asterisks*).
+script:
+Naruto Uzumaki's *Rasenshuriken* was incredibly powerful, but at first it *hurt* Naruto Uzumaki too.
+It's a *Rasengan* with Naruto Uzumaki's *Wind* Release chakra added to it.
+Even Minato Namikaze, who created the Rasengan, never managed to add a chakra *nature* to it.
+Naruto Uzumaki completed it by training with hundreds of Shadow *Clones,* with help from Kakashi Hatake and *Yamato.*
+When it hits, it bursts into countless microscopic wind *blades.*
+They attack the target's chakra pathways and damage cells at the *cellular* level.
+But at first, Naruto Uzumaki had to use it at close *range,* and those blades damaged his own *arm.*
+Tsunade warned that repeated use could permanently harm him, and *forbade* him from using it.
+Then *Sage* Mode let him *throw* it from a distance, avoiding that damage.
+Next: Sage Mode, and why taking in too much natural energy can turn you to *stone.*
+
+youtube title: Rasenshuriken: The Jutsu That Hurt Naruto 🌀 Naruto Explained #shorts
+
+youtube description:
+Rasenshuriken explained: the Rasengan Minato never finished, how Naruto added Wind Release with Shadow Clone training, the microscopic wind blades that damage the chakra pathways at the cellular level, why Tsunade forbade it, and how Sage Mode let Naruto throw it from a distance.
+
+Next: Sage Mode, and why taking in too much natural energy can turn you to stone.
+
+Follow {handle} for more Naruto powers, explained one move at a time.
+
+#naruto #rasenshuriken #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, rasenshuriken, wind release rasenshuriken, rasengan, wind release, sage mode, minato, kakashi, yamato, tsunade, naruto explained, anime explained, anime shorts
+
+instagram caption:
+The jutsu that hurt Naruto. 🌀
+
+Why the Rasenshuriken was forbidden, and how Sage Mode fixed it. Next: Sage Mode.
+
+Follow {handle} for more Naruto powers, explained.
+
+instagram hashtags: #naruto #rasenshuriken #sagemode #anime #animeexplained

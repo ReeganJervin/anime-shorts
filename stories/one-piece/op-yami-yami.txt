@@ -1,0 +1,70 @@
+# ============================================================
+#  One Piece: Yami Yami no Mi Explained (~55-60 s, vertical, manga style)
+#  Episode 03 - Devil Fruit Series
+#  Focus: The Yami Yami no Mi (Dark-Dark Fruit), Logia type,
+#  wielded by Marshall D. Teach (Blackbeard). Gravity-like darkness,
+#  Black Hole, Liberation, Kurouzu, power nullification, and the
+#  drawback of no Logia intangibility + amplified pain.
+# ============================================================
+
+title: Yami Yami no Mi Explained
+anime: One Piece
+scenes: op-yami-yami
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: suspense
+cover: "Dark-Dark" in line 2
+cover text: "DARK-DARK FRUIT / *YAMI YAMI NO MI*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+In One Piece, there's a *Logia* Devil Fruit that makes its user *more vulnerable* to attacks, but gives him the power to *cancel* other Devil Fruits!
+This is the *Yami Yami no Mi* — the *Dark-Dark Fruit,* eaten by *Marshall D. Teach,* better known as *Blackbeard!*
+It allows him to create and control *darkness,* and this darkness acts like *gravity,* pulling everything toward it!
+With *Black Hole,* Blackbeard can swallow objects and even an entire area into *darkness!*
+Then, with *Liberation,* he releases the crushed debris in a *devastating blast!*
+And with *Kurouzu,* he pulls an enemy straight toward him.
+When Blackbeard touches another Devil Fruit user, he can *nullify* their powers — even *Logia* users lose their intangibility!
+However, this fruit has a *drawback:* Blackbeard cannot dodge attacks like a normal *Logia,* and the pain he feels is *even worse!*
+The power to *devour darkness,* at the cost of *feeling every hit!*
+
+youtube title: Blackbeard's Dark-Dark Fruit Explained 🌑 | Yami Yami no Mi
+
+youtube description:
+The Yami Yami no Mi — Dark-Dark Fruit — is a unique Logia Devil Fruit wielded by Marshall D. Teach, also known as Blackbeard.
+
+This mysterious power allows him to control darkness with gravity-like properties, absorb objects, pull enemies toward him, and nullify other Devil Fruit abilities through contact.
+
+But unlike most Logia users, Blackbeard cannot avoid attacks by becoming intangible…
+
+Discover the powers, techniques, and weakness of the Dark-Dark Fruit!
+
+🍈 One Piece Devil Fruits Explained
+⚫ Yami Yami no Mi — Dark-Dark Fruit
+👤 Marshall D. Teach (Blackbeard)
+
+Follow {handle} for more anime powers, explained.
+
+#OnePiece #Blackbeard #YamiYamiNoMi #DevilFruit #AnimeExplained #OnePieceShorts
+
+{music credit}
+
+youtube tags: one piece, blackbeard, yami yami no mi, dark dark fruit, marshall d teach, devil fruit, logia devil fruit, kurouzu, black hole, one piece explained, anime explained, one piece shorts
+
+instagram caption:
+🌑 The Dark-Dark Fruit!
+
+The Yami Yami no Mi gives Marshall D. Teach (Blackbeard) the power to control darkness, absorb attacks, pull enemies in, and even nullify other Devil Fruit abilities!
+
+But this Logia has a terrifying drawback…
+
+Blackbeard feels the pain of every hit!
+
+🍈 One Piece Devil Fruits Explained
+⚫ Yami Yami no Mi — Dark-Dark Fruit
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #OnePiece #Blackbeard #YamiYamiNoMi #DevilFruit #AnimeReels

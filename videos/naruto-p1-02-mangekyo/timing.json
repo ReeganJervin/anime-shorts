@@ -1,0 +1,746 @@
+{
+ "duration": 48.044,
+ "voiceKey": "6e1b1426",
+ "lines": [
+  "The Mangekyō Sharingan is one of the most feared powers in Naruto.",
+  "It's an advanced form of the Sharingan, awakened through intense emotional trauma.",
+  "Usually, this happens after losing someone dear.",
+  "Each Mangekyō has a unique pattern and grants its user special abilities.",
+  "Itachi Uchiha's Mangekyō gave him Tsukuyomi and Amaterasu.",
+  "But using these powers comes with a price.",
+  "Repeated use causes the user's vision to gradually fade.",
+  "Eventually, they can go completely blind.",
+  "But there's another way: transplanting the Mangekyō of a close blood relative, such as a sibling, can awaken the Eternal Mangekyō.",
+  "Next: Amaterasu, the black flames that won't go out."
+ ],
+ "words": [
+  {
+   "text": "The",
+   "line": 0,
+   "start": 0,
+   "end": 0.289,
+   "key": false
+  },
+  {
+   "text": "Mangekyō",
+   "line": 0,
+   "start": 0.289,
+   "end": 0.809,
+   "key": true
+  },
+  {
+   "text": "Sharingan",
+   "line": 0,
+   "start": 0.809,
+   "end": 1.445,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 0,
+   "start": 1.445,
+   "end": 1.676,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 0,
+   "start": 1.676,
+   "end": 1.965,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 0,
+   "start": 1.965,
+   "end": 2.197,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 2.197,
+   "end": 2.486,
+   "key": false
+  },
+  {
+   "text": "most",
+   "line": 0,
+   "start": 2.486,
+   "end": 2.832,
+   "key": false
+  },
+  {
+   "text": "feared",
+   "line": 0,
+   "start": 2.832,
+   "end": 3.295,
+   "key": true
+  },
+  {
+   "text": "powers",
+   "line": 0,
+   "start": 3.295,
+   "end": 3.757,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 0,
+   "start": 3.757,
+   "end": 3.989,
+   "key": false
+  },
+  {
+   "text": "Naruto.",
+   "line": 0,
+   "start": 3.989,
+   "end": 4.451,
+   "key": false
+  },
+  {
+   "text": "It's",
+   "line": 1,
+   "start": 5.001,
+   "end": 5.276,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 1,
+   "start": 5.276,
+   "end": 5.495,
+   "key": false
+  },
+  {
+   "text": "advanced",
+   "line": 1,
+   "start": 5.495,
+   "end": 6.044,
+   "key": false
+  },
+  {
+   "text": "form",
+   "line": 1,
+   "start": 6.044,
+   "end": 6.374,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 1,
+   "start": 6.374,
+   "end": 6.593,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 6.593,
+   "end": 6.868,
+   "key": false
+  },
+  {
+   "text": "Sharingan,",
+   "line": 1,
+   "start": 6.868,
+   "end": 7.636,
+   "key": false
+  },
+  {
+   "text": "awakened",
+   "line": 1,
+   "start": 7.636,
+   "end": 8.186,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 1,
+   "start": 8.186,
+   "end": 8.68,
+   "key": false
+  },
+  {
+   "text": "intense",
+   "line": 1,
+   "start": 8.68,
+   "end": 9.174,
+   "key": false
+  },
+  {
+   "text": "emotional",
+   "line": 1,
+   "start": 9.174,
+   "end": 9.778,
+   "key": true
+  },
+  {
+   "text": "trauma.",
+   "line": 1,
+   "start": 9.778,
+   "end": 10.217,
+   "key": false
+  },
+  {
+   "text": "Usually,",
+   "line": 2,
+   "start": 10.767,
+   "end": 11.435,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 2,
+   "start": 11.435,
+   "end": 11.769,
+   "key": false
+  },
+  {
+   "text": "happens",
+   "line": 2,
+   "start": 11.769,
+   "end": 12.27,
+   "key": false
+  },
+  {
+   "text": "after",
+   "line": 2,
+   "start": 12.27,
+   "end": 12.659,
+   "key": false
+  },
+  {
+   "text": "losing",
+   "line": 2,
+   "start": 12.659,
+   "end": 13.104,
+   "key": false
+  },
+  {
+   "text": "someone",
+   "line": 2,
+   "start": 13.104,
+   "end": 13.605,
+   "key": false
+  },
+  {
+   "text": "dear.",
+   "line": 2,
+   "start": 13.605,
+   "end": 13.939,
+   "key": true
+  },
+  {
+   "text": "Each",
+   "line": 3,
+   "start": 14.489,
+   "end": 14.83,
+   "key": false
+  },
+  {
+   "text": "Mangekyō",
+   "line": 3,
+   "start": 14.83,
+   "end": 15.342,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 3,
+   "start": 15.342,
+   "end": 15.627,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 15.627,
+   "end": 15.797,
+   "key": false
+  },
+  {
+   "text": "unique",
+   "line": 3,
+   "start": 15.797,
+   "end": 16.252,
+   "key": true
+  },
+  {
+   "text": "pattern",
+   "line": 3,
+   "start": 16.252,
+   "end": 16.764,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 16.764,
+   "end": 17.049,
+   "key": false
+  },
+  {
+   "text": "grants",
+   "line": 3,
+   "start": 17.049,
+   "end": 17.504,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 3,
+   "start": 17.504,
+   "end": 17.788,
+   "key": false
+  },
+  {
+   "text": "user",
+   "line": 3,
+   "start": 17.788,
+   "end": 18.129,
+   "key": false
+  },
+  {
+   "text": "special",
+   "line": 3,
+   "start": 18.129,
+   "end": 18.641,
+   "key": false
+  },
+  {
+   "text": "abilities.",
+   "line": 3,
+   "start": 18.641,
+   "end": 19.267,
+   "key": false
+  },
+  {
+   "text": "Itachi",
+   "line": 4,
+   "start": 19.817,
+   "end": 20.402,
+   "key": false
+  },
+  {
+   "text": "Uchiha's",
+   "line": 4,
+   "start": 20.402,
+   "end": 21.06,
+   "key": false
+  },
+  {
+   "text": "Mangekyō",
+   "line": 4,
+   "start": 21.06,
+   "end": 21.717,
+   "key": false
+  },
+  {
+   "text": "gave",
+   "line": 4,
+   "start": 21.717,
+   "end": 22.156,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 4,
+   "start": 22.156,
+   "end": 22.521,
+   "key": false
+  },
+  {
+   "text": "Tsukuyomi",
+   "line": 4,
+   "start": 22.521,
+   "end": 23.326,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 23.326,
+   "end": 23.691,
+   "key": false
+  },
+  {
+   "text": "Amaterasu.",
+   "line": 4,
+   "start": 23.691,
+   "end": 24.495,
+   "key": true
+  },
+  {
+   "text": "But",
+   "line": 5,
+   "start": 25.044,
+   "end": 25.299,
+   "key": false
+  },
+  {
+   "text": "using",
+   "line": 5,
+   "start": 25.299,
+   "end": 25.657,
+   "key": false
+  },
+  {
+   "text": "these",
+   "line": 5,
+   "start": 25.657,
+   "end": 26.014,
+   "key": false
+  },
+  {
+   "text": "powers",
+   "line": 5,
+   "start": 26.014,
+   "end": 26.423,
+   "key": false
+  },
+  {
+   "text": "comes",
+   "line": 5,
+   "start": 26.423,
+   "end": 26.78,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 5,
+   "start": 26.78,
+   "end": 27.086,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 27.086,
+   "end": 27.24,
+   "key": false
+  },
+  {
+   "text": "price.",
+   "line": 5,
+   "start": 27.24,
+   "end": 27.597,
+   "key": true
+  },
+  {
+   "text": "Repeated",
+   "line": 6,
+   "start": 28.147,
+   "end": 28.764,
+   "key": false
+  },
+  {
+   "text": "use",
+   "line": 6,
+   "start": 28.764,
+   "end": 29.072,
+   "key": false
+  },
+  {
+   "text": "causes",
+   "line": 6,
+   "start": 29.072,
+   "end": 29.565,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 29.565,
+   "end": 29.873,
+   "key": false
+  },
+  {
+   "text": "user's",
+   "line": 6,
+   "start": 29.873,
+   "end": 30.305,
+   "key": false
+  },
+  {
+   "text": "vision",
+   "line": 6,
+   "start": 30.305,
+   "end": 30.798,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 30.798,
+   "end": 31.045,
+   "key": false
+  },
+  {
+   "text": "gradually",
+   "line": 6,
+   "start": 31.045,
+   "end": 31.723,
+   "key": false
+  },
+  {
+   "text": "fade.",
+   "line": 6,
+   "start": 31.723,
+   "end": 32.093,
+   "key": false
+  },
+  {
+   "text": "Eventually,",
+   "line": 7,
+   "start": 32.643,
+   "end": 33.463,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 7,
+   "start": 33.463,
+   "end": 33.791,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 7,
+   "start": 33.791,
+   "end": 34.065,
+   "key": false
+  },
+  {
+   "text": "go",
+   "line": 7,
+   "start": 34.065,
+   "end": 34.283,
+   "key": false
+  },
+  {
+   "text": "completely",
+   "line": 7,
+   "start": 34.283,
+   "end": 34.939,
+   "key": false
+  },
+  {
+   "text": "blind.",
+   "line": 7,
+   "start": 34.939,
+   "end": 35.322,
+   "key": true
+  },
+  {
+   "text": "But",
+   "line": 8,
+   "start": 35.872,
+   "end": 36.131,
+   "key": false
+  },
+  {
+   "text": "there's",
+   "line": 8,
+   "start": 36.131,
+   "end": 36.547,
+   "key": false
+  },
+  {
+   "text": "another",
+   "line": 8,
+   "start": 36.547,
+   "end": 37.014,
+   "key": false
+  },
+  {
+   "text": "way:",
+   "line": 8,
+   "start": 37.014,
+   "end": 37.429,
+   "key": false
+  },
+  {
+   "text": "transplanting",
+   "line": 8,
+   "start": 37.429,
+   "end": 38.207,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 38.207,
+   "end": 38.466,
+   "key": false
+  },
+  {
+   "text": "Mangekyō",
+   "line": 8,
+   "start": 38.466,
+   "end": 38.933,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 8,
+   "start": 38.933,
+   "end": 39.141,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 39.141,
+   "end": 39.297,
+   "key": false
+  },
+  {
+   "text": "close",
+   "line": 8,
+   "start": 39.297,
+   "end": 39.66,
+   "key": false
+  },
+  {
+   "text": "blood",
+   "line": 8,
+   "start": 39.66,
+   "end": 40.023,
+   "key": false
+  },
+  {
+   "text": "relative,",
+   "line": 8,
+   "start": 40.023,
+   "end": 40.698,
+   "key": false
+  },
+  {
+   "text": "such",
+   "line": 8,
+   "start": 40.698,
+   "end": 41.009,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 8,
+   "start": 41.009,
+   "end": 41.217,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 41.217,
+   "end": 41.372,
+   "key": false
+  },
+  {
+   "text": "sibling,",
+   "line": 8,
+   "start": 41.372,
+   "end": 41.995,
+   "key": true
+  },
+  {
+   "text": "can",
+   "line": 8,
+   "start": 41.995,
+   "end": 42.254,
+   "key": false
+  },
+  {
+   "text": "awaken",
+   "line": 8,
+   "start": 42.254,
+   "end": 42.67,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 42.67,
+   "end": 42.929,
+   "key": false
+  },
+  {
+   "text": "Eternal",
+   "line": 8,
+   "start": 42.929,
+   "end": 43.396,
+   "key": true
+  },
+  {
+   "text": "Mangekyō.",
+   "line": 8,
+   "start": 43.396,
+   "end": 43.863,
+   "key": false
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 44.413,
+   "end": 44.895,
+   "key": false
+  },
+  {
+   "text": "Amaterasu,",
+   "line": 9,
+   "start": 44.895,
+   "end": 45.646,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 45.646,
+   "end": 45.914,
+   "key": false
+  },
+  {
+   "text": "black",
+   "line": 9,
+   "start": 45.914,
+   "end": 46.289,
+   "key": false
+  },
+  {
+   "text": "flames",
+   "line": 9,
+   "start": 46.289,
+   "end": 46.718,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 9,
+   "start": 46.718,
+   "end": 47.04,
+   "key": false
+  },
+  {
+   "text": "won't",
+   "line": 9,
+   "start": 47.04,
+   "end": 47.362,
+   "key": false
+  },
+  {
+   "text": "go",
+   "line": 9,
+   "start": 47.362,
+   "end": 47.576,
+   "key": false
+  },
+  {
+   "text": "out.",
+   "line": 9,
+   "start": 47.576,
+   "end": 47.844,
+   "key": false
+  }
+ ]
+}

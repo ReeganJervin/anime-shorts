@@ -1,0 +1,79 @@
+# ============================================================
+#  Bleach: Zanpakutō Powers   (~60 s, vertical, manga style)
+#  The sword is alive -> Zanpakutō = your soul -> Shikai: call its name, the sword changes shape (1st release)
+#  -> Byakuya's Senbonzakura -> only level one -> Bankai: 2nd and final release, transforms again, 5-10x
+#  -> Byakuya's Bankai Senbonzakura Kageyoshi -> 10+ years vs Ichigo's 3 days -> Yamamoto 15 million degrees
+#  -> Aizen's Shikai alone -> question.
+#  Fact-check: a Soul Reaper imprints their soul on a nameless Asauchi, which grows into their own
+#  Zanpakutō with a living spirit. Shikai (first release) is called with a command and the spirit's name and
+#  changes the sword's shape; Byakuya Kuchiki's command is "Scatter, Senbonzakura" (tiny blade petals).
+#  Bankai (second and final release) needs the spirit made real and subdued, transforms the sword again, is
+#  usually five to ten times stronger than Shikai and normally takes over ten years. Byakuya's Bankai,
+#  Senbonzakura Kageyoshi: his sword sinks into the ground, two rows of giant blades rise, then scatter into
+#  countless blade petals (sources disagree on millions vs billions, so the script says "countless").
+#  Ichigo Kurosaki reached Bankai in three days with Kisuke Urahara's Tenshintai method, which could kill him.
+#  Genryūsai Shigekuni Yamamoto's Bankai Zanka no Tachi (West: Zanjitsu Gokui) wraps his body in fifteen
+#  million degrees of heat. Sōsuke Aizen's Kyōka Suigetsu is his Shikai: Complete Hypnosis controls all five
+#  senses of anyone who has seen its release.
+#  SPOILERS: Yamamoto's Bankai and Aizen's power. The description warns viewers.
+#  Music hits (for Video.tsx): Senbonzakura (dramatic), Bankai (biggest), then a sudden drop before Aizen.
+#
+#  Narrator: ElevenLabs "steven" on the v4 model (v4 said the names right; it has no speed setting). Feel: intense. Music: Battle Drums Action, with hits on the big moments.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\bleach\bleach-zanpakuto-powers.txt
+#    Watch it:            preview.bat stories\bleach\bleach-zanpakuto-powers.txt
+#    Make everything:     make-video.bat stories\bleach\bleach-zanpakuto-powers.txt
+#    Only covers + text:  make-video.bat stories\bleach\bleach-zanpakuto-powers.txt --no-video
+# ============================================================
+
+title: Bleach: Zanpakutō Powers
+anime: Bleach
+scenes: bleach-zanpakuto-powers
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: Battle Drums Action
+cover: "Bankai" in line 6
+cover text: "THE SWORD IS *ALIVE*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+In *Bleach,* every Soul Reaper's sword is *alive.*
+It's called a *Zanpakutō,* and it reflects its owner's *soul.*
+Call out its spirit's true *name,* and the sword changes *shape.* That's *Shikai,* the first release.
+Scatter, *Senbonzakura!* Byakuya Kuchiki's blade breaks into thousands of tiny blades, like cherry *blossoms.*
+But Shikai is only the first *level.*
+*Bankai* is the second and final release. The sword transforms *again,* and its power can grow five to ten *times.*
+Byakuya Kuchiki's Bankai, *Senbonzakura Kageyoshi,* raises two rows of giant *blades,* then scatters them into countless *petals.*
+Bankai usually takes over ten *years* to master. Ichigo Kurosaki did it in three *days,* with training that could have *killed* him.
+Genryūsai Shigekuni Yamamoto's Bankai, *Zanka no Tachi,* wraps him in fifteen *million* degrees of *heat.*
+And Sōsuke Aizen's Shikai alone is *terrifying.* *Kyōka Suigetsu* controls all five senses of anyone who sees its *release.*
+If your soul became a sword, what would its Bankai *be?*
+
+youtube title: Zanpakutō Powers Explained: Shikai vs Bankai ⚔️ Bleach #shorts
+
+youtube description:
+⚠️ Spoilers: Byakuya's and Yamamoto's Bankai, and Aizen's Zanpakutō power.
+
+How do Zanpakutō work in Bleach? Every Soul Reaper's sword has a living spirit that reflects its owner's soul. Call out its name and the sword changes shape: that's Shikai, the first release, like Byakuya Kuchiki's Senbonzakura. Bankai is the second and final release. The sword transforms again and its power can grow five to ten times, like Byakuya's Senbonzakura Kageyoshi. Bankai usually takes over ten years to master, but Ichigo Kurosaki did it in three days. Genryūsai Shigekuni Yamamoto's Bankai, Zanka no Tachi, wraps him in fifteen million degrees of heat, and Sōsuke Aizen's Shikai alone, Kyōka Suigetsu, controls all five senses of anyone who sees its release.
+
+If your soul became a sword, what would its Bankai be? Tell us in the comments.
+
+Follow {handle} for more anime powers, explained.
+
+#bleach #zanpakuto #bankai #ichigo #shorts
+
+{music credit}
+
+youtube tags: bleach, bleach anime, zanpakuto, bankai, shikai, shikai vs bankai, senbonzakura kageyoshi, ichigo kurosaki, byakuya kuchiki, senbonzakura, sosuke aizen, kyoka suigetsu, genryusai yamamoto, zanka no tachi, kisuke urahara, bleach thousand year blood war, anime explained, anime shorts
+
+instagram caption:
+In Bleach, the sword is alive. ⚔️
+
+If your soul became a sword, what would its Bankai be? 👇
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #bleach #zanpakuto #bankai #ichigokurosaki #animeexplained

@@ -1,0 +1,837 @@
+{
+ "duration": 49.554,
+ "voiceKey": "3a57414d",
+ "lines": [
+  "Amaterasu creates black flames that can burn almost anything.",
+  "It's a Mangekyō Sharingan ability, named after the Shinto sun goddess.",
+  "The user simply focuses their gaze, and black flames ignite at that point.",
+  "The flames are said to be as hot as the sun.",
+  "Ordinary water can't put them out, and they can burn for seven days and nights.",
+  "That's why opponents often escape by abandoning whatever is on fire.",
+  "But the flames can be sealed. Jiraiya trapped Itachi's flames inside a scroll.",
+  "And some users, like Sasuke, can even control or extinguish them.",
+  "The cost? Amaterasu puts enormous strain on the eye, often causing it to bleed.",
+  "Next: Tsukuyomi, three days trapped in a single second."
+ ],
+ "words": [
+  {
+   "text": "Amaterasu",
+   "line": 0,
+   "start": 0,
+   "end": 0.633,
+   "key": true
+  },
+  {
+   "text": "creates",
+   "line": 0,
+   "start": 0.633,
+   "end": 1.151,
+   "key": false
+  },
+  {
+   "text": "black",
+   "line": 0,
+   "start": 1.151,
+   "end": 1.553,
+   "key": false
+  },
+  {
+   "text": "flames",
+   "line": 0,
+   "start": 1.553,
+   "end": 2.014,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 0,
+   "start": 2.014,
+   "end": 2.359,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 0,
+   "start": 2.359,
+   "end": 2.646,
+   "key": false
+  },
+  {
+   "text": "burn",
+   "line": 0,
+   "start": 2.646,
+   "end": 2.991,
+   "key": false
+  },
+  {
+   "text": "almost",
+   "line": 0,
+   "start": 2.991,
+   "end": 3.452,
+   "key": false
+  },
+  {
+   "text": "anything.",
+   "line": 0,
+   "start": 3.452,
+   "end": 4.027,
+   "key": true
+  },
+  {
+   "text": "It's",
+   "line": 1,
+   "start": 4.577,
+   "end": 4.883,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 4.883,
+   "end": 5.066,
+   "key": false
+  },
+  {
+   "text": "Mangekyō",
+   "line": 1,
+   "start": 5.066,
+   "end": 5.617,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 1,
+   "start": 5.617,
+   "end": 6.29,
+   "key": false
+  },
+  {
+   "text": "ability,",
+   "line": 1,
+   "start": 6.29,
+   "end": 7.024,
+   "key": false
+  },
+  {
+   "text": "named",
+   "line": 1,
+   "start": 7.024,
+   "end": 7.452,
+   "key": false
+  },
+  {
+   "text": "after",
+   "line": 1,
+   "start": 7.452,
+   "end": 7.88,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 7.88,
+   "end": 8.186,
+   "key": false
+  },
+  {
+   "text": "Shinto",
+   "line": 1,
+   "start": 8.186,
+   "end": 8.676,
+   "key": false
+  },
+  {
+   "text": "sun",
+   "line": 1,
+   "start": 8.676,
+   "end": 8.981,
+   "key": true
+  },
+  {
+   "text": "goddess.",
+   "line": 1,
+   "start": 8.981,
+   "end": 9.532,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 2,
+   "start": 10.082,
+   "end": 10.334,
+   "key": false
+  },
+  {
+   "text": "user",
+   "line": 2,
+   "start": 10.334,
+   "end": 10.635,
+   "key": false
+  },
+  {
+   "text": "simply",
+   "line": 2,
+   "start": 10.635,
+   "end": 11.038,
+   "key": false
+  },
+  {
+   "text": "focuses",
+   "line": 2,
+   "start": 11.038,
+   "end": 11.491,
+   "key": true
+  },
+  {
+   "text": "their",
+   "line": 2,
+   "start": 11.491,
+   "end": 11.843,
+   "key": false
+  },
+  {
+   "text": "gaze,",
+   "line": 2,
+   "start": 11.843,
+   "end": 12.296,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 12.296,
+   "end": 12.547,
+   "key": false
+  },
+  {
+   "text": "black",
+   "line": 2,
+   "start": 12.547,
+   "end": 12.9,
+   "key": false
+  },
+  {
+   "text": "flames",
+   "line": 2,
+   "start": 12.9,
+   "end": 13.302,
+   "key": false
+  },
+  {
+   "text": "ignite",
+   "line": 2,
+   "start": 13.302,
+   "end": 13.705,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 2,
+   "start": 13.705,
+   "end": 13.906,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 2,
+   "start": 13.906,
+   "end": 14.208,
+   "key": false
+  },
+  {
+   "text": "point.",
+   "line": 2,
+   "start": 14.208,
+   "end": 14.56,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 3,
+   "start": 15.11,
+   "end": 15.366,
+   "key": false
+  },
+  {
+   "text": "flames",
+   "line": 3,
+   "start": 15.366,
+   "end": 15.774,
+   "key": false
+  },
+  {
+   "text": "are",
+   "line": 3,
+   "start": 15.774,
+   "end": 16.03,
+   "key": false
+  },
+  {
+   "text": "said",
+   "line": 3,
+   "start": 16.03,
+   "end": 16.337,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 3,
+   "start": 16.337,
+   "end": 16.541,
+   "key": false
+  },
+  {
+   "text": "be",
+   "line": 3,
+   "start": 16.541,
+   "end": 16.745,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 3,
+   "start": 16.745,
+   "end": 16.95,
+   "key": false
+  },
+  {
+   "text": "hot",
+   "line": 3,
+   "start": 16.95,
+   "end": 17.205,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 3,
+   "start": 17.205,
+   "end": 17.41,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 17.41,
+   "end": 17.665,
+   "key": false
+  },
+  {
+   "text": "sun.",
+   "line": 3,
+   "start": 17.665,
+   "end": 17.921,
+   "key": true
+  },
+  {
+   "text": "Ordinary",
+   "line": 4,
+   "start": 18.471,
+   "end": 18.94,
+   "key": false
+  },
+  {
+   "text": "water",
+   "line": 4,
+   "start": 18.94,
+   "end": 19.268,
+   "key": true
+  },
+  {
+   "text": "can't",
+   "line": 4,
+   "start": 19.268,
+   "end": 19.549,
+   "key": false
+  },
+  {
+   "text": "put",
+   "line": 4,
+   "start": 19.549,
+   "end": 19.783,
+   "key": false
+  },
+  {
+   "text": "them",
+   "line": 4,
+   "start": 19.783,
+   "end": 20.065,
+   "key": false
+  },
+  {
+   "text": "out,",
+   "line": 4,
+   "start": 20.065,
+   "end": 20.44,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 20.44,
+   "end": 20.674,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 4,
+   "start": 20.674,
+   "end": 20.955,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 4,
+   "start": 20.955,
+   "end": 21.19,
+   "key": false
+  },
+  {
+   "text": "burn",
+   "line": 4,
+   "start": 21.19,
+   "end": 21.471,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 4,
+   "start": 21.471,
+   "end": 21.705,
+   "key": false
+  },
+  {
+   "text": "seven",
+   "line": 4,
+   "start": 21.705,
+   "end": 22.033,
+   "key": true
+  },
+  {
+   "text": "days",
+   "line": 4,
+   "start": 22.033,
+   "end": 22.315,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 22.315,
+   "end": 22.549,
+   "key": false
+  },
+  {
+   "text": "nights.",
+   "line": 4,
+   "start": 22.549,
+   "end": 22.924,
+   "key": false
+  },
+  {
+   "text": "That's",
+   "line": 5,
+   "start": 23.474,
+   "end": 23.87,
+   "key": false
+  },
+  {
+   "text": "why",
+   "line": 5,
+   "start": 23.87,
+   "end": 24.153,
+   "key": false
+  },
+  {
+   "text": "opponents",
+   "line": 5,
+   "start": 24.153,
+   "end": 24.775,
+   "key": false
+  },
+  {
+   "text": "often",
+   "line": 5,
+   "start": 24.775,
+   "end": 25.171,
+   "key": false
+  },
+  {
+   "text": "escape",
+   "line": 5,
+   "start": 25.171,
+   "end": 25.623,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 5,
+   "start": 25.623,
+   "end": 25.85,
+   "key": false
+  },
+  {
+   "text": "abandoning",
+   "line": 5,
+   "start": 25.85,
+   "end": 26.528,
+   "key": true
+  },
+  {
+   "text": "whatever",
+   "line": 5,
+   "start": 26.528,
+   "end": 27.094,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 5,
+   "start": 27.094,
+   "end": 27.32,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 5,
+   "start": 27.32,
+   "end": 27.547,
+   "key": false
+  },
+  {
+   "text": "fire.",
+   "line": 5,
+   "start": 27.547,
+   "end": 27.886,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 6,
+   "start": 28.436,
+   "end": 28.707,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 28.707,
+   "end": 28.977,
+   "key": false
+  },
+  {
+   "text": "flames",
+   "line": 6,
+   "start": 28.977,
+   "end": 29.411,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 6,
+   "start": 29.411,
+   "end": 29.681,
+   "key": false
+  },
+  {
+   "text": "be",
+   "line": 6,
+   "start": 29.681,
+   "end": 29.898,
+   "key": false
+  },
+  {
+   "text": "sealed.",
+   "line": 6,
+   "start": 29.898,
+   "end": 30.331,
+   "key": true
+  },
+  {
+   "text": "Jiraiya",
+   "line": 6,
+   "start": 30.631,
+   "end": 31.25,
+   "key": false
+  },
+  {
+   "text": "trapped",
+   "line": 6,
+   "start": 31.25,
+   "end": 31.87,
+   "key": false
+  },
+  {
+   "text": "Itachi's",
+   "line": 6,
+   "start": 31.87,
+   "end": 32.489,
+   "key": false
+  },
+  {
+   "text": "flames",
+   "line": 6,
+   "start": 32.489,
+   "end": 33.04,
+   "key": false
+  },
+  {
+   "text": "inside",
+   "line": 6,
+   "start": 33.04,
+   "end": 33.59,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 33.59,
+   "end": 33.796,
+   "key": false
+  },
+  {
+   "text": "scroll.",
+   "line": 6,
+   "start": 33.796,
+   "end": 34.347,
+   "key": true
+  },
+  {
+   "text": "And",
+   "line": 7,
+   "start": 34.897,
+   "end": 35.168,
+   "key": false
+  },
+  {
+   "text": "some",
+   "line": 7,
+   "start": 35.168,
+   "end": 35.493,
+   "key": false
+  },
+  {
+   "text": "users,",
+   "line": 7,
+   "start": 35.493,
+   "end": 36.034,
+   "key": false
+  },
+  {
+   "text": "like",
+   "line": 7,
+   "start": 36.034,
+   "end": 36.359,
+   "key": false
+  },
+  {
+   "text": "Sasuke,",
+   "line": 7,
+   "start": 36.359,
+   "end": 36.955,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 7,
+   "start": 36.955,
+   "end": 37.226,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 7,
+   "start": 37.226,
+   "end": 37.551,
+   "key": false
+  },
+  {
+   "text": "control",
+   "line": 7,
+   "start": 37.551,
+   "end": 38.038,
+   "key": true
+  },
+  {
+   "text": "or",
+   "line": 7,
+   "start": 38.038,
+   "end": 38.255,
+   "key": false
+  },
+  {
+   "text": "extinguish",
+   "line": 7,
+   "start": 38.255,
+   "end": 38.905,
+   "key": false
+  },
+  {
+   "text": "them.",
+   "line": 7,
+   "start": 38.905,
+   "end": 39.23,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 8,
+   "start": 39.78,
+   "end": 40.138,
+   "key": false
+  },
+  {
+   "text": "cost?",
+   "line": 8,
+   "start": 40.138,
+   "end": 40.567,
+   "key": false
+  },
+  {
+   "text": "Amaterasu",
+   "line": 8,
+   "start": 40.867,
+   "end": 41.439,
+   "key": false
+  },
+  {
+   "text": "puts",
+   "line": 8,
+   "start": 41.439,
+   "end": 41.751,
+   "key": false
+  },
+  {
+   "text": "enormous",
+   "line": 8,
+   "start": 41.751,
+   "end": 42.27,
+   "key": false
+  },
+  {
+   "text": "strain",
+   "line": 8,
+   "start": 42.27,
+   "end": 42.686,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 8,
+   "start": 42.686,
+   "end": 42.894,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 42.894,
+   "end": 43.154,
+   "key": false
+  },
+  {
+   "text": "eye,",
+   "line": 8,
+   "start": 43.154,
+   "end": 43.57,
+   "key": false
+  },
+  {
+   "text": "often",
+   "line": 8,
+   "start": 43.57,
+   "end": 43.934,
+   "key": false
+  },
+  {
+   "text": "causing",
+   "line": 8,
+   "start": 43.934,
+   "end": 44.401,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 8,
+   "start": 44.401,
+   "end": 44.609,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 8,
+   "start": 44.609,
+   "end": 44.817,
+   "key": false
+  },
+  {
+   "text": "bleed.",
+   "line": 8,
+   "start": 44.817,
+   "end": 45.181,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 45.731,
+   "end": 46.211,
+   "key": false
+  },
+  {
+   "text": "Tsukuyomi,",
+   "line": 9,
+   "start": 46.211,
+   "end": 46.956,
+   "key": true
+  },
+  {
+   "text": "three",
+   "line": 9,
+   "start": 46.956,
+   "end": 47.329,
+   "key": false
+  },
+  {
+   "text": "days",
+   "line": 9,
+   "start": 47.329,
+   "end": 47.649,
+   "key": false
+  },
+  {
+   "text": "trapped",
+   "line": 9,
+   "start": 47.649,
+   "end": 48.129,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 9,
+   "start": 48.129,
+   "end": 48.342,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 9,
+   "start": 48.342,
+   "end": 48.502,
+   "key": false
+  },
+  {
+   "text": "single",
+   "line": 9,
+   "start": 48.502,
+   "end": 48.928,
+   "key": false
+  },
+  {
+   "text": "second.",
+   "line": 9,
+   "start": 48.928,
+   "end": 49.354,
+   "key": false
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "short": {
+    "file": "cta/short.wav",
+    "seconds": 3.308,
+    "phrases": [
+      [
+        0,
+        0.995
+      ],
+      [
+        1.115,
+        3.258
+      ]
+    ]
+  },
+  "long": {
+    "file": "cta/long.wav",
+    "seconds": 7.372,
+    "phrases": [
+      [
+        0,
+        2.676
+      ],
+      [
+        2.876,
+        7.322
+      ]
+    ]
+  }
+}

@@ -1,0 +1,611 @@
+{
+ "duration": 36.502,
+ "voiceKey": "1d2613df",
+ "lines": [
+  "How does Gon's power actually work?",
+  "It all starts with Nen, the life energy every living thing gives off.",
+  "Put Gon's aura into a glass of water, and the water overflows.",
+  "That makes him an Enhancer, built to make his own body stronger.",
+  "So he made one move. Jajanken. Rock, paper, scissors.",
+  "Rock puts all his aura into one punch.",
+  "Paper fires it as a blast. Scissors turns it into a blade.",
+  "The catch? It takes time to charge, and it leaves his body defenseless."
+ ],
+ "words": [
+  {
+   "text": "How",
+   "line": 0,
+   "start": 0,
+   "end": 0.294,
+   "key": false
+  },
+  {
+   "text": "does",
+   "line": 0,
+   "start": 0.294,
+   "end": 0.646,
+   "key": false
+  },
+  {
+   "text": "Gon's",
+   "line": 0,
+   "start": 0.646,
+   "end": 0.999,
+   "key": true
+  },
+  {
+   "text": "power",
+   "line": 0,
+   "start": 0.999,
+   "end": 1.41,
+   "key": false
+  },
+  {
+   "text": "actually",
+   "line": 0,
+   "start": 1.41,
+   "end": 1.998,
+   "key": false
+  },
+  {
+   "text": "work?",
+   "line": 0,
+   "start": 1.998,
+   "end": 2.35,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 1,
+   "start": 2.9,
+   "end": 3.117,
+   "key": false
+  },
+  {
+   "text": "all",
+   "line": 1,
+   "start": 3.117,
+   "end": 3.387,
+   "key": false
+  },
+  {
+   "text": "starts",
+   "line": 1,
+   "start": 3.387,
+   "end": 3.82,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 1,
+   "start": 3.82,
+   "end": 4.145,
+   "key": false
+  },
+  {
+   "text": "Nen,",
+   "line": 1,
+   "start": 4.145,
+   "end": 4.578,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 4.578,
+   "end": 4.849,
+   "key": false
+  },
+  {
+   "text": "life",
+   "line": 1,
+   "start": 4.849,
+   "end": 5.174,
+   "key": true
+  },
+  {
+   "text": "energy",
+   "line": 1,
+   "start": 5.174,
+   "end": 5.607,
+   "key": true
+  },
+  {
+   "text": "every",
+   "line": 1,
+   "start": 5.607,
+   "end": 5.986,
+   "key": false
+  },
+  {
+   "text": "living",
+   "line": 1,
+   "start": 5.986,
+   "end": 6.419,
+   "key": false
+  },
+  {
+   "text": "thing",
+   "line": 1,
+   "start": 6.419,
+   "end": 6.798,
+   "key": false
+  },
+  {
+   "text": "gives",
+   "line": 1,
+   "start": 6.798,
+   "end": 7.177,
+   "key": false
+  },
+  {
+   "text": "off.",
+   "line": 1,
+   "start": 7.177,
+   "end": 7.448,
+   "key": false
+  },
+  {
+   "text": "Put",
+   "line": 2,
+   "start": 7.998,
+   "end": 8.299,
+   "key": false
+  },
+  {
+   "text": "Gon's",
+   "line": 2,
+   "start": 8.299,
+   "end": 8.659,
+   "key": false
+  },
+  {
+   "text": "aura",
+   "line": 2,
+   "start": 8.659,
+   "end": 9.02,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 2,
+   "start": 9.02,
+   "end": 9.381,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 9.381,
+   "end": 9.561,
+   "key": false
+  },
+  {
+   "text": "glass",
+   "line": 2,
+   "start": 9.561,
+   "end": 9.982,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 9.982,
+   "end": 10.222,
+   "key": false
+  },
+  {
+   "text": "water,",
+   "line": 2,
+   "start": 10.222,
+   "end": 10.824,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 10.824,
+   "end": 11.124,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 11.124,
+   "end": 11.425,
+   "key": false
+  },
+  {
+   "text": "water",
+   "line": 2,
+   "start": 11.425,
+   "end": 11.846,
+   "key": false
+  },
+  {
+   "text": "overflows.",
+   "line": 2,
+   "start": 11.846,
+   "end": 12.507,
+   "key": true
+  },
+  {
+   "text": "That",
+   "line": 3,
+   "start": 13.057,
+   "end": 13.361,
+   "key": false
+  },
+  {
+   "text": "makes",
+   "line": 3,
+   "start": 13.361,
+   "end": 13.716,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 3,
+   "start": 13.716,
+   "end": 13.97,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 3,
+   "start": 13.97,
+   "end": 14.173,
+   "key": false
+  },
+  {
+   "text": "Enhancer,",
+   "line": 3,
+   "start": 14.173,
+   "end": 14.832,
+   "key": true
+  },
+  {
+   "text": "built",
+   "line": 3,
+   "start": 14.832,
+   "end": 15.187,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 3,
+   "start": 15.187,
+   "end": 15.39,
+   "key": false
+  },
+  {
+   "text": "make",
+   "line": 3,
+   "start": 15.39,
+   "end": 15.694,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 3,
+   "start": 15.694,
+   "end": 15.948,
+   "key": false
+  },
+  {
+   "text": "own",
+   "line": 3,
+   "start": 15.948,
+   "end": 16.202,
+   "key": false
+  },
+  {
+   "text": "body",
+   "line": 3,
+   "start": 16.202,
+   "end": 16.506,
+   "key": false
+  },
+  {
+   "text": "stronger.",
+   "line": 3,
+   "start": 16.506,
+   "end": 17.013,
+   "key": false
+  },
+  {
+   "text": "So",
+   "line": 4,
+   "start": 17.563,
+   "end": 17.796,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 4,
+   "start": 17.796,
+   "end": 18.029,
+   "key": false
+  },
+  {
+   "text": "made",
+   "line": 4,
+   "start": 18.029,
+   "end": 18.378,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 4,
+   "start": 18.378,
+   "end": 18.669,
+   "key": false
+  },
+  {
+   "text": "move.",
+   "line": 4,
+   "start": 18.669,
+   "end": 19.018,
+   "key": false
+  },
+  {
+   "text": "Jajanken.",
+   "line": 4,
+   "start": 19.318,
+   "end": 20.45,
+   "key": true
+  },
+  {
+   "text": "Rock,",
+   "line": 4,
+   "start": 20.75,
+   "end": 21.304,
+   "key": true
+  },
+  {
+   "text": "paper,",
+   "line": 4,
+   "start": 21.304,
+   "end": 21.919,
+   "key": true
+  },
+  {
+   "text": "scissors.",
+   "line": 4,
+   "start": 21.919,
+   "end": 22.535,
+   "key": true
+  },
+  {
+   "text": "Rock",
+   "line": 5,
+   "start": 23.085,
+   "end": 23.418,
+   "key": true
+  },
+  {
+   "text": "puts",
+   "line": 5,
+   "start": 23.418,
+   "end": 23.751,
+   "key": false
+  },
+  {
+   "text": "all",
+   "line": 5,
+   "start": 23.751,
+   "end": 24.029,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 5,
+   "start": 24.029,
+   "end": 24.306,
+   "key": false
+  },
+  {
+   "text": "aura",
+   "line": 5,
+   "start": 24.306,
+   "end": 24.64,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 5,
+   "start": 24.64,
+   "end": 24.973,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 5,
+   "start": 24.973,
+   "end": 25.25,
+   "key": false
+  },
+  {
+   "text": "punch.",
+   "line": 5,
+   "start": 25.25,
+   "end": 25.639,
+   "key": true
+  },
+  {
+   "text": "Paper",
+   "line": 6,
+   "start": 26.189,
+   "end": 26.665,
+   "key": true
+  },
+  {
+   "text": "fires",
+   "line": 6,
+   "start": 26.665,
+   "end": 27.14,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 27.14,
+   "end": 27.412,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 6,
+   "start": 27.412,
+   "end": 27.684,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 27.684,
+   "end": 27.887,
+   "key": false
+  },
+  {
+   "text": "blast.",
+   "line": 6,
+   "start": 27.887,
+   "end": 28.363,
+   "key": true
+  },
+  {
+   "text": "Scissors",
+   "line": 6,
+   "start": 28.663,
+   "end": 29.269,
+   "key": true
+  },
+  {
+   "text": "turns",
+   "line": 6,
+   "start": 29.269,
+   "end": 29.693,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 29.693,
+   "end": 29.935,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 6,
+   "start": 29.935,
+   "end": 30.298,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 30.298,
+   "end": 30.48,
+   "key": false
+  },
+  {
+   "text": "blade.",
+   "line": 6,
+   "start": 30.48,
+   "end": 30.904,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 7,
+   "start": 31.454,
+   "end": 31.8,
+   "key": false
+  },
+  {
+   "text": "catch?",
+   "line": 7,
+   "start": 31.8,
+   "end": 32.284,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 7,
+   "start": 32.584,
+   "end": 32.788,
+   "key": false
+  },
+  {
+   "text": "takes",
+   "line": 7,
+   "start": 32.788,
+   "end": 33.144,
+   "key": false
+  },
+  {
+   "text": "time",
+   "line": 7,
+   "start": 33.144,
+   "end": 33.45,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 33.45,
+   "end": 33.654,
+   "key": false
+  },
+  {
+   "text": "charge,",
+   "line": 7,
+   "start": 33.654,
+   "end": 34.214,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 34.214,
+   "end": 34.468,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 7,
+   "start": 34.468,
+   "end": 34.672,
+   "key": false
+  },
+  {
+   "text": "leaves",
+   "line": 7,
+   "start": 34.672,
+   "end": 35.08,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 7,
+   "start": 35.08,
+   "end": 35.334,
+   "key": false
+  },
+  {
+   "text": "body",
+   "line": 7,
+   "start": 35.334,
+   "end": 35.64,
+   "key": false
+  },
+  {
+   "text": "defenseless.",
+   "line": 7,
+   "start": 35.64,
+   "end": 36.302,
+   "key": true
+  }
+ ]
+}

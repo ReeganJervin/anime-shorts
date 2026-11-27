@@ -1,0 +1,1088 @@
+{
+ "duration": 57.2,
+ "voiceKey": "419aa751",
+ "lines": [
+  "In One Piece, there's a Logia Devil Fruit that makes its user more vulnerable to attacks, but gives him the power to cancel other Devil Fruits!",
+  "This is the Yami Yami no Mi — the Dark-Dark Fruit, eaten by Marshall D. Teach, better known as Blackbeard!",
+  "It allows him to create and control darkness, and this darkness acts like gravity, pulling everything toward it!",
+  "With Black Hole, Blackbeard can swallow objects and even an entire area into darkness!",
+  "Then, with Liberation, he releases the crushed debris in a devastating blast!",
+  "And with Kurouzu, he pulls an enemy straight toward him.",
+  "When Blackbeard touches another Devil Fruit user, he can nullify their powers — even Logia users lose their intangibility!",
+  "However, this fruit has a drawback: Blackbeard cannot dodge attacks like a normal Logia, and the pain he feels is even worse!",
+  "The power to devour darkness, at the cost of feeling every hit!"
+ ],
+ "words": [
+  {
+   "text": "In",
+   "line": 0,
+   "start": 0,
+   "end": 0.16,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.4,
+   "key": false
+  },
+  {
+   "text": "Piece,",
+   "line": 0,
+   "start": 0.48,
+   "end": 1.04,
+   "key": false
+  },
+  {
+   "text": "there's",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.2,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 1.28,
+   "end": 1.32,
+   "key": false
+  },
+  {
+   "text": "Logia",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.76,
+   "key": true
+  },
+  {
+   "text": "Devil",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.08,
+   "key": false
+  },
+  {
+   "text": "Fruit",
+   "line": 0,
+   "start": 2.16,
+   "end": 2.4,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 0,
+   "start": 2.48,
+   "end": 2.56,
+   "key": false
+  },
+  {
+   "text": "makes",
+   "line": 0,
+   "start": 2.64,
+   "end": 2.8,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 0,
+   "start": 2.88,
+   "end": 2.96,
+   "key": false
+  },
+  {
+   "text": "user",
+   "line": 0,
+   "start": 3.04,
+   "end": 3.28,
+   "key": false
+  },
+  {
+   "text": "more",
+   "line": 0,
+   "start": 3.36,
+   "end": 3.6,
+   "key": true
+  },
+  {
+   "text": "vulnerable",
+   "line": 0,
+   "start": 3.76,
+   "end": 4.16,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 0,
+   "start": 4.24,
+   "end": 4.32,
+   "key": false
+  },
+  {
+   "text": "attacks,",
+   "line": 0,
+   "start": 4.4,
+   "end": 5.2,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 0,
+   "start": 5.24,
+   "end": 5.28,
+   "key": false
+  },
+  {
+   "text": "gives",
+   "line": 0,
+   "start": 5.36,
+   "end": 5.52,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 0,
+   "start": 5.6,
+   "end": 5.68,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 5.72,
+   "end": 5.76,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 0,
+   "start": 5.84,
+   "end": 6.08,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 0,
+   "start": 6.16,
+   "end": 6.32,
+   "key": false
+  },
+  {
+   "text": "cancel",
+   "line": 0,
+   "start": 6.4,
+   "end": 6.88,
+   "key": true
+  },
+  {
+   "text": "other",
+   "line": 0,
+   "start": 7.04,
+   "end": 7.2,
+   "key": false
+  },
+  {
+   "text": "Devil",
+   "line": 0,
+   "start": 7.28,
+   "end": 7.52,
+   "key": false
+  },
+  {
+   "text": "Fruits!",
+   "line": 0,
+   "start": 7.6,
+   "end": 8.24,
+   "key": false
+  },
+  {
+   "text": "This",
+   "line": 1,
+   "start": 8.48,
+   "end": 8.8,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 1,
+   "start": 8.88,
+   "end": 8.96,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 9.04,
+   "end": 9.12,
+   "key": false
+  },
+  {
+   "text": "Yami",
+   "line": 1,
+   "start": 9.2,
+   "end": 9.52,
+   "key": true
+  },
+  {
+   "text": "Yami",
+   "line": 1,
+   "start": 9.6,
+   "end": 9.92,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 10,
+   "end": 10.08,
+   "key": true
+  },
+  {
+   "text": "Mi",
+   "line": 1,
+   "start": 10.2,
+   "end": 10.32,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 1,
+   "start": 10.64,
+   "end": 10.68,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 10.72,
+   "end": 10.8,
+   "key": false
+  },
+  {
+   "text": "Dark-Dark",
+   "line": 1,
+   "start": 10.88,
+   "end": 11.44,
+   "key": true
+  },
+  {
+   "text": "Fruit,",
+   "line": 1,
+   "start": 11.52,
+   "end": 12.08,
+   "key": true
+  },
+  {
+   "text": "eaten",
+   "line": 1,
+   "start": 12.12,
+   "end": 12.32,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 1,
+   "start": 12.4,
+   "end": 12.56,
+   "key": false
+  },
+  {
+   "text": "Marshall",
+   "line": 1,
+   "start": 12.64,
+   "end": 12.96,
+   "key": true
+  },
+  {
+   "text": "D.",
+   "line": 1,
+   "start": 13.12,
+   "end": 13.36,
+   "key": true
+  },
+  {
+   "text": "Teach,",
+   "line": 1,
+   "start": 13.44,
+   "end": 14,
+   "key": true
+  },
+  {
+   "text": "better",
+   "line": 1,
+   "start": 14.12,
+   "end": 14.24,
+   "key": false
+  },
+  {
+   "text": "known",
+   "line": 1,
+   "start": 14.32,
+   "end": 14.56,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 1,
+   "start": 14.72,
+   "end": 14.8,
+   "key": false
+  },
+  {
+   "text": "Blackbeard!",
+   "line": 1,
+   "start": 14.96,
+   "end": 15.8,
+   "key": true
+  },
+  {
+   "text": "It",
+   "line": 2,
+   "start": 16,
+   "end": 16.08,
+   "key": false
+  },
+  {
+   "text": "allows",
+   "line": 2,
+   "start": 16.24,
+   "end": 16.4,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 2,
+   "start": 16.48,
+   "end": 16.56,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 16.64,
+   "end": 16.72,
+   "key": false
+  },
+  {
+   "text": "create",
+   "line": 2,
+   "start": 16.92,
+   "end": 17.12,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 17.16,
+   "end": 17.2,
+   "key": false
+  },
+  {
+   "text": "control",
+   "line": 2,
+   "start": 17.28,
+   "end": 17.76,
+   "key": false
+  },
+  {
+   "text": "darkness,",
+   "line": 2,
+   "start": 17.92,
+   "end": 18.64,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 18.72,
+   "end": 18.8,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 2,
+   "start": 18.88,
+   "end": 18.96,
+   "key": false
+  },
+  {
+   "text": "darkness",
+   "line": 2,
+   "start": 19.04,
+   "end": 19.44,
+   "key": false
+  },
+  {
+   "text": "acts",
+   "line": 2,
+   "start": 19.52,
+   "end": 19.76,
+   "key": false
+  },
+  {
+   "text": "like",
+   "line": 2,
+   "start": 19.84,
+   "end": 19.92,
+   "key": false
+  },
+  {
+   "text": "gravity,",
+   "line": 2,
+   "start": 20,
+   "end": 20.72,
+   "key": true
+  },
+  {
+   "text": "pulling",
+   "line": 2,
+   "start": 20.8,
+   "end": 21.12,
+   "key": false
+  },
+  {
+   "text": "everything",
+   "line": 2,
+   "start": 21.2,
+   "end": 21.68,
+   "key": false
+  },
+  {
+   "text": "toward",
+   "line": 2,
+   "start": 21.76,
+   "end": 22,
+   "key": false
+  },
+  {
+   "text": "it!",
+   "line": 2,
+   "start": 22.08,
+   "end": 22.24,
+   "key": false
+  },
+  {
+   "text": "With",
+   "line": 3,
+   "start": 22.64,
+   "end": 22.8,
+   "key": false
+  },
+  {
+   "text": "Black",
+   "line": 3,
+   "start": 22.88,
+   "end": 23.2,
+   "key": true
+  },
+  {
+   "text": "Hole,",
+   "line": 3,
+   "start": 23.28,
+   "end": 23.76,
+   "key": true
+  },
+  {
+   "text": "Blackbeard",
+   "line": 3,
+   "start": 23.84,
+   "end": 24.32,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 24.44,
+   "end": 24.56,
+   "key": false
+  },
+  {
+   "text": "swallow",
+   "line": 3,
+   "start": 24.64,
+   "end": 24.96,
+   "key": false
+  },
+  {
+   "text": "objects",
+   "line": 3,
+   "start": 25.04,
+   "end": 25.44,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 25.52,
+   "end": 25.68,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 3,
+   "start": 25.76,
+   "end": 25.92,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 3,
+   "start": 26,
+   "end": 26.08,
+   "key": false
+  },
+  {
+   "text": "entire",
+   "line": 3,
+   "start": 26.24,
+   "end": 26.56,
+   "key": false
+  },
+  {
+   "text": "area",
+   "line": 3,
+   "start": 26.8,
+   "end": 27.2,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 3,
+   "start": 27.28,
+   "end": 27.52,
+   "key": false
+  },
+  {
+   "text": "darkness!",
+   "line": 3,
+   "start": 27.6,
+   "end": 28.56,
+   "key": true
+  },
+  {
+   "text": "Then,",
+   "line": 4,
+   "start": 28.64,
+   "end": 29.04,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 4,
+   "start": 29.12,
+   "end": 29.2,
+   "key": false
+  },
+  {
+   "text": "Liberation,",
+   "line": 4,
+   "start": 29.28,
+   "end": 30.08,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 4,
+   "start": 30.16,
+   "end": 30.24,
+   "key": false
+  },
+  {
+   "text": "releases",
+   "line": 4,
+   "start": 30.32,
+   "end": 30.8,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 30.88,
+   "end": 30.96,
+   "key": false
+  },
+  {
+   "text": "crushed",
+   "line": 4,
+   "start": 31.04,
+   "end": 31.28,
+   "key": false
+  },
+  {
+   "text": "debris",
+   "line": 4,
+   "start": 31.36,
+   "end": 31.68,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 4,
+   "start": 31.76,
+   "end": 31.84,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 31.96,
+   "end": 32.08,
+   "key": false
+  },
+  {
+   "text": "devastating",
+   "line": 4,
+   "start": 32.2,
+   "end": 32.72,
+   "key": true
+  },
+  {
+   "text": "blast!",
+   "line": 4,
+   "start": 33,
+   "end": 33.6,
+   "key": true
+  },
+  {
+   "text": "And",
+   "line": 5,
+   "start": 33.64,
+   "end": 33.68,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 5,
+   "start": 33.76,
+   "end": 33.84,
+   "key": false
+  },
+  {
+   "text": "Kurouzu,",
+   "line": 5,
+   "start": 34,
+   "end": 34.8,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 5,
+   "start": 34.92,
+   "end": 35.04,
+   "key": false
+  },
+  {
+   "text": "pulls",
+   "line": 5,
+   "start": 35.12,
+   "end": 35.28,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 5,
+   "start": 35.36,
+   "end": 35.44,
+   "key": false
+  },
+  {
+   "text": "enemy",
+   "line": 5,
+   "start": 35.64,
+   "end": 35.84,
+   "key": false
+  },
+  {
+   "text": "straight",
+   "line": 5,
+   "start": 36.04,
+   "end": 36.24,
+   "key": false
+  },
+  {
+   "text": "toward",
+   "line": 5,
+   "start": 36.28,
+   "end": 36.48,
+   "key": false
+  },
+  {
+   "text": "him.",
+   "line": 5,
+   "start": 36.56,
+   "end": 37.2,
+   "key": false
+  },
+  {
+   "text": "When",
+   "line": 6,
+   "start": 37.28,
+   "end": 37.36,
+   "key": false
+  },
+  {
+   "text": "Blackbeard",
+   "line": 6,
+   "start": 37.44,
+   "end": 37.84,
+   "key": false
+  },
+  {
+   "text": "touches",
+   "line": 6,
+   "start": 37.92,
+   "end": 38.24,
+   "key": false
+  },
+  {
+   "text": "another",
+   "line": 6,
+   "start": 38.44,
+   "end": 38.64,
+   "key": false
+  },
+  {
+   "text": "Devil",
+   "line": 6,
+   "start": 38.72,
+   "end": 38.88,
+   "key": false
+  },
+  {
+   "text": "Fruit",
+   "line": 6,
+   "start": 38.96,
+   "end": 39.2,
+   "key": false
+  },
+  {
+   "text": "user,",
+   "line": 6,
+   "start": 39.36,
+   "end": 39.68,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 6,
+   "start": 39.76,
+   "end": 39.84,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 6,
+   "start": 39.96,
+   "end": 40.08,
+   "key": false
+  },
+  {
+   "text": "nullify",
+   "line": 6,
+   "start": 40.16,
+   "end": 40.56,
+   "key": true
+  },
+  {
+   "text": "their",
+   "line": 6,
+   "start": 40.64,
+   "end": 40.72,
+   "key": false
+  },
+  {
+   "text": "powers",
+   "line": 6,
+   "start": 40.8,
+   "end": 41.28,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 6,
+   "start": 41.52,
+   "end": 41.627,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 6,
+   "start": 41.733,
+   "end": 41.84,
+   "key": false
+  },
+  {
+   "text": "Logia",
+   "line": 6,
+   "start": 42,
+   "end": 42.4,
+   "key": true
+  },
+  {
+   "text": "users",
+   "line": 6,
+   "start": 42.48,
+   "end": 42.8,
+   "key": false
+  },
+  {
+   "text": "lose",
+   "line": 6,
+   "start": 42.88,
+   "end": 43.12,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 6,
+   "start": 43.2,
+   "end": 43.28,
+   "key": false
+  },
+  {
+   "text": "intangibility!",
+   "line": 6,
+   "start": 43.36,
+   "end": 44.56,
+   "key": false
+  },
+  {
+   "text": "However,",
+   "line": 7,
+   "start": 44.76,
+   "end": 45.2,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 7,
+   "start": 45.28,
+   "end": 45.44,
+   "key": false
+  },
+  {
+   "text": "fruit",
+   "line": 7,
+   "start": 45.52,
+   "end": 45.76,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 7,
+   "start": 45.84,
+   "end": 45.92,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 45.96,
+   "end": 46,
+   "key": false
+  },
+  {
+   "text": "drawback:",
+   "line": 7,
+   "start": 46.08,
+   "end": 46.96,
+   "key": true
+  },
+  {
+   "text": "Blackbeard",
+   "line": 7,
+   "start": 47.12,
+   "end": 47.52,
+   "key": false
+  },
+  {
+   "text": "cannot",
+   "line": 7,
+   "start": 47.76,
+   "end": 48,
+   "key": false
+  },
+  {
+   "text": "dodge",
+   "line": 7,
+   "start": 48.08,
+   "end": 48.24,
+   "key": false
+  },
+  {
+   "text": "attacks",
+   "line": 7,
+   "start": 48.48,
+   "end": 48.72,
+   "key": false
+  },
+  {
+   "text": "like",
+   "line": 7,
+   "start": 48.8,
+   "end": 48.88,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 48.92,
+   "end": 48.96,
+   "key": false
+  },
+  {
+   "text": "normal",
+   "line": 7,
+   "start": 49.04,
+   "end": 49.28,
+   "key": false
+  },
+  {
+   "text": "Logia,",
+   "line": 7,
+   "start": 49.4,
+   "end": 49.92,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 49.96,
+   "end": 50,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 50.08,
+   "end": 50.16,
+   "key": false
+  },
+  {
+   "text": "pain",
+   "line": 7,
+   "start": 50.24,
+   "end": 50.48,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 7,
+   "start": 50.6,
+   "end": 50.72,
+   "key": false
+  },
+  {
+   "text": "feels",
+   "line": 7,
+   "start": 50.76,
+   "end": 51.2,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 7,
+   "start": 51.32,
+   "end": 51.44,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 7,
+   "start": 51.52,
+   "end": 51.84,
+   "key": true
+  },
+  {
+   "text": "worse!",
+   "line": 7,
+   "start": 51.92,
+   "end": 52.72,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 8,
+   "start": 52.8,
+   "end": 52.88,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 8,
+   "start": 52.96,
+   "end": 53.2,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 8,
+   "start": 53.36,
+   "end": 53.4,
+   "key": false
+  },
+  {
+   "text": "devour",
+   "line": 8,
+   "start": 53.44,
+   "end": 53.92,
+   "key": true
+  },
+  {
+   "text": "darkness,",
+   "line": 8,
+   "start": 54,
+   "end": 54.8,
+   "key": true
+  },
+  {
+   "text": "at",
+   "line": 8,
+   "start": 54.84,
+   "end": 54.88,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 54.96,
+   "end": 55.04,
+   "key": false
+  },
+  {
+   "text": "cost",
+   "line": 8,
+   "start": 55.12,
+   "end": 55.44,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 8,
+   "start": 55.52,
+   "end": 55.68,
+   "key": false
+  },
+  {
+   "text": "feeling",
+   "line": 8,
+   "start": 55.76,
+   "end": 56.24,
+   "key": true
+  },
+  {
+   "text": "every",
+   "line": 8,
+   "start": 56.32,
+   "end": 56.64,
+   "key": true
+  },
+  {
+   "text": "hit!",
+   "line": 8,
+   "start": 56.72,
+   "end": 57.28,
+   "key": true
+  }
+ ]
+}

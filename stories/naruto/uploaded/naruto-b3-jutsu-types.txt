@@ -1,0 +1,58 @@
+# ============================================================
+#  Naruto Basics #3: Ninjutsu vs Genjutsu vs Taijutsu   (~45 s, vertical, manga style)
+#  The three basic categories, how to break a genjutsu, and why Rock Lee went all-in on taijutsu.
+#  Follows Basics #2 (hand signs); ends by teasing Basics #4 (walking on walls and water).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-b3-jutsu-types.txt
+#    Watch it:            preview.bat stories\naruto\naruto-b3-jutsu-types.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-b3-jutsu-types.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-b3-jutsu-types.txt --no-video
+# ============================================================
+
+title: Ninjutsu vs Genjutsu vs Taijutsu
+anime: Naruto
+scenes: naruto-b3-jutsu-types
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "Taijutsu" in line 1
+cover text: "*3* types of jutsu"
+
+# Confirmed script (user's corrected version; keywords in *asterisks*).
+script:
+What's the difference between *Ninjutsu,* *Genjutsu,* and *Taijutsu?*
+These are the *three* basic categories of jutsu.
+First is *Ninjutsu.* Using chakra to create effects like *fire,* *water,* or *Shadow Clones.*
+Many ninjutsu require *hand signs,* like Sasuke's *Fireball.*
+Second is *Genjutsu.* A ninja uses chakra to *manipulate* the enemy's *senses.*
+The victim *sees,* *hears,* or *feels* things that aren't *real.*
+To break free, a ninja can *disrupt* their own chakra flow, or receive *help* from someone who can disturb the chakra affecting them.
+Third is *Taijutsu.* Physical combat built on *speed,* *strength,* and *training.*
+Rock Lee has almost no talent for ninjutsu or genjutsu. So he dedicated himself to becoming a taijutsu *master.*
+Next: how ninja walk on *walls* and *water.*
+
+youtube title: Ninjutsu vs Genjutsu vs Taijutsu 🍥 Naruto Basics #3 #shorts
+
+youtube description:
+Naruto Basics #3: the three basic categories of jutsu. What ninjutsu, genjutsu and taijutsu are, how a ninja breaks free from a genjutsu, and why Rock Lee became a taijutsu master.
+
+Missed parts 1 and 2? They explain chakra and hand signs. Next episode: walking on walls and water.
+
+Follow {handle} for the whole Naruto Basics series, one power at a time.
+
+#naruto #narutoshippuden #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, ninjutsu, genjutsu, taijutsu, types of jutsu, rock lee, genjutsu kai, naruto explained, naruto basics, anime explained, anime shorts
+
+instagram caption:
+Ninjutsu, genjutsu or taijutsu: which one would you master? 🍥
+
+The three basic types of jutsu, and why Rock Lee only needs one. Part 3 of Naruto Basics.
+
+Follow {handle} for the whole series.
+
+instagram hashtags: #naruto #narutoshippuden #rocklee #anime #animeexplained

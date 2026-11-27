@@ -1,0 +1,65 @@
+# ============================================================
+#  One Piece: Gura Gura no Mi Explained (~50-55 s, vertical, manga style)
+#  Episode 01 - Devil Fruit Series
+#  Focus: The Gura Gura no Mi (Tremor-Tremor Fruit), Paramecia type,
+#  wielded by Edward Newgate (Whitebeard). Air cracks, seaquakes, tsunamis,
+#  island tilting, Murakumogiri enhancement, and world-shaking power.
+# ============================================================
+
+title: Gura Gura no Mi Explained
+anime: One Piece
+scenes: op-gura-gura
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: action
+cover: "Fruit" in line 2
+cover text: "GURA GURA NO MI / *TREMOR-TREMOR FRUIT*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+What if you could shake the *entire world* with just your fists?
+In *One Piece,* this terrifying power comes from the *Gura Gura no Mi* — the *Tremor-Tremor Fruit*, a *Paramecia-type* Devil Fruit.
+Its former user was *Edward Newgate,* better known as *Whitebeard.*
+This fruit allows its user to create devastating *vibrations* and *shockwaves.*
+Whitebeard could literally *crack the air* with his fists, releasing shockwaves powerful enough to cause massive destruction.
+He could shake the *ground,* trigger enormous seaquakes, and create devastating *tsunamis.*
+He could even tilt an entire *island* by manipulating the surrounding air.
+And his weapon, *Murakumogiri,* could be coated with concentrated quake power, making every strike even more destructive.
+It's no wonder this fruit is feared as having the power to *destroy the world.*
+Would you dare to eat the *Tremor-Tremor Fruit?*
+
+youtube title: Gura Gura no Mi Explained: The Tremor-Tremor Fruit 🌊 | One Piece
+
+youtube description:
+The Gura Gura no Mi (グラグラの実), also known as the Tremor-Tremor Fruit, is a terrifying Paramecia-type Devil Fruit from One Piece.
+
+Previously wielded by Edward Newgate (Whitebeard), this power allows its user to create devastating vibrations, earthquakes, shockwaves, and massive tsunamis.
+
+From cracking the air itself to shaking an entire island, discover why this Devil Fruit is feared as having the power to destroy the world!
+
+Which Devil Fruit should we explore next?
+
+Follow {handle} for more anime powers, explained.
+
+#OnePiece #DevilFruit #GuraGuraNoMi #Whitebeard #AnimeExplained #OnePieceShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, one piece devil fruits, gura gura no mi, tremor tremor fruit, quake quake fruit, whitebeard, edward newgate, paramecia devil fruit, devil fruit powers, one piece explained, anime explained, one piece shorts, anime shorts
+
+instagram caption:
+THE POWER TO SHAKE THE ENTIRE WORLD! 🌊
+
+The Gura Gura no Mi — Tremor-Tremor Fruit.
+
+A Paramecia-type Devil Fruit once wielded by Edward Newgate (Whitebeard).
+
+Air-cracking shockwaves. Massive tsunamis. Island-shaking power.
+
+Would you dare to eat this Devil Fruit?
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #onepiece #guraguranomi #whitebeard #devilfruit #animereels #animeexplained #onepieceanime

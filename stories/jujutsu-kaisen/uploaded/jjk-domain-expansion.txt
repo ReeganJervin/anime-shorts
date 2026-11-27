@@ -1,0 +1,56 @@
+# ============================================================
+#  Jujutsu Kaisen: Domain Expansion   (~38 s, vertical, manga style)
+#  Trapped inside a domain -> sure-hit -> Unlimited Void -> the weakness -> domain clash -> Gojo vs Sukuna debate.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\jujutsu-kaisen\jjk-domain-expansion.txt
+#    Watch it:            preview.bat stories\jujutsu-kaisen\jjk-domain-expansion.txt
+#    Make everything:     make-video.bat stories\jujutsu-kaisen\jjk-domain-expansion.txt
+#    Only covers + text:  make-video.bat stories\jujutsu-kaisen\jjk-domain-expansion.txt --no-video
+# ============================================================
+
+title: Domain Expansion Explained
+anime: Jujutsu Kaisen
+scenes: jjk-domain-expansion
+style: manga
+voice: george
+speed: 1.15
+music: suspense
+cover: "Void" in line 4
+cover text: "*NO* ESCAPE!"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+Imagine a fight where your enemy's technique can't *miss.*
+That's the *terror* of a *Domain Expansion.*
+Their *cursed technique* fills the space with a deadly *sure-hit* effect.
+Take Satoru Gojo's domain, *Unlimited Void.*
+It floods your mind with *infinite* information. You can't *move.*
+But even this power has a *weakness.*
+A domain burns huge *cursed energy,* and can *burn out* the user's technique.
+And when two domains *collide?* The more *refined* one usually *wins.*
+Satoru Gojo's *Unlimited Void* or Ryomen Sukuna's *Malevolent Shrine:* which would you *fear* more?
+
+youtube title: Domain Expansion Explained: The Deadliest Ability in JJK 🔥 #shorts
+
+youtube description:
+What is a Domain Expansion in Jujutsu Kaisen? The sorcerer's cursed technique fills the space and gains a sure-hit effect. We use Satoru Gojo's Unlimited Void as the example, then cover the weakness: huge cursed energy and a burnt-out technique afterwards. And when two domains clash, refinement usually decides the winner.
+
+Satoru Gojo's Unlimited Void or Ryomen Sukuna's Malevolent Shrine: which would you fear more? Tell us in the comments.
+
+Follow {handle} for more anime powers, explained.
+
+#jujutsukaisen #gojo #sukuna #anime #shorts
+
+{music credit}
+
+youtube tags: jujutsu kaisen, jjk, domain expansion, unlimited void, malevolent shrine, gojo, gojo satoru, sukuna, jujutsu kaisen explained, anime explained, anime shorts, manga
+
+instagram caption:
+Inside a Domain Expansion, there is no escape. 🔥
+
+Satoru Gojo's Unlimited Void or Ryomen Sukuna's Malevolent Shrine: which would you fear more? 👇
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #jujutsukaisen #gojo #sukuna #domainexpansion #animeexplained

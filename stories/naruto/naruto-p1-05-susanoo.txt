@@ -1,0 +1,58 @@
+# ============================================================
+#  Naruto Phase 1, Episode 5: Susanoo, the Giant Chakra Warrior   (~55 s, vertical, manga style)
+#  Chakra warrior -> the three sibling gods -> both Mangekyō eyes -> stages up to Perfect Susanoo -> Itachi's weapons -> the price.
+#  Follows P1-4 (ends "Next: Susanoo ..."); ends by teasing P1-6 (Chidori).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-p1-05-susanoo.txt
+#    Watch it:            preview.bat stories\naruto\naruto-p1-05-susanoo.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-p1-05-susanoo.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-p1-05-susanoo.txt --no-video
+# ============================================================
+
+title: Susanoo, the Giant Chakra Warrior
+anime: Naruto
+scenes: naruto-p1-05-susanoo
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "warrior" in line 4
+cover text: "A *warrior* of chakra"
+
+# Confirmed script (approved by the user as written; keywords in *asterisks*).
+script:
+*Susanoo* is a giant warrior made of chakra that surrounds and protects its user.
+Like *Amaterasu* and *Tsukuyomi,* it's named after a Shinto god: their *brother,* the storm god.
+It appears when a user has awakened the Mangekyō in *both* eyes.
+Susanoo forms in stages: first *ribs,* then a skeleton, then a full armored *warrior.*
+The final stage, *Perfect* Susanoo, is strong enough to slice through *mountains.*
+Each user's Susanoo has its own *color* and weapons.
+Itachi Uchiha's carries the *Totsuka* Blade, which seals whoever it pierces, and the *Yata* Mirror, a shield.
+But Susanoo comes at a heavy *price.*
+Using it causes *pain* in every cell of the body, and burns through huge amounts of *chakra.*
+Next: why Kakashi Hatake needed the Sharingan for *Chidori.*
+
+youtube title: Susanoo: The Giant Chakra Warrior 🛡️ Naruto Explained #shorts
+
+youtube description:
+Susanoo explained: the chakra warrior of the Mangekyō Sharingan, why it's named after the brother of Amaterasu and Tsukuyomi, its stages up to Perfect Susanoo, Itachi's Totsuka Blade and Yata Mirror, and the painful price of using it.
+
+Next: why Kakashi needed the Sharingan for Chidori.
+
+Follow {handle} for more Naruto powers, explained one move at a time.
+
+#naruto #itachi #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, susanoo, perfect susanoo, itachi, totsuka blade, yata mirror, mangekyou sharingan, sharingan explained, naruto explained, anime explained, anime shorts
+
+instagram caption:
+A giant warrior made of chakra. 🛡️
+
+Susanoo's stages, Itachi's weapons, and the price of using it. Next: Chidori.
+
+Follow {handle} for more Naruto powers, explained.
+
+instagram hashtags: #naruto #susanoo #itachi #anime #animeexplained

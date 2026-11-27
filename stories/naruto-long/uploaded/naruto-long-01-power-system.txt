@@ -1,0 +1,189 @@
+# ============================================================
+#  Naruto long video 1: Naruto's Power System, Fully Explained   (~11 min, wide 16:9, manga style)
+#  Fact-checked by the owner (2026-11-14), corrections applied. The long-video engine is ready; the scenes are built after the fact-check.
+#  Built from Naruto Basics B1-B8 (each chapter goes deeper than its Short).
+#  "chapter:" lines start a chapter: a title card on screen, and a timestamp in the YouTube description.
+#  Ends by promising long video 2 (Every Sharingan Power, Explained).
+# ============================================================
+
+title: Naruto's Power System, Fully Explained
+anime: Naruto
+scenes: naruto-long-01-power-system
+format: wide
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+thumbnail text: "The *Power System* of Naruto"
+cover: "Naruto" in line 120
+
+script:
+Every fireball, every clone, every *Rasengan* in Naruto runs on the same hidden *system.*
+Once you understand it, every fight in the series starts to make *sense.*
+Why do ninja make *hand signs?* Why can some breathe *fire,* while others control *water?*
+And why are some powers impossible to learn, no matter how hard you *train?*
+In this video, we'll build Naruto's power system from the ground *up,* one piece at a time.
+From *chakra,* all the way to powers passed down through *bloodlines.*
+
+chapter: What Is Chakra?
+Every *jutsu* in Naruto runs on one thing: *chakra.*
+Chakra is two types of energy, *combined.*
+*Physical* energy comes from every cell in your *body.* It grows with exercise and hard *training.*
+*Spiritual* energy comes from your *mind* and spirit. It grows with study, focus, and *experience.*
+A ninja combines the two inside their body, and that mixture is *chakra.*
+It flows through the *chakra network,* a system of pathways that runs through the whole body, a little like blood *vessels.*
+Along those pathways sit *361* chakra points. Remember that number. It comes back later in this *series.*
+Every ninja has a different amount of chakra. Naruto has *enormous* reserves, partly thanks to the Nine-Tails sealed *inside* him.
+Some ninja, called *sensors,* can even feel other people's chakra from far *away.*
+But chakra isn't *endless.*
+Use too much, and you can *collapse.* Exhaust your chakra completely, and you can *die.*
+That's why the smartest ninja aren't the ones with the most chakra. They're the ones who use it *well.*
+So how does raw chakra become a *jutsu?*
+
+chapter: Why Ninja Make Hand Signs
+Before a ninja performs a technique, you'll often see their hands *flash* through a series of signs.
+That's because chakra needs to be *moulded* and *controlled* before it can do anything useful.
+There are *twelve* basic hand signs, each named after a Chinese *zodiac* animal.
+*Rat,* *Ox,* *Tiger,* *Hare,* *Dragon,* *Snake,* *Horse,* *Ram,* *Monkey,* *Bird,* *Dog,* and *Boar.*
+Each sign helps *shape* the chakra, almost like entering a secret *code.*
+*Snake,* *Ram,* *Monkey,* *Boar,* *Horse,* *Tiger.* That's the sequence Sasuke uses for his *Fireball* Jutsu.
+More complex jutsu may need *longer* sequences.
+But not every powerful technique does. The *Shadow* Clone Jutsu uses a single, special *sign.*
+And the best ninja perform their signs so *fast,* you can barely see their hands *move.*
+Haku could even form hand signs with just *one* hand.
+Naruto, on the other hand, failed his academy exam because he couldn't do the basic *Clone* Jutsu.
+A few techniques need no hand signs *at all.* We'll find out why when we get to the *Rasengan.*
+
+chapter: Ninjutsu, Genjutsu and Taijutsu
+Every technique in Naruto belongs to one of *three* basic categories.
+First is *Ninjutsu.* Using chakra to create effects in the real world, like *fire,* *water,* or *Shadow* Clones.
+Many ninjutsu require *hand signs,* like Sasuke's *Fireball.*
+Second is *Genjutsu.* Instead of changing the world, a ninja uses chakra to change what you *perceive.*
+The victim *sees,* *hears,* or *feels* things that aren't *real.*
+To break free, a ninja can *disrupt* their own chakra flow, or get *help* from someone who can disturb the chakra affecting them.
+Third is *Taijutsu.* Physical combat built on *speed,* *strength,* and *training.*
+Taijutsu relies on physical *skill,* not hand signs or elaborate chakra *techniques.*
+Rock Lee has almost no talent for ninjutsu or genjutsu. So he dedicated himself to becoming a taijutsu *master.*
+His teacher, Might Guy, proves that hard work alone can take you to the *top.*
+Most ninja mix all three, but every ninja has a *favourite.*
+
+chapter: Summoning: a Contract Signed in Blood
+One of the most famous ninjutsu needs more than chakra. It needs a *contract.*
+First, a ninja signs a contract with a family of animals, in their own *blood.*
+Then, by offering a little blood and making *five* hand signs, *Boar,* *Dog,* *Bird,* *Monkey,* and *Ram,* they can call that animal to their *side.*
+Jiraiya had Naruto sign the *toad* contract.
+Tsunade summons *slugs,* Orochimaru summons *snakes,* and Kakashi calls a pack of ninja *dogs.*
+The amount of *chakra* you have can determine whether you can summon a powerful creature at *all.*
+At first, Naruto could only summon a tiny *tadpole.*
+But when he drew on the Nine-Tails' chakra, he summoned *Gamabunta,* the giant Toad *Boss.*
+
+chapter: Chakra Control
+How do ninja walk straight up a *tree,* without using their *hands?*
+The secret is *chakra control.*
+A ninja sends chakra to the soles of their *feet,* allowing them to *stick* to the surface.
+But the amount has to be *exact.*
+Too little, and you *slip* off. Too much, and you're *pushed* away from the tree.
+Kakashi used this training to teach Team *Seven.* Sakura mastered it *first,* thanks to her precise chakra *control.*
+Naruto and Sasuke had far more chakra, but controlling it was much *harder* for them.
+Walking on *water* is even harder, because the surface keeps *moving.*
+The ninja must release a *steady* flow of chakra and *adjust* it constantly to stay afloat.
+Later, Jiraiya had Naruto practise on water too.
+Control matters because wasted chakra is chakra you *can't* use in a fight.
+Mastering it helps ninja waste *less* chakra and use their techniques more *efficiently.*
+And precise control is the reason Sakura later became one of the best *medical* ninja.
+
+chapter: The Five Chakra Natures
+Why can some ninja breathe *fire,* while others control *water* or *lightning?*
+It's because of *chakra nature.*
+Ninja can transform their chakra into five basic *elements.*
+*Fire,* *wind,* *lightning,* *earth,* and *water.*
+Most ninja have a natural *affinity* for one of these elements, but they can learn others through *training.*
+To discover their affinity, they use special *chakra paper,* which reacts to their chakra.
+Fire makes it *burn.* Wind *splits* it in two. Lightning makes it *wrinkle.* Earth makes it *crumble.* Water makes it *damp.*
+Naruto's paper split cleanly in half. His natural affinity is *wind.*
+Sasuke can use both *Fire* Release and *Lightning* Release.
+That's how he performs the Fireball Jutsu and the lightning-powered *Chidori.*
+A ninja's affinity isn't a limit. It's simply the element that comes most *naturally* to them.
+
+chapter: Which Element Beats Which
+In Naruto, every element has one it *beats,* and one it *loses* to.
+Together, they form a circle of *five.*
+*Fire* beats *wind,* because wind only *feeds* the flames.
+*Wind* beats *lightning.*
+*Lightning* beats *earth,* because lightning can *pierce* and break through earth-based defences.
+*Earth* beats *water,* like a wall holding back a *flood.*
+And *water* beats *fire,* putting out the *flames.*
+But this is only the *basic* advantage. Stronger *chakra* and better *skill* can still win.
+A huge fire can still burn through a weak wind, and a careless water user can still *lose* to fire.
+That's why skilled teams *combine* different elemental abilities, creating more *options* in battle.
+Wind can even make fire *stronger,* which makes a wind user and a fire user a powerful *team.*
+
+chapter: Shape vs Nature: the Rasengan
+So far, every element has been about changing *what* chakra is. But there's a second way to transform it.
+Chakra can be transformed in *two* different ways.
+*Nature* transformation changes chakra's *properties,* turning it into fire, wind, or another element.
+*Shape* transformation changes chakra's *form,* controlling its movement and *concentration.*
+The Rasengan is an advanced example of shape transformation: *spinning* chakra, *compressed* into a sphere.
+It needs no *hand* signs. Instead, the user relies on precise chakra *control* to shape and spin chakra in the *palm.*
+It was created by the Fourth Hokage, *Minato,* and it took him *years* to perfect.
+Jiraiya taught it to Naruto in *three* steps.
+First, *rotation:* bursting a water balloon with spinning chakra.
+Second, *power:* bursting a solid rubber *ball.*
+Third, *control:* holding all that power inside a balloon, without it popping.
+Minato wanted to add a chakra nature to the Rasengan, but he never *completed* that goal.
+Naruto did. He added his *wind* nature, creating the Wind Release: *Rasenshuriken.*
+Combining shape and nature transformation is one of the *hardest* skills in Naruto.
+
+chapter: Kekkei Genkai: Powers You're Born With
+Some powers in Naruto are *inherited.* You can't simply learn them through ordinary *training.*
+These are called *Kekkei* *Genkai,* special abilities passed down through *bloodlines.*
+Some combine *two* chakra natures at the same time, to create a completely *new* one.
+Earth plus water creates *Wood* Release, used by the First Hokage, *Hashirama* Senju.
+Wind plus water creates *Ice* Release, used by *Haku.*
+Fire plus earth creates *Lava* Release.
+A very rare technique goes even further, combining *three* natures at once.
+The Third Tsuchikage's *Dust* Release combines *Earth,* *Wind,* and *Fire.*
+It's called a *Kekkei* *Tōta,* a more advanced classification than Kekkei Genkai.
+But not all Kekkei Genkai combine elements. Some grant *unique* abilities, including special *eyes.*
+The *Sharingan* and the *Byakugan* are both examples of these ocular Kekkei Genkai.
+The Sharingan can *copy* many techniques, but it can't copy another ninja's *Kekkei* Genkai.
+Which raises a question: what exactly *is* the Sharingan, and how far can it go? We'll answer that in the *next* video.
+
+chapter: Beyond Chakra: Natural Energy
+There's one more kind of energy, and it doesn't come from inside you at *all.*
+It's *natural* energy, the energy of the world *itself.*
+Mix it perfectly with your own chakra, and you enter *Sage* Mode.
+A Sage becomes stronger and faster, and gains extraordinary *sensory* abilities.
+But natural energy is *dangerous.*
+To gather it, you must become completely *still* and sense the energy around you.
+Take in too *much,* and your body begins transforming into a *toad* before turning to *stone.*
+Jiraiya learned it from the toads of Mount *Myōboku.* Later, Naruto mastered it *too.*
+
+chapter: The Whole System
+Let's put it all together.
+Chakra is physical and spiritual energy, *combined.*
+Hand signs *mould* it. Control decides how *well* you use it. A contract can even bring an *ally.*
+Nature transformation gives it an *element.* Shape transformation gives it a *form.*
+And a few lucky bloodlines are born with powers no one else can *learn.*
+Beyond all of it waits *natural* energy, for the few who can master it.
+These are the *foundations* behind the incredible powers you'll see throughout Naruto.
+If this helped, like the video and subscribe to *Hissatsu* Anime for every power, explained one move at a time.
+Next: every power of the *Sharingan,* explained.
+
+youtube title: Naruto's Power System, Fully Explained 🍥 Chakra, Hand Signs, Elements and Kekkei Genkai
+
+youtube description:
+Naruto's whole power system in one video: what chakra is, why ninja make hand signs, ninjutsu vs genjutsu vs taijutsu, summoning, chakra control, the five chakra natures and which element beats which, shape vs nature transformation (and why the Rasengan needs no hand signs), Kekkei Genkai, the powers you're born with, and natural energy, the power beyond chakra.
+
+{chapters}
+
+Watch the Shorts: Naruto Basics, one power at a time, on our channel.
+Next: every power of the Sharingan, explained.
+
+Follow {handle} for more anime powers, explained one move at a time.
+
+#naruto #narutoexplained #anime
+
+{music credit}
+
+youtube tags: naruto, naruto explained, naruto power system, chakra, chakra explained, hand signs, ninjutsu, genjutsu, taijutsu, chakra nature, rasengan, rasenshuriken, summoning jutsu, sage mode, kekkei genkai, kekkei tota, sharingan, anime explained

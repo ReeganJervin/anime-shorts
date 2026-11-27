@@ -1,0 +1,57 @@
+# ============================================================
+#  One Piece: The Power System   (~38 s, vertical, manga style)
+#  Three powers -> Devil Fruits (Luffy's Gum-Gum Fruit) -> Haki and its three kinds -> swords (Supreme Grade, Mihawk's Yoru) -> question.
+#  Fact-check: Devil Fruit users can't swim; Haki lets you hit a Logia body (smoke, sand, fire);
+#  there are twelve Supreme Grade swords, and Yoru is one of them.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\one-piece\op-power-system.txt
+#    Watch it:            preview.bat stories\one-piece\op-power-system.txt
+#    Make everything:     make-video.bat stories\one-piece\op-power-system.txt
+#    Only covers + text:  make-video.bat stories\one-piece\op-power-system.txt --no-video
+# ============================================================
+
+title: One Piece: The Power System
+anime: One Piece
+scenes: op-power-system
+style: manga
+voice: george
+speed: 1.15
+music: suspense
+cover: "power" in line 8
+cover text: "3 POWERS OF THE *SEA*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+Three powers rule the seas of *One Piece.*
+Eat a *Devil Fruit,* gain a power, and never *swim* again.
+Monkey D. Luffy's *Gomu Gomu no Mi,* the *Gum-Gum Fruit,* turned his body to *rubber.*
+*Haki* is a hidden *willpower* that can hit a *Logia* body made of *smoke,* *sand,* or *fire.*
+It comes in three kinds: *Observation,* *Armament,* and the rare *Conqueror's.*
+And then there's the *sword.* Only twelve blades are *Supreme Grade.*
+Dracule Mihawk, the world's strongest swordsman, wields one: *Yoru.*
+Fruit, Haki, or sword: which power would you *choose?*
+
+youtube title: One Piece Power System Explained: Devil Fruits, Haki and Swords ⚔️ #shorts
+
+youtube description:
+How does power work in One Piece? There are three kinds: Devil Fruits, like Monkey D. Luffy's Gomu Gomu no Mi, the Gum-Gum Fruit; Haki, the hidden willpower that can hit a Logia body made of smoke, sand or fire, and comes as Observation, Armament and Conqueror's Haki; and legendary swords, where only twelve blades are Supreme Grade, including Dracule Mihawk's Yoru.
+
+Fruit, Haki, or sword: which power would you choose? Tell us in the comments.
+
+Follow {handle} for more anime powers, explained.
+
+#onepiece #luffy #haki #devilfruit #anime #shorts
+
+{music credit}
+
+youtube tags: one piece, one piece explained, one piece power system, devil fruit, haki, conqueror's haki, armament haki, observation haki, gomu gomu no mi, luffy, mihawk, yoru, supreme grade swords, anime explained, anime shorts
+
+instagram caption:
+The three powers of the One Piece world. ⚔️
+
+Fruit, Haki, or sword: which power would you choose? 👇
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #onepiece #luffy #haki #devilfruit #animeexplained

@@ -1,0 +1,53 @@
+# ============================================================
+#  Black Clover: The World of Magic (~35-40 s, vertical, manga style)
+#  Episode 00 - Black Clover Explained Series
+#  Focus: Intro to the Clover Kingdom, magic, grimoires, Magic Knights,
+#  Wizard King, and Asta's five-leaf grimoire.
+# ============================================================
+
+title: Black Clover Explained — The World of Magic
+anime: Black Clover
+scenes: bc-00-world-of-magic
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: action
+cover: "magic" in line 1
+cover text: "A WORLD FULL OF MAGIC"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+In a world where *magic* is everything…
+One boy was born with *none.*
+In *Black Clover,* everyone uses magic — from creating fire and controlling wind, to wielding powerful *grimoires.*
+Those who protect the kingdom become *Magic Knights.*
+And the greatest among them earns the title…
+*Wizard King!*
+Asta has no magic, but he refuses to *give up.*
+With a mysterious *five-leaf grimoire* and the power of *Anti-Magic,* he will challenge a world that once rejected him.
+This is the world of *Black Clover!*
+
+youtube title: Black Clover Explained 🍀 | The World of Magic
+
+youtube description:
+Explore the world of Black Clover! Discover the Magic Knights, powerful grimoires, unique magic types, and the incredible journey of Asta — the boy born without magic who dreams of becoming the Wizard King.
+
+Follow {handle} for more anime powers, explained.
+
+#BlackClover #Asta #WizardKing #AnimeExplained #BlackCloverShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: black clover, black clover explained, asta, wizard king, magic knights, five leaf grimoire, anti magic, clover kingdom, anime explained, black clover shorts, anime shorts
+
+instagram caption:
+A WORLD FULL OF MAGIC! 🍀
+
+In a world where magic is everything… one boy was born with none.
+
+This is the world of Black Clover!
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #BlackClover #Asta #WizardKing #AnimeReels #AnimeExplained

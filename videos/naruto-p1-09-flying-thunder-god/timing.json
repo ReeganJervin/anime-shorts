@@ -1,0 +1,1026 @@
+{
+ "duration": 55.07,
+ "voiceKey": "a6a10901",
+ "lines": [
+  "Minato could appear anywhere on the battlefield in an instant.",
+  "His secret was the Flying Thunder God, a space-time jutsu created by the Second Hokage.",
+  "First, the user places a special formula on an object, a surface, or even a person.",
+  "Then they can teleport directly to that mark instantly, faster than the eye can follow.",
+  "Minato carried three-pronged kunai marked with the formula, and threw them across the battlefield.",
+  "Wherever a marked kunai landed, he could appear in a flash.",
+  "He could even mark an enemy with a single touch, then teleport back to that mark and strike.",
+  "His incredible speed earned him the name the Yellow Flash of the Leaf.",
+  "During the Third Shinobi World War, enemy ninja were warned to flee if they encountered him.",
+  "Next: the Eight Gates, the technique that lets Guy and Lee push past their body's limits."
+ ],
+ "words": [
+  {
+   "text": "Minato",
+   "line": 0,
+   "start": 0,
+   "end": 0.42,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 0,
+   "start": 0.42,
+   "end": 0.788,
+   "key": false
+  },
+  {
+   "text": "appear",
+   "line": 0,
+   "start": 0.788,
+   "end": 1.208,
+   "key": false
+  },
+  {
+   "text": "anywhere",
+   "line": 0,
+   "start": 1.208,
+   "end": 1.733,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 0,
+   "start": 1.733,
+   "end": 1.943,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 1.943,
+   "end": 2.206,
+   "key": false
+  },
+  {
+   "text": "battlefield",
+   "line": 0,
+   "start": 2.206,
+   "end": 2.888,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 0,
+   "start": 2.888,
+   "end": 3.098,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 0,
+   "start": 3.098,
+   "end": 3.308,
+   "key": false
+  },
+  {
+   "text": "instant.",
+   "line": 0,
+   "start": 3.308,
+   "end": 3.781,
+   "key": true
+  },
+  {
+   "text": "His",
+   "line": 1,
+   "start": 4.331,
+   "end": 4.622,
+   "key": false
+  },
+  {
+   "text": "secret",
+   "line": 1,
+   "start": 4.622,
+   "end": 5.088,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 1,
+   "start": 5.088,
+   "end": 5.379,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 5.379,
+   "end": 5.67,
+   "key": false
+  },
+  {
+   "text": "Flying",
+   "line": 1,
+   "start": 5.67,
+   "end": 6.135,
+   "key": true
+  },
+  {
+   "text": "Thunder",
+   "line": 1,
+   "start": 6.135,
+   "end": 6.659,
+   "key": false
+  },
+  {
+   "text": "God,",
+   "line": 1,
+   "start": 6.659,
+   "end": 7.125,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 7.125,
+   "end": 7.299,
+   "key": false
+  },
+  {
+   "text": "space-time",
+   "line": 1,
+   "start": 7.299,
+   "end": 7.94,
+   "key": false
+  },
+  {
+   "text": "jutsu",
+   "line": 1,
+   "start": 7.94,
+   "end": 8.347,
+   "key": false
+  },
+  {
+   "text": "created",
+   "line": 1,
+   "start": 8.347,
+   "end": 8.871,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 1,
+   "start": 8.871,
+   "end": 9.104,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 9.104,
+   "end": 9.395,
+   "key": false
+  },
+  {
+   "text": "Second",
+   "line": 1,
+   "start": 9.395,
+   "end": 9.86,
+   "key": true
+  },
+  {
+   "text": "Hokage.",
+   "line": 1,
+   "start": 9.86,
+   "end": 10.326,
+   "key": false
+  },
+  {
+   "text": "First,",
+   "line": 2,
+   "start": 10.876,
+   "end": 11.404,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 11.404,
+   "end": 11.667,
+   "key": false
+  },
+  {
+   "text": "user",
+   "line": 2,
+   "start": 11.667,
+   "end": 11.984,
+   "key": false
+  },
+  {
+   "text": "places",
+   "line": 2,
+   "start": 11.984,
+   "end": 12.406,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 12.406,
+   "end": 12.564,
+   "key": false
+  },
+  {
+   "text": "special",
+   "line": 2,
+   "start": 12.564,
+   "end": 13.039,
+   "key": false
+  },
+  {
+   "text": "formula",
+   "line": 2,
+   "start": 13.039,
+   "end": 13.514,
+   "key": true
+  },
+  {
+   "text": "on",
+   "line": 2,
+   "start": 13.514,
+   "end": 13.725,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 2,
+   "start": 13.725,
+   "end": 13.936,
+   "key": false
+  },
+  {
+   "text": "object,",
+   "line": 2,
+   "start": 13.936,
+   "end": 14.517,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 14.517,
+   "end": 14.675,
+   "key": false
+  },
+  {
+   "text": "surface,",
+   "line": 2,
+   "start": 14.675,
+   "end": 15.308,
+   "key": false
+  },
+  {
+   "text": "or",
+   "line": 2,
+   "start": 15.308,
+   "end": 15.519,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 2,
+   "start": 15.519,
+   "end": 15.836,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 15.836,
+   "end": 15.994,
+   "key": false
+  },
+  {
+   "text": "person.",
+   "line": 2,
+   "start": 15.994,
+   "end": 16.416,
+   "key": true
+  },
+  {
+   "text": "Then",
+   "line": 3,
+   "start": 16.966,
+   "end": 17.272,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 3,
+   "start": 17.272,
+   "end": 17.579,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 17.579,
+   "end": 17.834,
+   "key": false
+  },
+  {
+   "text": "teleport",
+   "line": 3,
+   "start": 17.834,
+   "end": 18.345,
+   "key": true
+  },
+  {
+   "text": "directly",
+   "line": 3,
+   "start": 18.345,
+   "end": 18.855,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 3,
+   "start": 18.855,
+   "end": 19.059,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 3,
+   "start": 19.059,
+   "end": 19.366,
+   "key": false
+  },
+  {
+   "text": "mark",
+   "line": 3,
+   "start": 19.366,
+   "end": 19.672,
+   "key": false
+  },
+  {
+   "text": "instantly,",
+   "line": 3,
+   "start": 19.672,
+   "end": 20.387,
+   "key": false
+  },
+  {
+   "text": "faster",
+   "line": 3,
+   "start": 20.387,
+   "end": 20.795,
+   "key": false
+  },
+  {
+   "text": "than",
+   "line": 3,
+   "start": 20.795,
+   "end": 21.102,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 21.102,
+   "end": 21.357,
+   "key": false
+  },
+  {
+   "text": "eye",
+   "line": 3,
+   "start": 21.357,
+   "end": 21.612,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 21.612,
+   "end": 21.868,
+   "key": false
+  },
+  {
+   "text": "follow.",
+   "line": 3,
+   "start": 21.868,
+   "end": 22.276,
+   "key": true
+  },
+  {
+   "text": "Minato",
+   "line": 4,
+   "start": 22.826,
+   "end": 23.218,
+   "key": false
+  },
+  {
+   "text": "carried",
+   "line": 4,
+   "start": 23.218,
+   "end": 23.658,
+   "key": false
+  },
+  {
+   "text": "three-pronged",
+   "line": 4,
+   "start": 23.658,
+   "end": 24.344,
+   "key": true
+  },
+  {
+   "text": "kunai",
+   "line": 4,
+   "start": 24.344,
+   "end": 24.687,
+   "key": false
+  },
+  {
+   "text": "marked",
+   "line": 4,
+   "start": 24.687,
+   "end": 25.078,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 4,
+   "start": 25.078,
+   "end": 25.372,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 25.372,
+   "end": 25.617,
+   "key": false
+  },
+  {
+   "text": "formula,",
+   "line": 4,
+   "start": 25.617,
+   "end": 26.205,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 26.205,
+   "end": 26.449,
+   "key": false
+  },
+  {
+   "text": "threw",
+   "line": 4,
+   "start": 26.449,
+   "end": 26.792,
+   "key": false
+  },
+  {
+   "text": "them",
+   "line": 4,
+   "start": 26.792,
+   "end": 27.086,
+   "key": false
+  },
+  {
+   "text": "across",
+   "line": 4,
+   "start": 27.086,
+   "end": 27.478,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 27.478,
+   "end": 27.722,
+   "key": false
+  },
+  {
+   "text": "battlefield.",
+   "line": 4,
+   "start": 27.722,
+   "end": 28.359,
+   "key": false
+  },
+  {
+   "text": "Wherever",
+   "line": 5,
+   "start": 28.909,
+   "end": 29.405,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 29.405,
+   "end": 29.553,
+   "key": false
+  },
+  {
+   "text": "marked",
+   "line": 5,
+   "start": 29.553,
+   "end": 29.95,
+   "key": false
+  },
+  {
+   "text": "kunai",
+   "line": 5,
+   "start": 29.95,
+   "end": 30.297,
+   "key": false
+  },
+  {
+   "text": "landed,",
+   "line": 5,
+   "start": 30.297,
+   "end": 30.842,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 5,
+   "start": 30.842,
+   "end": 31.04,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 5,
+   "start": 31.04,
+   "end": 31.387,
+   "key": false
+  },
+  {
+   "text": "appear",
+   "line": 5,
+   "start": 31.387,
+   "end": 31.784,
+   "key": true
+  },
+  {
+   "text": "in",
+   "line": 5,
+   "start": 31.784,
+   "end": 31.982,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 31.982,
+   "end": 32.131,
+   "key": false
+  },
+  {
+   "text": "flash.",
+   "line": 5,
+   "start": 32.131,
+   "end": 32.478,
+   "key": false
+  },
+  {
+   "text": "He",
+   "line": 6,
+   "start": 33.028,
+   "end": 33.221,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 6,
+   "start": 33.221,
+   "end": 33.56,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 6,
+   "start": 33.56,
+   "end": 33.85,
+   "key": false
+  },
+  {
+   "text": "mark",
+   "line": 6,
+   "start": 33.85,
+   "end": 34.141,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 6,
+   "start": 34.141,
+   "end": 34.334,
+   "key": false
+  },
+  {
+   "text": "enemy",
+   "line": 6,
+   "start": 34.334,
+   "end": 34.673,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 6,
+   "start": 34.673,
+   "end": 34.963,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 34.963,
+   "end": 35.108,
+   "key": false
+  },
+  {
+   "text": "single",
+   "line": 6,
+   "start": 35.108,
+   "end": 35.495,
+   "key": false
+  },
+  {
+   "text": "touch,",
+   "line": 6,
+   "start": 35.495,
+   "end": 35.979,
+   "key": true
+  },
+  {
+   "text": "then",
+   "line": 6,
+   "start": 35.979,
+   "end": 36.269,
+   "key": false
+  },
+  {
+   "text": "teleport",
+   "line": 6,
+   "start": 36.269,
+   "end": 36.753,
+   "key": false
+  },
+  {
+   "text": "back",
+   "line": 6,
+   "start": 36.753,
+   "end": 37.043,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 37.043,
+   "end": 37.237,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 6,
+   "start": 37.237,
+   "end": 37.527,
+   "key": false
+  },
+  {
+   "text": "mark",
+   "line": 6,
+   "start": 37.527,
+   "end": 37.817,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 6,
+   "start": 37.817,
+   "end": 38.059,
+   "key": false
+  },
+  {
+   "text": "strike.",
+   "line": 6,
+   "start": 38.059,
+   "end": 38.446,
+   "key": false
+  },
+  {
+   "text": "His",
+   "line": 7,
+   "start": 38.996,
+   "end": 39.252,
+   "key": false
+  },
+  {
+   "text": "incredible",
+   "line": 7,
+   "start": 39.252,
+   "end": 39.868,
+   "key": false
+  },
+  {
+   "text": "speed",
+   "line": 7,
+   "start": 39.868,
+   "end": 40.227,
+   "key": false
+  },
+  {
+   "text": "earned",
+   "line": 7,
+   "start": 40.227,
+   "end": 40.637,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 7,
+   "start": 40.637,
+   "end": 40.893,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 40.893,
+   "end": 41.15,
+   "key": false
+  },
+  {
+   "text": "name",
+   "line": 7,
+   "start": 41.15,
+   "end": 41.457,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 41.457,
+   "end": 41.714,
+   "key": false
+  },
+  {
+   "text": "Yellow",
+   "line": 7,
+   "start": 41.714,
+   "end": 42.124,
+   "key": false
+  },
+  {
+   "text": "Flash",
+   "line": 7,
+   "start": 42.124,
+   "end": 42.483,
+   "key": true
+  },
+  {
+   "text": "of",
+   "line": 7,
+   "start": 42.483,
+   "end": 42.688,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 42.688,
+   "end": 42.944,
+   "key": false
+  },
+  {
+   "text": "Leaf.",
+   "line": 7,
+   "start": 42.944,
+   "end": 43.252,
+   "key": false
+  },
+  {
+   "text": "During",
+   "line": 8,
+   "start": 43.802,
+   "end": 44.196,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 44.196,
+   "end": 44.442,
+   "key": false
+  },
+  {
+   "text": "Third",
+   "line": 8,
+   "start": 44.442,
+   "end": 44.787,
+   "key": false
+  },
+  {
+   "text": "Shinobi",
+   "line": 8,
+   "start": 44.787,
+   "end": 45.23,
+   "key": false
+  },
+  {
+   "text": "World",
+   "line": 8,
+   "start": 45.23,
+   "end": 45.574,
+   "key": false
+  },
+  {
+   "text": "War,",
+   "line": 8,
+   "start": 45.574,
+   "end": 45.968,
+   "key": false
+  },
+  {
+   "text": "enemy",
+   "line": 8,
+   "start": 45.968,
+   "end": 46.313,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 8,
+   "start": 46.313,
+   "end": 46.657,
+   "key": false
+  },
+  {
+   "text": "were",
+   "line": 8,
+   "start": 46.657,
+   "end": 46.953,
+   "key": false
+  },
+  {
+   "text": "warned",
+   "line": 8,
+   "start": 46.953,
+   "end": 47.346,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 8,
+   "start": 47.346,
+   "end": 47.543,
+   "key": false
+  },
+  {
+   "text": "flee",
+   "line": 8,
+   "start": 47.543,
+   "end": 47.839,
+   "key": true
+  },
+  {
+   "text": "if",
+   "line": 8,
+   "start": 47.839,
+   "end": 48.036,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 8,
+   "start": 48.036,
+   "end": 48.331,
+   "key": false
+  },
+  {
+   "text": "encountered",
+   "line": 8,
+   "start": 48.331,
+   "end": 48.971,
+   "key": false
+  },
+  {
+   "text": "him.",
+   "line": 8,
+   "start": 48.971,
+   "end": 49.217,
+   "key": false
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 49.767,
+   "end": 50.192,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 50.192,
+   "end": 50.428,
+   "key": false
+  },
+  {
+   "text": "Eight",
+   "line": 9,
+   "start": 50.428,
+   "end": 50.759,
+   "key": true
+  },
+  {
+   "text": "Gates,",
+   "line": 9,
+   "start": 50.759,
+   "end": 51.232,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 51.232,
+   "end": 51.468,
+   "key": false
+  },
+  {
+   "text": "technique",
+   "line": 9,
+   "start": 51.468,
+   "end": 51.988,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 9,
+   "start": 51.988,
+   "end": 52.271,
+   "key": false
+  },
+  {
+   "text": "lets",
+   "line": 9,
+   "start": 52.271,
+   "end": 52.555,
+   "key": false
+  },
+  {
+   "text": "Guy",
+   "line": 9,
+   "start": 52.555,
+   "end": 52.791,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 9,
+   "start": 52.791,
+   "end": 53.027,
+   "key": false
+  },
+  {
+   "text": "Lee",
+   "line": 9,
+   "start": 53.027,
+   "end": 53.264,
+   "key": false
+  },
+  {
+   "text": "push",
+   "line": 9,
+   "start": 53.264,
+   "end": 53.547,
+   "key": false
+  },
+  {
+   "text": "past",
+   "line": 9,
+   "start": 53.547,
+   "end": 53.831,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 9,
+   "start": 53.831,
+   "end": 54.161,
+   "key": false
+  },
+  {
+   "text": "body's",
+   "line": 9,
+   "start": 54.161,
+   "end": 54.492,
+   "key": false
+  },
+  {
+   "text": "limits.",
+   "line": 9,
+   "start": 54.492,
+   "end": 54.87,
+   "key": true
+  }
+ ]
+}

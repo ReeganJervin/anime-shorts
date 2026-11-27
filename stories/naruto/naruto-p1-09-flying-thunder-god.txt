@@ -1,0 +1,59 @@
+# ============================================================
+#  Naruto Phase 1, Episode 9: Flying Thunder God, Minato's Instant Teleport   (~57 s, vertical, manga style)
+#  Appear anywhere -> Second Hokage's space-time jutsu -> the formula -> teleport to the mark -> marked kunai
+#  -> marking enemies by touch -> Yellow Flash of the Leaf -> "flee if you meet him".
+#  Follows P1-8 (ends "Next: the Flying Thunder God, the jutsu behind Minato's legendary speed."); ends by teasing P1-10 (Eight Gates).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-p1-09-flying-thunder-god.txt
+#    Watch it:            preview.bat stories\naruto\naruto-p1-09-flying-thunder-god.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-p1-09-flying-thunder-god.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-p1-09-flying-thunder-god.txt --no-video
+# ============================================================
+
+title: Flying Thunder God, Minato's Instant Teleport
+anime: Naruto
+scenes: naruto-p1-09-flying-thunder-god
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "teleport" in line 4
+cover text: "Anywhere in an *instant*"
+
+# Confirmed script (the user's corrected version, word for word; keywords in *asterisks*).
+script:
+Minato Namikaze could appear anywhere on the battlefield in an *instant.*
+His secret was the *Flying* Thunder God, a space-time jutsu created by the *Second* Hokage.
+First, the user places a special *formula* on an object, a surface, or even a *person.*
+Then they can *teleport* directly to that mark instantly, faster than the eye can *follow.*
+Minato Namikaze carried *three-pronged* kunai marked with the formula, and threw them across the battlefield.
+Wherever a marked kunai landed, he could *appear* in a flash.
+He could even mark an enemy with a single *touch,* then teleport back to that mark and strike.
+His incredible speed earned him the name the Yellow *Flash* of the Leaf.
+During the Third Shinobi World War, enemy ninja were warned to *flee* if they encountered him.
+Next: the *Eight* Gates, the technique that lets Might Guy and Rock Lee push past their body's *limits.*
+
+youtube title: Flying Thunder God: Minato's Instant Teleport ⚡ Naruto Explained #shorts
+
+youtube description:
+Flying Thunder God explained: the Second Hokage's space-time jutsu, how the formula marks an object, a surface or a person, how Minato teleports to the mark with his three-pronged kunai, and why he became the Yellow Flash of the Leaf.
+
+Next: the Eight Gates, the technique that lets Guy and Lee push past their body's limits.
+
+Follow {handle} for more Naruto powers, explained one move at a time.
+
+#naruto #minato #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, flying thunder god, hiraishin, minato, yellow flash, fourth hokage, tobirama, space time ninjutsu, teleport jutsu, naruto explained, anime explained, anime shorts
+
+instagram caption:
+Anywhere in an instant. ⚡
+
+How Minato's Flying Thunder God works, explained. Next: the Eight Gates.
+
+Follow {handle} for more Naruto powers, explained.
+
+instagram hashtags: #naruto #minato #flyingthundergod #anime #animeexplained

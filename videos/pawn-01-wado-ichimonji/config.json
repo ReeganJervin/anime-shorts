@@ -1,0 +1,29 @@
+{
+  "title": "What's Zoro's Sword Worth?",
+  "style": "anime",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "bm_george",
+    "speed": 1
+  },
+  "music": {
+    "volume": 0.55,
+    "duck": 0.55,
+    "start": 0,
+    "track": "music/ambient/repair-shop-bed.wav"
+  },
+  "dialoguePause": 0.3,
+  "cast": {
+    "Owner": {
+      "provider": "kokoro",
+      "voice": "bm_lewis",
+      "speed": 1
+    },
+    "Jack": {
+      "provider": "kokoro",
+      "voice": "am_onyx",
+      "speed": 1
+    }
+  }
+}

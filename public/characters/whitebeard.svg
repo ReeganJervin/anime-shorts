@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Edward Newgate (Whitebeard) (One Piece). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="whitebeard">
+  <title>Edward Newgate (Whitebeard)</title>
+  <g inkscape:groupmode="layer" inkscape:label="Coat (part 1)" id="layer-coat-part-1" data-group="coat#1">
+    <g inkscape:groupmode="layer" inkscape:label="coat=true" id="layer-coat-part-1--coat-true" data-combo="[{&quot;coat&quot;:true}]">
+      <g id="wb-coat-back"><path d="M 40 270
+                  C -10 390 -50 560 -20 750
+                  L 620 750
+                  C 650 560 610 390 560 270
+                  C 500 290 400 260 300 260
+                  C 200 260 100 290 40 270 Z" fill="#96a0b0" stroke="#111111" stroke-width="7"></path><path d="M 55 275
+                  C 10 380 -20 540 10 740
+                  L 590 740
+                  C 620 540 590 380 545 275
+                  C 480 290 390 270 300 270
+                  C 210 270 120 290 55 275 Z" fill="#cbd2dc" stroke="#111111" stroke-width="6"></path><path d="M 75 280
+                  C 35 380 10 530 35 730
+                  L 565 730
+                  C 590 530 565 380 525 280
+                  C 460 295 380 275 300 275
+                  C 220 275 140 295 75 280 Z" fill="#fcfdfe" stroke="#111111" stroke-width="5"></path><path d="M 170 240 C 150 160 160 120 180 90 L 220 140 L 220 220 Z" fill="#1a2238" stroke="#111111" stroke-width="6"></path><path d="M 430 240 C 450 160 440 120 420 90 L 380 140 L 380 220 Z" fill="#1a2238" stroke="#111111" stroke-width="6"></path></g>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="coat=false" id="layer-coat-part-1--coat-false" data-combo="[{&quot;coat&quot;:false}]" style="display:none">
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Body" id="layer-body">
+    <g id="wb-body"><path d="M 140 320
+               C 150 200 200 170 300 170
+               C 400 170 450 200 460 320
+               L 480 480
+               C 480 620 420 720 300 720
+               C 180 720 120 620 120 480 Z" fill="#edd1ba" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 220 230
+               L 300 280
+               L 380 230
+               L 360 210
+               L 240 210 Z" fill="#c79f82"></path><path d="M 270 235 L 290 270 L 310 270 L 330 235" stroke="#9c7358" stroke-width="4" fill="none"></path><path d="M 180 270 Q 240 290 285 282" stroke="#111111" stroke-width="6" stroke-linecap="round" fill="none"></path><path d="M 420 270 Q 360 290 315 282" stroke="#111111" stroke-width="6" stroke-linecap="round" fill="none"></path><path d="M 180 278 Q 240 298 285 288" stroke="#c79f82" stroke-width="8" stroke-linecap="round" fill="none"></path><path d="M 420 278 Q 360 298 315 288" stroke="#c79f82" stroke-width="8" stroke-linecap="round" fill="none"></path><path d="M 155 360
+               C 180 440 270 445 295 400
+               L 295 285
+               C 230 285 170 310 155 360 Z" fill="#edd1ba" stroke="#111111" stroke-width="6"></path><path d="M 445 360
+               C 420 440 330 445 305 400
+               L 305 285
+               C 370 285 430 310 445 360 Z" fill="#edd1ba" stroke="#111111" stroke-width="6"></path><path d="M 170 380 C 200 445 280 445 295 405" stroke="#9c7358" stroke-width="6" fill="none"></path><path d="M 430 380 C 400 445 320 445 305 405" stroke="#9c7358" stroke-width="6" fill="none"></path><line x1="300" y1="285" x2="300" y2="540" stroke="#111111" stroke-width="6" stroke-linecap="round"></line><path d="M 230 450 Q 300 470 370 450" stroke="#111111" stroke-width="5" fill="none"></path><path d="M 235 520 Q 300 540 365 520" stroke="#111111" stroke-width="5" fill="none"></path><path d="M 245 590 Q 300 610 355 590" stroke="#111111" stroke-width="5" fill="none"></path><path d="M 160 460 L 200 480 M 165 510 L 205 530 M 175 560 L 210 580" stroke="#111111" stroke-width="4" stroke-linecap="round"></path><path d="M 440 460 L 400 480 M 435 510 L 395 530 M 425 560 L 390 580" stroke="#111111" stroke-width="4" stroke-linecap="round"></path><path d="M 180 340 Q 280 415 390 485" stroke="#a6443c" stroke-width="16" stroke-linecap="round"></path><path d="M 180 340 Q 280 415 390 485" stroke="#6e2b25" stroke-width="8" stroke-linecap="round"></path><path d="M 410 330 Q 300 420 190 495" stroke="#a6443c" stroke-width="16" stroke-linecap="round"></path><path d="M 410 330 Q 300 420 190 495" stroke="#6e2b25" stroke-width="8" stroke-linecap="round"></path><line x1="210" y1="360" x2="225" y2="385" stroke="#111111" stroke-width="5" stroke-linecap="round"></line><line x1="250" y1="385" x2="265" y2="410" stroke="#111111" stroke-width="5" stroke-linecap="round"></line><line x1="335" y1="440" x2="350" y2="465" stroke="#111111" stroke-width="5" stroke-linecap="round"></line><line x1="370" y1="460" x2="385" y2="485" stroke="#111111" stroke-width="5" stroke-linecap="round"></line><line x1="380" y1="350" x2="365" y2="375" stroke="#111111" stroke-width="5" stroke-linecap="round"></line><line x1="345" y1="380" x2="330" y2="405" stroke="#111111" stroke-width="5" stroke-linecap="round"></line><line x1="255" y1="445" x2="240" y2="470" stroke="#111111" stroke-width="5" stroke-linecap="round"></line><line x1="220" y1="470" x2="205" y2="495" stroke="#111111" stroke-width="5" stroke-linecap="round"></line><path d="M 160 670 Q 300 705 440 670 L 445 725 Q 300 750 155 725 Z" fill="#201a24" stroke="#111111" stroke-width="7"></path><path d="M 175 682 Q 300 715 425 682" stroke="#f5c538" stroke-width="5" fill="none"></path><circle cx="300" cy="698" r="16" fill="#f5c538" stroke="#111111" stroke-width="4"></circle><circle cx="300" cy="698" r="8" fill="#ab7a16"></circle></g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Pose" id="layer-pose" data-group="pose#1">
+    <g inkscape:groupmode="layer" inkscape:label="pose=stand|hold-weapon" id="layer-pose--pose-stand-hold-weapon" data-combo="[{&quot;pose&quot;:&quot;stand&quot;},{&quot;pose&quot;:&quot;hold-weapon&quot;}]">
+      <g id="wb-arms"><path d="M 450 310
+               C 540 330 580 430 550 540
+               C 520 630 470 650 430 630
+               L 410 530" fill="#edd1ba" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 470 390 C 510 420 530 470 510 510" stroke="#9c7358" stroke-width="6" fill="none"></path><rect x="425" y="570" width="100" height="40" rx="8" fill="#242129" stroke="#111111" stroke-width="6" transform="rotate(15 475 590)"></rect><g id="wb-normal-right-arm"><path d="M 150 310
+                   C 60 330 20 430 50 540
+                   C 80 630 130 650 170 630
+                   L 190 530" fill="#edd1ba" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 130 390 C 90 420 70 470 90 510" stroke="#9c7358" stroke-width="6" fill="none"></path><rect x="75" y="570" width="100" height="40" rx="8" fill="#242129" stroke="#111111" stroke-width="6" transform="rotate(-15 125 590)"></rect></g></g>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="pose=punch" id="layer-pose--pose-punch" data-combo="[{&quot;pose&quot;:&quot;punch&quot;}]" style="display:none">
+      <g id="wb-arms"><path d="M 450 310
+               C 540 330 580 430 550 540
+               C 520 630 470 650 430 630
+               L 410 530" fill="#edd1ba" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 470 390 C 510 420 530 470 510 510" stroke="#9c7358" stroke-width="6" fill="none"></path><rect x="425" y="570" width="100" height="40" rx="8" fill="#242129" stroke="#111111" stroke-width="6" transform="rotate(15 475 590)"></rect><g id="wb-punch-arm"><path d="M 150 300
+                   C 80 270 20 320 30 420
+                   C 40 480 100 520 150 470 Z" fill="#edd1ba" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 50 420
+                   C 30 380 -20 380 -80 420
+                   C -110 460 -95 530 -30 545
+                   C 35 555 70 490 50 420 Z" fill="#edd1ba" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 30 450 Q -20 440 -50 470" fill="none" stroke="#9c7358" stroke-width="5" stroke-linecap="round"></path><g transform="translate(-65 470) rotate(-25)"><rect x="-20" y="-35" width="40" height="70" rx="6" fill="#201f26" stroke="#111111" stroke-width="5"></rect><rect x="-8" y="-25" width="16" height="14" rx="3" fill="#f5c538" stroke="#111111" stroke-width="3"></rect><rect x="-8" y="10" width="16" height="14" rx="3" fill="#f5c538" stroke="#111111" stroke-width="3"></rect></g><g transform="translate(-85 465)"><path d="M -40 -35
+                     C -10 -60 40 -55 65 -30
+                     C 85 -5 80 45 55 65
+                     C 25 80 -25 75 -50 50
+                     C -75 25 -70 -10 -40 -35 Z" fill="#edd1ba" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M -30 -20 Q 0 -40 30 -25 Q 55 -35 70 -10" stroke="#111111" stroke-width="7" fill="none" stroke-linecap="round"></path><path d="M -25 0 L 15 5 M -15 25 L 25 30 M 0 48 L 35 50" stroke="#111111" stroke-width="5" stroke-linecap="round"></path><path d="M -35 -20 C -55 0 -45 35 -15 45 C 5 45 10 30 -5 15 Z" fill="#c79f82" stroke="#111111" stroke-width="6"></path></g></g></g>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Coat (part 2)" id="layer-coat-part-2" data-group="coat#2">
+    <g inkscape:groupmode="layer" inkscape:label="coat=true" id="layer-coat-part-2--coat-true" data-combo="[{&quot;coat&quot;:true}]">
+      <g id="wb-coat-front"><g transform="translate(60 260) rotate(-18)"><rect x="-55" y="-22" width="110" height="44" rx="12" fill="#f5c538" stroke="#111111" stroke-width="6"></rect><rect x="-45" y="-14" width="90" height="28" rx="6" fill="#ffea85" opacity="0.6"></rect><line x1="-45" y1="22" x2="-40" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="-30" y1="22" x2="-25" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="-15" y1="22" x2="-10" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="0" y1="22" x2="5" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="15" y1="22" x2="20" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="30" y1="22" x2="35" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="45" y1="22" x2="50" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="-45" y1="22" x2="-40" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="-30" y1="22" x2="-25" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="-15" y1="22" x2="-10" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="0" y1="22" x2="5" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="15" y1="22" x2="20" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="30" y1="22" x2="35" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="45" y1="22" x2="50" y2="65" stroke="#ab7a16" stroke-width="2"></line></g><g transform="translate(540 260) rotate(18)"><rect x="-55" y="-22" width="110" height="44" rx="12" fill="#f5c538" stroke="#111111" stroke-width="6"></rect><rect x="-45" y="-14" width="90" height="28" rx="6" fill="#ffea85" opacity="0.6"></rect><line x1="-45" y1="22" x2="-50" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="-30" y1="22" x2="-35" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="-15" y1="22" x2="-20" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="0" y1="22" x2="-5" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="15" y1="22" x2="10" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="30" y1="22" x2="25" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="45" y1="22" x2="40" y2="65" stroke="#f5c538" stroke-width="5" stroke-linecap="round"></line><line x1="-45" y1="22" x2="-50" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="-30" y1="22" x2="-35" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="-15" y1="22" x2="-20" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="0" y1="22" x2="-5" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="15" y1="22" x2="10" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="30" y1="22" x2="25" y2="65" stroke="#ab7a16" stroke-width="2"></line><line x1="45" y1="22" x2="40" y2="65" stroke="#ab7a16" stroke-width="2"></line></g><path d="M 120 270 L 150 480 L 180 480 L 160 270 Z" fill="#1a2238" stroke="#111111" stroke-width="5"></path><path d="M 480 270 L 450 480 L 420 480 L 440 270 Z" fill="#1a2238" stroke="#111111" stroke-width="5"></path><g><circle cx="145" cy="320" r="10" fill="#f5c538" stroke="#111111" stroke-width="3"></circle><circle cx="455" cy="320" r="10" fill="#f5c538" stroke="#111111" stroke-width="3"></circle></g><g><circle cx="145" cy="380" r="10" fill="#f5c538" stroke="#111111" stroke-width="3"></circle><circle cx="455" cy="380" r="10" fill="#f5c538" stroke="#111111" stroke-width="3"></circle></g><g><circle cx="145" cy="440" r="10" fill="#f5c538" stroke="#111111" stroke-width="3"></circle><circle cx="455" cy="440" r="10" fill="#f5c538" stroke="#111111" stroke-width="3"></circle></g></g>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="coat=false" id="layer-coat-part-2--coat-false" data-combo="[{&quot;coat&quot;:false}]" style="display:none">
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Bandana" id="layer-bandana" data-group="bandana#1">
+    <g inkscape:groupmode="layer" inkscape:label="bandana=true" id="layer-bandana--bandana-true" data-combo="[{&quot;bandana&quot;:true}]">
+      <g id="wb-head-group"><path d="M 210 150
+               C 200 80 230 15 300 10
+               C 370 15 400 80 390 150
+               C 390 220 380 260 300 270
+               C 220 260 210 220 210 150 Z" fill="#edd1ba" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 230 200
+               L 245 240
+               C 260 260 280 270 300 270
+               C 320 270 340 260 355 240
+               L 370 200" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round"></path><path d="M 295 255 Q 300 264 305 255" stroke="#111111" stroke-width="5" stroke-linecap="round" fill="none"></path><g id="wb-bandana"><path d="M 195 130
+                   C 200 25 240 0 300 0
+                   C 360 0 400 25 405 130
+                   C 375 145 340 150 300 150
+                   C 260 150 225 145 195 130 Z" fill="#18191f" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 196 122 Q 300 142 404 122 L 406 138 Q 300 158 194 138 Z" fill="#242630" stroke="#111111" stroke-width="5"></path><path d="M 220 70 Q 300 45 380 70" stroke="#313442" stroke-width="6" stroke-linecap="round" fill="none"></path><path d="M 230 100 Q 300 80 370 100" stroke="#313442" stroke-width="5" stroke-linecap="round" fill="none"></path><path d="M 198 120
+                   C 170 140 150 180 140 230
+                   C 155 220 175 180 185 150 Z" fill="#18191f" stroke="#111111" stroke-width="6"></path></g><g id="wb-face-features"><path d="M 225 135 L 285 148" stroke="#111111" stroke-width="10" stroke-linecap="round"></path><path d="M 375 135 L 315 148" stroke="#111111" stroke-width="10" stroke-linecap="round"></path><path d="M 292 130 L 295 148 M 305 130 L 302 148" stroke="#111111" stroke-width="4" stroke-linecap="round"></path><path d="M 285 125 Q 300 120 315 125" stroke="#111111" stroke-width="4" fill="none"></path><g id="eye-left"><ellipse cx="258" cy="160" rx="16" ry="11" fill="#ffffff" stroke="#111111" stroke-width="5"></ellipse><circle cx="260" cy="160" r="7" fill="#ab7a16"></circle><circle cx="260" cy="160" r="4" fill="#111111"></circle><circle cx="258" cy="158" r="2" fill="#ffffff"></circle><path d="M 245 174 Q 260 178 275 174" stroke="#111111" stroke-width="4" fill="none"></path></g><g id="eye-right"><ellipse cx="342" cy="160" rx="16" ry="11" fill="#ffffff" stroke="#111111" stroke-width="5"></ellipse><circle cx="340" cy="160" r="7" fill="#ab7a16"></circle><circle cx="340" cy="160" r="4" fill="#111111"></circle><circle cx="338" cy="158" r="2" fill="#ffffff"></circle><path d="M 325 174 Q 340 178 355 174" stroke="#111111" stroke-width="4" fill="none"></path></g><path d="M 240 122 L 250 152" stroke="#a6443c" stroke-width="5" stroke-linecap="round"></path><path d="M 300 145
+                 L 290 190
+                 L 310 190" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M 282 190 Q 300 196 318 190" stroke="#111111" stroke-width="5" fill="none"></path><path d="M 270 185 C 260 205 260 220 270 235" stroke="#9c7358" stroke-width="4" fill="none" stroke-linecap="round"></path><path d="M 330 185 C 340 205 340 220 330 235" stroke="#9c7358" stroke-width="4" fill="none" stroke-linecap="round"></path><path d="M 265 225 Q 300 232 335 225" stroke="#111111" stroke-width="7" stroke-linecap="round" fill="none"></path></g><g id="wb-crescent-mustache"><path d="M 300 206
+                 C 230 204 150 190 70 135
+                 C 50 120 25 88 18 52
+                 C 32 78 70 125 130 162
+                 C 195 200 260 216 300 216
+                 C 340 216 405 200 470 162
+                 C 530 125 568 78 582 52
+                 C 575 88 550 120 530 135
+                 C 450 190 370 204 300 206 Z" fill="#c2cad6" stroke="#111111" stroke-width="9" stroke-linejoin="round"></path><path d="M 300 200
+                 C 230 198 150 184 75 130
+                 C 55 115 30 85 24 50
+                 C 36 74 72 120 132 156
+                 C 195 194 260 210 300 210
+                 C 340 210 405 194 468 156
+                 C 528 120 564 74 576 50
+                 C 570 85 545 115 525 130
+                 C 450 184 370 198 300 200 Z" fill="#ffffff" stroke="#111111" stroke-width="7" stroke-linejoin="round"></path><path d="M 35 68 C 80 120 160 170 300 178 C 440 170 520 120 565 68" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.8"></path><path d="M 85 132 C 170 182 240 198 300 199 C 360 198 430 182 515 132" fill="none" stroke="#e4e8ef" stroke-width="5"></path></g></g>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="bandana=false" id="layer-bandana--bandana-false" data-combo="[{&quot;bandana&quot;:false}]" style="display:none">
+      <g id="wb-head-group"><path d="M 210 150
+               C 200 80 230 15 300 10
+               C 370 15 400 80 390 150
+               C 390 220 380 260 300 270
+               C 220 260 210 220 210 150 Z" fill="#edd1ba" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path><path d="M 230 200
+               L 245 240
+               C 260 260 280 270 300 270
+               C 320 270 340 260 355 240
+               L 370 200" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round"></path><path d="M 295 255 Q 300 264 305 255" stroke="#111111" stroke-width="5" stroke-linecap="round" fill="none"></path><g id="wb-face-features"><path d="M 225 135 L 285 148" stroke="#111111" stroke-width="10" stroke-linecap="round"></path><path d="M 375 135 L 315 148" stroke="#111111" stroke-width="10" stroke-linecap="round"></path><path d="M 292 130 L 295 148 M 305 130 L 302 148" stroke="#111111" stroke-width="4" stroke-linecap="round"></path><path d="M 285 125 Q 300 120 315 125" stroke="#111111" stroke-width="4" fill="none"></path><g id="eye-left"><ellipse cx="258" cy="160" rx="16" ry="11" fill="#ffffff" stroke="#111111" stroke-width="5"></ellipse><circle cx="260" cy="160" r="7" fill="#ab7a16"></circle><circle cx="260" cy="160" r="4" fill="#111111"></circle><circle cx="258" cy="158" r="2" fill="#ffffff"></circle><path d="M 245 174 Q 260 178 275 174" stroke="#111111" stroke-width="4" fill="none"></path></g><g id="eye-right"><ellipse cx="342" cy="160" rx="16" ry="11" fill="#ffffff" stroke="#111111" stroke-width="5"></ellipse><circle cx="340" cy="160" r="7" fill="#ab7a16"></circle><circle cx="340" cy="160" r="4" fill="#111111"></circle><circle cx="338" cy="158" r="2" fill="#ffffff"></circle><path d="M 325 174 Q 340 178 355 174" stroke="#111111" stroke-width="4" fill="none"></path></g><path d="M 240 122 L 250 152" stroke="#a6443c" stroke-width="5" stroke-linecap="round"></path><path d="M 300 145
+                 L 290 190
+                 L 310 190" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M 282 190 Q 300 196 318 190" stroke="#111111" stroke-width="5" fill="none"></path><path d="M 270 185 C 260 205 260 220 270 235" stroke="#9c7358" stroke-width="4" fill="none" stroke-linecap="round"></path><path d="M 330 185 C 340 205 340 220 330 235" stroke="#9c7358" stroke-width="4" fill="none" stroke-linecap="round"></path><path d="M 265 225 Q 300 232 335 225" stroke="#111111" stroke-width="7" stroke-linecap="round" fill="none"></path></g><g id="wb-crescent-mustache"><path d="M 300 206
+                 C 230 204 150 190 70 135
+                 C 50 120 25 88 18 52
+                 C 32 78 70 125 130 162
+                 C 195 200 260 216 300 216
+                 C 340 216 405 200 470 162
+                 C 530 125 568 78 582 52
+                 C 575 88 550 120 530 135
+                 C 450 190 370 204 300 206 Z" fill="#c2cad6" stroke="#111111" stroke-width="9" stroke-linejoin="round"></path><path d="M 300 200
+                 C 230 198 150 184 75 130
+                 C 55 115 30 85 24 50
+                 C 36 74 72 120 132 156
+                 C 195 194 260 210 300 210
+                 C 340 210 405 194 468 156
+                 C 528 120 564 74 576 50
+                 C 570 85 545 115 525 130
+                 C 450 184 370 198 300 200 Z" fill="#ffffff" stroke="#111111" stroke-width="7" stroke-linejoin="round"></path><path d="M 35 68 C 80 120 160 170 300 178 C 440 170 520 120 565 68" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.8"></path><path d="M 85 132 C 170 182 240 198 300 199 C 360 198 430 182 515 132" fill="none" stroke="#e4e8ef" stroke-width="5"></path></g></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "title": "Devil Fruits Explained: All 3 Types",
+  "style": "manga",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "QEj0heL4nQHjaGrihlr0",
+    "modelId": "eleven_v4",
+    "feel": "intense",
+    "speed": 1
+  },
+  "music": {
+    "volume": 0.5,
+    "duck": 0.4,
+    "start": 0,
+    "track": "music/action/battle-drums-action.mp3"
+  }
+}

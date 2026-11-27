@@ -1,0 +1,16 @@
+{
+  "title": "Magu Magu no Mi Explained",
+  "style": "manga",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "bm_george",
+    "speed": 1.1
+  },
+  "music": {
+    "volume": 0.5,
+    "duck": 0.4,
+    "start": 0,
+    "track": "music/action/battle-drums-action.mp3"
+  }
+}

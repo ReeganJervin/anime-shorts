@@ -1,0 +1,70 @@
+# ============================================================
+#  One Piece: Luffy's Gears   (~45 s, vertical, manga style)
+#  Overview of all four Gears, to set up one video per Gear later.
+#  Hook -> four Gears -> Gear Second (blood, speed) -> Gear Third (bone, giant fist) -> Gear Fourth (muscle + Haki,
+#  Boundman / Tankman / Snakeman) -> Gear Fifth (awakening, Hito Hito no Mi, Model: Nika) -> cartoon freedom -> question.
+#  Fact-check: Gear Second pumps his blood faster for speed and power. Gear Third blows air into his bones to make
+#  giant limbs. Gear Fourth inflates his muscles and coats them in Armament Haki; its forms are Boundman, Tankman
+#  and Snakeman. Gear Fifth is the awakening of his Devil Fruit, whose true name is the Hito Hito no Mi, Model: Nika
+#  (the World Government called it the Gomu Gomu no Mi); it lets him fight like a cartoon.
+#  SPOILERS: Gear Fifth and the fruit's true identity (Wano arc). The description warns viewers.
+#  Follow-ups: Gear Second, Gear Third, Gear Fourth (all three forms), Gear Fifth (the power of Nika).
+#
+#  Narrator: ElevenLabs "steven" on v4. Feel: intense. Music: action (Battle Drums Action).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\one-piece\op-luffy-gears.txt
+#    Watch it:            preview.bat stories\one-piece\op-luffy-gears.txt
+#    Make everything:     make-video.bat stories\one-piece\op-luffy-gears.txt
+#    Only covers + text:  make-video.bat stories\one-piece\op-luffy-gears.txt --no-video
+# ============================================================
+
+title: Luffy's Gears Explained
+anime: One Piece
+scenes: op-luffy-gears
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: action
+cover: "called" in line 2
+cover text: "ALL OF LUFFY'S *GEARS*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+What happens when a rubber man pushes his powers beyond their *limits?*
+In *One Piece,* Monkey D. Luffy created four incredible transformations called *Gears.*
+*Gear Second* speeds up his blood flow, giving him incredible *speed* and *strength.*
+*Gear Third* inflates his bones, creating gigantic fists capable of devastating *attacks.*
+*Gear Fourth* combines muscle inflation with *Haki,* unlocking three forms: *Boundman,* *Tankman,* and *Snakeman.*
+But his greatest transformation is *Gear Fifth.*
+His Devil Fruit *awakens,* revealing its true identity: the *Hito Hito no Mi, Model: Nika,* the Human-Human *Fruit.*
+Now, Monkey D. Luffy can fight with incredible *freedom,* turning battles into something straight out of a *cartoon.*
+Four *Gears.* Four different ways to *fight.*
+But which Gear is the *strongest?*
+
+youtube title: Luffy's All Gears Explained: Gear 2 to Gear 5 🔥 One Piece #shorts
+
+youtube description:
+⚠️ Spoilers: Gear Fifth and the true name of Luffy's Devil Fruit.
+
+What are Monkey D. Luffy's Gears in One Piece? Gear Second speeds up his blood flow for incredible speed and strength. Gear Third inflates his bones into gigantic fists. Gear Fourth combines muscle inflation with Armament Haki and has three forms: Boundman, Tankman and Snakeman. Gear Fifth is the awakening of his Devil Fruit, revealed to be the Hito Hito no Mi, Model: Nika, the Human-Human Fruit, letting him fight like a cartoon.
+
+Which Gear is the strongest? Tell us in the comments. One video for each Gear is coming next.
+
+Follow {handle} for more anime powers, explained.
+
+#onepiece #luffy #gear5 #nika #shorts
+
+{music credit}
+
+youtube tags: one piece, luffy, monkey d luffy, luffy gears, gear second, gear 2, gear third, gear 3, gear fourth, gear 4, boundman, tankman, snakeman, gear fifth, gear 5, nika, hito hito no mi, sun god nika, anime explained, anime shorts
+
+instagram caption:
+Four Gears. Four ways to fight. 🔥
+
+Which of Luffy's Gears is the strongest? 👇
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #onepiece #luffy #gear5 #nika #animeexplained

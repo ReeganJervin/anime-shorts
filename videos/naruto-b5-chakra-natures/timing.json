@@ -1,0 +1,865 @@
+{
+ "duration": 53.507,
+ "voiceKey": "b601ab74",
+ "lines": [
+  "Why can some ninja breathe fire, while others control water or lightning?",
+  "It's because of chakra nature.",
+  "Ninja can transform their chakra into five basic elements.",
+  "Fire, wind, lightning, earth, and water.",
+  "Most ninja have a natural affinity for one of these elements, but they can learn others through training.",
+  "To discover their affinity, they use special chakra paper, which reacts to their chakra.",
+  "Fire makes it burn. Wind splits it in two. Lightning makes it wrinkle. Earth makes it crumble. Water makes it damp.",
+  "Naruto's paper split cleanly in half. His natural affinity is wind.",
+  "Sasuke can use both Fire Release and Lightning Release. That's how he performs the Fireball Jutsu and the lightning-powered Chidori.",
+  "Next: which element beats which."
+ ],
+ "words": [
+  {
+   "text": "Why",
+   "line": 0,
+   "start": 0,
+   "end": 0.251,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 0,
+   "start": 0.251,
+   "end": 0.502,
+   "key": false
+  },
+  {
+   "text": "some",
+   "line": 0,
+   "start": 0.502,
+   "end": 0.803,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 0,
+   "start": 0.803,
+   "end": 1.155,
+   "key": false
+  },
+  {
+   "text": "breathe",
+   "line": 0,
+   "start": 1.155,
+   "end": 1.607,
+   "key": false
+  },
+  {
+   "text": "fire,",
+   "line": 0,
+   "start": 1.607,
+   "end": 2.058,
+   "key": true
+  },
+  {
+   "text": "while",
+   "line": 0,
+   "start": 2.058,
+   "end": 2.41,
+   "key": false
+  },
+  {
+   "text": "others",
+   "line": 0,
+   "start": 2.41,
+   "end": 2.812,
+   "key": false
+  },
+  {
+   "text": "control",
+   "line": 0,
+   "start": 2.812,
+   "end": 3.263,
+   "key": false
+  },
+  {
+   "text": "water",
+   "line": 0,
+   "start": 3.263,
+   "end": 3.615,
+   "key": true
+  },
+  {
+   "text": "or",
+   "line": 0,
+   "start": 3.615,
+   "end": 3.816,
+   "key": false
+  },
+  {
+   "text": "lightning?",
+   "line": 0,
+   "start": 3.816,
+   "end": 4.368,
+   "key": true
+  },
+  {
+   "text": "It's",
+   "line": 1,
+   "start": 4.918,
+   "end": 5.233,
+   "key": false
+  },
+  {
+   "text": "because",
+   "line": 1,
+   "start": 5.233,
+   "end": 5.801,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 1,
+   "start": 5.801,
+   "end": 6.053,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 1,
+   "start": 6.053,
+   "end": 6.558,
+   "key": true
+  },
+  {
+   "text": "nature.",
+   "line": 1,
+   "start": 6.558,
+   "end": 7.062,
+   "key": true
+  },
+  {
+   "text": "Ninja",
+   "line": 2,
+   "start": 7.612,
+   "end": 8.043,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 2,
+   "start": 8.043,
+   "end": 8.35,
+   "key": false
+  },
+  {
+   "text": "transform",
+   "line": 2,
+   "start": 8.35,
+   "end": 9.027,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 2,
+   "start": 9.027,
+   "end": 9.458,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 2,
+   "start": 9.458,
+   "end": 9.95,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 2,
+   "start": 9.95,
+   "end": 10.32,
+   "key": false
+  },
+  {
+   "text": "five",
+   "line": 2,
+   "start": 10.32,
+   "end": 10.689,
+   "key": false
+  },
+  {
+   "text": "basic",
+   "line": 2,
+   "start": 10.689,
+   "end": 11.12,
+   "key": false
+  },
+  {
+   "text": "elements.",
+   "line": 2,
+   "start": 11.12,
+   "end": 11.735,
+   "key": true
+  },
+  {
+   "text": "Fire,",
+   "line": 3,
+   "start": 12.285,
+   "end": 12.717,
+   "key": true
+  },
+  {
+   "text": "wind,",
+   "line": 3,
+   "start": 12.717,
+   "end": 13.149,
+   "key": true
+  },
+  {
+   "text": "lightning,",
+   "line": 3,
+   "start": 13.149,
+   "end": 13.822,
+   "key": true
+  },
+  {
+   "text": "earth,",
+   "line": 3,
+   "start": 13.822,
+   "end": 14.302,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 14.302,
+   "end": 14.542,
+   "key": false
+  },
+  {
+   "text": "water.",
+   "line": 3,
+   "start": 14.542,
+   "end": 14.878,
+   "key": true
+  },
+  {
+   "text": "Most",
+   "line": 4,
+   "start": 15.428,
+   "end": 15.724,
+   "key": false
+  },
+  {
+   "text": "ninja",
+   "line": 4,
+   "start": 15.724,
+   "end": 16.069,
+   "key": false
+  },
+  {
+   "text": "have",
+   "line": 4,
+   "start": 16.069,
+   "end": 16.365,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 16.365,
+   "end": 16.513,
+   "key": false
+  },
+  {
+   "text": "natural",
+   "line": 4,
+   "start": 16.513,
+   "end": 16.957,
+   "key": false
+  },
+  {
+   "text": "affinity",
+   "line": 4,
+   "start": 16.957,
+   "end": 17.45,
+   "key": true
+  },
+  {
+   "text": "for",
+   "line": 4,
+   "start": 17.45,
+   "end": 17.697,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 4,
+   "start": 17.697,
+   "end": 17.943,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 4,
+   "start": 17.943,
+   "end": 18.141,
+   "key": false
+  },
+  {
+   "text": "these",
+   "line": 4,
+   "start": 18.141,
+   "end": 18.486,
+   "key": false
+  },
+  {
+   "text": "elements,",
+   "line": 4,
+   "start": 18.486,
+   "end": 19.127,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 4,
+   "start": 19.127,
+   "end": 19.374,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 4,
+   "start": 19.374,
+   "end": 19.67,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 4,
+   "start": 19.67,
+   "end": 19.916,
+   "key": false
+  },
+  {
+   "text": "learn",
+   "line": 4,
+   "start": 19.916,
+   "end": 20.261,
+   "key": false
+  },
+  {
+   "text": "others",
+   "line": 4,
+   "start": 20.261,
+   "end": 20.656,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 4,
+   "start": 20.656,
+   "end": 21.1,
+   "key": false
+  },
+  {
+   "text": "training.",
+   "line": 4,
+   "start": 21.1,
+   "end": 21.593,
+   "key": true
+  },
+  {
+   "text": "To",
+   "line": 5,
+   "start": 22.143,
+   "end": 22.341,
+   "key": false
+  },
+  {
+   "text": "discover",
+   "line": 5,
+   "start": 22.341,
+   "end": 22.836,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 5,
+   "start": 22.836,
+   "end": 23.183,
+   "key": false
+  },
+  {
+   "text": "affinity,",
+   "line": 5,
+   "start": 23.183,
+   "end": 23.826,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 5,
+   "start": 23.826,
+   "end": 24.123,
+   "key": false
+  },
+  {
+   "text": "use",
+   "line": 5,
+   "start": 24.123,
+   "end": 24.371,
+   "key": false
+  },
+  {
+   "text": "special",
+   "line": 5,
+   "start": 24.371,
+   "end": 24.817,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 5,
+   "start": 24.817,
+   "end": 25.213,
+   "key": true
+  },
+  {
+   "text": "paper,",
+   "line": 5,
+   "start": 25.213,
+   "end": 25.708,
+   "key": true
+  },
+  {
+   "text": "which",
+   "line": 5,
+   "start": 25.708,
+   "end": 26.054,
+   "key": false
+  },
+  {
+   "text": "reacts",
+   "line": 5,
+   "start": 26.054,
+   "end": 26.45,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 5,
+   "start": 26.45,
+   "end": 26.648,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 5,
+   "start": 26.648,
+   "end": 26.995,
+   "key": false
+  },
+  {
+   "text": "chakra.",
+   "line": 5,
+   "start": 26.995,
+   "end": 27.391,
+   "key": false
+  },
+  {
+   "text": "Fire",
+   "line": 6,
+   "start": 27.941,
+   "end": 28.299,
+   "key": false
+  },
+  {
+   "text": "makes",
+   "line": 6,
+   "start": 28.299,
+   "end": 28.716,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 28.716,
+   "end": 28.954,
+   "key": false
+  },
+  {
+   "text": "burn.",
+   "line": 6,
+   "start": 28.954,
+   "end": 29.312,
+   "key": true
+  },
+  {
+   "text": "Wind",
+   "line": 6,
+   "start": 29.612,
+   "end": 29.993,
+   "key": false
+  },
+  {
+   "text": "splits",
+   "line": 6,
+   "start": 29.993,
+   "end": 30.5,
+   "key": true
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 30.5,
+   "end": 30.754,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 6,
+   "start": 30.754,
+   "end": 31.008,
+   "key": false
+  },
+  {
+   "text": "two.",
+   "line": 6,
+   "start": 31.008,
+   "end": 31.325,
+   "key": false
+  },
+  {
+   "text": "Lightning",
+   "line": 6,
+   "start": 31.625,
+   "end": 32.185,
+   "key": false
+  },
+  {
+   "text": "makes",
+   "line": 6,
+   "start": 32.185,
+   "end": 32.541,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 32.541,
+   "end": 32.744,
+   "key": false
+  },
+  {
+   "text": "wrinkle.",
+   "line": 6,
+   "start": 32.744,
+   "end": 33.202,
+   "key": true
+  },
+  {
+   "text": "Earth",
+   "line": 6,
+   "start": 33.502,
+   "end": 33.854,
+   "key": false
+  },
+  {
+   "text": "makes",
+   "line": 6,
+   "start": 33.854,
+   "end": 34.206,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 34.206,
+   "end": 34.407,
+   "key": false
+  },
+  {
+   "text": "crumble.",
+   "line": 6,
+   "start": 34.407,
+   "end": 34.86,
+   "key": true
+  },
+  {
+   "text": "Water",
+   "line": 6,
+   "start": 35.16,
+   "end": 35.549,
+   "key": false
+  },
+  {
+   "text": "makes",
+   "line": 6,
+   "start": 35.549,
+   "end": 35.938,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 35.938,
+   "end": 36.16,
+   "key": false
+  },
+  {
+   "text": "damp.",
+   "line": 6,
+   "start": 36.16,
+   "end": 36.493,
+   "key": true
+  },
+  {
+   "text": "Naruto's",
+   "line": 7,
+   "start": 37.043,
+   "end": 37.621,
+   "key": false
+  },
+  {
+   "text": "paper",
+   "line": 7,
+   "start": 37.621,
+   "end": 38.071,
+   "key": false
+  },
+  {
+   "text": "split",
+   "line": 7,
+   "start": 38.071,
+   "end": 38.521,
+   "key": false
+  },
+  {
+   "text": "cleanly",
+   "line": 7,
+   "start": 38.521,
+   "end": 39.099,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 7,
+   "start": 39.099,
+   "end": 39.356,
+   "key": false
+  },
+  {
+   "text": "half.",
+   "line": 7,
+   "start": 39.356,
+   "end": 39.742,
+   "key": false
+  },
+  {
+   "text": "His",
+   "line": 7,
+   "start": 40.042,
+   "end": 40.371,
+   "key": false
+  },
+  {
+   "text": "natural",
+   "line": 7,
+   "start": 40.371,
+   "end": 40.963,
+   "key": false
+  },
+  {
+   "text": "affinity",
+   "line": 7,
+   "start": 40.963,
+   "end": 41.621,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 7,
+   "start": 41.621,
+   "end": 41.884,
+   "key": false
+  },
+  {
+   "text": "wind.",
+   "line": 7,
+   "start": 41.884,
+   "end": 42.279,
+   "key": true
+  },
+  {
+   "text": "Sasuke",
+   "line": 8,
+   "start": 42.829,
+   "end": 43.247,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 8,
+   "start": 43.247,
+   "end": 43.509,
+   "key": false
+  },
+  {
+   "text": "use",
+   "line": 8,
+   "start": 43.509,
+   "end": 43.77,
+   "key": false
+  },
+  {
+   "text": "both",
+   "line": 8,
+   "start": 43.77,
+   "end": 44.084,
+   "key": false
+  },
+  {
+   "text": "Fire",
+   "line": 8,
+   "start": 44.084,
+   "end": 44.398,
+   "key": true
+  },
+  {
+   "text": "Release",
+   "line": 8,
+   "start": 44.398,
+   "end": 44.869,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 8,
+   "start": 44.869,
+   "end": 45.13,
+   "key": false
+  },
+  {
+   "text": "Lightning",
+   "line": 8,
+   "start": 45.13,
+   "end": 45.705,
+   "key": true
+  },
+  {
+   "text": "Release.",
+   "line": 8,
+   "start": 45.705,
+   "end": 46.176,
+   "key": false
+  },
+  {
+   "text": "That's",
+   "line": 8,
+   "start": 46.476,
+   "end": 46.833,
+   "key": false
+  },
+  {
+   "text": "how",
+   "line": 8,
+   "start": 46.833,
+   "end": 47.089,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 8,
+   "start": 47.089,
+   "end": 47.293,
+   "key": false
+  },
+  {
+   "text": "performs",
+   "line": 8,
+   "start": 47.293,
+   "end": 47.804,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 47.804,
+   "end": 48.059,
+   "key": false
+  },
+  {
+   "text": "Fireball",
+   "line": 8,
+   "start": 48.059,
+   "end": 48.569,
+   "key": false
+  },
+  {
+   "text": "Jutsu",
+   "line": 8,
+   "start": 48.569,
+   "end": 48.927,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 8,
+   "start": 48.927,
+   "end": 49.182,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 49.182,
+   "end": 49.437,
+   "key": false
+  },
+  {
+   "text": "lightning-powered",
+   "line": 8,
+   "start": 49.437,
+   "end": 50.356,
+   "key": false
+  },
+  {
+   "text": "Chidori.",
+   "line": 8,
+   "start": 50.356,
+   "end": 50.816,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 51.366,
+   "end": 51.814,
+   "key": false
+  },
+  {
+   "text": "which",
+   "line": 9,
+   "start": 51.814,
+   "end": 52.162,
+   "key": false
+  },
+  {
+   "text": "element",
+   "line": 9,
+   "start": 52.162,
+   "end": 52.61,
+   "key": false
+  },
+  {
+   "text": "beats",
+   "line": 9,
+   "start": 52.61,
+   "end": 52.959,
+   "key": true
+  },
+  {
+   "text": "which.",
+   "line": 9,
+   "start": 52.959,
+   "end": 53.307,
+   "key": false
+  }
+ ]
+}

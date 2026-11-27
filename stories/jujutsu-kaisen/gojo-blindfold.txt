@@ -1,0 +1,52 @@
+# ============================================================
+#  Jujutsu Kaisen: Why Gojo Covers His Eyes   (~27 s, vertical, manga style)
+#  Six Eyes -> sees every bit of cursed energy -> overload -> the blindfold dims it.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\jujutsu-kaisen\gojo-blindfold.txt
+#    Watch it:            preview.bat stories\jujutsu-kaisen\gojo-blindfold.txt
+#    Make everything:     make-video.bat stories\jujutsu-kaisen\gojo-blindfold.txt
+#    Only covers + text:  make-video.bat stories\jujutsu-kaisen\gojo-blindfold.txt --no-video
+# ============================================================
+
+title: Why Gojo Covers His Eyes
+anime: Jujutsu Kaisen
+scenes: gojo-blindfold
+style: manga
+voice: george
+speed: 1.0
+music: suspense
+cover: "Six" in line 2
+cover text: "Why *Gojo* covers his eyes"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+Why does *Satoru Gojo* cover his *eyes?*
+He was born with the *Six Eyes.*
+They see *every drop* of *cursed* energy around him.
+Every *flicker.* Every *thread.* All at *once.*
+That much information is *exhausting,* even for the *strongest.*
+So the *blindfold* *dims* the world.
+And he still sees right *through* it.
+
+youtube title: Why Gojo Covers His Eyes 👁️ Jujutsu Kaisen Explained #shorts
+
+youtube description:
+Why does Gojo Satoru wear a blindfold? The Six Eyes see every bit of cursed energy around him, all at once, and the blindfold turns the world down without blinding him.
+
+Follow {handle} for more anime powers, explained.
+
+#jujutsukaisen #gojo #anime #shorts
+
+{music credit}
+
+youtube tags: jujutsu kaisen, jjk, gojo, gojo satoru, six eyes, gojo blindfold, limitless, jujutsu kaisen explained, anime explained, anime shorts, manga
+
+instagram caption:
+Why does Gojo cover his eyes? 👁️
+
+The Six Eyes see everything, all at once. The blindfold just turns the volume down.
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #jujutsukaisen #gojo #gojosatoru #anime #animeexplained

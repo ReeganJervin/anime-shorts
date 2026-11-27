@@ -1,0 +1,314 @@
+# ============================================================
+#  HISSATSU ANIME: NARUTO SERIES PLAN
+#  8 basics + 30 Shorts in 3 phases + a "later" list. One power per video, one question per video.
+#  Status: [ ] planned   [s] script confirmed   [x] posted
+#  Each video goes through the normal steps: script confirm -> build -> story file -> make-video.bat
+# ============================================================
+
+RULES FOR EVERY NARUTO SHORT
+  - Hook in the first line: a question or claim a fan wants answered.
+  - 3 to 5 beats: what it is, how it works, the rule nobody notices, the cost or weakness.
+  - End on a payoff line that loops back to the hook.
+  - 25 to 40 seconds, about 6 to 8 script lines.
+  - Every fact gets checked against the manga/anime while writing the script.
+
+FORMATS (one per video)
+  HOW     "How does X actually work?"
+  WHY     "Why does X ...?"
+  COST    "The price of X"
+  FLAW    "X's hidden weakness"
+  VS      "X vs Y: which one wins?"  (most comments)
+
+PLAYLISTS
+  Naruto Basics (B1-B8, in order) · Naruto Powers Explained (all) · Sharingan & Eye Powers · Forbidden Jutsu · Power vs Power · Hidden Weaknesses
+
+
+============================================================
+PHASE 0: NARUTO BASICS (start here: a numbered beginner series, each one ends by teasing the next)
+Shown on the cover/title as "NARUTO BASICS #1, #2 ..."
+New characters: Naruto (narrator's "student"), Kakashi (teacher) for B4/B6
+============================================================
+
+[s] B1  What is chakra?   (built: stories/naruto/naruto-b1-chakra.txt)
+        Hook: "Every jutsu in Naruto runs on one thing."
+        Beats: physical energy (body) + spiritual energy (mind) -> mixed inside the body
+               -> flows through the chakra network and 361 chakra points -> run out and you collapse
+        Ends: "Next: how chakra turns into a jutsu."
+
+[s] B2  How chakra becomes a jutsu   (built: stories/naruto/naruto-b2-hand-signs.txt)
+        Hook: "Why do ninja make hand signs before every jutsu?"
+        Beats: mould chakra (mix the two energies) -> hand signs shape and direct it
+               -> the twelve signs come from the zodiac animals -> release: the jutsu
+        Ends: "Next: the three kinds of jutsu."
+
+[s] B3  The three kinds of jutsu   (built: stories/naruto/naruto-b3-jutsu-types.txt)
+        Hook: "Every attack in Naruto is one of three types."
+        Beats: Ninjutsu (chakra techniques) -> Genjutsu (illusions in the mind)
+               -> Taijutsu (pure body skill) -> Rock Lee can only use one
+        Ends: "Next: how ninja walk up walls."
+
+[s] B4  Chakra control: walking on walls and water   (built: stories/naruto/naruto-b4-chakra-control.txt)
+        Hook: "Ninja can walk up trees without using their hands. Here's how."
+        Beats: put just the right amount of chakra in your feet -> too little: you fall, too much: you blast off
+               -> water walking is harder because water keeps moving -> it trains chakra control
+        Ends: "Next: why every ninja has an element."
+
+[s] B5  The five chakra natures   (built: stories/naruto/naruto-b5-chakra-natures.txt)
+        Hook: "Every ninja is born with an element."
+        Beats: fire, wind, lightning, earth, water -> the chakra paper test (burns, cuts, wrinkles, crumbles, gets wet)
+               -> Naruto's paper split in two: wind
+        Ends: "Next: which element beats which."
+        Note: echoes Gon's water test (Hunter x Hunter video)
+
+[s] B6  Which element beats which   (built: stories/naruto/naruto-b6-element-cycle.txt)
+        Hook: "The five elements work like rock-paper-scissors."
+        Beats: fire > wind > lightning > earth > water > fire
+               -> stronger chakra can still win -> Kakashi uses all five
+        Ends: "Next: shape vs nature."
+
+[s] B7  Shape vs nature: the two ways to power up a jutsu   (built: stories/naruto/naruto-b7-shape-nature.txt)
+        Hook: "The Rasengan has no element. That's on purpose."
+        Beats: shape transformation = changing the form (spin, ball) -> nature transformation = adding an element
+               -> Rasengan = shape only -> Rasenshuriken = shape + wind
+        Ends: "Next: powers you can only be born with."
+
+[s] B8  Kekkei Genkai: powers you're born with   (built: stories/naruto/naruto-b8-kekkei-genkai.txt)
+        Hook: "Some jutsu can't be learned. You're born with them."
+        Beats: two natures mixed into a new one (wood, ice, lava) -> passed down in families
+               -> special eyes count too (Sharingan, Byakugan) -> that's where the real power starts
+        Ends: "Next: the Sharingan." (leads into Phase 1)
+
+
+============================================================
+PHASE 1: LAUNCH (the 10 most famous powers)
+New characters: Naruto, Sasuke, Kakashi, Itachi, Minato, Might Guy
+============================================================
+
+PUBLISHING ORDER (agreed 2026-11-12): Sharingan arc first (Basics #8 promises it), then a change of subject.
+  P1-1  What the Sharingan actually does          (plan #3)   [s] stories/naruto/naruto-p1-01-sharingan.txt
+  P1-2  The price of the Mangekyō Sharingan       (#6)   [s] stories/naruto/naruto-p1-02-mangekyo.txt   <- P1-1 ends "Next: ... the Mangekyō", so this MUST come second
+  P1-3  Amaterasu                                 (#7)   [s] stories/naruto/naruto-p1-03-amaterasu.txt
+  P1-4  Tsukuyomi                                 (#17)  [s] stories/naruto/naruto-p1-04-tsukuyomi.txt
+  P1-5  Susanoo                                   (#16)  [s] stories/naruto/naruto-p1-05-susanoo.txt
+  P1-6  Why Kakashi needed the Sharingan for Chidori (#4)  -> key point: Chidori's speed causes tunnel vision; the Sharingan tracks opponents during the charge  [s] stories/naruto/naruto-p1-06-chidori.txt
+  P1-7  Sharingan vs Byakugan                     (#10)  [s] stories/naruto/naruto-p1-07-sharingan-vs-byakugan.txt
+  RULE: each episode's last line promises the next one. Check the previous episode's ending before writing a script.
+  P1-8  Shadow Clone Jutsu                        (#1)  [s] stories/naruto/naruto-p1-08-shadow-clones.txt
+  P1-9  Flying Thunder God                        (#8)  [s] stories/naruto/naruto-p1-09-flying-thunder-god.txt
+  P1-10 The Eight Gates                           (#9)  [s] stories/naruto/naruto-p1-10-eight-gates.txt  (ends "Next: the Rasenshuriken" -> Phase 2 #11 comes first)
+  Dropped: #18 Kekkei Genkai (covered by Basics #8). Later: #2 Rasengan in 3 steps (overlaps Basics #7).
+
+[ ]  1  HOW   Shadow Clone Jutsu: the best training trick in Naruto
+        Hook: "Why can Naruto learn in days what takes others years?"
+        Beats: real clones, not illusions -> a clone vanishes, its memories return to Naruto
+               -> train with hundreds at once -> cost: chakra split, all the fatigue returns too
+        Characters: Naruto      Props: clone puffs (smoke), counter "CLONES: 1 → 1000"
+
+[ ]  2  HOW   Rasengan in 3 steps
+        Hook: "The Rasengan uses no hand signs. So how is it made?"
+        Beats: step 1 rotation (water balloon) -> step 2 power (rubber ball)
+               -> step 3 containment (plain balloon) -> Minato took three years to make it
+        Characters: Naruto      Props: Rasengan sphere, three balloons, step meter
+
+[ ]  3  HOW   What the Sharingan actually does
+        Hook: "The Sharingan doesn't just copy jutsu."
+        Beats: two powers: insight (read movement) + hypnosis (genjutsu)
+               -> awakened by strong emotion -> one, two, three tomoe -> can't copy bloodline powers
+        Characters: Sasuke      Props: Sharingan eye (1-3 tomoe)
+
+[ ]  4  WHY   Why Kakashi needed the Sharingan for Chidori
+        Hook: "Kakashi invented the Chidori, but he couldn't use it safely."
+        Beats: lightning chakra in one hand -> so fast the user gets tunnel vision
+               -> counter-attacks become deadly -> the Sharingan fixes it
+        Characters: Kakashi      Props: Chidori lightning, tunnel-vision effect
+
+[ ]  5  (moved to Basics B5-B6)  The five chakra natures are rock-paper-scissors
+        Hook: "Every jutsu in Naruto has a weakness. Here's the cycle."
+        Beats: fire > wind > lightning > earth > water > fire
+               -> stronger chakra can still win -> why Kakashi knows all five
+        Characters: Naruto (small)      Props: five element icons + cycle wheel
+        Note: callback to the Gon Jajanken video ("another rock-paper-scissors power")
+
+[ ]  6  COST  The price of the Mangekyō Sharingan
+        Hook: "The strongest eyes in Naruto slowly go blind."
+        Beats: awakened by losing someone close -> unique powers per user
+               -> every use dims the eyes -> the fix: your sibling's eyes (Eternal Mangekyō)
+        Characters: Itachi, Sasuke      Props: Mangekyō patterns, vision meter
+
+[ ]  7  HOW   Amaterasu: the fire you can't put out
+        Hook: "This black fire burns for seven days."
+        Beats: lights wherever the user looks -> water can't stop it
+               -> only the user can put it out -> cost: bleeding eyes
+        Characters: Itachi      Props: black flames (ink style is perfect for this)
+
+[ ]  8  HOW   Flying Thunder God: how Minato teleports
+        Hook: "Minato could kill a whole army in one blink. Here's the trick."
+        Beats: marked kunai and seal formulas -> he jumps to any mark instantly
+               -> invented by Tobirama -> why he was called the Yellow Flash
+        Characters: Minato      Props: three-pronged kunai, seal mark, flash
+
+[ ]  9  COST  The Eight Gates: power that kills you
+        Hook: "Might Guy found a way to beat a god, but it costs his life."
+        Beats: eight chakra limiters in the body -> each gate = more power, more damage
+               -> the Eighth Gate, Night Guy -> the user is supposed to die
+        Characters: Might Guy      Props: gate meter 1-8, red steam aura
+
+[ ] 10  VS    Sharingan vs Byakugan: which eye wins?
+        Hook: "Two legendary eyes. Only one can win."
+        Beats: Sharingan: copy, predict, genjutsu -> Byakugan: near 360° view, chakra points
+               -> what each can't see -> ask viewers to vote in the comments
+        Characters: Sasuke, Hinata or Neji      Props: both eyes, split panel, score card
+
+
+============================================================
+LONG YOUTUBE VIDEOS (16:9, 8-12 min, planned 2026-11-13)
+Each one gathers a finished Shorts series into a "complete guide", one chapter per Short, each chapter
+deeper than its Short. One long video every 1-2 weeks; the Shorts keep going daily. Each Short of the
+series gets the long video as its YouTube "Related video". Each long video ends by promising the next.
+Stories: stories/naruto-long/   ("chapter:" lines = title cards + description timestamps)
+Engine (done 2026-11-14, demo: stories/demos/naruto-long-00-demo.txt): 16:9 format, wide panel layouts, chapter title cards, 1280x720 thumbnail,
+chapters in the description, end screen with two video slots, music that changes over 10 minutes.
+============================================================
+[s] L1  Naruto's Power System, Fully Explained   (Basics B1-B8)        12:13     fact-checked, scenes built
+        stories/naruto-long/naruto-long-01-power-system.txt  (answers the first comment: why no hand signs for Rasengan)
+[s] L2  Every Sharingan Power, Explained         (Phase 1 Ep 1-7 + Kamui) 12:04   fact-checked, scenes built
+        stories/naruto-long/naruto-long-02-sharingan.txt     (Kamui chapter is new material, not from a Short)
+[d] L3  Naruto's Most Powerful Techniques, and What They Cost  (Ep 8-11 + Sage Mode, Nine-Tails, Reaper Death Seal, Edo Tensei)  ~10 min  DRAFT, waiting for fact-check
+        stories/naruto-long/naruto-long-03-powerful-techniques.txt   (techniques ordered from the cheapest price to the most terrible)
+[ ] L4  The Rinnegan and the Six Paths of Pain  (Phase 2 Ep 19-20 + more)   promised at the end of L3
+
+============================================================
+PHASE 2: FAN FAVOURITES (deeper powers)
+New characters: Jiraiya, Kurama (Nine-Tails), Neji/Hinata, Obito, Pain (Nagato)
+============================================================
+
+[s] 11  COST  Rasenshuriken: the jutsu that hurt Naruto   (built: stories/naruto/naruto-p2-11-rasenshuriken.txt; ends "Next: Sage Mode ...")
+        Hook: "Naruto's strongest jutsu was banned, because it hurt him too."
+        Beats: wind chakra added to the Rasengan -> tiny wind needles cut chakra at the cell level
+               -> it damaged his arm -> the fix: Sage Mode lets him throw it
+
+[ ] 12  HOW   Sage Mode: borrowing nature's power
+        Hook: "If you get Sage Mode wrong, you turn into a frog."
+        Beats: natural energy + your own chakra in balance -> you must stay still to gather it
+               -> too much = stone toad -> Naruto's clone trick for recharging
+
+[ ] 13  WHY   Why the Nine-Tails was sealed inside Naruto
+        Hook: "Naruto was a baby when a monster was sealed in his stomach."
+        Beats: what a Jinchūriki is -> Minato's seal and its price
+               -> the seal slowly leaks chakra to Naruto -> from enemy to partner (Kurama)
+
+[ ] 14  FLAW  The Byakugan's blind spot
+        Hook: "The Byakugan sees almost everything. Almost."
+        Beats: near 360° vision through walls -> sees chakra points
+               -> one tiny blind spot behind the neck -> how Neji's enemy used it
+
+[ ] 15  HOW   Kamui: two eyes, one dimension
+        Hook: "Obito and Kakashi have the same power, but use it in opposite ways."
+        Beats: Obito: becomes untouchable -> Kakashi: sends things away
+               -> both eyes open the same dimension -> the time limit on intangibility
+
+[ ] 16  HOW   Susanoo: the giant chakra warrior
+        Hook: "The Uchiha can summon a giant armoured warrior."
+        Beats: needs both Mangekyō eyes -> ribs, then a skeleton, then armour, then a full warrior
+               -> the strain on the user's body
+
+[ ] 17  HOW   Tsukuyomi: three days in one second
+        Hook: "Itachi trapped Kakashi for seventy-two hours. In one second."
+        Beats: the user controls time inside the illusion -> what happened to Kakashi
+               -> how to escape (Sharingan or help from outside)
+
+[ ] 18  HOW   Kekkei Genkai: when two elements become one
+        Hook: "Earth plus water makes trees. Here's why."
+        Beats: Wood = earth + water, Ice = wind + water, Lava = fire + earth
+               -> you're born with it -> why Wood Release is so rare
+
+[ ] 19  HOW   The Six Paths of Pain
+        Hook: "Pain had six bodies, and each one had a different power."
+        Beats: one Rinnegan user, six bodies -> the six powers in one quick list
+               -> the chakra receivers that control them -> where Nagato really was
+
+[ ] 20  FLAW  Pain's five-second weakness
+        Hook: "The god of the Akatsuki had to wait five seconds."
+        Beats: Shinra Tensei pushes everything away -> it needs about five seconds to recharge
+               -> how Naruto and Kakashi used the gap
+
+
+============================================================
+PHASE 3: FORBIDDEN & GOD-LEVEL
+New characters: Orochimaru, Madara, Hashirama (optional), Ōnoki
+============================================================
+
+[ ] 21  COST  Edo Tensei: bringing back the dead
+        Hook: "This jutsu brings back the dead, and needs a living sacrifice."
+        Beats: DNA of the dead + a living body -> reanimated ninja can't die or tire
+               -> how to stop it -> who invented it (Tobirama)
+
+[ ] 22  COST  The Reaper Death Seal
+        Hook: "To use this seal, you have to die."
+        Beats: summon the Death God -> it seals the target's soul
+               -> the user's soul goes with it -> how Minato used it on the Nine-Tails
+
+[ ] 23  COST  Izanagi: rewriting reality
+        Hook: "This jutsu turns your death into a dream, but it costs an eye."
+        Beats: for a short time, the user decides what's real -> damage becomes an illusion
+               -> the eye goes blind forever -> why it was forbidden
+
+[ ] 24  HOW   Izanami: the loop you can't escape
+        Hook: "Itachi trapped Kabuto in a loop, and the only exit was the truth."
+        Beats: the same moment repeats -> it ends when the target accepts who they are
+               -> Izanami was made to stop Izanagi
+
+[ ] 25  HOW   The Truth-Seeking Orbs
+        Hook: "These black balls can erase almost any jutsu."
+        Beats: made from all five natures + Yin and Yang -> they cancel ninjutsu
+               -> only nature energy (senjutsu) hurts them -> who used them (Madara, Naruto, Obito)
+
+[ ] 26  HOW   Dust Release: three elements at once
+        Hook: "Ōnoki can turn anything to dust with one cube."
+        Beats: fire + wind + earth (a Kekkei Tōta) -> the cube erases what it touches
+               -> why only a handful of ninja ever used it
+
+[ ] 27  HOW   What the Rinnegan gives you
+        Hook: "The Rinnegan is called the most powerful eye in Naruto. Here's why."
+        Beats: all five natures + Yin and Yang -> the Six Paths techniques
+               -> where it comes from (Indra + Asura chakra)
+
+[ ] 28  HOW   Infinite Tsukuyomi: a dream for the whole world
+        Hook: "One plan to put every person on Earth to sleep."
+        Beats: the moon reflects the Rinne Sharingan -> everyone sees their perfect dream
+               -> the God Tree drains them -> how Team 7 stopped it
+
+[ ] 29  (moved to Basics B1-B4)
+
+[ ] 30  VS    Rasengan vs Chidori
+        Hook: "Naruto's Rasengan vs Sasuke's Chidori. Which is stronger?"
+        Beats: spinning wind-type power vs piercing lightning
+               -> by nature, wind should lose to fire... and beat lightning -> their final clash
+
+
+============================================================
+LATER / MAYBE (after we see what performs)
+============================================================
+  - Kaguya's dimensions (Amenominaka) and All-Killing Ash Bones
+  - Madara's Limbo: invisible clones
+  - Eight Trigrams 64 Palms: hitting chakra points
+  - Body Flicker: Shisui's speed
+  - Curse Mark: Orochimaru's gift
+  - Boruto: Karma, Daemon's Reflection, Eida's Omnipotence (newer, smaller audience, so later)
+
+
+============================================================
+REUSABLE PIECES TO BUILD (each one gets reused across many videos)
+============================================================
+  Characters (in build order): Naruto, Sasuke, Kakashi, Itachi, Minato, Might Guy,
+                               Jiraiya, Kurama, Hinata/Neji, Obito, Pain, Orochimaru, Madara
+  Eye props:    Sharingan (1-3 tomoe), Mangekyō (Itachi / Sasuke / Kakashi-Obito), Rinnegan, Byakugan
+  Jutsu props:  Rasengan, Chidori lightning, black flames, smoke puff (clones), hand-sign hands,
+                Minato's kunai + seal mark, element icons + cycle wheel, gate meter, giant Susanoo silhouette
+  Widgets:      VS split panel + vote card, "COST" meter, step counter (1/3, 2/3, 3/3)
+
+SUGGESTED POSTING
+  Phase 1 first (10 days, one per day). Mix in one non-Naruto video every few days
+  (Gojo, Gon, then One Piece / Bleach / Demon Slayer) so the channel isn't only Naruto.
+  Check after Phase 1 which format (HOW / WHY / COST / FLAW / VS) gets the most views and comments,
+  and reorder Phases 2 and 3 to lean into it.

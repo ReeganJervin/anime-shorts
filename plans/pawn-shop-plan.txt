@@ -1,0 +1,105 @@
+ANIME PAWN SHOP: SERIES PLAN
+============================
+Drafted 2026-11-26. Status: script draft, waiting for your OK before anything is built.
+
+Tagline: Every legend has a price.
+
+THE IDEA
+--------
+A mysterious traveller, Jack, brings a legendary anime item into a pawn shop. The owner
+appraises it, tells its origin, and the two bargain until they agree on a price. The origin
+story and the bargaining are the show; the animation is the atmosphere.
+
+THE RULE THAT MAKES IT WORK
+The origin must change the price. Each fact Jack or the owner reveals is an argument:
+the history pushes the price up, and its risks (cursed, damaged, someone dangerous wants
+it back) push it down.
+
+CAST
+----
+The owner  (name: TO DECIDE)
+  Calm, rarely shows emotion, knows the history of every item, never accepts the first price.
+  He tells the origin story while he appraises, so no third narrator voice is needed.
+  On screen: mostly his hands, the counter and the lamp light. Little or no lip sync.
+
+Jack, the mysterious customer
+  Face always hidden (hood, shadow). Asks for huge prices. Nobody knows how he gets the items.
+  The owner never asks, and that becomes a running mystery for the comments.
+  On screen: a hooded silhouette in the doorway and across the counter. No lip sync.
+
+EPISODE STRUCTURE (~55-65 s)
+----------------------------
+1. Arrival: the door bell, Jack sets the item on the counter.
+2. Appraisal: the owner names the item.
+3. Origin: the owner tells its history over 2-3 still images.
+4. First offer: Jack asks high, the owner offers far lower.
+5. Bargaining: the owner uses the origin against the price. Jack threatens to walk out.
+6. Deal: cash register sound, the item goes into the glass case.
+7. Button: a short joke or twist tied to the anime, then "Which item should Jack bring next?"
+
+A price counter stays on screen and jumps with every offer.
+
+PRODUCTION
+----------
+- One fixed shop set built in Blender from code, like blender/repair-shop: counter, lamp,
+  glass display case, door. Built once, reused every episode; only the item changes.
+- Origin images: stills, using art you draw or supply (we don't generate AI art ourselves).
+- NEW BUILD NEEDED: the voice pipeline makes one narrator voice per video today. This
+  series needs two (owner + Jack), with captions that show who is speaking.
+- Voices: audition 2-3 ElevenLabs voices for each role. Owner: old, calm, low.
+  Jack: smooth, quiet, a little amused. Once picked, they never change.
+
+OPEN QUESTIONS
+--------------
+- The owner's name and the shop's name.
+- Is this a new series beside the Anime Repair Shop, or does it replace it? (They could
+  share the same street, or the same old man could do both.)
+- Currency: each item priced in its own world (berries for One Piece)?
+
+FIRST ITEMS
+-----------
+Wado Ichimonji (One Piece), Tanjiro's Nichirin blade (Demon Slayer), Gojo's blindfold
+(Jujutsu Kaisen), the Death Note, Kurapika's chains (Hunter x Hunter), Edward Elric's
+pocket watch (Fullmetal Alchemist).
+
+
+EPISODE 01: WADO ICHIMONJI  (One Piece)  - DRAFT SCRIPT
+=======================================================
+Working title: The Sword Worth More Than Gold
+
+[door bell. Jack's silhouette in the doorway]
+OWNER: Door's open. Put it on the counter.
+JACK:  [sets down a white-hilted katana] I want to sell this.
+OWNER: Another sword... [draws it an inch, stops] ...Wado Ichimonji.
+OWNER: One of the twenty-one Great Grade blades, forged by Shimotsuki Kozaburo, the legendary swordsmith of Wano.
+       [origin still 1: the blade]
+OWNER: Its first owner was a girl named Kuina. The one rival Roronoa Zoro never beat.
+       [origin still 2: young Zoro and Kuina sparring]
+OWNER: When she died, Zoro asked for her sword... and swore he'd become the world's greatest swordsman.
+       [origin still 3: the promise]
+OWNER: This isn't a sword. It's a promise. ...I won't ask how you got it.
+JACK:  Good. One hundred million berries.                          [counter: 100,000,000]
+OWNER: Twenty million.                                              [counter: 20,000,000]
+JACK:  Twenty?
+OWNER: Think. Whoever owns this blade, Zoro comes looking for them.
+       Nobody pays a hundred million for a death sentence.
+JACK:  [picks up the sword, turns to the door] Then I'll find someone braver.
+OWNER: ...Thirty-five.                                              [counter: 35,000,000]
+JACK:  [stops] Sixty.                                               [counter: 60,000,000]
+OWNER: Forty-five. Last offer.                                      [counter: 45,000,000]
+JACK:  [puts the sword back] Deal.
+[cash register. The sword goes into the glass case. SOLD stamp: 45,000,000 berries]
+OWNER: One question. If Zoro's sword is here... where's Zoro?
+JACK:  Lost. He's been looking for this shop for three days.
+[title card] THE ANIME PAWN SHOP. Every legend has a price.
+             Which item should Jack bring next?
+
+~150 spoken words, about 55-60 s with pauses.
+
+Fact check:
+- Wado Ichimonji is one of the 21 Great Grade (O Wazamono) swords. Yes.
+- Forged by Shimotsuki Kozaburo of Wano (revealed in the Wano arc). Yes.
+- Kuina, daughter of Zoro's sensei Koshiro, beat Zoro in every duel (2001 times). Yes.
+- After her accidental death, Zoro asked Koshiro for her sword and promised to become the
+  world's greatest swordsman for both of them. Yes.
+- The closing joke uses Zoro's famous lack of direction.

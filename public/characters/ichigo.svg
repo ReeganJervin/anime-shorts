@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ichigo Kurosaki (Bleach). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="ichigo">
+  <title>Ichigo Kurosaki</title>
+  <g inkscape:groupmode="layer" inkscape:label="Body" id="layer-body">
+    <g><path d="M 30 720 Q 50 580 200 548 L 400 548 Q 550 580 570 720 Z" fill="#111111" stroke="#111111" stroke-width="7" stroke-linejoin="round"></path><path d="M 236 548 L 300 660 L 364 548 Z" fill="#f3e2cf" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path><path d="M 226 548 L 300 676 L 374 548" fill="none" stroke="#f4f1ea" stroke-width="9" stroke-linejoin="round"></path><path d="M 214 548 L 300 696 L 386 548" fill="none" stroke="#111111" stroke-width="4" stroke-linejoin="round"></path></g>
+    <rect x="274" y="466" width="52" height="70" fill="#cdb39a" stroke="#111111" stroke-width="5"></rect>
+    <path d="M 178 360 Q 150 352 152 388 Q 156 420 184 414 Z M 422 360 Q 450 352 448 388 Q 444 420 416 414 Z" fill="#f3e2cf" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+    <path d="M 180 318 Q 180 236 300 230 Q 420 236 420 318 Q 424 432 356 482 Q 300 506 244 482 Q 176 432 180 318 Z" fill="#f3e2cf" stroke="#111111" stroke-width="6"></path>
+    <path d="M 160 330 L 120 300 L 168 282 L 112 228 L 178 222 L 140 150 L 214 176 L 210 92 L 268 150 L 300 60 L 330 148 L 392 90 L 388 176 L 466 146 L 424 222 L 490 228 L 432 282 L 480 300 L 440 330 L 414 290 L 400 330 L 372 276 L 352 320 L 326 272 L 304 318 L 280 270 L 258 320 L 236 276 L 214 324 L 194 288 Z" fill="#f1c79c" stroke="#111111" stroke-width="6" stroke-linejoin="round"></path>
+    <path d="M 214 176 L 240 236 M 300 70 L 302 200 M 388 176 L 362 236 M 140 150 L 196 230 M 466 146 L 408 230" stroke="#cf9f70" stroke-width="5" stroke-linecap="round"></path>
+    <path d="M 214 334 L 284 354 M 386 334 L 316 354" stroke="#111111" stroke-width="10" stroke-linecap="round"></path>
+    <path d="M 292 336 L 296 352 M 308 336 L 304 352" stroke="#111111" stroke-width="3" stroke-linecap="round"></path>
+    <g transform="translate(252 378) scale(1 1)"><path d="M -30 -2 L 30 -8 Q 14 12 -26 8 Z" fill="#ffffff" stroke="#111111" stroke-width="4.5" stroke-linejoin="round"></path><circle cx="4" cy="0" r="8" fill="#6b4a34" stroke="#111111" stroke-width="2.5"></circle><circle cx="4" cy="0" r="3" fill="#111111"></circle></g>
+    <g transform="translate(348 378) scale(-1 1)"><path d="M -30 -2 L 30 -8 Q 14 12 -26 8 Z" fill="#ffffff" stroke="#111111" stroke-width="4.5" stroke-linejoin="round"></path><circle cx="4" cy="0" r="8" fill="#6b4a34" stroke="#111111" stroke-width="2.5"></circle><circle cx="4" cy="0" r="3" fill="#111111"></circle></g>
+    <path d="M 300 402 L 294 424 L 306 426" fill="none" stroke="#cdb39a" stroke-width="4" stroke-linecap="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Shout" id="layer-shout" data-group="shout#1">
+    <g inkscape:groupmode="layer" inkscape:label="shout=false" id="layer-shout--shout-false" data-combo="[{&quot;shout&quot;:false}]">
+      <path d="M 270 462 Q 300 454 330 462" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="shout=true" id="layer-shout--shout-true" data-combo="[{&quot;shout&quot;:true}]" style="display:none">
+      <path d="M 258 448 Q 300 436 342 448 Q 336 486 300 488 Q 264 486 258 448 Z" fill="#6e1a20" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+    </g>
+  </g>
+</svg>

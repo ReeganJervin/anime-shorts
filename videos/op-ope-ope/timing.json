@@ -1,0 +1,1068 @@
+{
+ "duration": 53.92,
+ "voiceKey": "77f82168",
+ "lines": [
+  "In One Piece, one Devil Fruit turns the battlefield into an operating room!",
+  "This is the Ope Ope no Mi — the Op-Op Fruit, eaten by Trafalgar D. Water Law!",
+  "It's a Paramecia-type Devil Fruit that allows Law to create a special space called ROOM.",
+  "Inside this sphere, Law can control the position of people and objects — with Shambles, he can instantly swap their locations!",
+  "With Amputate, he can slice targets apart without the usual injury!",
+  "And with Takt, he can lift and control massive objects!",
+  "His awakened ability, K-ROOM, coats his sword so it passes through solid targets and strikes from the inside!",
+  "And with R-ROOM, he can attach a room to a target and apply special effects!",
+  "But these incredible abilities come at a cost: they consume enormous amounts of stamina!",
+  "The power to operate on space itself — that's the terrifying ability of the Op-Op Fruit!"
+ ],
+ "words": [
+  {
+   "text": "In",
+   "line": 0,
+   "start": 0,
+   "end": 0.16,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.4,
+   "key": false
+  },
+  {
+   "text": "Piece,",
+   "line": 0,
+   "start": 0.48,
+   "end": 1.04,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 0,
+   "start": 1.12,
+   "end": 1.28,
+   "key": false
+  },
+  {
+   "text": "Devil",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.6,
+   "key": false
+  },
+  {
+   "text": "Fruit",
+   "line": 0,
+   "start": 1.68,
+   "end": 1.84,
+   "key": false
+  },
+  {
+   "text": "turns",
+   "line": 0,
+   "start": 1.92,
+   "end": 2.16,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 2.2,
+   "end": 2.24,
+   "key": false
+  },
+  {
+   "text": "battlefield",
+   "line": 0,
+   "start": 2.4,
+   "end": 2.96,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 0,
+   "start": 3.08,
+   "end": 3.2,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 0,
+   "start": 3.32,
+   "end": 3.44,
+   "key": false
+  },
+  {
+   "text": "operating",
+   "line": 0,
+   "start": 3.52,
+   "end": 4,
+   "key": true
+  },
+  {
+   "text": "room!",
+   "line": 0,
+   "start": 4.08,
+   "end": 4.52,
+   "key": true
+  },
+  {
+   "text": "This",
+   "line": 1,
+   "start": 4.72,
+   "end": 4.96,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 1,
+   "start": 5.04,
+   "end": 5.12,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 5.2,
+   "end": 5.36,
+   "key": false
+  },
+  {
+   "text": "Ope",
+   "line": 1,
+   "start": 5.44,
+   "end": 5.72,
+   "key": true
+  },
+  {
+   "text": "Ope",
+   "line": 1,
+   "start": 5.76,
+   "end": 6,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 6.08,
+   "end": 6.16,
+   "key": true
+  },
+  {
+   "text": "Mi",
+   "line": 1,
+   "start": 6.28,
+   "end": 6.4,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 1,
+   "start": 6.64,
+   "end": 6.68,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 6.72,
+   "end": 6.8,
+   "key": false
+  },
+  {
+   "text": "Op-Op",
+   "line": 1,
+   "start": 6.88,
+   "end": 7.28,
+   "key": true
+  },
+  {
+   "text": "Fruit,",
+   "line": 1,
+   "start": 7.36,
+   "end": 7.84,
+   "key": true
+  },
+  {
+   "text": "eaten",
+   "line": 1,
+   "start": 7.88,
+   "end": 8.08,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 1,
+   "start": 8.16,
+   "end": 8.24,
+   "key": false
+  },
+  {
+   "text": "Trafalgar",
+   "line": 1,
+   "start": 8.32,
+   "end": 8.88,
+   "key": true
+  },
+  {
+   "text": "D.",
+   "line": 1,
+   "start": 8.96,
+   "end": 9.2,
+   "key": true
+  },
+  {
+   "text": "Water",
+   "line": 1,
+   "start": 9.28,
+   "end": 9.52,
+   "key": true
+  },
+  {
+   "text": "Law!",
+   "line": 1,
+   "start": 9.6,
+   "end": 10.04,
+   "key": true
+  },
+  {
+   "text": "It's",
+   "line": 2,
+   "start": 10.24,
+   "end": 10.373,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 10.427,
+   "end": 10.48,
+   "key": false
+  },
+  {
+   "text": "Paramecia-type",
+   "line": 2,
+   "start": 10.56,
+   "end": 11.36,
+   "key": true
+  },
+  {
+   "text": "Devil",
+   "line": 2,
+   "start": 11.44,
+   "end": 11.68,
+   "key": false
+  },
+  {
+   "text": "Fruit",
+   "line": 2,
+   "start": 11.76,
+   "end": 11.92,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 2,
+   "start": 12,
+   "end": 12.08,
+   "key": false
+  },
+  {
+   "text": "allows",
+   "line": 2,
+   "start": 12.28,
+   "end": 12.48,
+   "key": false
+  },
+  {
+   "text": "Law",
+   "line": 2,
+   "start": 12.56,
+   "end": 12.8,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 12.88,
+   "end": 12.96,
+   "key": false
+  },
+  {
+   "text": "create",
+   "line": 2,
+   "start": 13.08,
+   "end": 13.2,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 13.28,
+   "end": 13.44,
+   "key": false
+  },
+  {
+   "text": "special",
+   "line": 2,
+   "start": 13.64,
+   "end": 13.84,
+   "key": false
+  },
+  {
+   "text": "space",
+   "line": 2,
+   "start": 13.92,
+   "end": 14.32,
+   "key": false
+  },
+  {
+   "text": "called",
+   "line": 2,
+   "start": 14.4,
+   "end": 14.72,
+   "key": false
+  },
+  {
+   "text": "ROOM.",
+   "line": 2,
+   "start": 14.88,
+   "end": 15.28,
+   "key": true
+  },
+  {
+   "text": "Inside",
+   "line": 3,
+   "start": 15.68,
+   "end": 16.08,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 3,
+   "start": 16.16,
+   "end": 16.24,
+   "key": false
+  },
+  {
+   "text": "sphere,",
+   "line": 3,
+   "start": 16.32,
+   "end": 16.88,
+   "key": false
+  },
+  {
+   "text": "Law",
+   "line": 3,
+   "start": 16.96,
+   "end": 17.12,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 17.2,
+   "end": 17.28,
+   "key": false
+  },
+  {
+   "text": "control",
+   "line": 3,
+   "start": 17.36,
+   "end": 17.68,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 17.72,
+   "end": 17.76,
+   "key": false
+  },
+  {
+   "text": "position",
+   "line": 3,
+   "start": 17.84,
+   "end": 18.24,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 3,
+   "start": 18.32,
+   "end": 18.4,
+   "key": false
+  },
+  {
+   "text": "people",
+   "line": 3,
+   "start": 18.48,
+   "end": 18.8,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 18.96,
+   "end": 19.12,
+   "key": false
+  },
+  {
+   "text": "objects",
+   "line": 3,
+   "start": 19.28,
+   "end": 19.76,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 3,
+   "start": 20,
+   "end": 20.053,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 3,
+   "start": 20.107,
+   "end": 20.16,
+   "key": false
+  },
+  {
+   "text": "Shambles,",
+   "line": 3,
+   "start": 20.24,
+   "end": 20.88,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 3,
+   "start": 20.92,
+   "end": 20.96,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 21.04,
+   "end": 21.28,
+   "key": false
+  },
+  {
+   "text": "instantly",
+   "line": 3,
+   "start": 21.36,
+   "end": 21.76,
+   "key": false
+  },
+  {
+   "text": "swap",
+   "line": 3,
+   "start": 21.84,
+   "end": 22.08,
+   "key": true
+  },
+  {
+   "text": "their",
+   "line": 3,
+   "start": 22.12,
+   "end": 22.16,
+   "key": false
+  },
+  {
+   "text": "locations!",
+   "line": 3,
+   "start": 22.24,
+   "end": 23.04,
+   "key": false
+  },
+  {
+   "text": "With",
+   "line": 4,
+   "start": 23.2,
+   "end": 23.36,
+   "key": false
+  },
+  {
+   "text": "Amputate,",
+   "line": 4,
+   "start": 23.44,
+   "end": 24.16,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 4,
+   "start": 24.2,
+   "end": 24.24,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 4,
+   "start": 24.32,
+   "end": 24.4,
+   "key": false
+  },
+  {
+   "text": "slice",
+   "line": 4,
+   "start": 24.56,
+   "end": 24.88,
+   "key": false
+  },
+  {
+   "text": "targets",
+   "line": 4,
+   "start": 25.04,
+   "end": 25.2,
+   "key": false
+  },
+  {
+   "text": "apart",
+   "line": 4,
+   "start": 25.28,
+   "end": 25.6,
+   "key": false
+  },
+  {
+   "text": "without",
+   "line": 4,
+   "start": 25.68,
+   "end": 26.08,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 26.12,
+   "end": 26.16,
+   "key": false
+  },
+  {
+   "text": "usual",
+   "line": 4,
+   "start": 26.24,
+   "end": 26.48,
+   "key": true
+  },
+  {
+   "text": "injury!",
+   "line": 4,
+   "start": 26.64,
+   "end": 27.2,
+   "key": true
+  },
+  {
+   "text": "And",
+   "line": 5,
+   "start": 27.36,
+   "end": 27.44,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 5,
+   "start": 27.52,
+   "end": 27.6,
+   "key": false
+  },
+  {
+   "text": "Takt,",
+   "line": 5,
+   "start": 27.68,
+   "end": 28.24,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 5,
+   "start": 28.28,
+   "end": 28.32,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 5,
+   "start": 28.4,
+   "end": 28.56,
+   "key": false
+  },
+  {
+   "text": "lift",
+   "line": 5,
+   "start": 28.64,
+   "end": 28.88,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 5,
+   "start": 28.92,
+   "end": 28.96,
+   "key": false
+  },
+  {
+   "text": "control",
+   "line": 5,
+   "start": 29.04,
+   "end": 29.52,
+   "key": false
+  },
+  {
+   "text": "massive",
+   "line": 5,
+   "start": 29.76,
+   "end": 30.16,
+   "key": true
+  },
+  {
+   "text": "objects!",
+   "line": 5,
+   "start": 30.24,
+   "end": 30.8,
+   "key": true
+  },
+  {
+   "text": "His",
+   "line": 6,
+   "start": 31.12,
+   "end": 31.28,
+   "key": false
+  },
+  {
+   "text": "awakened",
+   "line": 6,
+   "start": 31.36,
+   "end": 31.72,
+   "key": false
+  },
+  {
+   "text": "ability,",
+   "line": 6,
+   "start": 31.76,
+   "end": 32.32,
+   "key": false
+  },
+  {
+   "text": "K-ROOM,",
+   "line": 6,
+   "start": 32.4,
+   "end": 33.12,
+   "key": true
+  },
+  {
+   "text": "coats",
+   "line": 6,
+   "start": 33.2,
+   "end": 33.44,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 6,
+   "start": 33.52,
+   "end": 33.6,
+   "key": false
+  },
+  {
+   "text": "sword",
+   "line": 6,
+   "start": 33.76,
+   "end": 33.92,
+   "key": false
+  },
+  {
+   "text": "so",
+   "line": 6,
+   "start": 34,
+   "end": 34.08,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 34.16,
+   "end": 34.24,
+   "key": false
+  },
+  {
+   "text": "passes",
+   "line": 6,
+   "start": 34.44,
+   "end": 34.64,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 6,
+   "start": 34.72,
+   "end": 34.96,
+   "key": false
+  },
+  {
+   "text": "solid",
+   "line": 6,
+   "start": 35.12,
+   "end": 35.28,
+   "key": false
+  },
+  {
+   "text": "targets",
+   "line": 6,
+   "start": 35.36,
+   "end": 35.76,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 6,
+   "start": 35.92,
+   "end": 36,
+   "key": false
+  },
+  {
+   "text": "strikes",
+   "line": 6,
+   "start": 36.16,
+   "end": 36.48,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 6,
+   "start": 36.56,
+   "end": 36.64,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 36.68,
+   "end": 36.72,
+   "key": false
+  },
+  {
+   "text": "inside!",
+   "line": 6,
+   "start": 36.8,
+   "end": 37.44,
+   "key": true
+  },
+  {
+   "text": "And",
+   "line": 7,
+   "start": 37.76,
+   "end": 37.84,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 7,
+   "start": 37.92,
+   "end": 38,
+   "key": false
+  },
+  {
+   "text": "R-ROOM,",
+   "line": 7,
+   "start": 38.08,
+   "end": 38.8,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 7,
+   "start": 38.84,
+   "end": 38.88,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 7,
+   "start": 38.96,
+   "end": 39.04,
+   "key": false
+  },
+  {
+   "text": "attach",
+   "line": 7,
+   "start": 39.24,
+   "end": 39.44,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 39.48,
+   "end": 39.52,
+   "key": false
+  },
+  {
+   "text": "room",
+   "line": 7,
+   "start": 39.6,
+   "end": 39.76,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 39.84,
+   "end": 39.92,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 39.96,
+   "end": 40,
+   "key": false
+  },
+  {
+   "text": "target",
+   "line": 7,
+   "start": 40.08,
+   "end": 40.4,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 40.48,
+   "end": 40.56,
+   "key": false
+  },
+  {
+   "text": "apply",
+   "line": 7,
+   "start": 40.76,
+   "end": 40.96,
+   "key": false
+  },
+  {
+   "text": "special",
+   "line": 7,
+   "start": 41.12,
+   "end": 41.44,
+   "key": true
+  },
+  {
+   "text": "effects!",
+   "line": 7,
+   "start": 41.52,
+   "end": 42.2,
+   "key": true
+  },
+  {
+   "text": "But",
+   "line": 8,
+   "start": 42.4,
+   "end": 42.48,
+   "key": false
+  },
+  {
+   "text": "these",
+   "line": 8,
+   "start": 42.56,
+   "end": 42.72,
+   "key": false
+  },
+  {
+   "text": "incredible",
+   "line": 8,
+   "start": 42.8,
+   "end": 43.36,
+   "key": false
+  },
+  {
+   "text": "abilities",
+   "line": 8,
+   "start": 43.44,
+   "end": 43.92,
+   "key": false
+  },
+  {
+   "text": "come",
+   "line": 8,
+   "start": 44.08,
+   "end": 44.24,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 8,
+   "start": 44.28,
+   "end": 44.32,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 44.4,
+   "end": 44.44,
+   "key": false
+  },
+  {
+   "text": "cost:",
+   "line": 8,
+   "start": 44.48,
+   "end": 45.2,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 8,
+   "start": 45.28,
+   "end": 45.36,
+   "key": false
+  },
+  {
+   "text": "consume",
+   "line": 8,
+   "start": 45.6,
+   "end": 45.84,
+   "key": false
+  },
+  {
+   "text": "enormous",
+   "line": 8,
+   "start": 46,
+   "end": 46.56,
+   "key": false
+  },
+  {
+   "text": "amounts",
+   "line": 8,
+   "start": 46.68,
+   "end": 46.88,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 8,
+   "start": 46.92,
+   "end": 46.96,
+   "key": false
+  },
+  {
+   "text": "stamina!",
+   "line": 8,
+   "start": 47.04,
+   "end": 47.72,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 9,
+   "start": 47.92,
+   "end": 48.08,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 9,
+   "start": 48.24,
+   "end": 48.4,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 9,
+   "start": 48.48,
+   "end": 48.56,
+   "key": false
+  },
+  {
+   "text": "operate",
+   "line": 9,
+   "start": 48.72,
+   "end": 49.04,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 9,
+   "start": 49.12,
+   "end": 49.2,
+   "key": false
+  },
+  {
+   "text": "space",
+   "line": 9,
+   "start": 49.44,
+   "end": 49.76,
+   "key": true
+  },
+  {
+   "text": "itself",
+   "line": 9,
+   "start": 49.84,
+   "end": 50.48,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 9,
+   "start": 50.88,
+   "end": 50.96,
+   "key": false
+  },
+  {
+   "text": "that's",
+   "line": 9,
+   "start": 51.04,
+   "end": 51.2,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 51.28,
+   "end": 51.36,
+   "key": false
+  },
+  {
+   "text": "terrifying",
+   "line": 9,
+   "start": 51.44,
+   "end": 52,
+   "key": false
+  },
+  {
+   "text": "ability",
+   "line": 9,
+   "start": 52.24,
+   "end": 52.48,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 9,
+   "start": 52.64,
+   "end": 52.72,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 52.76,
+   "end": 52.8,
+   "key": false
+  },
+  {
+   "text": "Op-Op",
+   "line": 9,
+   "start": 52.96,
+   "end": 53.36,
+   "key": true
+  },
+  {
+   "text": "Fruit!",
+   "line": 9,
+   "start": 53.44,
+   "end": 53.92,
+   "key": true
+  }
+ ]
+}

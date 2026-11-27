@@ -1,0 +1,59 @@
+# ============================================================
+#  Naruto Phase 1, Episode 7: Sharingan vs Byakugan, Which Eye Sees More?   (~55 s, vertical, manga style)
+#  Two legendary eyes -> Hyuga veins -> near-360 vision + tiny blind spot -> through obstacles, far away -> 361 chakra points
+#  -> Gentle Fist -> Sharingan reads movement + copies -> scoreboard: each eye wins its own categories.
+#  Follows P1-6 (ends "Next: Sharingan versus Byakugan. Which eye sees more?"); ends by teasing P1-8 (Shadow Clones).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-p1-07-sharingan-vs-byakugan.txt
+#    Watch it:            preview.bat stories\naruto\naruto-p1-07-sharingan-vs-byakugan.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-p1-07-sharingan-vs-byakugan.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-p1-07-sharingan-vs-byakugan.txt --no-video
+# ============================================================
+
+title: Sharingan vs Byakugan, Which Eye Sees More?
+anime: Naruto
+scenes: naruto-p1-07-sharingan-vs-byakugan
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "more" in line 8
+cover text: "Which eye *sees more*?"
+
+# Confirmed script (the user's corrected version, word for word; keywords in *asterisks*).
+script:
+The *Sharingan* and the *Byakugan* are both legendary eyes, but they see the world very differently.
+The Byakugan belongs to the *Hyuga* clan. When it activates, *veins* bulge around the eyes.
+It sees in almost every *direction* at once, with just one tiny *blind* spot.
+It can see through *obstacles* and spot targets from far *away.*
+Most importantly, it sees the chakra network inside the body, including all *361* chakra points.
+The Hyuga's *Gentle* Fist strikes these points to disrupt an enemy's *chakra* flow.
+The Sharingan can see chakra too, but its real strength is reading *movement* and *copying* many jutsu.
+So which eye sees more? The Byakugan sees *further* and wider.
+But the Sharingan reads what's *coming,* predicting moves before they *land.*
+Next: *Shadow* Clones, and why Naruto Uzumaki learns faster with them.
+
+youtube title: Sharingan vs Byakugan: Which Eye Sees More? 👁️ Naruto Explained #shorts
+
+youtube description:
+Sharingan vs Byakugan explained: the Hyuga clan's near-360-degree vision and its tiny blind spot, seeing through obstacles and over long distances, the 361 chakra points and the Gentle Fist, and how the Sharingan reads movement and copies jutsu.
+
+Next: Shadow Clones, and why Naruto learns faster with them.
+
+Follow {handle} for more Naruto powers, explained one move at a time.
+
+#naruto #byakugan #sharingan #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, sharingan, byakugan, sharingan vs byakugan, hyuga, neji, hinata, gentle fist, tenketsu, chakra points, dojutsu, naruto explained, anime explained, anime shorts
+
+instagram caption:
+Which eye sees more? 👁️
+
+Byakugan vs Sharingan, explained. Next: Shadow Clones.
+
+Follow {handle} for more Naruto powers, explained.
+
+instagram hashtags: #naruto #byakugan #sharingan #anime #animeexplained

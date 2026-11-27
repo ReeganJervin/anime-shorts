@@ -1,0 +1,58 @@
+# ============================================================
+#  Naruto Basics #7: Shape vs Nature   (~50 s, vertical, manga style)
+#  Two kinds of chakra transformation -> the Rasengan (pure shape) -> Minato's unfinished goal -> the Rasenshuriken.
+#  Follows Basics #6 (element cycle); ends by teasing Basics #8 (Kekkei Genkai).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-b7-shape-nature.txt
+#    Watch it:            preview.bat stories\naruto\naruto-b7-shape-nature.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-b7-shape-nature.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-b7-shape-nature.txt --no-video
+# ============================================================
+
+title: Why the Rasengan Has No Element
+anime: Naruto
+scenes: naruto-b7-shape-nature
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "element" in line 1
+cover text: "Why *no element*?"
+
+# Confirmed script (user's final version; keywords in *asterisks*).
+script:
+Why does the *Rasengan* have no *element* at all?
+Because chakra can be transformed in *two* different ways.
+*Nature* transformation changes chakra's *properties,* turning it into fire, wind, or another element.
+*Shape* transformation changes chakra's *form,* controlling its movement and *concentration.*
+The Rasengan is an advanced example of shape transformation: *spinning* chakra, *compressed* into a sphere.
+It was created by the Fourth Hokage, *Minato,* and requires no *hand* signs.
+Minato wanted to add a chakra nature to it, but he never *completed* that goal.
+Naruto did. He added his *wind* nature, creating the Wind Release: *Rasenshuriken.*
+Combining shape and nature transformation is one of the *hardest* skills in Naruto.
+Next: powers passed down through *bloodlines.*
+
+youtube title: Why the Rasengan Has No Element 🍥 Naruto Basics #7 #shorts
+
+youtube description:
+Naruto Basics #7: shape transformation vs nature transformation. Why the Rasengan has no element, what Minato never finished, and how Naruto completed it with the Wind Release: Rasenshuriken.
+
+Next episode: powers passed down through bloodlines (Kekkei Genkai).
+
+Follow {handle} for the whole Naruto Basics series, one power at a time.
+
+#naruto #narutoshippuden #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, rasengan, rasenshuriken, minato, shape transformation, nature transformation, wind release, naruto explained, naruto basics, anime explained, anime shorts
+
+instagram caption:
+Why does the Rasengan have no element? 🍥
+
+Shape vs nature, Minato's unfinished goal, and the Rasenshuriken. Part 7 of Naruto Basics.
+
+Follow {handle} for the whole series.
+
+instagram hashtags: #naruto #narutoshippuden #rasengan #anime #animeexplained

@@ -1,0 +1,58 @@
+# ============================================================
+#  Naruto Phase 1, Episode 4: Tsukuyomi, Three Days in One Second   (~45 s, vertical, manga style)
+#  Moon-god genjutsu -> one glance -> Itachi controls time, space and mass -> 72 hours vs one moment -> mind, not body -> the cost.
+#  Follows P1-3 (ends "Next: Tsukuyomi ..."); ends by teasing P1-5 (Susanoo).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-p1-04-tsukuyomi.txt
+#    Watch it:            preview.bat stories\naruto\naruto-p1-04-tsukuyomi.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-p1-04-tsukuyomi.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-p1-04-tsukuyomi.txt --no-video
+# ============================================================
+
+title: Tsukuyomi, Three Days in One Second
+anime: Naruto
+scenes: naruto-p1-04-tsukuyomi
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "seventy-two" in line 5
+cover text: "*72 hours* in 1 second"
+
+# Confirmed script (approved by the user as written; keywords in *asterisks*).
+script:
+*Tsukuyomi* can trap someone for days in a single *second.*
+It's a Mangekyō Sharingan genjutsu, named after the Shinto *moon* god.
+With a single *glance,* Itachi Uchiha pulls his target into an illusion world.
+Inside it, Itachi Uchiha controls *time,* space, and even *mass.*
+He trapped Kakashi Hatake there for *seventy-two* hours of torment.
+But in the real world, only a *moment* passed.
+Kakashi Hatake *collapsed,* and was left unable to fight.
+Tsukuyomi doesn't wound the body. It breaks the *mind.*
+But it isn't free. Each use drains Itachi Uchiha's *chakra* and strains his *eyes.*
+Next: *Susanoo,* the giant warrior that protects the Uchiha.
+
+youtube title: Tsukuyomi: Three Days in One Second 🌙 Naruto Explained #shorts
+
+youtube description:
+Tsukuyomi explained: Itachi's Mangekyō genjutsu, the illusion world where he controls time, space and mass, the 72 hours Kakashi spent inside it while only a moment passed, and what it costs Itachi.
+
+Next: Susanoo, the giant warrior that protects the Uchiha.
+
+Follow {handle} for more Naruto powers, explained one move at a time.
+
+#naruto #itachi #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, tsukuyomi, itachi, kakashi, mangekyou sharingan, genjutsu, sharingan explained, naruto explained, anime explained, anime shorts
+
+instagram caption:
+72 hours of torment in one second. 🌙
+
+Itachi's Tsukuyomi, explained. Next: Susanoo.
+
+Follow {handle} for more Naruto powers, explained.
+
+instagram hashtags: #naruto #itachi #tsukuyomi #anime #animeexplained

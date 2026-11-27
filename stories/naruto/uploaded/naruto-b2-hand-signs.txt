@@ -1,0 +1,57 @@
+# ============================================================
+#  Naruto Basics #2: How Chakra Becomes a Jutsu   (~40 s, vertical, manga style)
+#  Moulding -> the twelve hand signs -> Sasuke's Fireball sequence -> not every jutsu needs signs.
+#  Follows Basics #1 (chakra); ends by teasing Basics #3 (the three kinds of jutsu).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-b2-hand-signs.txt
+#    Watch it:            preview.bat stories\naruto\naruto-b2-hand-signs.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-b2-hand-signs.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-b2-hand-signs.txt --no-video
+# ============================================================
+
+title: How Chakra Becomes a Jutsu
+anime: Naruto
+scenes: naruto-b2-hand-signs
+style: manga
+voice: george
+speed: 1.0
+music: suspense
+cover: "Fireball" in line 6
+cover text: "Why *hand signs*?"
+
+# Confirmed script (user's corrected version; keywords in *asterisks*).
+script:
+Why do ninja make *hand signs* before performing a *jutsu?*
+Because chakra needs to be *moulded* and *controlled* to perform many techniques.
+First, the ninja *moulds* chakra by mixing *physical* and *spiritual* energy.
+Then come the hand signs. There are *twelve* basic signs, each named after a Chinese *zodiac* animal.
+Each sign helps *shape* the chakra, almost like entering a secret *code.*
+*Snake,* *Ram,* *Monkey,* *Boar,* *Horse,* *Tiger.* That's the sequence Sasuke uses for his *Fireball* Jutsu.
+More complex jutsu may require more hand signs, but not every *powerful* technique does.
+And the best ninja perform them so *fast,* you can barely see their hands move.
+Next: the *three* kinds of jutsu.
+
+youtube title: How Chakra Becomes a Jutsu 🍥 Naruto Basics #2 #shorts
+
+youtube description:
+Naruto Basics #2: why ninja make hand signs. Moulding chakra, the twelve zodiac hand signs, and the exact sequence Sasuke uses for his Fireball Jutsu.
+
+Missed part 1? It explains what chakra is. Next episode: the three kinds of jutsu.
+
+Follow {handle} for the whole Naruto Basics series, one power at a time.
+
+#naruto #narutoshippuden #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, hand signs, hand seals, naruto hand signs, jutsu, chakra, sasuke, fireball jutsu, naruto explained, naruto basics, anime explained, anime shorts
+
+instagram caption:
+Why do ninja make hand signs before a jutsu? 🍥
+
+Snake, Ram, Monkey, Boar, Horse, Tiger: the code behind Sasuke's Fireball. Part 2 of Naruto Basics.
+
+Follow {handle} for the whole series.
+
+instagram hashtags: #naruto #narutoshippuden #sasuke #anime #animeexplained

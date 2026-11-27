@@ -1,0 +1,68 @@
+# ============================================================
+#  Black Clover: Asta's 3 Anti-Magic Swords Explained (~50-60 s, vertical, manga style)
+#  Episode 01 - Black Clover Explained Series
+#  Focus: Demon-Slayer Sword, Demon-Dweller Sword, Demon-Destroyer Sword
+#  (Causality Break), and Asta's determination to become Wizard King.
+# ============================================================
+
+title: Asta's 3 Anti-Magic Swords Explained
+anime: Black Clover
+scenes: bc-01-asta-swords
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: action
+cover: "Anti-Magic" in line 3
+cover text: "ASTA'S / *3 ANTI-MAGIC SWORDS*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+Asta may have *no magic*…
+But he can *destroy* the magic of others!
+With his *Anti-Magic* power, he wields three legendary swords!
+First, the *Demon-Slayer* Sword!
+It cuts through magic and can even *deflect* spells with its flat side!
+Next, the *Demon-Dweller* Sword!
+It can absorb magic and unleash powerful *Anti-Magic slashes* from a distance!
+And finally, the *Demon-Destroyer* Sword!
+Its special ability can *erase* the effects of spells — even undoing powerful magic!
+Each sword has a *different* ability…
+But together, they make Asta a *nightmare* for magic users!
+He may have been born without magic…
+But his determination knows *no limits!*
+His dream is to become the *Wizard King!*
+
+youtube title: Asta's 3 Anti-Magic Swords Explained ⚔️ | Black Clover
+
+youtube description:
+Asta was born without magic — but his Anti-Magic swords make him one of the most dangerous fighters in Black Clover!
+
+In this episode, we explain Asta's three main Anti-Magic swords:
+
+⚔️ Demon-Slayer Sword
+⚔️ Demon-Dweller Sword
+⚔️ Demon-Destroyer Sword
+
+Discover what each sword can do and how Asta uses Anti-Magic to challenge powerful magic users.
+
+🍀 Black Clover Explained — Episode 01
+
+Follow {handle} for more anime powers, explained.
+
+#BlackClover #Asta #AntiMagic #AnimeExplained #AnimeShorts
+
+{music credit}
+
+youtube tags: Black Clover, Asta, Asta swords, Asta anti magic, Demon Slayer Sword, Demon Dweller Sword, Demon Destroyer Sword, Causality Break, Black Clover explained, Black Clover powers, anime explained, anime shorts, anime reels
+
+instagram caption:
+Three swords. Three abilities. One Anti-Magic warrior. ⚔️🍀
+
+Asta's swords are built to take down magic itself!
+
+Which sword would you choose?
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #BlackClover #Asta #AntiMagic #AnimeReels #AnimeExplained

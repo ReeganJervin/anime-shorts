@@ -1,0 +1,60 @@
+# ============================================================
+#  Naruto Basics #5: The Five Chakra Natures   (~55 s, vertical, manga style)
+#  Five elements -> natural affinity -> the chakra paper test -> Naruto = wind, Sasuke = fire + lightning.
+#  Follows Basics #4 (chakra control); ends by teasing Basics #6 (which element beats which).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\naruto\naruto-b5-chakra-natures.txt
+#    Watch it:            preview.bat stories\naruto\naruto-b5-chakra-natures.txt
+#    Make everything:     make-video.bat stories\naruto\naruto-b5-chakra-natures.txt
+#    Only covers + text:  make-video.bat stories\naruto\naruto-b5-chakra-natures.txt --no-video
+# ============================================================
+
+title: The 5 Chakra Natures
+anime: Naruto
+scenes: naruto-b5-chakra-natures
+style: manga
+voice: george
+speed: 1.1
+music: suspense
+cover: "elements" in line 3
+cover text: "What's *your* element?"
+
+# Confirmed script (user's corrected version; keywords in *asterisks*).
+script:
+Why can some ninja breathe *fire,* while others control *water* or *lightning?*
+It's because of *chakra nature.*
+Ninja can transform their chakra into five basic *elements.*
+*Fire,* *wind,* *lightning,* *earth,* and *water.*
+Most ninja have a natural *affinity* for one of these elements, but they can learn others through *training.*
+To discover their affinity, they use special *chakra paper,* which reacts to their chakra.
+Fire makes it *burn.* Wind *splits* it in two. Lightning makes it *wrinkle.* Earth makes it *crumble.* Water makes it *damp.*
+Naruto's paper split cleanly in half. His natural affinity is *wind.*
+Sasuke can use both *Fire* Release and *Lightning* Release. That's how he performs the Fireball Jutsu and the lightning-powered *Chidori.*
+Next: which element *beats* which.
+
+youtube title: The 5 Chakra Natures Explained 🍥 Naruto Basics #5 #shorts
+
+youtube description:
+Naruto Basics #5: chakra natures. Fire, wind, lightning, earth and water, how the chakra paper test reveals a ninja's affinity, why Naruto is wind, and how Sasuke uses both fire and lightning.
+
+What's your element? Tell us in the comments 👇
+
+Next episode: which element beats which.
+
+Follow {handle} for the whole Naruto Basics series, one power at a time.
+
+#naruto #narutoshippuden #anime #shorts
+
+{music credit}
+
+youtube tags: naruto, naruto shippuden, chakra nature, chakra natures, chakra paper, nature transformation, fire release, wind release, lightning release, naruto explained, naruto basics, anime explained, anime shorts
+
+instagram caption:
+Fire, wind, lightning, earth or water: what's YOUR element? 🍥👇
+
+The chakra paper test, explained. Part 5 of Naruto Basics.
+
+Follow {handle} for the whole series.
+
+instagram hashtags: #naruto #narutoshippuden #chakra #anime #animeexplained

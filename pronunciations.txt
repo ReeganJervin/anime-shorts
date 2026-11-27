@@ -1,0 +1,169 @@
+# ============================================================
+#  PRONUNCIATIONS: how the narrator should SAY a word.
+#  Captions, titles and post text always keep the real spelling.
+#
+#  word = respelling
+#  - One respelling per line. Matching ignores upper/lower case and also covers "'s" (Sasuke's).
+#  - Keep the respelling as ONE word (letters and hyphens, no spaces).
+#  - For exact sounds use IPA between slashes:  Mangekyō = /mˈɑːŋɡeɪkjˌəʊ/
+#  - Changing this file automatically re-makes the voice of affected videos on the next build.
+#  - Not sure? Ask Claude to check a word: it can show exactly how the voice reads it.
+# ============================================================
+
+# --- Naruto: jutsu types ---
+jutsu = jootsoo
+jutsus = jootsooz
+Ninjutsu = Ninjootsoo
+Genjutsu = Ghenjootsoo
+Taijutsu = Tie-jootsoo
+Senjutsu = Senjootsoo
+Genkai = Ghenkye
+
+# --- Naruto: names ---
+Sasuke = Sahsskay
+Uchiha = Oo-chee-hah
+Sakura = Sah-koo-rah
+Itachi = /iːtˈɑːtʃiː/
+Kurama = Koorahmah
+Jiraiya = Jee-rye-yah
+Tsunade = Tsoonahdeh
+Orochimaru = Ohrohcheemahroo
+Neji = Nehjee
+Hashirama = Hah-shee-rah-mah
+Hokage = Hokahgay
+Shippuden = Shippoo-den
+
+# --- Naruto: techniques and eyes ---
+Rasengan = Rah-sengahn
+Rasenshuriken = Rah-sen-shoo-ree-ken
+Sharingan = Sharin-gahn
+Byakugan = Bjahkoogahn
+Rinnegan = Rin-neh-gahn
+Susanoo = Soosahnoh
+Tsukuyomi = Tsoo-koo-yoh-mee
+Kamui = Kahmooee
+Totsuka = Toh-tsoo-kah
+Chidori = Cheedori
+Raikiri = Rykeeree
+Shinobi = Sheenohbee
+kunai = Koonye
+tomoe = toh-moh-eh
+# exact sounds (IPA) when no spelling works: the voice reads these phonemes directly
+Mangekyō = /mˈɑːŋɡeɪkjˌəʊ/
+Mangekyo = /mˈɑːŋɡeɪkjˌəʊ/
+Myōboku = Meeyohbohkoo
+Myoboku = Meeyohbohkoo
+Tsuchikage = Tsoochikahgay
+Gamabunta = Gahmahboontah
+Kabuto = Kahbootoh
+Shisui = Sheesooee
+Kotoamatsukami = Kohtoh-ahmah-tsookahmee
+Izanagi = Eezah-nahgee
+Izanami = Eezah-nahmee
+Danzō = Dahnzoh
+Danzo = Dahnzoh
+Hyuga = Hyoogah
+Yata = Yahtah
+Tobirama = Tohbee-rahmah
+Uzumaki = Oozoomahkee
+Tensei = Tensay
+
+# --- Jujutsu Kaisen ---
+Satoru = Sah-toh-roo
+Ryomen = /ɹjˈəʊmɛn/
+
+# --- One Piece: Devil Fruits ("no Mi" is said "no mee") ---
+Mi = mee
+Mera = /mˈɛɹɑː/
+Gura = Goo-rah
+Ope = Oh-peh
+Hie = Hee-eh
+Mochi = Moh-chee
+Nikyu = /nˈiːkjuː/
+Uo = Oo-oh
+Seiryu = /sˈeɪɹjuː/
+Paramecia = Pah-rah-mee-shah
+Logia = Loh-ghee-ah
+Zoan = Zoh-an
+Murakumogiri = Moo-rah-koo-moh-ghee-ree
+
+# --- One Piece: names ---
+Akainu = Ah-kye-noo
+Sakazuki = Sah-kah-zoo-kee
+Kizaru = Kee-zah-roo
+Kuzan = Koo-zahn
+Magu = Mah-goo
+Funka = Foon-kah
+Ryusei = Ryoo-say
+Kazan = Kah-zahn
+Meigo = May-goh
+Aokiji = /ˈɑːəʊkˈiːdʒiː/
+Katakuri = /kˌatəkˈuːɹi/
+Donquixote = Don-kee-hoh-teh
+Portgas = /pˈɔːtɡəs/
+Hiken = /hˈiːkɛn/
+Dai = /dˈaɪ/
+Enkai = /ɛŋkˈaɪ/
+Entei = /ɛntˈeɪ/
+Sabo = /sˈɑːbəʊ/
+
+# --- Black Clover ---
+Asta = /ˈɑːstɑː/
+Liebe = Lee-beh
+Zogratis = Zoh-grah-tis
+
+# --- Bleach ---
+Ichigo = Ee-chee-goh
+Kurosaki = Koo-roh-sah-kee
+Sosuke = Soh-skeh
+Byakuya = /bjˈɑːkuːjɑː/
+Zanpakuto = Zahn-pah-koo-toh
+Getsuga = /ɡɛtsˈuːɡɑː/
+Senbonzakura = Sen-bon-zah-koo-rah
+Kyoka = /kjˈəʊkɑː/
+Suigetsu = /suːˈiːɡɛtsuː/
+
+# --- Dragon Ball and others ---
+Frieza = Free-zah
+Takemichi = Tah-keh-mee-chee
+
+# --- Full names (surnames) ---
+Hatake = /hˈɑːtɑːkˌeɪ/
+Namikaze = /nˌɑːmiːkˈɑːzeɪ/
+Shimura = /ʃiːmˈuːɹɑː/
+Yakushi = /jɑːkˈuːʃiː/
+
+# --- Fullmetal Alchemist ---
+Alphonse = /ˈalfɒns/
+
+# --- One Piece swordsmen ---
+Mihawk = Mee-hawk
+Luffy = /lˈuːfi/
+Haki = /hˈɑːki/
+
+# ============================================================
+#  ELEVENLABS VOICES ("voice: eleven ..." in a story) use ONLY the lines that start with  eleven:
+#  ElevenLabs already says most Japanese names well, so only add a word here when you hear it misread.
+#    eleven: word = respelling
+# ============================================================
+
+# --- Lord of Mysteries ---
+eleven: Zhou = Joe
+eleven: Mingrui = Ming-ray
+eleven: Tingen = Ting-en
+
+# --- Bleach (checked by ear with ElevenLabs "steven", 2026-11-21) ---
+eleven: Sōsuke = Sohskay
+eleven: Sosuke = Sohskay
+eleven: Aizen = Eyezen
+# the user's own respellings (2026-11-21)
+eleven: Zanpakutō = Zahn-pah-koo-toh
+eleven: Zanpakuto = Zahn-pah-koo-toh
+eleven: Byakuya = Byah-koo-yah
+eleven: Kuchiki = Koo-chee-kee
+
+# --- One Piece ---
+eleven: Murakumogiri = Moo-rah-koo-moh-gee-ree
+eleven: Newgate = New-gate
+eleven: Kurouzu = Koo-roh-zoo
+eleven: Ope = Oh-peh

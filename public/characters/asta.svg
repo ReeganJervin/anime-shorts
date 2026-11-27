@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Asta (Black Clover). Exported from the code drawing by "npm run characters".
+     Edit freely in Inkscape. Layers with sub-layers are expressions/poses: show one sub-layer at a time to edit it
+     (the video picks the right one). Keep the sub-layer names; you can add, move or redraw anything else. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="600" height="700" viewBox="0 0 600 700" data-character="asta">
+  <title>Asta</title>
+  <g inkscape:groupmode="layer" inkscape:label="Sword" id="layer-sword" data-group="sword#1">
+    <g inkscape:groupmode="layer" inkscape:label="sword=false" id="layer-sword--sword-false" data-combo="[{&quot;sword&quot;:false}]">
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="sword=true" id="layer-sword--sword-true" data-combo="[{&quot;sword&quot;:true}]" style="display:none">
+      <g transform="rotate(28 380 420)"><path d="M 348 45 L 385 6 L 422 45 L 422 422 L 348 422 Z" fill="#18181b" stroke="#111111" stroke-width="7" stroke-linejoin="round"></path><line x1="385" y1="28" x2="385" y2="410" stroke="#3f3f46" stroke-width="7"></line><rect x="318" y="422" width="134" height="24" rx="6" fill="#27272a" stroke="#111111" stroke-width="6"></rect><rect x="372" y="446" width="26" height="95" rx="6" fill="#52525b" stroke="#111111" stroke-width="6"></rect></g>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Body 1 (back)" id="layer-body-1-back">
+    <path d="M 145 650 Q 155 375 215 335 L 385 335 Q 445 375 455 650 Z" fill="#18181b" stroke="#111111" stroke-width="8" stroke-linejoin="round"></path>
+    <path d="M 190 330 L 165 445 Q 300 475 435 445 L 410 330 Q 300 365 190 330 Z" fill="#1f1f24" stroke="#facc15" stroke-width="6"></path>
+    <polygon points="245,335 300,405 355,335" fill="#dc2626" stroke="#111111" stroke-width="5"></polygon>
+    <rect x="268" y="268" width="64" height="72" fill="#debba0" stroke="#111111" stroke-width="5"></rect>
+    <ellipse cx="210" cy="228" rx="15" ry="24" fill="#f6dfca" stroke="#111111" stroke-width="5"></ellipse>
+    <ellipse cx="390" cy="228" rx="15" ry="24" fill="#f6dfca" stroke="#111111" stroke-width="5"></ellipse>
+    <path d="M 212 175 Q 210 265 268 292 Q 300 306 332 292 Q 390 265 388 175 Q 385 110 300 110 Q 215 110 212 175 Z" fill="#f6dfca" stroke="#111111" stroke-width="6"></path>
+    <g transform="translate(256 224) scale(1 1)"><path d="M -30 4 Q -4 -22 30 -3 Q 4 18 -30 4 Z" fill="#ffffff" stroke="#111111" stroke-width="4"></path><clipPath id="asta-eye-256"><path d="M -30 4 Q -4 -22 30 -3 Q 4 18 -30 4 Z"></path></clipPath><g clip-path="url(#asta-eye-256)"><circle cx="0" cy="0" r="14" fill="#22c55e" stroke="#14532d" stroke-width="3"></circle><circle cx="0" cy="0" r="5.5" fill="#09090b"></circle><circle cx="-5" cy="-5" r="4" fill="#ffffff"></circle><circle cx="5" cy="4" r="2" fill="#ffffff" opacity="0.85"></circle></g><path d="M -32 3 Q -4 -24 32 -5" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"></path><path d="M -28 -14 L 28 -4" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round"></path></g>
+    <g transform="translate(344 224) scale(-1 1)"><path d="M -30 4 Q -4 -22 30 -3 Q 4 18 -30 4 Z" fill="#ffffff" stroke="#111111" stroke-width="4"></path><clipPath id="asta-eye-344"><path d="M -30 4 Q -4 -22 30 -3 Q 4 18 -30 4 Z"></path></clipPath><g clip-path="url(#asta-eye-344)"><circle cx="0" cy="0" r="14" fill="#22c55e" stroke="#14532d" stroke-width="3"></circle><circle cx="0" cy="0" r="5.5" fill="#09090b"></circle><circle cx="-5" cy="-5" r="4" fill="#ffffff"></circle><circle cx="5" cy="4" r="2" fill="#ffffff" opacity="0.85"></circle></g><path d="M -32 3 Q -4 -24 32 -5" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round"></path><path d="M -28 -14 L 28 -4" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round"></path></g>
+    <path d="M 297 238 L 293 250 L 303 252" fill="none" stroke="#111111" stroke-width="3.5" stroke-linecap="round"></path>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Grit" id="layer-grit" data-group="grit#1">
+    <g inkscape:groupmode="layer" inkscape:label="grit=true" id="layer-grit--grit-true" data-combo="[{&quot;grit&quot;:true}]">
+      <path d="M 272 266 Q 300 258 328 266 L 324 282 Q 300 288 276 282 Z" fill="#ffffff" stroke="#111111" stroke-width="4"></path>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="grit=false" id="layer-grit--grit-false" data-combo="[{&quot;grit&quot;:false}]" style="display:none">
+      <path d="M 282 272 Q 300 280 318 272" fill="none" stroke="#111111" stroke-width="4.5" stroke-linecap="round"></path>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Body 2 (front)" id="layer-body-2-front">
+    <path d="M 205 182 L 168 135 L 218 128 L 195 72 L 252 100 L 288 32 L 318 96 L 372 48 L 366 110 L 424 92 L 388 148 L 428 170 L 385 192 Q 300 148 205 182 Z" fill="#b2aea2" stroke="#111111" stroke-width="7" stroke-linejoin="round"></path>
+    <path d="M 215 162 L 240 198 L 258 164 L 292 204 L 315 164 L 348 198 L 372 162 Q 300 132 215 162 Z" fill="#dddad0" stroke="#111111" stroke-width="5" stroke-linejoin="round"></path>
+    <rect x="208" y="132" width="184" height="36" rx="8" fill="#09090b" stroke="#111111" stroke-width="6"></rect>
+    <rect x="282" y="135" width="36" height="30" rx="5" fill="#27272a" stroke="#52525b" stroke-width="2"></rect>
+    <polygon points="300,139 305,149 316,149 307,156 310,166 300,160 290,166 293,156 284,149 295,149" fill="#ef4444"></polygon>
+  </g>
+</svg>

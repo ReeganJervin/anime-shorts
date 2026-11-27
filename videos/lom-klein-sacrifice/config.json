@@ -1,0 +1,16 @@
+{
+  "title": "Lom Klein Sacrifice",
+  "style": "manga",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "bm_george",
+    "speed": 1
+  },
+  "music": {
+    "track": "music/suspense/dark-cinematic.mp3",
+    "volume": 0.5,
+    "duck": 0.4,
+    "start": 0
+  }
+}

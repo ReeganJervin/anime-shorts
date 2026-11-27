@@ -1,0 +1,935 @@
+{
+ "duration": 55.3,
+ "voiceKey": "efc8751a",
+ "lines": [
+  "The Sharingan isn't just an eye that copies jutsu.",
+  "It's the Uchiha clan's Kekkei Genkai, and it can awaken during moments of intense emotion.",
+  "Its first power is insight. It can see chakra and track incredibly fast movements.",
+  "By reading tiny muscle movements, it can predict an opponent's next attack.",
+  "That insight also lets it copy many techniques it sees, but not inherited bloodline abilities.",
+  "Kakashi copied over a thousand techniques this way, earning the name Copy Ninja.",
+  "Its second power is hypnosis. Through eye contact, it can trap enemies in genjutsu.",
+  "The Sharingan evolves as it matures, from one tomoe, to two, to three.",
+  "But Kakashi isn't an Uchiha, so he can't turn his Sharingan off. It constantly drains his chakra.",
+  "Next: the darker evolution of the Sharingan, the Mangekyō."
+ ],
+ "words": [
+  {
+   "text": "The",
+   "line": 0,
+   "start": 0,
+   "end": 0.288,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 0,
+   "start": 0.288,
+   "end": 0.922,
+   "key": true
+  },
+  {
+   "text": "isn't",
+   "line": 0,
+   "start": 0.922,
+   "end": 1.268,
+   "key": false
+  },
+  {
+   "text": "just",
+   "line": 0,
+   "start": 1.268,
+   "end": 1.614,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 0,
+   "start": 1.614,
+   "end": 1.844,
+   "key": false
+  },
+  {
+   "text": "eye",
+   "line": 0,
+   "start": 1.844,
+   "end": 2.133,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 0,
+   "start": 2.133,
+   "end": 2.478,
+   "key": false
+  },
+  {
+   "text": "copies",
+   "line": 0,
+   "start": 2.478,
+   "end": 2.94,
+   "key": true
+  },
+  {
+   "text": "jutsu.",
+   "line": 0,
+   "start": 2.94,
+   "end": 3.343,
+   "key": false
+  },
+  {
+   "text": "It's",
+   "line": 1,
+   "start": 3.893,
+   "end": 4.178,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 4.178,
+   "end": 4.462,
+   "key": false
+  },
+  {
+   "text": "Uchiha",
+   "line": 1,
+   "start": 4.462,
+   "end": 4.918,
+   "key": true
+  },
+  {
+   "text": "clan's",
+   "line": 1,
+   "start": 4.918,
+   "end": 5.317,
+   "key": false
+  },
+  {
+   "text": "Kekkei",
+   "line": 1,
+   "start": 5.317,
+   "end": 5.772,
+   "key": false
+  },
+  {
+   "text": "Genkai,",
+   "line": 1,
+   "start": 5.772,
+   "end": 6.398,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 1,
+   "start": 6.398,
+   "end": 6.683,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 1,
+   "start": 6.683,
+   "end": 6.911,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 1,
+   "start": 6.911,
+   "end": 7.196,
+   "key": false
+  },
+  {
+   "text": "awaken",
+   "line": 1,
+   "start": 7.196,
+   "end": 7.651,
+   "key": false
+  },
+  {
+   "text": "during",
+   "line": 1,
+   "start": 7.651,
+   "end": 8.107,
+   "key": false
+  },
+  {
+   "text": "moments",
+   "line": 1,
+   "start": 8.107,
+   "end": 8.619,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 1,
+   "start": 8.619,
+   "end": 8.847,
+   "key": false
+  },
+  {
+   "text": "intense",
+   "line": 1,
+   "start": 8.847,
+   "end": 9.36,
+   "key": false
+  },
+  {
+   "text": "emotion.",
+   "line": 1,
+   "start": 9.36,
+   "end": 9.872,
+   "key": true
+  },
+  {
+   "text": "Its",
+   "line": 2,
+   "start": 10.422,
+   "end": 10.706,
+   "key": false
+  },
+  {
+   "text": "first",
+   "line": 2,
+   "start": 10.706,
+   "end": 11.103,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 2,
+   "start": 11.103,
+   "end": 11.501,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 2,
+   "start": 11.501,
+   "end": 11.728,
+   "key": false
+  },
+  {
+   "text": "insight.",
+   "line": 2,
+   "start": 11.728,
+   "end": 12.239,
+   "key": true
+  },
+  {
+   "text": "It",
+   "line": 2,
+   "start": 12.539,
+   "end": 12.756,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 2,
+   "start": 12.756,
+   "end": 13.028,
+   "key": false
+  },
+  {
+   "text": "see",
+   "line": 2,
+   "start": 13.028,
+   "end": 13.3,
+   "key": false
+  },
+  {
+   "text": "chakra",
+   "line": 2,
+   "start": 13.3,
+   "end": 13.735,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 13.735,
+   "end": 14.007,
+   "key": false
+  },
+  {
+   "text": "track",
+   "line": 2,
+   "start": 14.007,
+   "end": 14.387,
+   "key": false
+  },
+  {
+   "text": "incredibly",
+   "line": 2,
+   "start": 14.387,
+   "end": 15.04,
+   "key": false
+  },
+  {
+   "text": "fast",
+   "line": 2,
+   "start": 15.04,
+   "end": 15.366,
+   "key": false
+  },
+  {
+   "text": "movements.",
+   "line": 2,
+   "start": 15.366,
+   "end": 15.964,
+   "key": true
+  },
+  {
+   "text": "By",
+   "line": 3,
+   "start": 16.514,
+   "end": 16.705,
+   "key": false
+  },
+  {
+   "text": "reading",
+   "line": 3,
+   "start": 16.705,
+   "end": 17.136,
+   "key": false
+  },
+  {
+   "text": "tiny",
+   "line": 3,
+   "start": 17.136,
+   "end": 17.423,
+   "key": false
+  },
+  {
+   "text": "muscle",
+   "line": 3,
+   "start": 17.423,
+   "end": 17.805,
+   "key": false
+  },
+  {
+   "text": "movements,",
+   "line": 3,
+   "start": 17.805,
+   "end": 18.475,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 3,
+   "start": 18.475,
+   "end": 18.666,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 18.666,
+   "end": 18.905,
+   "key": false
+  },
+  {
+   "text": "predict",
+   "line": 3,
+   "start": 18.905,
+   "end": 19.335,
+   "key": true
+  },
+  {
+   "text": "an",
+   "line": 3,
+   "start": 19.335,
+   "end": 19.527,
+   "key": false
+  },
+  {
+   "text": "opponent's",
+   "line": 3,
+   "start": 19.527,
+   "end": 20.053,
+   "key": false
+  },
+  {
+   "text": "next",
+   "line": 3,
+   "start": 20.053,
+   "end": 20.339,
+   "key": false
+  },
+  {
+   "text": "attack.",
+   "line": 3,
+   "start": 20.339,
+   "end": 20.722,
+   "key": false
+  },
+  {
+   "text": "That",
+   "line": 4,
+   "start": 21.272,
+   "end": 21.577,
+   "key": false
+  },
+  {
+   "text": "insight",
+   "line": 4,
+   "start": 21.577,
+   "end": 22.034,
+   "key": false
+  },
+  {
+   "text": "also",
+   "line": 4,
+   "start": 22.034,
+   "end": 22.339,
+   "key": false
+  },
+  {
+   "text": "lets",
+   "line": 4,
+   "start": 22.339,
+   "end": 22.644,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 4,
+   "start": 22.644,
+   "end": 22.847,
+   "key": false
+  },
+  {
+   "text": "copy",
+   "line": 4,
+   "start": 22.847,
+   "end": 23.152,
+   "key": true
+  },
+  {
+   "text": "many",
+   "line": 4,
+   "start": 23.152,
+   "end": 23.457,
+   "key": false
+  },
+  {
+   "text": "techniques",
+   "line": 4,
+   "start": 23.457,
+   "end": 24.067,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 4,
+   "start": 24.067,
+   "end": 24.27,
+   "key": false
+  },
+  {
+   "text": "sees,",
+   "line": 4,
+   "start": 24.27,
+   "end": 24.728,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 4,
+   "start": 24.728,
+   "end": 24.982,
+   "key": false
+  },
+  {
+   "text": "not",
+   "line": 4,
+   "start": 24.982,
+   "end": 25.236,
+   "key": false
+  },
+  {
+   "text": "inherited",
+   "line": 4,
+   "start": 25.236,
+   "end": 25.795,
+   "key": false
+  },
+  {
+   "text": "bloodline",
+   "line": 4,
+   "start": 25.795,
+   "end": 26.354,
+   "key": true
+  },
+  {
+   "text": "abilities.",
+   "line": 4,
+   "start": 26.354,
+   "end": 26.913,
+   "key": false
+  },
+  {
+   "text": "Kakashi",
+   "line": 5,
+   "start": 27.463,
+   "end": 27.898,
+   "key": false
+  },
+  {
+   "text": "copied",
+   "line": 5,
+   "start": 27.898,
+   "end": 28.285,
+   "key": false
+  },
+  {
+   "text": "over",
+   "line": 5,
+   "start": 28.285,
+   "end": 28.576,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 28.576,
+   "end": 28.721,
+   "key": false
+  },
+  {
+   "text": "thousand",
+   "line": 5,
+   "start": 28.721,
+   "end": 29.205,
+   "key": true
+  },
+  {
+   "text": "techniques",
+   "line": 5,
+   "start": 29.205,
+   "end": 29.785,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 5,
+   "start": 29.785,
+   "end": 30.075,
+   "key": false
+  },
+  {
+   "text": "way,",
+   "line": 5,
+   "start": 30.075,
+   "end": 30.462,
+   "key": false
+  },
+  {
+   "text": "earning",
+   "line": 5,
+   "start": 30.462,
+   "end": 30.898,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 30.898,
+   "end": 31.14,
+   "key": false
+  },
+  {
+   "text": "name",
+   "line": 5,
+   "start": 31.14,
+   "end": 31.43,
+   "key": false
+  },
+  {
+   "text": "Copy",
+   "line": 5,
+   "start": 31.43,
+   "end": 31.72,
+   "key": true
+  },
+  {
+   "text": "Ninja.",
+   "line": 5,
+   "start": 31.72,
+   "end": 32.059,
+   "key": false
+  },
+  {
+   "text": "Its",
+   "line": 6,
+   "start": 32.609,
+   "end": 32.915,
+   "key": false
+  },
+  {
+   "text": "second",
+   "line": 6,
+   "start": 32.915,
+   "end": 33.406,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 6,
+   "start": 33.406,
+   "end": 33.835,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 6,
+   "start": 33.835,
+   "end": 34.08,
+   "key": false
+  },
+  {
+   "text": "hypnosis.",
+   "line": 6,
+   "start": 34.08,
+   "end": 34.693,
+   "key": true
+  },
+  {
+   "text": "Through",
+   "line": 6,
+   "start": 34.993,
+   "end": 35.466,
+   "key": false
+  },
+  {
+   "text": "eye",
+   "line": 6,
+   "start": 35.466,
+   "end": 35.729,
+   "key": false
+  },
+  {
+   "text": "contact,",
+   "line": 6,
+   "start": 35.729,
+   "end": 36.36,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 36.36,
+   "end": 36.571,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 6,
+   "start": 36.571,
+   "end": 36.834,
+   "key": false
+  },
+  {
+   "text": "trap",
+   "line": 6,
+   "start": 36.834,
+   "end": 37.149,
+   "key": false
+  },
+  {
+   "text": "enemies",
+   "line": 6,
+   "start": 37.149,
+   "end": 37.623,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 6,
+   "start": 37.623,
+   "end": 37.833,
+   "key": false
+  },
+  {
+   "text": "genjutsu.",
+   "line": 6,
+   "start": 37.833,
+   "end": 38.359,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 7,
+   "start": 38.909,
+   "end": 39.18,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 7,
+   "start": 39.18,
+   "end": 39.775,
+   "key": false
+  },
+  {
+   "text": "evolves",
+   "line": 7,
+   "start": 39.775,
+   "end": 40.262,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 7,
+   "start": 40.262,
+   "end": 40.479,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 7,
+   "start": 40.479,
+   "end": 40.695,
+   "key": false
+  },
+  {
+   "text": "matures,",
+   "line": 7,
+   "start": 40.695,
+   "end": 41.345,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 7,
+   "start": 41.345,
+   "end": 41.67,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 7,
+   "start": 41.67,
+   "end": 41.941,
+   "key": true
+  },
+  {
+   "text": "tomoe,",
+   "line": 7,
+   "start": 41.941,
+   "end": 42.482,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 42.482,
+   "end": 42.698,
+   "key": false
+  },
+  {
+   "text": "two,",
+   "line": 7,
+   "start": 42.698,
+   "end": 43.132,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 43.132,
+   "end": 43.348,
+   "key": false
+  },
+  {
+   "text": "three.",
+   "line": 7,
+   "start": 43.348,
+   "end": 43.727,
+   "key": true
+  },
+  {
+   "text": "But",
+   "line": 8,
+   "start": 44.277,
+   "end": 44.55,
+   "key": false
+  },
+  {
+   "text": "Kakashi",
+   "line": 8,
+   "start": 44.55,
+   "end": 45.04,
+   "key": false
+  },
+  {
+   "text": "isn't",
+   "line": 8,
+   "start": 45.04,
+   "end": 45.367,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 8,
+   "start": 45.367,
+   "end": 45.585,
+   "key": false
+  },
+  {
+   "text": "Uchiha,",
+   "line": 8,
+   "start": 45.585,
+   "end": 46.185,
+   "key": false
+  },
+  {
+   "text": "so",
+   "line": 8,
+   "start": 46.185,
+   "end": 46.403,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 8,
+   "start": 46.403,
+   "end": 46.621,
+   "key": false
+  },
+  {
+   "text": "can't",
+   "line": 8,
+   "start": 46.621,
+   "end": 46.948,
+   "key": false
+  },
+  {
+   "text": "turn",
+   "line": 8,
+   "start": 46.948,
+   "end": 47.275,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 8,
+   "start": 47.275,
+   "end": 47.548,
+   "key": false
+  },
+  {
+   "text": "Sharingan",
+   "line": 8,
+   "start": 47.548,
+   "end": 48.147,
+   "key": false
+  },
+  {
+   "text": "off.",
+   "line": 8,
+   "start": 48.147,
+   "end": 48.42,
+   "key": true
+  },
+  {
+   "text": "It",
+   "line": 8,
+   "start": 48.72,
+   "end": 48.95,
+   "key": false
+  },
+  {
+   "text": "constantly",
+   "line": 8,
+   "start": 48.95,
+   "end": 49.641,
+   "key": false
+  },
+  {
+   "text": "drains",
+   "line": 8,
+   "start": 49.641,
+   "end": 50.101,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 8,
+   "start": 50.101,
+   "end": 50.389,
+   "key": false
+  },
+  {
+   "text": "chakra.",
+   "line": 8,
+   "start": 50.389,
+   "end": 50.849,
+   "key": true
+  },
+  {
+   "text": "Next:",
+   "line": 9,
+   "start": 51.399,
+   "end": 51.875,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 51.875,
+   "end": 52.139,
+   "key": false
+  },
+  {
+   "text": "darker",
+   "line": 9,
+   "start": 52.139,
+   "end": 52.562,
+   "key": false
+  },
+  {
+   "text": "evolution",
+   "line": 9,
+   "start": 52.562,
+   "end": 53.144,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 9,
+   "start": 53.144,
+   "end": 53.355,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 53.355,
+   "end": 53.62,
+   "key": false
+  },
+  {
+   "text": "Sharingan,",
+   "line": 9,
+   "start": 53.62,
+   "end": 54.36,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 9,
+   "start": 54.36,
+   "end": 54.624,
+   "key": false
+  },
+  {
+   "text": "Mangekyō.",
+   "line": 9,
+   "start": 54.624,
+   "end": 55.1,
+   "key": true
+  }
+ ]
+}
