@@ -1,0 +1,34 @@
+{
+  "video": "pawn-01-wado-ichimonji",
+  "episode": 1,
+  "itemTitle": "WADO ICHIMONJI",
+  "itemSubtitle": "ONE OF THE 21 GREAT GRADE BLADES",
+  "currency": "฿",
+  "item": {
+    "kind": "katana",
+    "saya": "#f4f1ea",
+    "tsuka": "#f7f4ee",
+    "wrap": "#2b2f3c",
+    "tsuba": "#d6ad55",
+    "fittings": "#d6ad55",
+    "cord": "#ece6da",
+    "blade": "#e2ebf2",
+    "tsubaShape": "square"
+  },
+  "flashback": [
+    { "lines": [5], "panel": "forge" },
+    { "lines": [6, 7], "panel": "duel", "count": 2001 },
+    { "lines": [8], "panel": "oath" }
+  ],
+  "threatWord": "Zoro",
+  "prices": {
+    "ask":         { "amount": 100000000, "who": "JACK ASKS",    "word": "hundred" },
+    "lowball":     { "amount": 20000000,  "who": "OWNER OFFERS", "word": "Twenty" },
+    "counter":     { "amount": 90000000,  "who": "JACK ASKS",    "word": "Ninety" },
+    "final_offer": { "amount": 30000000,  "who": "OWNER OFFERS", "word": "Thirty" },
+    "last_offer":  { "amount": 45000000,  "who": "FINAL OFFER",  "word": "Forty-five" },
+    "deal":        { "amount": 45000000,  "who": "SOLD",         "word": "Deal" }
+  },
+  "tagline": ["EVERY LEGEND", "HAS A PRICE"],
+  "question": "WHICH LEGEND WALKS IN NEXT?"
+}

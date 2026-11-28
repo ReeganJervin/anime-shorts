@@ -38,8 +38,9 @@ import v34 from '../videos/op-ope-ope/Video';
 import v35 from '../videos/op-power-system/Video';
 import v36 from '../videos/op-three-haki/Video';
 import v37 from '../videos/op-yami-yami/Video';
-import v38 from '../videos/repair-01-straw-hat/Video';
-import v39 from '../videos/sds-escanor/Video';
+import v38 from '../videos/pawn-01-wado-ichimonji/Video';
+import v39 from '../videos/repair-01-straw-hat/Video';
+import v40 from '../videos/sds-escanor/Video';
 
 export const VIDEOS: { slug: string; video: VideoDefinition }[] = [
   { slug: 'bc-00-world-of-magic', video: v0 },
@@ -80,6 +81,7 @@ export const VIDEOS: { slug: string; video: VideoDefinition }[] = [
   { slug: 'op-power-system', video: v35 },
   { slug: 'op-three-haki', video: v36 },
   { slug: 'op-yami-yami', video: v37 },
-  { slug: 'repair-01-straw-hat', video: v38 },
-  { slug: 'sds-escanor', video: v39 },
+  { slug: 'pawn-01-wado-ichimonji', video: v38 },
+  { slug: 'repair-01-straw-hat', video: v39 },
+  { slug: 'sds-escanor', video: v40 },
 ];

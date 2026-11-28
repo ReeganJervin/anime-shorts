@@ -167,3 +167,11 @@ eleven: Murakumogiri = Moo-rah-koo-moh-gee-ree
 eleven: Newgate = New-gate
 eleven: Kurouzu = Koo-roh-zoo
 eleven: Ope = Oh-peh
+
+# --- One Piece: Wado Ichimonji (Anime Pawn Shop #1) ---
+Ichimonji = ee-chee-mon-jee
+Shimotsuki = shee-moh-tsoo-kee
+Kozaburo = koh-zah-boo-roh
+Kuina = koo-ee-nah
+Roronoa = roh-roh-noh-ah
+Wado = wah-doh

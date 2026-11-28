@@ -1,0 +1,40 @@
+{
+  "title": "New Pawn Shop Episode",
+  "style": "anime",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "dUdaTcCeBJKScrY9EdRg",
+    "modelId": "eleven_v4",
+    "feel": "calm",
+    "speed": 1
+  },
+  "music": {
+    "volume": 0.55,
+    "duck": 0.55,
+    "start": 0,
+    "track": "music/ambient/repair-shop-bed.wav"
+  },
+  "dialoguePause": 0.55,
+  "cast": {
+    "Owner": {
+      "provider": "elevenlabs",
+      "voiceId": "2EBnrRne4qUmwi2XwSnN",
+      "modelId": "eleven_v4",
+      "feel": "calm",
+      "speed": 1
+    },
+    "Jack": {
+      "provider": "elevenlabs",
+      "voiceId": "QEj0heL4nQHjaGrihlr0",
+      "modelId": "eleven_v4",
+      "feel": "calm",
+      "speed": 1
+    }
+  },
+  "speakerColors": {
+    "Owner": "#e8c27a",
+    "Jack": "#7fc08f"
+  },
+  "cta": false
+}

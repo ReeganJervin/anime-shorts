@@ -36,8 +36,9 @@ const voiceOf = (l) => (l.speaker ? cast[l.speaker] : config.voice) ?? {};
 const runs = [];
 lines.forEach((l, li) => {
   const speaker = l.speaker ?? null;
-  if (runs.at(-1)?.speaker === speaker) runs.at(-1).lineIds.push(li);
-  else runs.push({ speaker, lineIds: [li], voice: voiceOf(l) });
+  // a "[pause N]" before a line starts a new part, so the silence can go in between
+  if (runs.at(-1)?.speaker === speaker && !l.pauseBefore) runs.at(-1).lineIds.push(li);
+  else runs.push({ speaker, lineIds: [li], voice: voiceOf(l), pauseBefore: l.pauseBefore ?? 0 });
 });
 const providers = [...new Set(runs.map((r) => r.voice.provider ?? 'windows'))];
 console.log(`▶ ${slug}: ${lines.length} lines, ${scriptWords.length} words, voice = ${providers.join(' + ')}${dialogue ? ` · dialogue: ${Object.keys(cast).join(', ')} (${runs.length} parts)` : ''}`);
@@ -46,7 +47,8 @@ let timed; // [{ start, end }] per script word
 if (runs.length === 1) timed = await synth(runs[0], wav);
 else {
   // make each part, then join them with a pause between speakers
-  const gap = config.dialoguePause ?? 0.3;
+  // the silence after part i: the speaker change pause, or the "[pause N]" written before the next part
+  const gapAfter = (i) => (i < runs.length - 1 ? Math.max(config.dialoguePause ?? 0.3, runs[i + 1].pauseBefore) : 0);
   const parts = [];
   timed = [];
   let at = 0;
@@ -55,10 +57,10 @@ else {
     console.log(`  part ${i + 1}/${runs.length}: ${r.speaker ?? 'narrator'} (lines ${r.lineIds[0] + 1}-${r.lineIds.at(-1) + 1})`);
     const t = await synth(r, part);
     timed.push(...t.map((w) => ({ start: w.start + at, end: w.end + at })));
-    at += audioDuration(part) + (i < runs.length - 1 ? gap : 0);
+    at += audioDuration(part) + gapAfter(i);
     parts.push(part);
   }
-  const chains = parts.map((_, i) => `[${i}:a]aresample=48000,aformat=sample_fmts=s16:channel_layouts=mono${i < parts.length - 1 ? `,apad=pad_dur=${gap}` : ''}[a${i}]`);
+  const chains = parts.map((_, i) => `[${i}:a]aresample=48000,aformat=sample_fmts=s16:channel_layouts=mono${gapAfter(i) ? `,apad=pad_dur=${gapAfter(i)}` : ''}[a${i}]`);
   const filter = `${chains.join(';')};${parts.map((_, i) => `[a${i}]`).join('')}concat=n=${parts.length}:v=0:a=1[out]`;
   run('ffmpeg', ['-v', 'error', '-y', ...parts.flatMap((p) => ['-i', p]), '-filter_complex', filter, '-map', '[out]', wav], { shell: false });
   for (const p of parts) fs.rmSync(p, { force: true });

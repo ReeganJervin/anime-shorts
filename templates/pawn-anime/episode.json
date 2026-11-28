@@ -1,0 +1,24 @@
+{
+  "video": "pawn-NN-item-slug",
+  "episode": 2,
+  "itemTitle": "ITEM NAME",
+  "itemSubtitle": "ONE SHORT LINE ABOUT IT",
+  "currency": "฿",
+  "item": { "kind": "image", "src": "art/pawn-shop/items/my-item.png", "aspect": 1.4 },
+  "flashback": [
+    { "lines": [5], "panel": "relic" },
+    { "lines": [6, 7], "panel": "duel", "count": 100 },
+    { "lines": [8], "panel": "oath" }
+  ],
+  "threatWord": "<a word in line 10>",
+  "prices": {
+    "ask":         { "amount": 100000000, "who": "JACK ASKS",    "word": "hundred" },
+    "lowball":     { "amount": 20000000,  "who": "OWNER OFFERS", "word": "Twenty" },
+    "counter":     { "amount": 90000000,  "who": "JACK ASKS",    "word": "Ninety" },
+    "final_offer": { "amount": 30000000,  "who": "OWNER OFFERS", "word": "Thirty" },
+    "last_offer":  { "amount": 45000000,  "who": "FINAL OFFER",  "word": "Forty-five" },
+    "deal":        { "amount": 45000000,  "who": "SOLD",         "word": "Deal" }
+  },
+  "tagline": ["EVERY LEGEND", "HAS A PRICE"],
+  "question": "WHICH LEGEND WALKS IN NEXT?"
+}
