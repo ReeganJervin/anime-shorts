@@ -20,8 +20,8 @@ type SceneOptions = {
 export type SceneDef =
   /** starts just before script line `line` is spoken (line 0 starts the video) */
   | ({ line: number } & SceneOptions)
-  /** runs after the narration ends, for `seconds` */
-  | ({ outro: number } & SceneOptions);
+  /** runs after the narration ends, for `seconds`; `gap` = seconds after the last word before it starts (default 0.35) */
+  | ({ outro: number; gap?: number } & SceneOptions);
 
 export const FPS = 30;
 const LEAD = 0.4; // scenes cut in slightly before their line is spoken
@@ -69,7 +69,7 @@ export const defineVideo = ({
 
   const starts = scenes.map((s, i) => {
     if ('line' in s) return i === 0 ? 0 : offset + timeline.lineStart(s.line) - LEAD;
-    return offset + timeline.lineEnd(lastLine) + (cta && !wide ? 0.15 : 0.35);
+    return offset + timeline.lineEnd(lastLine) + (cta && !wide ? 0.15 : s.gap ?? 0.35);
   });
   const last = scenes.at(-1)!;
   const ctaAt = cta && 'outro' in last ? starts.at(-1)! + CTA_LEAD : null; // when the ending's voice starts

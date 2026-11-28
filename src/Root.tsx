@@ -7,6 +7,7 @@ import { MAGNA_VS_DANTE, MagnaVsDante } from './three/magna-vs-dante';
 import { DURATION_FRAMES, FPS, H, HxHMorelScene, W } from './scenes/hxh-morel-test/Scene';
 import * as EscanorWalk from './scenes/escanor-walk-test/Scene';
 import { EscanorWalkTemplates } from './scenes/escanor-walk-test/Templates';
+import { PawnAnimeLab } from './scenes/pawn-anime/Lab';
 
 // One composition per folder in videos/ that has a timing.json (see scripts/registry.mjs).
 export const RemotionRoot: React.FC = () => (
@@ -43,5 +44,6 @@ export const RemotionRoot: React.FC = () => (
       height={EscanorWalk.H}
     />
     <EscanorWalkTemplates />
+    <PawnAnimeLab />
   </>
 );

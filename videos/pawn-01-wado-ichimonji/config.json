@@ -1,10 +1,12 @@
 {
-  "title": "What's Zoro's Sword Worth?",
+  "title": "The Sword Worth More Than Gold",
   "style": "anime",
   "handle": "@HissatsuAnime",
   "voice": {
-    "provider": "kokoro",
-    "voice": "bm_george",
+    "provider": "elevenlabs",
+    "voiceId": "dUdaTcCeBJKScrY9EdRg",
+    "modelId": "eleven_v4",
+    "feel": "calm",
     "speed": 1
   },
   "music": {
@@ -13,17 +15,26 @@
     "start": 0,
     "track": "music/ambient/repair-shop-bed.wav"
   },
-  "dialoguePause": 0.3,
+  "dialoguePause": 0.55,
   "cast": {
     "Owner": {
-      "provider": "kokoro",
-      "voice": "bm_lewis",
+      "provider": "elevenlabs",
+      "voiceId": "2EBnrRne4qUmwi2XwSnN",
+      "modelId": "eleven_v4",
+      "feel": "calm",
       "speed": 1
     },
     "Jack": {
-      "provider": "kokoro",
-      "voice": "am_onyx",
+      "provider": "elevenlabs",
+      "voiceId": "QEj0heL4nQHjaGrihlr0",
+      "modelId": "eleven_v4",
+      "feel": "calm",
       "speed": 1
     }
-  }
+  },
+  "speakerColors": {
+    "Owner": "#e8c27a",
+    "Jack": "#7fc08f"
+  },
+  "cta": false
 }

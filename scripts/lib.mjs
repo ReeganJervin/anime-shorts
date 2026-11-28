@@ -43,9 +43,16 @@ export const loadEnv = () => {
  */
 export const parseScript = (text) => {
   const lines = [];
+  let pause = 0;
   for (const rawLine of text.split(/\r?\n/)) {
     const l = rawLine.trim();
     if (!l || isComment(l) || CHAPTER.test(l)) continue;
+    // "[pause 2.5]" = that many seconds of silence before the next line (a silent acting beat)
+    const pz = l.match(PAUSE);
+    if (pz) {
+      pause += parseFloat(pz[1]);
+      continue;
+    }
     // "[Jack] I want to sell this." = a line of dialogue, spoken by that cast member (see "cast:" in a story)
     const sp = l.match(SPEAKER);
     const body = sp ? sp[2] : l;
@@ -59,11 +66,15 @@ export const parseScript = (text) => {
       if (closes) inKey = false;
       words.push({ text: tok.replace(/\*/g, ''), key });
     }
-    lines.push({ spoken: words.map((w) => w.text).join(' '), words, ...(sp ? { speaker: sp[1].trim() } : {}) });
+    lines.push({ spoken: words.map((w) => w.text).join(' '), words, ...(sp ? { speaker: sp[1].trim() } : {}), ...(pause ? { pauseBefore: pause } : {}) });
+    pause = 0;
   }
   if (!lines.length) fail('The script is empty.');
   return lines;
 };
+
+/** "[pause 2.5]": seconds of silence before the next script line (dialogue videos; it never shows as a caption) */
+const PAUSE = /^\[pause\s+([0-9.]+)\s*s?\]$/i;
 
 /** "[Name] text": a script line spoken by a cast member */
 const SPEAKER = /^\[([A-Za-z][\w .'-]*)\]\s*(.+)$/;
@@ -80,7 +91,7 @@ export const parseChapters = (text) => {
     if (!l || isComment(l)) continue;
     const m = l.match(CHAPTER);
     if (m) out.push({ title: m[1].trim(), line: spoken });
-    else spoken++;
+    else if (!PAUSE.test(l)) spoken++;
   }
   return out;
 };
@@ -302,6 +313,7 @@ export const voiceKey = (scriptText, voiceConfig, cast = null) => {
     voiceConfig ?? null,
     ...(chapters.length ? [chapters] : []),
     ...(dialogue ? [lines.map((l) => l.speaker ?? null), cast ?? null] : []),
+    ...(lines.some((l) => l.pauseBefore) ? [lines.map((l) => l.pauseBefore ?? 0)] : []),
   ]);
   let h = 5381;
   for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;

@@ -1,8 +1,8 @@
 # ============================================================
-#  One Piece: Anime Pawn Shop #1, Wado Ichimonji   (~50 s, vertical, anime style, dialogue)
-#  Jack, a hooded stranger, sells Zoro's Wado Ichimonji. The owner appraises it, tells its origin,
-#  and uses that origin to bargain the price down. 3D shots rendered in Blender (blender/pawn-shop),
-#  price counter and captions in Remotion. Series plan: plans/pawn-shop-plan.txt
+#  One Piece: Anime Pawn Shop #1, Wado Ichimonji   (~70 s, vertical, anime style, dialogue)
+#  Jack, a hooded stranger, sells Zoro's Wado Ichimonji. The owner names it, remembers its story,
+#  and the two bargain: every number is earned. Drawn in code, no 3D and no AI art:
+#  src/scenes/pawn-anime (the shop, Jack, the owner, the item, the flashback). Story plan: plans/pawn-01-v2-plan.txt
 #
 #  Commands (run them in the project folder, or drag this file onto the .bat):
 #    Check it:            check-story.bat stories\one-piece\pawn-01-wado-ichimonji.txt
@@ -10,45 +10,59 @@
 #    Make everything:     make-video.bat stories\one-piece\pawn-01-wado-ichimonji.txt
 # ============================================================
 
-title: What's Zoro's Sword Worth?
+title: The Sword Worth More Than Gold
 anime: One Piece
 scenes: pawn-01-wado-ichimonji
 style: anime
+voice: eleven jeff
+voice feel: calm
 music: Repair Shop Bed
-cover: "Wado" in line 2
+cover: "Wado" in line 5
 cover text: "WHAT'S *ZORO'S SWORD* WORTH?"
 
 # Who speaks: one line per character. [Name] at the start of a script line = that character says it.
-# DRAFT VOICES (free Kokoro voices, for timing). Swap in the ElevenLabs voices you pick, e.g.
-#   Owner = eleven <voice ID>, calm
+# ElevenLabs voices: narrator Jeff (deep, cinematic), Owner Mike (British, gritty), Jack Steven (young, controlled).
 cast:
-Owner = lewis
-Jack = onyx
+Owner = eleven mike, calm
+Jack = eleven steven, calm
 
 # One line = one caption line. *word* = keyword (bold, turns red while spoken).
+# [pause N] = N seconds with no voice before the next line: a silent acting beat (the door, the sword laid down ...).
 script:
-[Jack] I want to sell this.
-[Owner] Another sword... *Wado Ichimonji.*
-[Owner] One of the twenty-one *Great Grade* blades. Forged by *Shimotsuki Kozaburo.*
-[Owner] Its first owner was a girl named *Kuina.* The one rival *Roronoa Zoro* never beat.
-[Owner] When she died, Zoro asked for her sword... and *swore* to become the world's greatest swordsman.
-[Owner] This isn't a sword. It's a *promise.* I won't ask how you got it.
-[Jack] Good. *One hundred million* berries.
-[Owner] *Twenty* million.
-[Jack] Twenty?
-[Owner] Whoever owns this, *Zoro* comes for them. Nobody pays a hundred million for a *death sentence.*
+Deep beneath the world... there's a shop that buys what should never be *sold.*
+[pause 2.6]
+[Owner] We're closed.
+[pause 2.4]
+[Owner] ...Where did you get this?
+[Jack] Does it matter?
+[pause 2.2]
+[Owner] *Wado Ichimonji.*
+[Owner] Forged by *Shimotsuki Kozaburo.*
+[Owner] Carried by a girl named *Kuina...*
+[Owner] who beat *Roronoa Zoro* two thousand and one times.
+[Owner] When she died, he took her sword... and her *promise.*
+[pause 1.2]
+[Owner] Whoever holds this blade... *Zoro* comes for them.
+[Jack] Then it's worth *one hundred million.*
+[Owner] *Twenty.* Nobody pays for a death sentence.
+[Jack] *Ninety.* You've wanted this blade your whole life. I can see it.
+[pause 1.2]
+[Owner] ...*Thirty.*
+[pause 0.6]
 [Jack] Then I'll find someone braver.
-[Owner] Thirty-five.
-[Jack] *Sixty.*
-[Owner] *Forty-five.* Last offer.
-[Jack] Deal.
-[Owner] If Zoro's sword is here... where's *Zoro?*
-[Jack] Lost. He's been looking for this shop for *three days.*
+[Owner] Wait.
+[Owner] *Forty-five* million... and I never saw your face.
+[pause 1.0]
+[Jack] *Deal.*
+[pause 2.6]
+[Jack] He'll come looking for it.
+[pause 1.8]
+[Owner] Some things... are worth more than their *price.*
 
-youtube title: What's Zoro's Sword Worth? ⚔️ Anime Pawn Shop #1 | One Piece #shorts
+youtube title: The Sword Worth More Than Gold ⚔️ Anime Pawn Shop #1 | One Piece #shorts
 
 youtube description:
-A hooded stranger walks into the Anime Pawn Shop with Wado Ichimonji, the sword Roronoa Zoro carries for Kuina. One of the twenty-one Great Grade blades, forged by Shimotsuki Kozaburo. He wants one hundred million berries. The owner knows exactly who will come looking for it.
+A hooded stranger walks into the Anime Pawn Shop with Wado Ichimonji: Kuina's sword, the one Roronoa Zoro carries for her promise. One of the twenty-one Great Grade blades, forged by Shimotsuki Kozaburo. He wants one hundred million berries. The owner knows exactly who will come looking for it.
 
 Every legend has a price. Which item should Jack bring next? Tell us in the comments!
 
@@ -65,7 +79,7 @@ What's Zoro's sword worth? ⚔️
 
 A hooded stranger brings Wado Ichimonji into the Anime Pawn Shop. Kuina's sword. Zoro's promise. Asking price: one hundred million berries.
 
-"Nobody pays a hundred million for a death sentence."
+"Some things... are worth more than their price."
 
 Every legend has a price. Which item should Jack bring next? 👇
 

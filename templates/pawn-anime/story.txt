@@ -1,0 +1,93 @@
+# ============================================================
+#  {anime}: Anime Pawn Shop #<N>, <Item>   (~70 s, vertical, anime look, dialogue)
+#  Jack, a hooded stranger, sells <Item>. The owner names it, remembers its story, and they bargain.
+#  Drawn in code (src/scenes/pawn-anime): no 3D, no AI art. Series kit: templates/pawn-anime/README.txt
+#
+#  KEEP THE 20 SCRIPT LINES IN THIS ORDER: each line has its shot. Change the words, the item and the prices.
+#  [pause N] lines are silent acting beats (the door, the item laid down ...): keep them where they are.
+#    line 1   narrator  the shop (stairs down in the rain)     line 11  Jack   his price
+#    line 2   Owner     "We're closed." (polishing)            line 12  Owner  a low offer + why
+#    line 3   Owner     sees the item ("Where did you...")     line 13  Jack   his counter + why
+#    line 4   Jack      cool answer                            line 14  Owner  a grudging offer (one word)
+#    line 5   Owner     says the item's name (name card)       line 15  Jack   walks out
+#    line 6   Owner     who made it        (flashback 1)       line 16  Owner  "Wait."
+#    line 7   Owner     whose it was       (flashback 2)       line 17  Owner  his real offer + a condition
+#    line 8   Owner     what they did      (flashback 2)       line 18  Jack   "Deal." (SOLD)
+#    line 9   Owner     what it means      (flashback 3)       line 19  Jack   a parting hook (leaves)
+#    line 10  Owner     the danger (red slashes on a word)     line 20  Owner  the last word
+#
+#  Commands:  check-story.bat / preview.bat / make-video.bat  <this file>
+# ============================================================
+
+title: {title}
+anime: {anime}
+scenes: {slug}
+style: anime
+voice: eleven jeff
+voice feel: calm
+music: Repair Shop Bed
+cover: "<Item word>" in line 5
+cover text: "WHAT'S *<OWNER>'S <ITEM>* WORTH?"
+
+cast:
+Owner = eleven mike, calm
+Jack = eleven steven, calm
+
+script:
+Deep beneath the world... there's a shop that buys what should never be *sold.*
+[pause 2.6]
+[Owner] We're closed.
+[pause 2.4]
+[Owner] ...Where did you get this?
+[Jack] Does it matter?
+[pause 2.2]
+[Owner] *<Item name>.*
+[Owner] <Made / forged / found> by *<maker>.*
+[Owner] <Carried / worn / used> by *<first owner>...*
+[Owner] <what they did with it, one line>.
+[Owner] <what it came to mean>... and their *<promise / dream / oath>.*
+[pause 1.2]
+[Owner] Whoever holds this... *<who hunts it>* comes for them.
+[Jack] Then it's worth *one hundred million.*
+[Owner] *Twenty.* Nobody pays for a death sentence.
+[Jack] *Ninety.* You've wanted this your whole life. I can see it.
+[pause 1.2]
+[Owner] ...*Thirty.*
+[pause 0.6]
+[Jack] Then I'll find someone braver.
+[Owner] Wait.
+[Owner] *Forty-five* million... and I never saw your face.
+[pause 1.0]
+[Jack] *Deal.*
+[pause 2.6]
+[Jack] He'll come looking for it.
+[pause 1.8]
+[Owner] Some things... are worth more than their *price.*
+
+youtube title: <Title> ⚔️ Anime Pawn Shop #<N> | {anime} #shorts
+
+youtube description:
+A hooded stranger walks into the Anime Pawn Shop with <Item>. <One or two lines of lore.> He wants one hundred million. The owner knows exactly who will come looking for it.
+
+Every legend has a price. Which item should Jack bring next? Tell us in the comments!
+
+Follow {handle} for more from the Anime Pawn Shop.
+
+#<Anime> #AnimePawnShop #AnimeShorts
+
+{music credit}
+
+youtube tags: <anime>, <item>, anime pawn shop, anime shorts
+
+instagram caption:
+What's <item> worth?
+
+A hooded stranger brings <Item> into the Anime Pawn Shop. Asking price: one hundred million.
+
+"Some things... are worth more than their price."
+
+Every legend has a price. Which item should Jack bring next? 👇
+
+Follow {handle} for more.
+
+instagram hashtags: #<anime> #animepawnshop #animereels
