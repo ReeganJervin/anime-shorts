@@ -20,25 +20,25 @@ music: suspense
 cover: "tunnel" in line 5
 cover text: "Too fast to *see*"
 
-# Confirmed script (the user's corrected version, word for word; keywords in *asterisks*).
+# Confirmed script (rewritten for tight Shorts pacing; keywords in *asterisks*).
 script:
-*Chidori* is Kakashi Hatake's own jutsu, but its biggest weakness made it *dangerous* to use.
-He created it by gathering *Lightning* Release chakra in his hand.
-Its crackling sounds like a thousand *birds* chirping. That's what Chidori means.
-The user charges forward at incredible *speed* and thrusts straight into the *target.*
-But that speed creates a deadly problem: *tunnel* vision.
-Moving that fast, the user struggles to see an enemy's *counterattack* coming.
-The *Sharingan* helps overcome this. It tracks the opponent's *movements,* even during the charge.
-That's why Kakashi Hatake later taught Chidori to *Sasuke Uchiha,* another Sharingan user.
-After Kakashi Hatake used it to cut a bolt of *lightning,* it became known as the *Raikiri,* or Lightning Blade.
-Next: Sharingan versus *Byakugan.* Which eye sees more?
+Kakashi's *own* jutsu was so fast, it became *dangerous.*
+He forged it by packing *Lightning* Release chakra into one *hand.*
+Its screech sounds like a thousand *birds* — that's what Chidori *means.*
+The user *charges* at blinding *speed,* straight through the *target.*
+Except that speed triggers lethal *tunnel* vision.
+You move too fast to see a *counterattack* coming.
+Only the *Sharingan* fixes it, tracking enemy *movements* mid-charge.
+That's why Kakashi Hatake taught *Chidori* to *Sasuke* Uchiha, another Sharingan *user.*
+After Kakashi Hatake *cut* a bolt of *lightning,* it became *Raikiri* — the Lightning *Blade.*
+So between Sharingan and *Byakugan,* which eye truly *sees* more?
 
-youtube title: Chidori: Why Kakashi Needed the Sharingan ⚡ Naruto Explained #shorts
+youtube title: Why Kakashi Needed the Sharingan for Chidori ⚡ Naruto Explained #shorts
 
 youtube description:
-Chidori explained: Kakashi's own Lightning Release jutsu, why it sounds like a thousand birds, the tunnel vision that made its high-speed charge so dangerous, how the Sharingan helps overcome it, and how it became the Raikiri, or Lightning Blade.
+Kakashi's own Lightning Release jutsu was so fast it became deadly to its user. Here is how Chidori works, why its speed causes tunnel vision, how the Sharingan fixes the blind spot, and how Kakashi turned it into Raikiri—the Lightning Blade.
 
-Next: Sharingan versus Byakugan. Which eye sees more?
+Between the Sharingan and the Byakugan, which eye truly sees more? Vote in the comments!
 
 Follow {handle} for more Naruto powers, explained one move at a time.
 

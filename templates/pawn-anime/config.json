@@ -1,6 +1,8 @@
 {
   "title": "New Pawn Shop Episode",
   "style": "anime",
+  "renderEngine": "pawn-25d-56",
+  "voiceDelay": 0.2,
   "handle": "@HissatsuAnime",
   "voice": {
     "provider": "elevenlabs",
@@ -19,17 +21,19 @@
   "cast": {
     "Owner": {
       "provider": "elevenlabs",
-      "voiceId": "2EBnrRne4qUmwi2XwSnN",
+      "voiceId": "507tTFX0IPtqFzGd1CAL",
       "modelId": "eleven_v4",
-      "feel": "calm",
-      "speed": 1
+      "feel": "emotional",
+      "speed": 1,
+      "tempo": 1.15
     },
     "Jack": {
       "provider": "elevenlabs",
-      "voiceId": "QEj0heL4nQHjaGrihlr0",
+      "voiceId": "6IwYbsNENZgAB1dtBZDp",
       "modelId": "eleven_v4",
-      "feel": "calm",
-      "speed": 1
+      "feel": "emotional",
+      "speed": 1,
+      "tempo": 1.15
     }
   },
   "speakerColors": {

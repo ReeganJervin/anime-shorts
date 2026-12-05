@@ -3,9 +3,11 @@
   "style": "manga",
   "handle": "@HissatsuAnime",
   "voice": {
-    "provider": "kokoro",
-    "voice": "bm_george",
-    "speed": 1.1
+    "provider": "elevenlabs",
+    "voiceId": "QEj0heL4nQHjaGrihlr0",
+    "modelId": "eleven_v4",
+    "feel": "intense",
+    "speed": 1
   },
   "music": {
     "volume": 0.5,

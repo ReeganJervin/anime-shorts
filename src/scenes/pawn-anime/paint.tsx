@@ -23,6 +23,13 @@ export const BLOOD = '#b3161c';
 
 export const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
+export type Viseme = 'closed' | 'mbp' | 'fv' | 'o' | 'ae' | 'wide';
+export type MouthPose = { open: number; viseme: Viseme };
+export type CharacterArtMode = 'code' | 'sheet';
+
+export const CharacterArtCtx = React.createContext<CharacterArtMode>('code');
+export const useCharacterArt = () => React.useContext(CharacterArtCtx);
+
 /** an id that is unique per drawing instance (SVG ids are global in the page) */
 export const useUid = (name: string) => {
   const id = React.useId().replace(/[^a-zA-Z0-9]/g, '');

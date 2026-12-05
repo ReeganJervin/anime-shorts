@@ -1,6 +1,6 @@
 {
- "duration": 49.554,
- "voiceKey": "3a57414d",
+ "duration": 50.735,
+ "voiceKey": "850e3c09",
  "lines": [
   "Amaterasu creates black flames that can burn almost anything.",
   "It's a Mangekyō Sharingan ability, named after the Shinto sun goddess.",
@@ -8,8 +8,8 @@
   "The flames are said to be as hot as the sun.",
   "Ordinary water can't put them out, and they can burn for seven days and nights.",
   "That's why opponents often escape by abandoning whatever is on fire.",
-  "But the flames can be sealed. Jiraiya trapped Itachi's flames inside a scroll.",
-  "And some users, like Sasuke, can even control or extinguish them.",
+  "But the flames can be sealed. Jiraiya trapped Itachi Uchiha's flames inside a scroll.",
+  "And some users, like Sasuke Uchiha, can even control or extinguish them.",
   "The cost? Amaterasu puts enormous strain on the eye, often causing it to bleed.",
   "Next: Tsukuyomi, three days trapped in a single second."
  ],
@@ -550,287 +550,301 @@
    "text": "Jiraiya",
    "line": 6,
    "start": 30.631,
-   "end": 31.25,
+   "end": 31.246,
    "key": false
   },
   {
    "text": "trapped",
    "line": 6,
-   "start": 31.25,
-   "end": 31.87,
+   "start": 31.246,
+   "end": 31.861,
    "key": false
   },
   {
-   "text": "Itachi's",
+   "text": "Itachi",
    "line": 6,
-   "start": 31.87,
-   "end": 32.489,
+   "start": 31.861,
+   "end": 32.407,
+   "key": false
+  },
+  {
+   "text": "Uchiha's",
+   "line": 6,
+   "start": 32.407,
+   "end": 33.022,
    "key": false
   },
   {
    "text": "flames",
    "line": 6,
-   "start": 32.489,
-   "end": 33.04,
+   "start": 33.022,
+   "end": 33.569,
    "key": false
   },
   {
    "text": "inside",
    "line": 6,
-   "start": 33.04,
-   "end": 33.59,
+   "start": 33.569,
+   "end": 34.115,
    "key": false
   },
   {
    "text": "a",
    "line": 6,
-   "start": 33.59,
-   "end": 33.796,
+   "start": 34.115,
+   "end": 34.32,
    "key": false
   },
   {
    "text": "scroll.",
    "line": 6,
-   "start": 33.796,
-   "end": 34.347,
+   "start": 34.32,
+   "end": 34.867,
    "key": true
   },
   {
    "text": "And",
    "line": 7,
-   "start": 34.897,
-   "end": 35.168,
+   "start": 35.417,
+   "end": 35.701,
    "key": false
   },
   {
    "text": "some",
    "line": 7,
-   "start": 35.168,
-   "end": 35.493,
+   "start": 35.701,
+   "end": 36.041,
    "key": false
   },
   {
    "text": "users,",
    "line": 7,
-   "start": 35.493,
-   "end": 36.034,
+   "start": 36.041,
+   "end": 36.609,
    "key": false
   },
   {
    "text": "like",
    "line": 7,
-   "start": 36.034,
-   "end": 36.359,
+   "start": 36.609,
+   "end": 36.949,
    "key": false
   },
   {
-   "text": "Sasuke,",
+   "text": "Sasuke",
    "line": 7,
-   "start": 36.359,
-   "end": 36.955,
+   "start": 36.949,
+   "end": 37.403,
+   "key": false
+  },
+  {
+   "text": "Uchiha,",
+   "line": 7,
+   "start": 37.403,
+   "end": 38.027,
    "key": false
   },
   {
    "text": "can",
    "line": 7,
-   "start": 36.955,
-   "end": 37.226,
+   "start": 38.027,
+   "end": 38.311,
    "key": false
   },
   {
    "text": "even",
    "line": 7,
-   "start": 37.226,
-   "end": 37.551,
+   "start": 38.311,
+   "end": 38.651,
    "key": false
   },
   {
    "text": "control",
    "line": 7,
-   "start": 37.551,
-   "end": 38.038,
+   "start": 38.651,
+   "end": 39.162,
    "key": true
   },
   {
    "text": "or",
    "line": 7,
-   "start": 38.038,
-   "end": 38.255,
+   "start": 39.162,
+   "end": 39.389,
    "key": false
   },
   {
    "text": "extinguish",
    "line": 7,
-   "start": 38.255,
-   "end": 38.905,
+   "start": 39.389,
+   "end": 40.07,
    "key": false
   },
   {
    "text": "them.",
    "line": 7,
-   "start": 38.905,
-   "end": 39.23,
+   "start": 40.07,
+   "end": 40.41,
    "key": false
   },
   {
    "text": "The",
    "line": 8,
-   "start": 39.78,
-   "end": 40.138,
+   "start": 40.96,
+   "end": 41.318,
    "key": false
   },
   {
    "text": "cost?",
    "line": 8,
-   "start": 40.138,
-   "end": 40.567,
+   "start": 41.318,
+   "end": 41.748,
    "key": false
   },
   {
    "text": "Amaterasu",
    "line": 8,
-   "start": 40.867,
-   "end": 41.439,
+   "start": 42.048,
+   "end": 42.62,
    "key": false
   },
   {
    "text": "puts",
    "line": 8,
-   "start": 41.439,
-   "end": 41.751,
+   "start": 42.62,
+   "end": 42.932,
    "key": false
   },
   {
    "text": "enormous",
    "line": 8,
-   "start": 41.751,
-   "end": 42.27,
+   "start": 42.932,
+   "end": 43.451,
    "key": false
   },
   {
    "text": "strain",
    "line": 8,
-   "start": 42.27,
-   "end": 42.686,
+   "start": 43.451,
+   "end": 43.867,
    "key": false
   },
   {
    "text": "on",
    "line": 8,
-   "start": 42.686,
-   "end": 42.894,
+   "start": 43.867,
+   "end": 44.075,
    "key": false
   },
   {
    "text": "the",
    "line": 8,
-   "start": 42.894,
-   "end": 43.154,
+   "start": 44.075,
+   "end": 44.335,
    "key": false
   },
   {
    "text": "eye,",
    "line": 8,
-   "start": 43.154,
-   "end": 43.57,
+   "start": 44.335,
+   "end": 44.751,
    "key": false
   },
   {
    "text": "often",
    "line": 8,
-   "start": 43.57,
-   "end": 43.934,
+   "start": 44.751,
+   "end": 45.115,
    "key": false
   },
   {
    "text": "causing",
    "line": 8,
-   "start": 43.934,
-   "end": 44.401,
+   "start": 45.115,
+   "end": 45.582,
    "key": false
   },
   {
    "text": "it",
    "line": 8,
-   "start": 44.401,
-   "end": 44.609,
+   "start": 45.582,
+   "end": 45.79,
    "key": false
   },
   {
    "text": "to",
    "line": 8,
-   "start": 44.609,
-   "end": 44.817,
+   "start": 45.79,
+   "end": 45.998,
    "key": false
   },
   {
    "text": "bleed.",
    "line": 8,
-   "start": 44.817,
-   "end": 45.181,
+   "start": 45.998,
+   "end": 46.362,
    "key": true
   },
   {
    "text": "Next:",
    "line": 9,
-   "start": 45.731,
-   "end": 46.211,
+   "start": 46.912,
+   "end": 47.392,
    "key": false
   },
   {
    "text": "Tsukuyomi,",
    "line": 9,
-   "start": 46.211,
-   "end": 46.956,
+   "start": 47.392,
+   "end": 48.137,
    "key": true
   },
   {
    "text": "three",
    "line": 9,
-   "start": 46.956,
-   "end": 47.329,
+   "start": 48.137,
+   "end": 48.51,
    "key": false
   },
   {
    "text": "days",
    "line": 9,
-   "start": 47.329,
-   "end": 47.649,
+   "start": 48.51,
+   "end": 48.83,
    "key": false
   },
   {
    "text": "trapped",
    "line": 9,
-   "start": 47.649,
-   "end": 48.129,
+   "start": 48.83,
+   "end": 49.31,
    "key": false
   },
   {
    "text": "in",
    "line": 9,
-   "start": 48.129,
-   "end": 48.342,
+   "start": 49.31,
+   "end": 49.523,
    "key": false
   },
   {
    "text": "a",
    "line": 9,
-   "start": 48.342,
-   "end": 48.502,
+   "start": 49.523,
+   "end": 49.683,
    "key": false
   },
   {
    "text": "single",
    "line": 9,
-   "start": 48.502,
-   "end": 48.928,
+   "start": 49.683,
+   "end": 50.109,
    "key": false
   },
   {
    "text": "second.",
    "line": 9,
-   "start": 48.928,
-   "end": 49.354,
+   "start": 50.109,
+   "end": 50.535,
    "key": false
   }
  ]

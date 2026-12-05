@@ -2,8 +2,9 @@ import React from 'react';
 import {
   ACCENT, AbsoluteFill, ActionLines, Background, BladeSphere, CellZoom, DamageCracks, ElementIcon, Hand, Kakashi, MANGA_SPOT, Minato, Naruto,
   Rasengan, Rasenshuriken, SealScroll, Sfx, SfxText, SmokePuff, SpeedLines, Stage, StoneToad, Tag, Title, WinStamp, Yamato, defineVideo,
-  easeOutCubic, useCue, useCurrentFrame, useRamp, useShake,
+  easeOutCubic, useCue, useCurrentFrame, useRamp, useShake, type Timing,
 } from '../../src/kit';
+import { withPresenterAvatar } from '../../src/scenes/anime-explainer/avatar/withPresenterAvatar';
 import config from './config.json';
 import timing from './timing.json';
 
@@ -231,9 +232,9 @@ const Outro: React.FC = () => (
   </>
 );
 
-export default defineVideo({
+const baseVideo = defineVideo({
   config: config as Parameters<typeof defineVideo>[0]['config'],
-  timing,
+  timing: timing as Timing,
   scenes: [
     { line: 0, component: Hook },
     { line: 1, component: Recipe },
@@ -254,4 +255,9 @@ export default defineVideo({
     { word: 'throw', line: 8, boost: 1.5 },
     { word: 'stone', line: 9 },
   ],
+});
+
+export default withPresenterAvatar(baseVideo, {
+  config,
+  timing: timing as Timing,
 });

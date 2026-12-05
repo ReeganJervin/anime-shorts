@@ -1,0 +1,983 @@
+{
+ "duration": 50.441,
+ "voiceKey": "9b471b8a",
+ "lines": [
+  "What if your body became LIGHT — moving so fast your enemy sees you only after the attack lands?",
+  "This is the Pika Pika no Mi — the Glint-Glint Fruit!",
+  "A Logia-type Devil Fruit used by Marine Admiral Borsalino — Kizaru!",
+  "He can create, control, and transform into light — moving at light speed, firing explosive lasers, while physical attacks pass right through him!",
+  "With Yata no Kagami, he reflects light to build a path — and travels at incredible speed!",
+  "With Ama no Murakumo, he forms a razor-sharp SWORD OF LIGHT!",
+  "And Yasakani no Magatama unleashes a massive BARRAGE OF LIGHT from the sky!",
+  "But light has limits. Haki can strike a Logia — and no power guarantees victory against every opponent.",
+  "The Pika Pika no Mi turns light into a weapon — fast, brilliant, and devastating!"
+ ],
+ "words": [
+  {
+   "text": "What",
+   "line": 0,
+   "start": 0,
+   "end": 0.284,
+   "key": false
+  },
+  {
+   "text": "if",
+   "line": 0,
+   "start": 0.284,
+   "end": 0.473,
+   "key": false
+  },
+  {
+   "text": "your",
+   "line": 0,
+   "start": 0.473,
+   "end": 0.756,
+   "key": false
+  },
+  {
+   "text": "body",
+   "line": 0,
+   "start": 0.756,
+   "end": 1.04,
+   "key": false
+  },
+  {
+   "text": "became",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.418,
+   "key": false
+  },
+  {
+   "text": "LIGHT",
+   "line": 0,
+   "start": 1.418,
+   "end": 1.749,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 0,
+   "start": 1.749,
+   "end": 1.844,
+   "key": false
+  },
+  {
+   "text": "moving",
+   "line": 0,
+   "start": 1.844,
+   "end": 2.222,
+   "key": false
+  },
+  {
+   "text": "so",
+   "line": 0,
+   "start": 2.222,
+   "end": 2.411,
+   "key": false
+  },
+  {
+   "text": "fast",
+   "line": 0,
+   "start": 2.411,
+   "end": 2.695,
+   "key": false
+  },
+  {
+   "text": "your",
+   "line": 0,
+   "start": 2.695,
+   "end": 2.978,
+   "key": false
+  },
+  {
+   "text": "enemy",
+   "line": 0,
+   "start": 2.978,
+   "end": 3.309,
+   "key": false
+  },
+  {
+   "text": "sees",
+   "line": 0,
+   "start": 3.309,
+   "end": 3.593,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 0,
+   "start": 3.593,
+   "end": 3.829,
+   "key": false
+  },
+  {
+   "text": "only",
+   "line": 0,
+   "start": 3.829,
+   "end": 4.113,
+   "key": false
+  },
+  {
+   "text": "after",
+   "line": 0,
+   "start": 4.113,
+   "end": 4.444,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 4.444,
+   "end": 4.68,
+   "key": false
+  },
+  {
+   "text": "attack",
+   "line": 0,
+   "start": 4.68,
+   "end": 5.058,
+   "key": true
+  },
+  {
+   "text": "lands?",
+   "line": 0,
+   "start": 5.058,
+   "end": 5.389,
+   "key": true
+  },
+  {
+   "text": "This",
+   "line": 1,
+   "start": 5.789,
+   "end": 6.082,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 1,
+   "start": 6.082,
+   "end": 6.277,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 6.277,
+   "end": 6.522,
+   "key": false
+  },
+  {
+   "text": "Pika",
+   "line": 1,
+   "start": 6.522,
+   "end": 6.815,
+   "key": true
+  },
+  {
+   "text": "Pika",
+   "line": 1,
+   "start": 6.815,
+   "end": 7.108,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 7.108,
+   "end": 7.303,
+   "key": true
+  },
+  {
+   "text": "Mi",
+   "line": 1,
+   "start": 7.303,
+   "end": 7.498,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 1,
+   "start": 7.498,
+   "end": 7.596,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 7.596,
+   "end": 7.84,
+   "key": false
+  },
+  {
+   "text": "Glint-Glint",
+   "line": 1,
+   "start": 7.84,
+   "end": 8.426,
+   "key": true
+  },
+  {
+   "text": "Fruit!",
+   "line": 1,
+   "start": 8.426,
+   "end": 8.768,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 2,
+   "start": 9.168,
+   "end": 9.359,
+   "key": false
+  },
+  {
+   "text": "Logia-type",
+   "line": 2,
+   "start": 9.359,
+   "end": 10.058,
+   "key": true
+  },
+  {
+   "text": "Devil",
+   "line": 2,
+   "start": 10.058,
+   "end": 10.503,
+   "key": false
+  },
+  {
+   "text": "Fruit",
+   "line": 2,
+   "start": 10.503,
+   "end": 10.948,
+   "key": false
+  },
+  {
+   "text": "used",
+   "line": 2,
+   "start": 10.948,
+   "end": 11.33,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 2,
+   "start": 11.33,
+   "end": 11.584,
+   "key": false
+  },
+  {
+   "text": "Marine",
+   "line": 2,
+   "start": 11.584,
+   "end": 12.093,
+   "key": false
+  },
+  {
+   "text": "Admiral",
+   "line": 2,
+   "start": 12.093,
+   "end": 12.665,
+   "key": false
+  },
+  {
+   "text": "Borsalino",
+   "line": 2,
+   "start": 12.665,
+   "end": 13.364,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 2,
+   "start": 13.364,
+   "end": 13.491,
+   "key": false
+  },
+  {
+   "text": "Kizaru!",
+   "line": 2,
+   "start": 13.491,
+   "end": 14,
+   "key": true
+  },
+  {
+   "text": "He",
+   "line": 3,
+   "start": 14.4,
+   "end": 14.591,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 14.591,
+   "end": 14.829,
+   "key": false
+  },
+  {
+   "text": "create,",
+   "line": 3,
+   "start": 14.829,
+   "end": 15.354,
+   "key": true
+  },
+  {
+   "text": "control,",
+   "line": 3,
+   "start": 15.354,
+   "end": 15.927,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 15.927,
+   "end": 16.165,
+   "key": false
+  },
+  {
+   "text": "transform",
+   "line": 3,
+   "start": 16.165,
+   "end": 16.69,
+   "key": true
+  },
+  {
+   "text": "into",
+   "line": 3,
+   "start": 16.69,
+   "end": 16.977,
+   "key": false
+  },
+  {
+   "text": "light",
+   "line": 3,
+   "start": 16.977,
+   "end": 17.311,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 3,
+   "start": 17.311,
+   "end": 17.406,
+   "key": false
+  },
+  {
+   "text": "moving",
+   "line": 3,
+   "start": 17.406,
+   "end": 17.788,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 3,
+   "start": 17.788,
+   "end": 17.979,
+   "key": false
+  },
+  {
+   "text": "light",
+   "line": 3,
+   "start": 17.979,
+   "end": 18.313,
+   "key": true
+  },
+  {
+   "text": "speed,",
+   "line": 3,
+   "start": 18.313,
+   "end": 18.79,
+   "key": true
+  },
+  {
+   "text": "firing",
+   "line": 3,
+   "start": 18.79,
+   "end": 19.171,
+   "key": false
+  },
+  {
+   "text": "explosive",
+   "line": 3,
+   "start": 19.171,
+   "end": 19.696,
+   "key": false
+  },
+  {
+   "text": "lasers,",
+   "line": 3,
+   "start": 19.696,
+   "end": 20.221,
+   "key": true
+  },
+  {
+   "text": "while",
+   "line": 3,
+   "start": 20.221,
+   "end": 20.555,
+   "key": false
+  },
+  {
+   "text": "physical",
+   "line": 3,
+   "start": 20.555,
+   "end": 21.032,
+   "key": false
+  },
+  {
+   "text": "attacks",
+   "line": 3,
+   "start": 21.032,
+   "end": 21.462,
+   "key": false
+  },
+  {
+   "text": "pass",
+   "line": 3,
+   "start": 21.462,
+   "end": 21.748,
+   "key": false
+  },
+  {
+   "text": "right",
+   "line": 3,
+   "start": 21.748,
+   "end": 22.082,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 3,
+   "start": 22.082,
+   "end": 22.511,
+   "key": true
+  },
+  {
+   "text": "him!",
+   "line": 3,
+   "start": 22.511,
+   "end": 22.75,
+   "key": false
+  },
+  {
+   "text": "With",
+   "line": 4,
+   "start": 23.15,
+   "end": 23.447,
+   "key": false
+  },
+  {
+   "text": "Yata",
+   "line": 4,
+   "start": 23.447,
+   "end": 23.743,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 4,
+   "start": 23.743,
+   "end": 23.941,
+   "key": true
+  },
+  {
+   "text": "Kagami,",
+   "line": 4,
+   "start": 23.941,
+   "end": 24.485,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 4,
+   "start": 24.485,
+   "end": 24.682,
+   "key": false
+  },
+  {
+   "text": "reflects",
+   "line": 4,
+   "start": 24.682,
+   "end": 25.177,
+   "key": false
+  },
+  {
+   "text": "light",
+   "line": 4,
+   "start": 25.177,
+   "end": 25.523,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 4,
+   "start": 25.523,
+   "end": 25.72,
+   "key": false
+  },
+  {
+   "text": "build",
+   "line": 4,
+   "start": 25.72,
+   "end": 26.066,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 26.066,
+   "end": 26.215,
+   "key": false
+  },
+  {
+   "text": "path",
+   "line": 4,
+   "start": 26.215,
+   "end": 26.511,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 4,
+   "start": 26.511,
+   "end": 26.61,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 26.61,
+   "end": 26.857,
+   "key": false
+  },
+  {
+   "text": "travels",
+   "line": 4,
+   "start": 26.857,
+   "end": 27.302,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 4,
+   "start": 27.302,
+   "end": 27.5,
+   "key": false
+  },
+  {
+   "text": "incredible",
+   "line": 4,
+   "start": 27.5,
+   "end": 28.093,
+   "key": true
+  },
+  {
+   "text": "speed!",
+   "line": 4,
+   "start": 28.093,
+   "end": 28.439,
+   "key": true
+  },
+  {
+   "text": "With",
+   "line": 5,
+   "start": 28.839,
+   "end": 29.157,
+   "key": false
+  },
+  {
+   "text": "Ama",
+   "line": 5,
+   "start": 29.157,
+   "end": 29.423,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 5,
+   "start": 29.423,
+   "end": 29.635,
+   "key": true
+  },
+  {
+   "text": "Murakumo,",
+   "line": 5,
+   "start": 29.635,
+   "end": 30.325,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 5,
+   "start": 30.325,
+   "end": 30.537,
+   "key": false
+  },
+  {
+   "text": "forms",
+   "line": 5,
+   "start": 30.537,
+   "end": 30.908,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 5,
+   "start": 30.908,
+   "end": 31.067,
+   "key": false
+  },
+  {
+   "text": "razor-sharp",
+   "line": 5,
+   "start": 31.067,
+   "end": 31.704,
+   "key": false
+  },
+  {
+   "text": "SWORD",
+   "line": 5,
+   "start": 31.704,
+   "end": 32.075,
+   "key": true
+  },
+  {
+   "text": "OF",
+   "line": 5,
+   "start": 32.075,
+   "end": 32.288,
+   "key": true
+  },
+  {
+   "text": "LIGHT!",
+   "line": 5,
+   "start": 32.288,
+   "end": 32.659,
+   "key": true
+  },
+  {
+   "text": "And",
+   "line": 6,
+   "start": 33.059,
+   "end": 33.347,
+   "key": false
+  },
+  {
+   "text": "Yasakani",
+   "line": 6,
+   "start": 33.347,
+   "end": 33.924,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 6,
+   "start": 33.924,
+   "end": 34.155,
+   "key": true
+  },
+  {
+   "text": "Magatama",
+   "line": 6,
+   "start": 34.155,
+   "end": 34.732,
+   "key": true
+  },
+  {
+   "text": "unleashes",
+   "line": 6,
+   "start": 34.732,
+   "end": 35.367,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 35.367,
+   "end": 35.54,
+   "key": false
+  },
+  {
+   "text": "massive",
+   "line": 6,
+   "start": 35.54,
+   "end": 36.059,
+   "key": false
+  },
+  {
+   "text": "BARRAGE",
+   "line": 6,
+   "start": 36.059,
+   "end": 36.578,
+   "key": true
+  },
+  {
+   "text": "OF",
+   "line": 6,
+   "start": 36.578,
+   "end": 36.809,
+   "key": true
+  },
+  {
+   "text": "LIGHT",
+   "line": 6,
+   "start": 36.809,
+   "end": 37.213,
+   "key": true
+  },
+  {
+   "text": "from",
+   "line": 6,
+   "start": 37.213,
+   "end": 37.559,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 37.559,
+   "end": 37.848,
+   "key": false
+  },
+  {
+   "text": "sky!",
+   "line": 6,
+   "start": 37.848,
+   "end": 38.136,
+   "key": false
+  },
+  {
+   "text": "But",
+   "line": 7,
+   "start": 38.536,
+   "end": 38.736,
+   "key": false
+  },
+  {
+   "text": "light",
+   "line": 7,
+   "start": 38.736,
+   "end": 39.015,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 7,
+   "start": 39.015,
+   "end": 39.215,
+   "key": false
+  },
+  {
+   "text": "limits.",
+   "line": 7,
+   "start": 39.215,
+   "end": 39.534,
+   "key": true
+  },
+  {
+   "text": "Haki",
+   "line": 7,
+   "start": 39.754,
+   "end": 40.068,
+   "key": true
+  },
+  {
+   "text": "can",
+   "line": 7,
+   "start": 40.068,
+   "end": 40.33,
+   "key": false
+  },
+  {
+   "text": "strike",
+   "line": 7,
+   "start": 40.33,
+   "end": 40.748,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 40.748,
+   "end": 40.905,
+   "key": false
+  },
+  {
+   "text": "Logia",
+   "line": 7,
+   "start": 40.905,
+   "end": 41.271,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 7,
+   "start": 41.271,
+   "end": 41.376,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 41.376,
+   "end": 41.637,
+   "key": false
+  },
+  {
+   "text": "no",
+   "line": 7,
+   "start": 41.637,
+   "end": 41.847,
+   "key": false
+  },
+  {
+   "text": "power",
+   "line": 7,
+   "start": 41.847,
+   "end": 42.213,
+   "key": false
+  },
+  {
+   "text": "guarantees",
+   "line": 7,
+   "start": 42.213,
+   "end": 42.841,
+   "key": false
+  },
+  {
+   "text": "victory",
+   "line": 7,
+   "start": 42.841,
+   "end": 43.312,
+   "key": false
+  },
+  {
+   "text": "against",
+   "line": 7,
+   "start": 43.312,
+   "end": 43.783,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 7,
+   "start": 43.783,
+   "end": 44.149,
+   "key": true
+  },
+  {
+   "text": "opponent.",
+   "line": 7,
+   "start": 44.149,
+   "end": 44.672,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 8,
+   "start": 45.072,
+   "end": 45.333,
+   "key": false
+  },
+  {
+   "text": "Pika",
+   "line": 8,
+   "start": 45.333,
+   "end": 45.646,
+   "key": true
+  },
+  {
+   "text": "Pika",
+   "line": 8,
+   "start": 45.646,
+   "end": 45.96,
+   "key": true
+  },
+  {
+   "text": "no",
+   "line": 8,
+   "start": 45.96,
+   "end": 46.168,
+   "key": true
+  },
+  {
+   "text": "Mi",
+   "line": 8,
+   "start": 46.168,
+   "end": 46.377,
+   "key": true
+  },
+  {
+   "text": "turns",
+   "line": 8,
+   "start": 46.377,
+   "end": 46.743,
+   "key": false
+  },
+  {
+   "text": "light",
+   "line": 8,
+   "start": 46.743,
+   "end": 47.108,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 8,
+   "start": 47.108,
+   "end": 47.422,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 47.422,
+   "end": 47.578,
+   "key": false
+  },
+  {
+   "text": "weapon",
+   "line": 8,
+   "start": 47.578,
+   "end": 47.996,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 8,
+   "start": 47.996,
+   "end": 48.1,
+   "key": false
+  },
+  {
+   "text": "fast,",
+   "line": 8,
+   "start": 48.1,
+   "end": 48.57,
+   "key": false
+  },
+  {
+   "text": "brilliant,",
+   "line": 8,
+   "start": 48.57,
+   "end": 49.301,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 8,
+   "start": 49.301,
+   "end": 49.562,
+   "key": false
+  },
+  {
+   "text": "devastating!",
+   "line": 8,
+   "start": 49.562,
+   "end": 50.241,
+   "key": true
+  }
+ ]
+}

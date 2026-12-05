@@ -1,0 +1,1376 @@
+{
+ "duration": 82.435,
+ "voiceKey": "b06d70ca",
+ "lines": [
+  "Hey, old man! I need one hundred million Berries. Take this!",
+  "One hundred million? For this tiny slingshot? Who would pay one hundred million for this?",
+  "I can give you just twenty. Take it or leave it.",
+  "Hey, old man! Look closer. That's not an ordinary slingshot. This is Kabuto!",
+  "Kabuto? What's so special about it?",
+  "It belonged to Usopp! The legendary Sogeking... and the great God Usopp himself!",
+  "Ho? That little slingshot belongs to a legendary warrior?",
+  "During the battle at Enies Lobby, Usopp used Kabuto to support his crew from a distance.",
+  "Even when he was scared, he never abandoned his friends. As Sogeking, he helped the Straw Hats fight against the World Government and rescue Robin.",
+  "Ho! So this little slingshot has such a legendary history!",
+  "Exactly! Now give me my one hundred million Berries!",
+  "One hundred million? No way! I'll give you fifty!",
+  "Come on, old man! At least eighty million!",
+  "Sixty million! That's my final offer!",
+  "Seventy-five million. Deal?",
+  "Fine! Seventy-five million Berries. You've got a deal!",
+  "Pleasure doing business with you, old man!",
+  "God Usopp, huh? I better take good care of this thing!"
+ ],
+ "speakers": [
+  "Jack",
+  "Owner",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner"
+ ],
+ "words": [
+  {
+   "text": "Hey,",
+   "line": 0,
+   "start": 0,
+   "end": 0.348,
+   "key": false
+  },
+  {
+   "text": "old",
+   "line": 0,
+   "start": 0.417,
+   "end": 0.487,
+   "key": false
+  },
+  {
+   "text": "man!",
+   "line": 0,
+   "start": 0.557,
+   "end": 0.904,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 0,
+   "start": 1.252,
+   "end": 1.322,
+   "key": false
+  },
+  {
+   "text": "need",
+   "line": 0,
+   "start": 1.391,
+   "end": 1.53,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 0,
+   "start": 1.67,
+   "end": 1.809,
+   "key": true
+  },
+  {
+   "text": "hundred",
+   "line": 0,
+   "start": 1.878,
+   "end": 2.087,
+   "key": true
+  },
+  {
+   "text": "million",
+   "line": 0,
+   "start": 2.296,
+   "end": 2.574,
+   "key": false
+  },
+  {
+   "text": "Berries.",
+   "line": 0,
+   "start": 2.643,
+   "end": 3.409,
+   "key": false
+  },
+  {
+   "text": "Take",
+   "line": 0,
+   "start": 3.513,
+   "end": 3.617,
+   "key": false
+  },
+  {
+   "text": "this!",
+   "line": 0,
+   "start": 3.687,
+   "end": 4.174,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 1,
+   "start": 4.916,
+   "end": 5.148,
+   "key": false
+  },
+  {
+   "text": "hundred",
+   "line": 1,
+   "start": 5.194,
+   "end": 5.588,
+   "key": false
+  },
+  {
+   "text": "million?",
+   "line": 1,
+   "start": 5.612,
+   "end": 6.238,
+   "key": false
+  },
+  {
+   "text": "For",
+   "line": 1,
+   "start": 6.447,
+   "end": 6.794,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 1,
+   "start": 6.899,
+   "end": 7.003,
+   "key": false
+  },
+  {
+   "text": "tiny",
+   "line": 1,
+   "start": 7.142,
+   "end": 7.421,
+   "key": false
+  },
+  {
+   "text": "slingshot?",
+   "line": 1,
+   "start": 7.56,
+   "end": 8.186,
+   "key": false
+  },
+  {
+   "text": "Who",
+   "line": 1,
+   "start": 8.603,
+   "end": 8.742,
+   "key": false
+  },
+  {
+   "text": "would",
+   "line": 1,
+   "start": 8.847,
+   "end": 8.951,
+   "key": false
+  },
+  {
+   "text": "pay",
+   "line": 1,
+   "start": 9.021,
+   "end": 9.09,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 1,
+   "start": 9.16,
+   "end": 9.299,
+   "key": false
+  },
+  {
+   "text": "hundred",
+   "line": 1,
+   "start": 9.368,
+   "end": 9.577,
+   "key": false
+  },
+  {
+   "text": "million",
+   "line": 1,
+   "start": 9.716,
+   "end": 10.064,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 1,
+   "start": 10.134,
+   "end": 10.203,
+   "key": false
+  },
+  {
+   "text": "this?",
+   "line": 1,
+   "start": 10.273,
+   "end": 10.968,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 2,
+   "start": 11.038,
+   "end": 11.107,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 2,
+   "start": 11.177,
+   "end": 11.316,
+   "key": false
+  },
+  {
+   "text": "give",
+   "line": 2,
+   "start": 11.386,
+   "end": 11.455,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 2,
+   "start": 11.525,
+   "end": 11.594,
+   "key": false
+  },
+  {
+   "text": "just",
+   "line": 2,
+   "start": 11.664,
+   "end": 11.803,
+   "key": false
+  },
+  {
+   "text": "twenty.",
+   "line": 2,
+   "start": 11.873,
+   "end": 12.568,
+   "key": true
+  },
+  {
+   "text": "Take",
+   "line": 2,
+   "start": 12.673,
+   "end": 12.777,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 2,
+   "start": 12.847,
+   "end": 12.916,
+   "key": false
+  },
+  {
+   "text": "or",
+   "line": 2,
+   "start": 13.055,
+   "end": 13.125,
+   "key": false
+  },
+  {
+   "text": "leave",
+   "line": 2,
+   "start": 13.194,
+   "end": 13.403,
+   "key": false
+  },
+  {
+   "text": "it.",
+   "line": 2,
+   "start": 13.473,
+   "end": 13.89,
+   "key": false
+  },
+  {
+   "text": "Hey,",
+   "line": 3,
+   "start": 14.377,
+   "end": 14.725,
+   "key": false
+  },
+  {
+   "text": "old",
+   "line": 3,
+   "start": 14.794,
+   "end": 14.933,
+   "key": false
+  },
+  {
+   "text": "man!",
+   "line": 3,
+   "start": 15.073,
+   "end": 15.281,
+   "key": false
+  },
+  {
+   "text": "Look",
+   "line": 3,
+   "start": 15.629,
+   "end": 15.768,
+   "key": false
+  },
+  {
+   "text": "closer.",
+   "line": 3,
+   "start": 15.873,
+   "end": 16.464,
+   "key": false
+  },
+  {
+   "text": "That's",
+   "line": 3,
+   "start": 16.673,
+   "end": 16.881,
+   "key": false
+  },
+  {
+   "text": "not",
+   "line": 3,
+   "start": 16.951,
+   "end": 17.02,
+   "key": false
+  },
+  {
+   "text": "an",
+   "line": 3,
+   "start": 17.09,
+   "end": 17.159,
+   "key": false
+  },
+  {
+   "text": "ordinary",
+   "line": 3,
+   "start": 17.229,
+   "end": 17.577,
+   "key": false
+  },
+  {
+   "text": "slingshot.",
+   "line": 3,
+   "start": 17.646,
+   "end": 18.412,
+   "key": false
+  },
+  {
+   "text": "This",
+   "line": 3,
+   "start": 18.62,
+   "end": 18.899,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 3,
+   "start": 18.968,
+   "end": 19.107,
+   "key": false
+  },
+  {
+   "text": "Kabuto!",
+   "line": 3,
+   "start": 19.177,
+   "end": 19.942,
+   "key": true
+  },
+  {
+   "text": "Kabuto?",
+   "line": 4,
+   "start": 20.426,
+   "end": 21.226,
+   "key": false
+  },
+  {
+   "text": "What's",
+   "line": 4,
+   "start": 21.4,
+   "end": 21.608,
+   "key": false
+  },
+  {
+   "text": "so",
+   "line": 4,
+   "start": 21.678,
+   "end": 21.748,
+   "key": false
+  },
+  {
+   "text": "special",
+   "line": 4,
+   "start": 21.817,
+   "end": 22.165,
+   "key": false
+  },
+  {
+   "text": "about",
+   "line": 4,
+   "start": 22.234,
+   "end": 22.443,
+   "key": false
+  },
+  {
+   "text": "it?",
+   "line": 4,
+   "start": 22.513,
+   "end": 22.861,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 5,
+   "start": 23.341,
+   "end": 23.48,
+   "key": false
+  },
+  {
+   "text": "belonged",
+   "line": 5,
+   "start": 23.585,
+   "end": 23.863,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 5,
+   "start": 23.898,
+   "end": 23.967,
+   "key": false
+  },
+  {
+   "text": "Usopp!",
+   "line": 5,
+   "start": 24.037,
+   "end": 24.593,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 5,
+   "start": 24.941,
+   "end": 25.011,
+   "key": false
+  },
+  {
+   "text": "legendary",
+   "line": 5,
+   "start": 25.15,
+   "end": 25.637,
+   "key": false
+  },
+  {
+   "text": "Sogeking...",
+   "line": 5,
+   "start": 25.776,
+   "end": 26.75,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 5,
+   "start": 26.785,
+   "end": 26.819,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 26.889,
+   "end": 26.959,
+   "key": false
+  },
+  {
+   "text": "great",
+   "line": 5,
+   "start": 27.028,
+   "end": 27.306,
+   "key": false
+  },
+  {
+   "text": "God",
+   "line": 5,
+   "start": 27.376,
+   "end": 27.585,
+   "key": false
+  },
+  {
+   "text": "Usopp",
+   "line": 5,
+   "start": 27.654,
+   "end": 28.072,
+   "key": false
+  },
+  {
+   "text": "himself!",
+   "line": 5,
+   "start": 28.211,
+   "end": 28.976,
+   "key": false
+  },
+  {
+   "text": "Ho?",
+   "line": 6,
+   "start": 29.46,
+   "end": 30.226,
+   "key": false
+  },
+  {
+   "text": "That",
+   "line": 6,
+   "start": 30.295,
+   "end": 30.504,
+   "key": false
+  },
+  {
+   "text": "little",
+   "line": 6,
+   "start": 30.573,
+   "end": 30.713,
+   "key": false
+  },
+  {
+   "text": "slingshot",
+   "line": 6,
+   "start": 30.852,
+   "end": 31.339,
+   "key": false
+  },
+  {
+   "text": "belongs",
+   "line": 6,
+   "start": 31.408,
+   "end": 31.686,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 31.756,
+   "end": 31.826,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 31.895,
+   "end": 31.965,
+   "key": false
+  },
+  {
+   "text": "legendary",
+   "line": 6,
+   "start": 32.104,
+   "end": 32.66,
+   "key": false
+  },
+  {
+   "text": "warrior?",
+   "line": 6,
+   "start": 32.799,
+   "end": 33.495,
+   "key": false
+  },
+  {
+   "text": "During",
+   "line": 7,
+   "start": 34.026,
+   "end": 34.304,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 34.339,
+   "end": 34.374,
+   "key": false
+  },
+  {
+   "text": "battle",
+   "line": 7,
+   "start": 34.443,
+   "end": 34.652,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 7,
+   "start": 34.722,
+   "end": 34.791,
+   "key": false
+  },
+  {
+   "text": "Enies",
+   "line": 7,
+   "start": 34.861,
+   "end": 35.069,
+   "key": false
+  },
+  {
+   "text": "Lobby,",
+   "line": 7,
+   "start": 35.139,
+   "end": 35.765,
+   "key": false
+  },
+  {
+   "text": "Usopp",
+   "line": 7,
+   "start": 35.835,
+   "end": 36.113,
+   "key": false
+  },
+  {
+   "text": "used",
+   "line": 7,
+   "start": 36.182,
+   "end": 36.391,
+   "key": false
+  },
+  {
+   "text": "Kabuto",
+   "line": 7,
+   "start": 36.461,
+   "end": 36.878,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 36.948,
+   "end": 37.017,
+   "key": false
+  },
+  {
+   "text": "support",
+   "line": 7,
+   "start": 37.191,
+   "end": 37.365,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 7,
+   "start": 37.469,
+   "end": 37.574,
+   "key": false
+  },
+  {
+   "text": "crew",
+   "line": 7,
+   "start": 37.678,
+   "end": 37.782,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 7,
+   "start": 37.852,
+   "end": 37.922,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 37.991,
+   "end": 38.061,
+   "key": false
+  },
+  {
+   "text": "distance.",
+   "line": 7,
+   "start": 38.304,
+   "end": 39.035,
+   "key": false
+  },
+  {
+   "text": "Even",
+   "line": 8,
+   "start": 39.104,
+   "end": 39.313,
+   "key": false
+  },
+  {
+   "text": "when",
+   "line": 8,
+   "start": 39.348,
+   "end": 39.382,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 8,
+   "start": 39.452,
+   "end": 39.522,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 8,
+   "start": 39.626,
+   "end": 39.73,
+   "key": false
+  },
+  {
+   "text": "scared,",
+   "line": 8,
+   "start": 39.765,
+   "end": 40.449,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 8,
+   "start": 40.542,
+   "end": 40.635,
+   "key": false
+  },
+  {
+   "text": "never",
+   "line": 8,
+   "start": 40.774,
+   "end": 40.913,
+   "key": false
+  },
+  {
+   "text": "abandoned",
+   "line": 8,
+   "start": 40.982,
+   "end": 41.4,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 8,
+   "start": 41.469,
+   "end": 41.539,
+   "key": false
+  },
+  {
+   "text": "friends.",
+   "line": 8,
+   "start": 41.609,
+   "end": 42.513,
+   "key": false
+  },
+  {
+   "text": "As",
+   "line": 8,
+   "start": 42.582,
+   "end": 42.652,
+   "key": false
+  },
+  {
+   "text": "Sogeking,",
+   "line": 8,
+   "start": 42.722,
+   "end": 43.487,
+   "key": true
+  },
+  {
+   "text": "he",
+   "line": 8,
+   "start": 43.556,
+   "end": 43.626,
+   "key": false
+  },
+  {
+   "text": "helped",
+   "line": 8,
+   "start": 43.696,
+   "end": 43.835,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 43.869,
+   "end": 43.904,
+   "key": false
+  },
+  {
+   "text": "Straw",
+   "line": 8,
+   "start": 43.974,
+   "end": 44.182,
+   "key": false
+  },
+  {
+   "text": "Hats",
+   "line": 8,
+   "start": 44.252,
+   "end": 44.53,
+   "key": false
+  },
+  {
+   "text": "fight",
+   "line": 8,
+   "start": 44.6,
+   "end": 44.739,
+   "key": false
+  },
+  {
+   "text": "against",
+   "line": 8,
+   "start": 44.878,
+   "end": 45.017,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 45.087,
+   "end": 45.156,
+   "key": false
+  },
+  {
+   "text": "World",
+   "line": 8,
+   "start": 45.261,
+   "end": 45.365,
+   "key": false
+  },
+  {
+   "text": "Government",
+   "line": 8,
+   "start": 45.435,
+   "end": 45.922,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 8,
+   "start": 46.026,
+   "end": 46.13,
+   "key": false
+  },
+  {
+   "text": "rescue",
+   "line": 8,
+   "start": 46.2,
+   "end": 46.548,
+   "key": false
+  },
+  {
+   "text": "Robin.",
+   "line": 8,
+   "start": 46.617,
+   "end": 47.243,
+   "key": false
+  },
+  {
+   "text": "Ho!",
+   "line": 9,
+   "start": 47.979,
+   "end": 48.675,
+   "key": false
+  },
+  {
+   "text": "So",
+   "line": 9,
+   "start": 48.745,
+   "end": 48.884,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 9,
+   "start": 49.023,
+   "end": 49.232,
+   "key": false
+  },
+  {
+   "text": "little",
+   "line": 9,
+   "start": 49.301,
+   "end": 49.44,
+   "key": false
+  },
+  {
+   "text": "slingshot",
+   "line": 9,
+   "start": 49.579,
+   "end": 50.136,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 9,
+   "start": 50.24,
+   "end": 50.345,
+   "key": false
+  },
+  {
+   "text": "such",
+   "line": 9,
+   "start": 50.449,
+   "end": 50.553,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 9,
+   "start": 50.658,
+   "end": 50.762,
+   "key": false
+  },
+  {
+   "text": "legendary",
+   "line": 9,
+   "start": 50.832,
+   "end": 51.388,
+   "key": false
+  },
+  {
+   "text": "history!",
+   "line": 9,
+   "start": 51.458,
+   "end": 52.223,
+   "key": false
+  },
+  {
+   "text": "Exactly!",
+   "line": 10,
+   "start": 52.704,
+   "end": 53.678,
+   "key": false
+  },
+  {
+   "text": "Now",
+   "line": 10,
+   "start": 53.747,
+   "end": 53.887,
+   "key": false
+  },
+  {
+   "text": "give",
+   "line": 10,
+   "start": 53.956,
+   "end": 54.095,
+   "key": false
+  },
+  {
+   "text": "me",
+   "line": 10,
+   "start": 54.165,
+   "end": 54.234,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 10,
+   "start": 54.339,
+   "end": 54.443,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 10,
+   "start": 54.513,
+   "end": 54.652,
+   "key": true
+  },
+  {
+   "text": "hundred",
+   "line": 10,
+   "start": 54.721,
+   "end": 55,
+   "key": true
+  },
+  {
+   "text": "million",
+   "line": 10,
+   "start": 55.139,
+   "end": 55.417,
+   "key": false
+  },
+  {
+   "text": "Berries!",
+   "line": 10,
+   "start": 55.487,
+   "end": 56.252,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 11,
+   "start": 56.736,
+   "end": 57.014,
+   "key": false
+  },
+  {
+   "text": "hundred",
+   "line": 11,
+   "start": 57.083,
+   "end": 57.362,
+   "key": false
+  },
+  {
+   "text": "million?",
+   "line": 11,
+   "start": 57.501,
+   "end": 58.127,
+   "key": false
+  },
+  {
+   "text": "No",
+   "line": 11,
+   "start": 58.336,
+   "end": 58.544,
+   "key": false
+  },
+  {
+   "text": "way!",
+   "line": 11,
+   "start": 58.683,
+   "end": 59.309,
+   "key": false
+  },
+  {
+   "text": "I'll",
+   "line": 11,
+   "start": 59.379,
+   "end": 59.518,
+   "key": false
+  },
+  {
+   "text": "give",
+   "line": 11,
+   "start": 59.588,
+   "end": 59.727,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 11,
+   "start": 59.831,
+   "end": 59.936,
+   "key": false
+  },
+  {
+   "text": "fifty!",
+   "line": 11,
+   "start": 60.005,
+   "end": 60.631,
+   "key": true
+  },
+  {
+   "text": "Come",
+   "line": 12,
+   "start": 61.118,
+   "end": 61.326,
+   "key": false
+  },
+  {
+   "text": "on,",
+   "line": 12,
+   "start": 61.396,
+   "end": 61.674,
+   "key": false
+  },
+  {
+   "text": "old",
+   "line": 12,
+   "start": 61.744,
+   "end": 61.813,
+   "key": false
+  },
+  {
+   "text": "man!",
+   "line": 12,
+   "start": 61.883,
+   "end": 62.231,
+   "key": false
+  },
+  {
+   "text": "At",
+   "line": 12,
+   "start": 62.509,
+   "end": 62.648,
+   "key": false
+  },
+  {
+   "text": "least",
+   "line": 12,
+   "start": 62.718,
+   "end": 62.926,
+   "key": false
+  },
+  {
+   "text": "eighty",
+   "line": 12,
+   "start": 63.066,
+   "end": 63.379,
+   "key": true
+  },
+  {
+   "text": "million!",
+   "line": 12,
+   "start": 63.483,
+   "end": 64.179,
+   "key": false
+  },
+  {
+   "text": "Sixty",
+   "line": 13,
+   "start": 64.66,
+   "end": 65.217,
+   "key": true
+  },
+  {
+   "text": "million!",
+   "line": 13,
+   "start": 65.425,
+   "end": 66.086,
+   "key": false
+  },
+  {
+   "text": "That's",
+   "line": 13,
+   "start": 66.26,
+   "end": 66.469,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 13,
+   "start": 66.538,
+   "end": 66.747,
+   "key": false
+  },
+  {
+   "text": "final",
+   "line": 13,
+   "start": 66.817,
+   "end": 67.095,
+   "key": false
+  },
+  {
+   "text": "offer!",
+   "line": 13,
+   "start": 67.165,
+   "end": 67.791,
+   "key": false
+  },
+  {
+   "text": "Seventy-five",
+   "line": 14,
+   "start": 68.272,
+   "end": 69.038,
+   "key": true
+  },
+  {
+   "text": "million.",
+   "line": 14,
+   "start": 69.246,
+   "end": 69.664,
+   "key": false
+  },
+  {
+   "text": "Deal?",
+   "line": 14,
+   "start": 70.081,
+   "end": 70.568,
+   "key": false
+  },
+  {
+   "text": "Fine!",
+   "line": 15,
+   "start": 71.203,
+   "end": 72.038,
+   "key": false
+  },
+  {
+   "text": "Seventy-five",
+   "line": 15,
+   "start": 72.108,
+   "end": 72.664,
+   "key": true
+  },
+  {
+   "text": "million",
+   "line": 15,
+   "start": 72.873,
+   "end": 73.221,
+   "key": false
+  },
+  {
+   "text": "Berries.",
+   "line": 15,
+   "start": 73.29,
+   "end": 74.055,
+   "key": false
+  },
+  {
+   "text": "You've",
+   "line": 15,
+   "start": 74.09,
+   "end": 74.264,
+   "key": false
+  },
+  {
+   "text": "got",
+   "line": 15,
+   "start": 74.334,
+   "end": 74.403,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 15,
+   "start": 74.473,
+   "end": 74.542,
+   "key": false
+  },
+  {
+   "text": "deal!",
+   "line": 15,
+   "start": 74.612,
+   "end": 75.238,
+   "key": false
+  },
+  {
+   "text": "Pleasure",
+   "line": 16,
+   "start": 76.24,
+   "end": 76.519,
+   "key": false
+  },
+  {
+   "text": "doing",
+   "line": 16,
+   "start": 76.588,
+   "end": 76.797,
+   "key": false
+  },
+  {
+   "text": "business",
+   "line": 16,
+   "start": 76.866,
+   "end": 77.145,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 16,
+   "start": 77.214,
+   "end": 77.353,
+   "key": false
+  },
+  {
+   "text": "you,",
+   "line": 16,
+   "start": 77.388,
+   "end": 77.492,
+   "key": false
+  },
+  {
+   "text": "old",
+   "line": 16,
+   "start": 77.562,
+   "end": 77.632,
+   "key": false
+  },
+  {
+   "text": "man!",
+   "line": 16,
+   "start": 77.701,
+   "end": 78.258,
+   "key": false
+  },
+  {
+   "text": "God",
+   "line": 17,
+   "start": 78.813,
+   "end": 79.091,
+   "key": false
+  },
+  {
+   "text": "Usopp,",
+   "line": 17,
+   "start": 79.161,
+   "end": 79.683,
+   "key": false
+  },
+  {
+   "text": "huh?",
+   "line": 17,
+   "start": 79.717,
+   "end": 80.343,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 17,
+   "start": 80.413,
+   "end": 80.483,
+   "key": false
+  },
+  {
+   "text": "better",
+   "line": 17,
+   "start": 80.552,
+   "end": 80.761,
+   "key": false
+  },
+  {
+   "text": "take",
+   "line": 17,
+   "start": 80.83,
+   "end": 81.039,
+   "key": false
+  },
+  {
+   "text": "good",
+   "line": 17,
+   "start": 81.109,
+   "end": 81.317,
+   "key": false
+  },
+  {
+   "text": "care",
+   "line": 17,
+   "start": 81.387,
+   "end": 81.596,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 17,
+   "start": 81.665,
+   "end": 81.735,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 17,
+   "start": 81.804,
+   "end": 81.943,
+   "key": false
+  },
+  {
+   "text": "thing!",
+   "line": 17,
+   "start": 82.013,
+   "end": 82.5,
+   "key": false
+  }
+ ]
+}

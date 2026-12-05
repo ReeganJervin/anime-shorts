@@ -23,24 +23,52 @@ title: {title}
 anime: {anime}
 scenes: {slug}
 style: anime
+character art: 25d-56
 voice: eleven jeff
 voice feel: calm
 music: Repair Shop Bed
 cover: "<Item word>" in line 5
 cover text: "WHAT'S *<OWNER>'S <ITEM>* WORTH?"
 
+# Pawn Shop episode settings (synced automatically to videos/{slug}/episode.json by check-story / make-video)
+episode: {N}
+item title: ITEM NAME
+item subtitle: ONE SHORT LINE ABOUT IT
+currency: ฿
+# Sword: katana | saya=#1b1b22 | tsuka=#f4f1ea | wrap=#6e1f2a | tsuba=#d6ad55 | fittings=#d6ad55 | cord=#b3161c | blade=#e2ebf2 | tsubaShape=round
+# Image: art/pawn-shop/items/my-item.png | aspect=1.4
+item: art/pawn-shop/items/my-item.png | aspect=1.4
+threat word: <word_in_line_10>
+tagline: EVERY LEGEND | HAS A PRICE
+question: WHICH LEGEND WALKS IN NEXT?
+
+# Flashback panels: 1-based script line numbers = forge | duel (count) | oath | relic
+flashback:
+6 = relic
+7, 8 = duel (100)
+9 = oath
+
+# Prices: key = amount | WHO | trigger_word_in_line
+prices:
+ask = 100000000 | JACK ASKS | hundred
+lowball = 20000000 | OWNER OFFERS | Twenty
+counter = 90000000 | JACK ASKS | Ninety
+final_offer = 30000000 | OWNER OFFERS | Thirty
+last_offer = 45000000 | FINAL OFFER | Forty-five
+deal = 45000000 | SOLD | Deal
+
 cast:
-Owner = eleven mike, calm
-Jack = eleven steven, calm
+Owner = eleven rusty, emotional, tempo 1.15
+Jack = eleven jett, emotional, tempo 1.15
 
 script:
 Deep beneath the world... there's a shop that buys what should never be *sold.*
-[pause 2.6]
+[pause 1.6]
 [Owner] We're closed.
-[pause 2.4]
+[pause 1.4]
 [Owner] ...Where did you get this?
 [Jack] Does it matter?
-[pause 2.2]
+[pause 1.2]
 [Owner] *<Item name>.*
 [Owner] <Made / forged / found> by *<maker>.*
 [Owner] <Carried / worn / used> by *<first owner>...*
@@ -59,9 +87,9 @@ Deep beneath the world... there's a shop that buys what should never be *sold.*
 [Owner] *Forty-five* million... and I never saw your face.
 [pause 1.0]
 [Jack] *Deal.*
-[pause 2.6]
-[Jack] He'll come looking for it.
 [pause 1.8]
+[Jack] He'll come looking for it.
+[pause 1.2]
 [Owner] Some things... are worth more than their *price.*
 
 youtube title: <Title> ⚔️ Anime Pawn Shop #<N> | {anime} #shorts

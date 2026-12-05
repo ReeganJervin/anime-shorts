@@ -1,0 +1,70 @@
+# ============================================================
+#  One Piece: Pika Pika no Mi Explained (~52-56 s, vertical, manga style)
+#  Episode 07 - Devil Fruit Series
+#  Focus: The Pika Pika no Mi (Glint-Glint Fruit), Logia type,
+#  used by Marine Admiral Borsalino (Kizaru).
+#  Light transformation, light-speed movement, laser beams,
+#  Yata no Kagami, Ama no Murakumo, Yasakani no Magatama,
+#  and Haki / standard Devil Fruit limits.
+# ============================================================
+
+title: Pika Pika no Mi Explained
+anime: One Piece
+scenes: op-pika-pika
+style: manga
+voice: eleven steven
+voice feel: intense
+voice model: v4
+music: action
+cover: "Kizaru" in line 3
+cover text: "PIKA PIKA NO MI / *GLINT-GLINT FRUIT*"
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+script:
+What if your body became *LIGHT* — moving so fast your enemy sees you only after the *attack lands?*
+This is the *Pika Pika no Mi* — the *Glint-Glint Fruit!*
+A *Logia-type* Devil Fruit used by Marine Admiral *Borsalino* — *Kizaru!*
+He can *create, control,* and *transform* into light — moving at *light speed,* firing explosive *lasers,* while physical attacks pass right *through* him!
+With *Yata no Kagami,* he reflects light to build a path — and travels at *incredible speed!*
+With *Ama no Murakumo,* he forms a razor-sharp *SWORD OF LIGHT!*
+And *Yasakani no Magatama* unleashes a massive *BARRAGE OF LIGHT* from the sky!
+But light has *limits.* *Haki* can strike a Logia — and no power guarantees victory against *every opponent.*
+The *Pika Pika no Mi* turns light into a weapon — fast, brilliant, and *devastating!*
+
+youtube title: Kizaru's Glint-Glint Fruit Explained ✨ | Pika Pika no Mi
+
+youtube description:
+The Pika Pika no Mi (ピカピカの実), officially known as the Glint-Glint Fruit, is a Logia-type Devil Fruit used by Marine Admiral Borsalino, better known as Kizaru.
+
+It allows him to create, control, and transform into light.
+
+From light-speed movement and explosive lasers to his signature techniques Yata no Kagami, Ama no Murakumo, and Yasakani no Magatama, Kizaru turns light itself into a weapon.
+
+🍈 One Piece Devil Fruits Explained
+✨ Pika Pika no Mi — Glint-Glint Fruit
+👤 Marine Admiral Borsalino (Kizaru)
+
+Follow {handle} for more anime powers, explained.
+
+#OnePiece #Kizaru #Borsalino #PikaPikaNoMi #GlintGlintFruit #DevilFruit #AnimeExplained #OnePieceShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, kizaru, borsalino, pika pika no mi, glint glint fruit, marine admiral kizaru, devil fruit, logia devil fruit, yata no kagami, ama no murakumo, yasakani no magatama, one piece explained, anime explained, one piece shorts
+
+instagram caption:
+✨ Pika Pika no Mi — Glint-Glint Fruit
+
+The Logia power of Marine Admiral Borsalino (Kizaru)!
+
+💡 Create, control, and become light
+⚡ Move and attack at light speed
+🪞 Yata no Kagami — reflected light movement
+⚔️ Ama no Murakumo — sword of light
+🌠 Yasakani no Magatama — light projectile barrage
+
+Even light can be challenged by Haki. Kizaru's power is fast, brilliant, and devastating!
+
+Follow {handle} for more anime powers, explained.
+
+instagram hashtags: #OnePiece #Kizaru #PikaPikaNoMi #GlintGlintFruit #DevilFruit

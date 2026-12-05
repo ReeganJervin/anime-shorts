@@ -11,8 +11,9 @@ title: Magu Magu no Mi Explained
 anime: One Piece
 scenes: op-magu-magu
 style: manga
-voice: george
-speed: 1.1
+voice: eleven steven
+voice feel: intense
+voice model: v4
 music: action
 cover: "Magma-Magma" in line 2
 cover text: "MAGU MAGU NO MI / *MAGMA-MAGMA FRUIT*"

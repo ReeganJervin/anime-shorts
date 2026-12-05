@@ -162,8 +162,8 @@ export const STORIES = path.join(ROOT, 'stories');
 /** "# note" / "#====" / "#" are comments; "#anime" (a hashtag) is not. */
 export const isComment = (line) => /^#(\s|=|-|$)/.test(line.trim());
 
-const SINGLE = ['title', 'anime', 'scenes', 'format', 'style', 'voice', 'voice feel', 'voice model', 'speed', 'music', 'handle', 'cover', 'cover text', 'thumbnail text', 'youtube title', 'youtube tags', 'instagram hashtags'];
-const BLOCK = ['script', 'cast', 'youtube description', 'instagram caption'];
+const SINGLE = ['title', 'anime', 'scenes', 'format', 'style', 'voice', 'voice feel', 'voice model', 'speed', 'music', 'handle', 'cover', 'cover text', 'thumbnail text', 'youtube title', 'youtube tags', 'instagram hashtags', 'episode', 'item title', 'item subtitle', 'currency', 'item', 'threat word', 'tagline', 'question', 'cursed', 'polish', 'character art'];
+const BLOCK = ['script', 'cast', 'flashback', 'prices', 'shots', 'youtube description', 'instagram caption'];
 export const STORY_KEYS = [...SINGLE, ...BLOCK];
 
 /** Parses a story .txt into { fields, file }. Throws (via fail) with the line number on anything it doesn't understand. */
@@ -252,6 +252,9 @@ export const ELEVEN_VOICES = {
   steven: 'QEj0heL4nQHjaGrihlr0', // American, confident anime-explainer narrator (trained on anime non-fiction), good with Japanese names
   jeff: 'dUdaTcCeBJKScrY9EdRg', // American, deep and cinematic: epic battles, trailers
   ian: 'uC1r2TVqMMkHyjSAteKk', // American, deep but punchy and fast: built for Shorts hooks
+  // Anime Pawn Shop cast (character voices, not narrators): the owner and Jack in every episode
+  rusty: '507tTFX0IPtqFzGd1CAL', // Rusty Malone: old, deep, raspy shopkeeper; built for character dialogue (the OWNER)
+  jett: '6IwYbsNENZgAB1dtBZDp', // Jett: young, gritty, cocky hero with an edge (JACK)
 };
 
 /** "voice model:" names for ElevenLabs. v4 is the default (it follows respellings best).
@@ -268,16 +271,21 @@ export const ELEVEN_FEELS = {
 };
 
 /**
- * One "cast:" line's voice:  "eleven mike, calm"  |  "eleven <voice ID>, intense, v2, 0.9"  |  "george, 1.1"
- * After the voice, in any order: a feel (calm/emotional/intense, ElevenLabs), a model (v2/v3/v4, ElevenLabs), a speed.
+ * One "cast:" line's voice:  "eleven mike, calm"  |  "eleven <voice ID>, intense, v2, 0.9"  |  "george, 1.1"  |  "eleven rusty, tempo 1.1"
+ * After the voice, in any order: a feel (calm/emotional/intense, ElevenLabs), a model (v2/v3/v4, ElevenLabs), a speed,
+ * and "tempo N" (0.8 to 1.3): the finished clip is sped up/slowed down afterwards, pitch kept (works on every model).
  * Returns { voice } (a config.voice object) or { error }.
  */
 export const castVoice = (spec) => {
   const [first, ...opts] = spec.split(',').map((x) => x.trim()).filter(Boolean);
   if (!first) return { error: 'no voice given' };
-  let feel = null, model = null, speed = null;
+  let feel = null, model = null, speed = null, tempo = null;
   for (const o of opts.map((x) => x.toLowerCase())) {
-    if (ELEVEN_FEELS[o]) feel = o;
+    const tm = o.match(/^tempo\s*=?\s*([0-9.]+)$/);
+    if (tm) {
+      tempo = parseFloat(tm[1]);
+      if (!(tempo >= 0.8 && tempo <= 1.3)) return { error: `tempo ${tm[1]}: use 0.8 to 1.3 (1.1 = 10% faster)` };
+    } else if (ELEVEN_FEELS[o]) feel = o;
     else if (ELEVEN_MODELS[o]) model = ELEVEN_MODELS[o];
     else if (!isNaN(parseFloat(o))) speed = parseFloat(o);
     else return { error: `don't understand "${o}" (use a feel: ${Object.keys(ELEVEN_FEELS).join('/')}, a model: ${Object.keys(ELEVEN_MODELS).join('/')}, or a speed like 0.95)` };
@@ -289,14 +297,14 @@ export const castVoice = (spec) => {
     const modelId = model ?? ELEVEN_DEFAULT_MODEL;
     if (speed !== null && !elevenHasSpeed(modelId)) return { error: `ElevenLabs ${modelId} has no speed setting (add v2 for that)` };
     if (speed !== null && !(speed >= 0.7 && speed <= 1.2)) return { error: `speed ${speed}: ElevenLabs takes 0.7 to 1.2` };
-    return { voice: { provider: 'elevenlabs', voiceId, modelId, feel: feel ?? 'emotional', speed: speed ?? 1 } };
+    return { voice: { provider: 'elevenlabs', voiceId, modelId, feel: feel ?? 'emotional', speed: speed ?? 1, ...(tempo && tempo !== 1 ? { tempo } : {}) } };
   }
   const v = first.toLowerCase();
   const id = VOICES[v] ?? (/^[ab][mf]_[a-z]+$/.test(v) ? v : null);
   if (!id) return { error: `voice "${first}". Use a Kokoro voice (${Object.keys(VOICES).join(', ')}) or  eleven <name>` };
   if (feel || model) return { error: `feel and model are for ElevenLabs voices only` };
   if (speed !== null && !(speed >= 0.6 && speed <= 1.6)) return { error: `speed ${speed}: use 0.6 to 1.6` };
-  return { voice: { provider: 'kokoro', voice: id, speed: speed ?? 1 } };
+  return { voice: { provider: 'kokoro', voice: id, speed: speed ?? 1, ...(tempo && tempo !== 1 ? { tempo } : {}) } };
 };
 
 /** Fingerprint of everything that changes the narration audio. */

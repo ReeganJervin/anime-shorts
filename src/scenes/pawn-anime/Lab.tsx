@@ -4,6 +4,7 @@ import { Owner } from './Owner';
 import { Jack, JackBack, GlovedGrip } from './Jack';
 import { H, W } from './paint';
 import { ItemArt } from './Items';
+import { animateCharacter } from './animEngine';
 
 // A test bench for the drawings: renders one piece on a neutral backdrop.
 //   npx remotion still src/index.ts pawn-anime-lab out.png --props="{\"view\":\"owner\"}"
@@ -11,17 +12,21 @@ const Views: Record<string, React.FC<{ frame: number }>> = {
   owner: () => (
     <svg viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute', inset: 0 }}>
       <g transform="translate(40 300)">
-        <Owner />
+        <Owner rig={animateCharacter({ character: 'owner', action: 'point', frame: 25, duration: 50 })} />
       </g>
     </svg>
   ),
   jack: () => (
     <svg viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute', inset: 0 }}>
-      <g transform="translate(-20 60) scale(0.62)"><Jack /></g>
-      <g transform="translate(520 60) scale(0.62)"><Jack mouth={0.8} glint={1.5} tilt={-6} reveal={0.6} /></g>
+      <g transform="translate(-20 60) scale(0.62)">
+        <Jack rig={animateCharacter({ character: 'jack', action: 'negotiate', frame: 25, duration: 60 })} />
+      </g>
+      <g transform="translate(520 60) scale(0.62)">
+        <Jack mouth={0.8} glint={1.5} tilt={-6} reveal={0.6} rig={animateCharacter({ character: 'jack', action: 'point', frame: 25, duration: 50 })} />
+      </g>
       <g transform="translate(200 1700) scale(1.1)"><JackBack walk={0.25} moving /></g>
       <g transform="translate(600 1700) scale(1.1)"><JackBack turn={1} /></g>
-      <g transform="translate(700 1000)"><GlovedGrip /></g>
+      <g transform="translate(680 980)"><GlovedGrip /></g>
     </svg>
   ),
   item: () => {

@@ -1,0 +1,178 @@
+{
+  "slug": "pawn-04-shusui",
+  "art_dir": "public/art/pawn-04-shusui",
+  "voice_delay": 0.2,
+  "tail_pad": 2.8,
+  "props": {
+    "sheathed": "s02_shusui_prop.png"
+  },
+  "counter_overlay": {
+    "fx_mode": "haki_100",
+    "at": { "type": "wf", "word": "hundred", "line": 6 },
+    "start_num": 1,
+    "end_num": 100,
+    "suffix": "BATTLES",
+    "y": 320
+  },
+  "endcard": {
+    "title": "THE ANIME PAWN SHOP",
+    "tagline": "EVERY LEGEND HAS A PRICE",
+    "question": "WHICH BLADE SHOULD JACK BRING NEXT?"
+  },
+  "sources": {
+    "01_alley.png":              { "from": "ep2", "file": "01_alley.png" },
+    "e01_lantern_rain.png":      { "from": "ep2", "file": "e01_lantern_rain.png" },
+    "e02_door_bell.png":         { "from": "ep2", "file": "e02_door_bell.png" },
+    "03_owner_polish.png":       { "from": "ep2", "file": "03_owner_polish.png" },
+    "04_counter_bg.png":         { "from": "ep2", "file": "04_counter_bg.png" },
+    "07_jack_lean.png":          { "from": "ep2", "file": "07_jack_lean.png" },
+    "e06_owner_awe.png":         { "from": "ep2", "file": "e06_owner_awe.png" },
+    "15_owner_insane.png":       { "from": "ep2", "file": "15_owner_insane.png" },
+    "16_fb_zoro_hunt.png":       { "from": "ep2", "file": "16_fb_zoro_hunt.png" },
+    "17_jack_smirk.png":         { "from": "ep2", "file": "17_jack_smirk.png" },
+    "19_owner_furious.png":      { "from": "ep2", "file": "19_owner_furious.png" },
+    "21_owner_desperate.png":    { "from": "ep2", "file": "21_owner_desperate.png" },
+    "22_owner_point.png":        { "from": "ep2", "file": "22_owner_point.png" },
+    "24_jack_exit.png":          { "from": "ep2", "file": "24_jack_exit.png" },
+    "e13_owner_dutch.png":       { "from": "ep2", "file": "e13_owner_dutch.png" },
+    "e15_zoro_eye.png":          { "from": "ep2", "file": "e15_zoro_eye.png" },
+    "e16_owner_tray.png":        { "from": "ep2", "file": "e16_owner_tray.png" },
+    "e18_chest_coins.png":       { "from": "ep2", "file": "e18_chest_coins.png" },
+    "e20_owner_smoke.png":       { "from": "ep2", "file": "e20_owner_smoke.png" },
+    "e21_shop_twoshot.png":      { "from": "ep2", "file": "e21_shop_twoshot.png" },
+    "e23_knuckles_cloth.png":    { "from": "ep2", "file": "e23_knuckles_cloth.png" },
+    "e25_jack_eyes.png":         { "from": "ep2", "file": "e25_jack_eyes.png" },
+    "e26_owner_profile.png":     { "from": "ep2", "file": "e26_owner_profile.png" },
+    "e27_door_splinter.png":     { "from": "ep2", "file": "e27_door_splinter.png" },
+    "e28_owner_eyes.png":        { "from": "ep2", "file": "e28_owner_eyes.png" },
+    "e29_handshake_cash.png":    { "from": "ep2", "file": "e29_handshake_cash.png" },
+    "e32_storefront_rain.png":   { "from": "ep2", "file": "e32_storefront_rain.png" },
+
+    "s01_door_hood_shusui.png":     { "batch": "pawn-04-shusui-b1",  "scene": "scene-01.png", "kind": "scene" },
+    "s02_shusui_prop.png":          { "batch": "pawn-04-shusui-b1",  "scene": "scene-02.png", "kind": "prop"  },
+    "s03_bundle_desk.png":          { "path": "C:\\Users\\reega\\.gemini\\antigravity\\brain\\b4bfd0df-8cf6-4657-8680-542df590d418\\pawn_04_shusui_raw_s03_v2_1796302476770.jpg", "kind": "scene" },
+    "s04_black_scabbard_rings.png": { "batch": "pawn-04-shusui-b1",  "scene": "scene-04.png", "kind": "scene" },
+    "s05_owner_scoff_80k.png":      { "batch": "pawn-04-shusui-b1",  "scene": "scene-05.png", "kind": "scene" },
+    "s06_hands_draw_black.png":     { "path": "C:\\Users\\reega\\.gemini\\antigravity\\brain\\b4bfd0df-8cf6-4657-8680-542df590d418\\raw_s06_1796302415248.jpg", "kind": "scene" },
+    "s07_macro_black_hamon.png":    { "batch": "pawn-04-shusui-b1",  "scene": "scene-07.png", "kind": "scene" },
+    "s08_glasses_reflect_black.png":{ "path": "C:\\Users\\reega\\.gemini\\antigravity\\brain\\b4bfd0df-8cf6-4657-8680-542df590d418\\pawn_04_shusui_raw_s08_1796302420590.jpg", "kind": "scene" },
+    "s09_shusui_black_aura.png":    { "batch": "pawn-04-shusui-b1", "scene": "scene-09.png", "kind": "scene" },
+    "s21_jack_200m_lean.png":       { "batch": "pawn-04-shusui-b1", "scene": "scene-10.png", "kind": "scene" },
+    "s22_shusui_ominous_desk.png":  { "batch": "pawn-04-shusui-b1", "scene": "scene-11.png", "kind": "scene" },
+    "s23_jack_tap_black.png":       { "batch": "pawn-04-shusui-b1", "scene": "scene-12.png", "kind": "scene" },
+    "s26_jack_walk_door_black.png": { "batch": "pawn-04-shusui-b1", "scene": "scene-13.png", "kind": "scene" },
+    "s28_oiled_cloth_black.png":    { "batch": "pawn-04-shusui-b1", "scene": "scene-14.png", "kind": "scene" },
+    "s30_case_doorway_black.png":   { "batch": "pawn-04-shusui-b1", "scene": "scene-15.png", "kind": "scene" },
+
+    "s10_ryuma_rooftop.png":        { "batch": "pawn-04-shusui-b2", "scene": "scene-01.png", "kind": "scene" },
+    "s11_ryuma_face_shadow.png":    { "batch": "pawn-04-shusui-b2", "scene": "scene-02.png", "kind": "scene" },
+    "s12_blade_raw_steel.png":      { "batch": "pawn-04-shusui-b2", "scene": "scene-03.png", "kind": "scene" },
+    "s13_haki_forging_100.png":     { "batch": "pawn-04-shusui-b2", "scene": "scene-04.png", "kind": "scene" },
+    "s14_macro_obsidian_tip.png":   { "batch": "pawn-04-shusui-b2", "scene": "scene-05.png", "kind": "scene" },
+    "s15_flower_capital_sky.png":   { "batch": "pawn-04-shusui-b2", "scene": "scene-06.png", "kind": "scene" },
+    "s16_dragon_slash_split.png":   { "batch": "pawn-04-shusui-b2", "scene": "scene-07.png", "kind": "scene" },
+    "s17_ringo_snow_grave.png":     { "batch": "pawn-04-shusui-b2", "scene": "scene-08.png", "kind": "scene" },
+    "s18_tomb_robbed_lantern.png":  { "batch": "pawn-04-shusui-b2", "scene": "scene-09.png", "kind": "scene" },
+    "s19_thriller_corpse_clash.png":{ "batch": "pawn-04-shusui-b2", "scene": "scene-10.png", "kind": "scene" },
+    "s20_zoro_sheathe_shusui.png":  { "batch": "pawn-04-shusui-b2", "scene": "scene-11.png", "kind": "scene" },
+    "s24_broker_letter_seal.png":   { "batch": "pawn-04-shusui-b2", "scene": "scene-12.png", "kind": "scene" },
+    "s25_celestial_fireplace.png":  { "batch": "pawn-04-shusui-b2", "scene": "scene-13.png", "kind": "scene" },
+    "s27_jack_hand_latch_black.png":{ "batch": "pawn-04-shusui-b2", "scene": "scene-14.png", "kind": "scene" },
+    "s29_case_lock_black.png":      { "batch": "pawn-04-shusui-b2", "scene": "scene-15.png", "kind": "scene" }
+  },
+  "shots": [
+    { "at": { "type": "frame", "value": 0 },                         "asset": "01_alley.png",                  "from": [1.06,  0,-110, 0.0], "to": [1.28,  0, 40, 0.0], "fx": "rain",       "shake": 0,  "curve": "accel", "trans": "hard",    "rack": false },
+    { "at": { "type": "wf", "word": "can", "line": 0 },              "asset": "e01_lantern_rain.png",          "from": [1.06,-20,  25, 0.0], "to": [1.28, 20,-25, 0.0], "fx": "rain_warm",  "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": false },
+    { "at": { "type": "le", "line": 0, "offset": -10 },              "asset": "s01_door_hood_shusui.png",      "from": [1.06,  0,  20, 0.0], "to": [1.26,  0,-20, 0.0], "fx": "rain_warm",  "shake": 0,  "curve": "accel", "trans": "zoom_in", "rack": false },
+    { "at": { "type": "ls", "line": 1, "offset": -8 },               "asset": "e02_door_bell.png",             "from": [1.08,-20, -20, 0.0], "to": [1.24, 25, 15, 0.0], "fx": "rain_warm",  "shake": 6,  "curve": "snap",  "trans": "whip_L",  "rack": false },
+    { "at": { "type": "ls", "line": 1, "offset": 18 },               "asset": "03_owner_polish.png",           "from": [1.10, 30, -10, 0.0], "to": [1.20,-20,  5, 0.0], "fx": "dust",       "shake": 0,  "curve": "snap",  "trans": "whip_R",  "rack": false },
+    { "at": { "type": "wf", "word": "gently", "line": 1, "offset": -6 }, "asset": "04_counter_bg.png",         "from": [1.06,  0, -15,-0.6], "to": [1.20,  0, 15, 0.0], "fx": "slam_prop",  "shake": 12, "curve": "snap",  "trans": "whip_D",  "rack": false },
+
+    { "at": { "type": "ls", "line": 2 },                             "asset": "s03_bundle_desk.png",           "from": [1.06,-15,  20, 0.0], "to": [1.22, 15, -20, 0.0], "fx": "dust",       "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": true  },
+    { "at": { "type": "wf", "word": "Painted", "line": 2 },          "asset": "s04_black_scabbard_rings.png",  "from": [1.08,-15,  20, 0.0], "to": [1.24, 15,-15, 0.0], "fx": "dust",       "shake": 0,  "curve": "cont",  "trans": "whip_U",  "rack": true  },
+    { "at": { "type": "wf", "word": "Eighty", "line": 2 },           "asset": "s05_owner_scoff_80k.png",       "from": [1.08,-20,  10, 0.0], "to": [1.20, 20,-10, 0.0], "fx": "dust_cold",  "shake": 0,  "curve": "accel", "trans": "whip_L",  "rack": false },
+
+    { "at": { "type": "ls", "line": 3 },                             "asset": "07_jack_lean.png",              "from": [1.06, 20,  15,-2.2], "to": [1.24,-15,-15, 0.0], "fx": "dust_cold",  "shake": 0,  "curve": "snap",  "trans": "whip_R",  "rack": false },
+    { "at": { "type": "wf", "word": "two", "line": 3 },              "asset": "s06_hands_draw_black.png",      "from": [1.06,-20,  25,-0.6], "to": [1.26, 20,-25, 0.3], "fx": "dust",       "shake": 6,  "curve": "accel", "trans": "whip_D",  "rack": true  },
+    { "at": { "type": "wf", "word": "wrist", "line": 3 },            "asset": "s07_macro_black_hamon.png",     "from": [1.08,-25,  15,-0.3], "to": [1.26, 25,-15, 0.2], "fx": "cold_flash", "shake": 6,  "curve": "cont",  "trans": "zoom_in", "rack": true  },
+
+    { "at": { "type": "ls", "line": 4 },                             "asset": "s08_glasses_reflect_black.png", "from": [1.06,  0,  15, 0.0], "to": [1.28,  0,-15, 0.0], "fx": "cold_flash", "shake": 8,  "curve": "snap",  "trans": "flash_w", "rack": false },
+    { "at": { "type": "wf", "word": "Shusui", "line": 4 },           "asset": "s09_shusui_black_aura.png",     "from": [1.08,-20,  20, 0.0], "to": [1.24, 20,-20, 0.0], "fx": "cold_flash", "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": false },
+    { "at": { "type": "wf", "word": "Black", "line": 4 },            "asset": "e06_owner_awe.png",             "from": [1.08,-240, 15, 0.0], "to": [1.22,220,-15, 0.0], "fx": "dust_cold",  "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": false },
+
+    { "at": { "type": "ls", "line": 5 },                             "asset": "s10_ryuma_rooftop.png",         "from": [1.08,  0,  25, 0.0], "to": [1.26,  0,-25, 0.0], "fx": "dust_cold",  "shake": 0,  "curve": "snap",  "trans": "whip_U",  "rack": false },
+    { "at": { "type": "wf", "word": "Sword", "line": 5 },            "asset": "s11_ryuma_face_shadow.png",     "from": [1.60, -10, -230, 0.0], "to": [2.15, 15, -260, 0.0], "fx": "dust",     "shake": 0,  "curve": "pull",  "trans": "zoom_in", "rack": false },
+
+    { "at": { "type": "ls", "line": 6 },                             "asset": "s12_blade_raw_steel.png",       "from": [1.08,-25,  20,-0.4], "to": [1.26, 25,-20, 0.3], "fx": "sparks",     "shake": 8,  "curve": "snap",  "trans": "whip_R",  "rack": true  },
+    { "at": { "type": "wf", "word": "hundred", "line": 6 },          "asset": "s13_haki_forging_100.png",      "from": [1.06,  0,  20, 0.0], "to": [1.24,  0,-20, 0.0], "fx": "haki_100",   "shake": 10, "curve": "accel", "trans": "zoom_in", "rack": false },
+    { "at": { "type": "wf", "word": "forged", "line": 6 },           "asset": "s14_macro_obsidian_tip.png",    "from": [1.08,-25,  15, 0.0], "to": [1.26, 25,-15, 0.0], "fx": "sparks",     "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": true  },
+
+    { "at": { "type": "ls", "line": 7 },                             "asset": "s15_flower_capital_sky.png",    "from": [1.06,  0,  35, 0.0], "to": [1.24,  0,-35, 0.0], "fx": "dust_cold",  "shake": 0,  "curve": "cont",  "trans": "whip_D",  "rack": false },
+    { "at": { "type": "wf", "word": "split", "line": 7, "offset": -4 }, "asset": "s16_dragon_slash_split.png", "from": [1.06,-20,  20,-1.0], "to": [1.28, 20,-20, 0.8], "fx": "warm_flash", "shake": 14, "curve": "snap",  "trans": "flash_w", "rack": false },
+
+    { "at": { "type": "ls", "line": 8 },                             "asset": "s17_ringo_snow_grave.png",      "from": [1.06,-20, -15, 0.0], "to": [1.22, 20, 15, 0.0], "fx": "rain",       "shake": 0,  "curve": "cont",  "trans": "whip_R",  "rack": false },
+    { "at": { "type": "wf", "word": "robbers", "line": 8, "offset": -6 }, "asset": "s18_tomb_robbed_lantern.png", "from": [1.08, 0,-15, 0.0], "to": [1.24, 0, 20, 0.0], "fx": "rain",       "shake": 0,  "curve": "accel", "trans": "zoom_in", "rack": false },
+    { "at": { "type": "wf", "word": "green-haired", "line": 8 },     "asset": "s19_thriller_corpse_clash.png", "from": [1.08, 25, -10, 0.4], "to": [1.26,-25, 15,-0.4], "fx": "sparks",     "shake": 10, "curve": "snap",  "trans": "whip_L",  "rack": false },
+    { "at": { "type": "wf", "word": "corpse", "line": 8, "offset": -4 }, "asset": "s20_zoro_sheathe_shusui.png", "from": [1.08, 0, 25, 0.0], "to": [1.26,  0,-25, 0.0], "fx": "crimson",    "shake": 6,  "curve": "cont",  "trans": "zoom_in", "rack": true  },
+
+    { "at": { "type": "ls", "line": 9 },                             "asset": "s21_jack_200m_lean.png",        "from": [1.08,-25,  15, 0.0], "to": [1.24, 25,-15, 0.0], "fx": "dust",       "shake": 0,  "curve": "cont",  "trans": "whip_R",  "rack": false },
+    { "at": { "type": "wf", "word": "million", "line": 9 },          "asset": "17_jack_smirk.png",             "from": [1.08, 20,  10,-0.6], "to": [1.24,-20,-10, 0.4], "fx": "dust_cold",  "shake": 0,  "curve": "snap",  "trans": "zoom_in", "rack": false },
+
+    { "at": { "type": "ls", "line": 10 },                            "asset": "15_owner_insane.png",           "from": [1.06,  0,  20, 0.0], "to": [1.26,  0,-20, 0.0], "fx": "warm_flash", "shake": 9,  "curve": "snap",  "trans": "whip_L",  "rack": false },
+    { "at": { "type": "wf", "word": "realize", "line": 10 },         "asset": "e13_owner_dutch.png",           "from": [1.08,-360,  0,-2.4], "to": [1.22,200,-15,-1.0], "fx": "warm_flash", "shake": 8,  "curve": "cont",  "trans": "whip_L",  "rack": false },
+
+    { "at": { "type": "ls", "line": 11 },                            "asset": "s22_shusui_ominous_desk.png",   "from": [1.08,-25,  15, 0.0], "to": [1.24, 25,-15, 0.0], "fx": "dust",       "shake": 0,  "curve": "accel", "trans": "whip_D",  "rack": false },
+    { "at": { "type": "wf", "word": "Zoro", "line": 11 },            "asset": "16_fb_zoro_hunt.png",           "from": [1.06,  0,  30, 0.0], "to": [1.28,  0,-25, 0.0], "fx": "crimson",    "shake": 14, "curve": "snap",  "trans": "flash_r", "rack": false },
+    { "at": { "type": "wf", "word": "split", "line": 11 },           "asset": "e15_zoro_eye.png",              "from": [1.08,-180, 10, 0.0], "to": [1.26,160,-10, 0.0], "fx": "crimson",    "shake": 8,  "curve": "cont",  "trans": "zoom_in", "rack": true  },
+    { "at": { "type": "wf", "word": "Forty", "line": 11 },           "asset": "e16_owner_tray.png",            "from": [1.08,-80,  15, 0.0], "to": [1.18,100,-15, 0.0], "fx": "dust",       "shake": 0,  "curve": "snap",  "trans": "whip_R",  "rack": false },
+
+    { "at": { "type": "ls", "line": 12 },                            "asset": "s23_jack_tap_black.png",        "from": [1.08,-20,  15, 0.0], "to": [1.22, 20,-15, 0.0], "fx": "dust_cold",  "shake": 0,  "curve": "cont",  "trans": "whip_R",  "rack": false },
+    { "at": { "type": "wf", "word": "broker", "line": 12, "offset": -6 }, "asset": "s24_broker_letter_seal.png", "from": [1.08,-20, 20, 0.0], "to": [1.24, 20,-20, 0.0], "fx": "dust_gold", "shake": 0,  "curve": "accel", "trans": "whip_U",  "rack": false },
+
+    { "at": { "type": "ls", "line": 13 },                            "asset": "e18_chest_coins.png",           "from": [1.08,-180, 20, 0.0], "to": [1.24,280,-15, 0.0], "fx": "dust_gold",  "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": true  },
+    { "at": { "type": "wf", "word": "marble", "line": 13, "offset": -4 }, "asset": "s25_celestial_fireplace.png", "from": [1.62, 0, -400, 0.0], "to": [1.88, 0, -430, 0.0], "fx": "warm_flash", "shake": 0, "curve": "pull", "trans": "whip_L", "rack": false },
+
+    { "at": { "type": "ls", "line": 14 },                            "asset": "19_owner_furious.png",          "from": [1.06,  0,  25, 0.0], "to": [1.26,  0,-20, 0.0], "fx": "warm_flash", "shake": 10, "curve": "snap",  "trans": "whip_D",  "rack": false },
+    { "at": { "type": "wf", "word": "soul", "line": 14 },            "asset": "e20_owner_smoke.png",           "from": [1.08,-180, 15, 0.0], "to": [1.22,180,-15, 0.0], "fx": "dust",       "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": false },
+
+    { "at": { "type": "ls", "line": 15 },                            "asset": "e21_shop_twoshot.png",          "from": [1.06,-420,  0, 0.0], "to": [1.12,420,  0, 0.0], "fx": "dust",       "shake": 0,  "curve": "pull",  "trans": "whip_R",  "rack": false },
+    { "at": { "type": "wf", "word": "Unless", "line": 15 },          "asset": "s26_jack_walk_door_black.png",  "from": [1.08,-20,  15, 0.0], "to": [1.22, 20,-15, 0.0], "fx": "rain_warm",  "shake": 0,  "curve": "cont",  "trans": "whip_R",  "rack": false },
+
+    { "at": { "type": "ls", "line": 16 },                            "asset": "e23_knuckles_cloth.png",        "from": [1.08,-140, 20, 0.0], "to": [1.24,140,-15, 0.0], "fx": "dust",       "shake": 8,  "curve": "snap",  "trans": "whip_L",  "rack": true  },
+    { "at": { "type": "wf", "word": "Eighty-five", "line": 16 },     "asset": "21_owner_desperate.png",        "from": [1.08, 20,  10, 0.0], "to": [1.24,-20,-15, 0.0], "fx": "dust",       "shake": 6,  "curve": "cont",  "trans": "zoom_in", "rack": false },
+
+    { "at": { "type": "ls", "line": 17 },                            "asset": "s27_jack_hand_latch_black.png", "from": [1.06,-25,  15, 0.0], "to": [1.22, 25,-15, 0.0], "fx": "rain_warm",  "shake": 0,  "curve": "cont",  "trans": "whip_R",  "rack": false },
+    { "at": { "type": "wf", "word": "hate", "line": 17 },            "asset": "e25_jack_eyes.png",             "from": [1.08,-180, 10, 0.0], "to": [1.24,180,-10, 0.0], "fx": "dust_cold",  "shake": 0,  "curve": "accel", "trans": "zoom_in", "rack": true  },
+
+    { "at": { "type": "ls", "line": 18 },                            "asset": "22_owner_point.png",            "from": [1.06,  0,  20, 0.0], "to": [1.24,  0,-20, 0.0], "fx": "dust",       "shake": 8,  "curve": "snap",  "trans": "whip_L",  "rack": false },
+    { "at": { "type": "wf", "word": "Final", "line": 18 },           "asset": "e26_owner_profile.png",         "from": [1.08,-220, 10, 0.0], "to": [1.24,120,-10, 0.0], "fx": "warm_flash", "shake": 8,  "curve": "accel", "trans": "zoom_in", "rack": false },
+    { "at": { "type": "wf", "word": "kicks", "line": 18 },           "asset": "e27_door_splinter.png",         "from": [1.06,-280, 15,-1.5], "to": [1.26,280,-15, 1.0], "fx": "crimson",    "shake": 14, "curve": "snap",  "trans": "flash_r", "rack": false },
+    { "at": { "type": "wf", "word": "point", "line": 18 },           "asset": "e28_owner_eyes.png",            "from": [1.08,-140,  0, 0.0], "to": [1.24,140,-10, 0.0], "fx": "dust",       "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": true  },
+
+    { "at": { "type": "ls", "line": 19 },                            "asset": "e29_handshake_cash.png",        "from": [1.08,-240, 10, 0.0], "to": [1.18,280,-10, 0.0], "fx": "dust_gold",  "shake": 0,  "curve": "snap",  "trans": "whip_D",  "rack": false },
+    { "at": { "type": "wf", "word": "Shusui", "line": 19 },          "asset": "s28_oiled_cloth_black.png",     "from": [1.08,-20,  15, 0.0], "to": [1.24, 20,-15, 0.0], "fx": "dust_gold",  "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": true  },
+
+    { "at": { "type": "ls", "line": 20 },                            "asset": "s29_case_lock_black.png",       "from": [1.06,  0,  20, 0.0], "to": [1.22,  0,-15, 0.0], "fx": "dust_gold",  "shake": 8,  "curve": "snap",  "trans": "whip_R",  "rack": false },
+    { "at": { "type": "wf", "word": "heavy", "line": 20 },           "asset": "s30_case_doorway_black.png",    "from": [1.06,-25,  10, 0.0], "to": [1.20, 25,-10, 0.0], "fx": "rain_warm",  "shake": 0,  "curve": "pull",  "trans": "whip_L",  "rack": false },
+
+    { "at": { "type": "ls", "line": 21 },                            "asset": "24_jack_exit.png",              "from": [1.08,  0,  15, 0.0], "to": [1.24,  0,-20, 0.0], "fx": "rain_warm",  "shake": 0,  "curve": "cont",  "trans": "zoom_in", "rack": false },
+    { "at": { "type": "le", "line": 21, "offset": 10 },              "asset": "e32_storefront_rain.png",       "from": [1.12,-420,  0, 0.0], "to": [1.04,360, 15, 0.0], "fx": "endcard",    "shake": 0,  "curve": "pull",  "trans": "whip_R",  "rack": false }
+  ],
+  "sfx": [
+    { "at": { "type": "ls", "line": 1, "offset": -11 },              "file": "sfx/repair-shop/bell.wav",        "vol": 0.55 },
+    { "at": { "type": "wf", "word": "gently", "line": 1, "offset": -5 }, "file": "sfx/pawn-25d/sword-slam.wav", "vol": 0.88 },
+    { "at": { "type": "wf", "word": "two", "line": 3, "offset": -3 }, "file": "sfx/pawn-25d/sword-draw.wav",    "vol": 0.88 },
+    { "at": { "type": "ls", "line": 4 },                             "file": "sfx/boom.wav",                    "vol": 0.60 },
+    { "at": { "type": "ls", "line": 6, "offset": -2 },               "file": "sfx/op-pika-pika/sword-clash.wav", "vol": 0.56 },
+    { "at": { "type": "wf", "word": "split", "line": 7, "offset": -6 }, "file": "sfx/pawn-25d/threat-slash.wav", "vol": 0.88 },
+    { "at": { "type": "wf", "word": "green-haired", "line": 8, "offset": -2 }, "file": "sfx/op-pika-pika/sword-clash.wav", "vol": 0.56 },
+    { "at": { "type": "wf", "word": "Zoro", "line": 11, "offset": -3 }, "file": "sfx/pawn-25d/threat-slash.wav", "vol": 0.90 },
+    { "at": { "type": "ls", "line": 14 },                            "file": "sfx/repair-shop/thump.wav",       "vol": 0.65 },
+    { "at": { "type": "wf", "word": "Eighty-five", "line": 16 },     "file": "sfx/repair-shop/thump.wav",       "vol": 0.58 },
+    { "at": { "type": "wf", "word": "kicks", "line": 18, "offset": -3 }, "file": "sfx/pawn-25d/threat-slash.wav", "vol": 0.85 },
+    { "at": { "type": "ls", "line": 19, "offset": -2 },              "file": "sfx/pawn-25d/cash-register.wav", "vol": 0.80 },
+    { "at": { "type": "ls", "line": 20, "offset": 4 },               "file": "sfx/pawn-25d/case-lock.wav",     "vol": 0.78 },
+    { "at": { "type": "ls", "line": 20, "offset": 12 },              "file": "sfx/pawn-25d/stamp.wav",         "vol": 0.85 },
+    { "at": { "type": "le", "line": 21, "offset": 4 },               "file": "sfx/repair-shop/bell.wav",        "vol": 0.48 }
+  ]
+}

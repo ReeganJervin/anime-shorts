@@ -1,0 +1,54 @@
+# ============================================================
+#  Jujutsu Kaisen 0: Anime Repair Shop #3, Yuta's Ring (~44s, 3D Code-Only)
+#  Bright sunlit daytime workshop + bent silver ring -> mandrel mallet -> curse turns to morning gold.
+# ============================================================
+
+title: The Ring That Trapped a Soul
+anime: Jujutsu Kaisen
+scenes: repair-03-yuta-ring
+style: anime
+voice: eleven hans
+voice feel: emotional
+voice model: v4
+music: Repair Shop Bed
+cover: "promise" in line 7
+cover text: "THE RING THAT *TRAPPED* A SOUL"
+
+# One line = one caption line. *word* = keyword (bold, highlights while spoken).
+script:
+Someone left a *bent silver ring* on my sunlit bench, pulsing with *six years of grief.*
+A little boy once slipped it on a girl's finger, promising they would *marry* someday.
+Then a speeding car took her *life* right in front of his eyes.
+And his sorrow trapped her soul inside this *tiny silver band.*
+I slid the warped ring onto my steel mandrel, and gently *tapped* out every scar.
+As the black soot brushed away, dark violet sparks dissolved into *warm morning light.*
+Carved inside the polished silver was a *promise* time never broke.
+[pause 0.5]
+He didn't fix her with strength. He finally freed her by saying *goodbye.*
+[pause 0.4]
+Some rings don't bind two people forever. They just hold one last *thank you.*
+*Subscribe,* and tell me which broken anime treasure lands on my bench *next.*
+
+youtube title: The Ring That Trapped a Soul 💍 Anime Repair Shop #3 | Jujutsu Kaisen #shorts
+
+youtube description:
+A warped, soot-blackened silver promise ring arrives at the Anime Repair Shop in bright morning sunlight—still pulsing with a six-year curse.
+
+Subscribe and tell us in the comments which sentimental anime treasure should come into the shop next!
+
+Follow {handle} for more stories from the Anime Repair Shop.
+
+#JujutsuKaisen #JJK0 #YutaOkkotsu #RikaOrimoto #AnimeRepairShop #AnimeShorts
+
+{music credit}
+
+youtube tags: jujutsu kaisen, jjk 0, yuta okkotsu, rika orimoto, yuta ring, rika ring, anime repair shop, jujutsu kaisen shorts, jjk emotional, anime shorts
+
+instagram caption:
+Some rings don't bind two people forever. They just hold one last thank you. 💍☀️
+
+Subscribe & comment which broken anime treasure lands on the bench next! 👇
+
+Follow {handle} for more from the Anime Repair Shop.
+
+instagram hashtags: #jujutsukaisen #yutaokkotsu #jjk0 #animerepairshop #animereels

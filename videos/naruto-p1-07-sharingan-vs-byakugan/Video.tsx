@@ -2,8 +2,9 @@ import React from 'react';
 import {
   ACCENT, AbsoluteFill, Background, ByakuganEye, ChakraNetwork, Counter, Hand, HandSign, ImpactStar, MANGA_SPOT, Naruto, PredictGhosts, Scoreboard,
   SharinganEye, Sfx, SfxText, SmokePuff, SpeedLines, Stage, Tag, Title, VisionCircle, WinStamp, XrayWall, defineVideo, easeOutCubic, useCue,
-  useCurrentFrame, useRamp, useShake, type ScoreRow,
+  useCurrentFrame, useRamp, useShake, type ScoreRow, type Timing,
 } from '../../src/kit';
+import { withPresenterAvatar } from '../../src/scenes/anime-explainer/avatar/withPresenterAvatar';
 import config from './config.json';
 import timing from './timing.json';
 
@@ -220,9 +221,9 @@ const Outro: React.FC = () => (
   </>
 );
 
-export default defineVideo({
+const baseVideo = defineVideo({
   config: config as Parameters<typeof defineVideo>[0]['config'],
-  timing,
+  timing: timing as Timing,
   scenes: [
     { line: 0, component: Intro },
     { line: 1, component: Hyuga },
@@ -242,4 +243,9 @@ export default defineVideo({
     { word: 'strikes', line: 5 },
     { word: 'Shadow', line: 9, boost: 1.6 },
   ],
+});
+
+export default withPresenterAvatar(baseVideo, {
+  config,
+  timing: timing as Timing,
 });

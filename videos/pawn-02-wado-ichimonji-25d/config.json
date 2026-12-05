@@ -1,0 +1,36 @@
+{
+  "title": "The Sword Worth More Than Gold (2.5D)",
+  "style": "anime",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "dUdaTcCeBJKScrY9EdRg",
+    "modelId": "eleven_v4",
+    "feel": "calm",
+    "speed": 1
+  },
+  "dialoguePause": 0.55,
+  "cast": {
+    "Owner": {
+      "provider": "elevenlabs",
+      "voiceId": "507tTFX0IPtqFzGd1CAL",
+      "modelId": "eleven_v4",
+      "feel": "emotional",
+      "speed": 1,
+      "tempo": 1.15
+    },
+    "Jack": {
+      "provider": "elevenlabs",
+      "voiceId": "6IwYbsNENZgAB1dtBZDp",
+      "modelId": "eleven_v4",
+      "feel": "emotional",
+      "speed": 1,
+      "tempo": 1.15
+    }
+  },
+  "speakerColors": {
+    "Owner": "#e8c27a",
+    "Jack": "#7fc08f"
+  },
+  "cta": false
+}

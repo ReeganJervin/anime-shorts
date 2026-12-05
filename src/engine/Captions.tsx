@@ -88,9 +88,12 @@ export const Captions: React.FC<{ top?: number; fontSize?: number }> = ({ top, f
     <div
       style={{
         position: 'absolute',
-        ...(wide && top === undefined ? { bottom: 70 } : { top: top ?? 250 }),
-        left: wide ? 220 : 90,
-        right: wide ? 220 : 90,
+        ...(wide && top === undefined ? { bottom: 70 } : { top: top ?? 155 }),
+        left: wide ? 220 : 76,
+        right: wide ? 220 : 76,
+        padding: '16px 26px 20px',
+        borderRadius: 24,
+        background: 'radial-gradient(ellipse at center, rgba(6,6,12,0.68) 0%, rgba(6,6,12,0.34) 62%, rgba(6,6,12,0) 100%)',
         display: 'flex',
         flexWrap: 'wrap',
         justifyContent: 'center',
@@ -98,24 +101,24 @@ export const Captions: React.FC<{ top?: number; fontSize?: number }> = ({ top, f
         fontFamily: FONT,
         fontSize: size,
         lineHeight: 1.12,
-        textShadow: '0 4px 18px rgba(0,0,0,0.85)',
+        textShadow: '0 4px 18px rgba(0,0,0,0.9)',
         zIndex: 10,
       }}
     >
       {speaker && speakerColor && (
-        <div style={{ flexBasis: '100%', display: 'flex', justifyContent: 'center', marginBottom: 2, opacity: boxIn }}>
+        <div style={{ flexBasis: '100%', display: 'flex', justifyContent: 'center', marginBottom: 4, opacity: boxIn * 0.9 }}>
           <span
             style={{
-              fontSize: size * 0.46,
-              fontWeight: 900,
-              letterSpacing: 6,
+              fontSize: size * 0.34,
+              fontWeight: 800,
+              letterSpacing: 4,
               color: '#0b0b10',
               background: speakerColor,
-              padding: '4px 20px 3px',
-              borderRadius: 6,
+              padding: '2px 14px 2px',
+              borderRadius: 5,
               textShadow: 'none',
-              boxShadow: `0 0 24px ${speakerColor}66`,
-              transform: `translateY(${(1 - boxIn) * 12}px)`,
+              boxShadow: `0 0 14px ${speakerColor}44`,
+              transform: `translateY(${(1 - boxIn) * 8}px)`,
             }}
           >
             {speaker.toUpperCase()}

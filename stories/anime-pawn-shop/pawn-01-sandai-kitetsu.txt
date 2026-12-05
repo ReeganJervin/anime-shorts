@@ -1,0 +1,141 @@
+# ============================================================
+#  THE ANIME PAWN SHOP, Episode 1: Sandai Kitetsu, The Cursed Sword   (~75 s, vertical, anime style, dialogue)
+#  Jack brings Zoro's cursed Sandai Kitetsu, wrapped in red cloth. The lights flicker when the owner unwraps it.
+#  Jack tells how Zoro tested its curse with his own luck in Loguetown, then they bargain from seventy million
+#  down to thirty. The deal is done... and the shop's lights flicker again.
+#  Drawn in code (src/scenes/pawn-anime). Speaking characters: Jack and the Owner only.
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\anime-pawn-shop\pawn-01-sandai-kitetsu.txt
+#    Watch it:            preview.bat stories\anime-pawn-shop\pawn-01-sandai-kitetsu.txt
+#    Make everything:     make-video.bat stories\anime-pawn-shop\pawn-01-sandai-kitetsu.txt
+#  Output: out\anime-pawn-shop\pawn-01-sandai-kitetsu\
+# ============================================================
+
+title: Sandai Kitetsu — The Cursed Sword
+anime: One Piece
+scenes: pawn-01-sandai-kitetsu
+style: anime
+character art: don
+voice: eleven jeff
+voice feel: calm
+music: Repair Shop Bed
+cover: "Kitetsu" in line 4
+cover text: "WHAT'S A *CURSED SWORD* WORTH?"
+
+episode: 1
+item title: SANDAI KITETSU
+item subtitle: ONE OF THE CURSED KITETSU BLADES
+currency: ฿
+item: katana | saya=#7d141b | tsuka=#f4f1ea | wrap=#7d141b | tsuba=#d6ad55 | fittings=#d6ad55 | cord=#1b1a22 | blade=#d6e2ec | tsubaShape=flower
+cursed: yes
+polish: coin
+threat word: cursed
+tagline: EVERY LEGEND | HAS A PRICE
+question: WHICH LEGEND WALKS IN NEXT?
+
+# 1-based script lines. test = Zoro throws the blade up in Loguetown, it misses his arm, he takes it.
+# stance = Zoro in a sword stance, the blade catching the light.
+flashback:
+7 = test
+8 = stance
+
+# key = amount | WHO | word @line  (any keys; the tags show in the order they're spoken; deal = SOLD)
+prices:
+ask = 70000000 | JACK ASKS | seventy @9
+lowball = 10000000 | OWNER OFFERS | Ten @11
+counter = 50000000 | JACK ASKS | Fifty @13
+counter2 = 20000000 | OWNER OFFERS | Twenty @14
+final_offer = 40000000 | JACK ASKS | Forty @15
+last_offer = 30000000 | FINAL OFFER | Thirty @16
+deal = 30000000 | SOLD | Deal @17
+
+# shot = anchor. L5 = cut on the first word of line 5 (0-based here), A5+0.3 = 0.3 s after line 5 ends.
+shots:
+descend = L0
+ownerPolish = L1
+doorOpen = A1+0.2
+slam = L2-0.4
+jackOts = L2+0.9
+draw = A2+0.1
+ownerReflect = L3
+ownerWarn = L4
+jackCounter = L5
+flashback = A5+0.15
+slam = A7+0.15
+jackAsk = L8
+ownerWait = L9
+ownerOffer = L10
+jackCounter = L11
+twoShotJack = L12
+ownerLow = L13
+jackOts = L14
+ownerThink = A14+0.1
+ownerOffer = L15
+twoShotJack = A15+0.15
+caseLock = A16+0.2
+lightsOut = L17-0.8
+jackLeave = A17+0.3
+final = A17+2.6
+
+# The two voices of the series (every episode): Owner = Rusty (old, deep, raspy), Jack = Jett (young, gritty, cocky).
+# tempo 1.15 = the finished clips play 15% faster (pitch kept): both voices act slowly on their own.
+cast:
+Owner = eleven rusty, emotional, tempo 1.15
+Jack = eleven jett, emotional, tempo 1.15
+
+script:
+[Owner] Welcome to the Anime Pawn Shop.
+[Owner] Every legendary item has a story... and every story has a *price.*
+[pause 2.8]
+[Jack] Old man. I've got something *special* today.
+[pause 2.0]
+[Owner] *Sandai Kitetsu...* one of the cursed Kitetsu swords.
+[Owner] Why would you bring a *cursed* blade into my shop?
+[Jack] This sword was used by *Roronoa Zoro.* It's known for its curse... but Roronoa Zoro never *feared* it.
+[pause 2.6]
+[Jack] He tested the sword's curse with his own *luck.* The blade missed him... and he chose to *wield* it.
+[Jack] That's what makes this sword *legendary.*
+[pause 1.6]
+[Jack] I want *seventy* million Berries.
+[Owner] Seventy million? It's *cursed!* Most buyers wouldn't even touch it.
+[Owner] *Ten* million. That's my offer.
+[Jack] Ten? You know exactly what this sword is!
+[pause 0.4]
+[Jack] *Fifty* million. It's a legendary blade.
+[Owner] *Twenty* million! I'll be lucky if I can sell it.
+[Jack] *Forty* million.
+[pause 1.0]
+[Owner] *Thirty* million. Final offer.
+[pause 0.8]
+[Jack] *Deal.*
+[pause 3.5]
+[Owner] ...I should've offered less.
+
+youtube title: Sandai Kitetsu — The Cursed Sword ⚔️ Anime Pawn Shop #1 | One Piece #shorts
+
+youtube description:
+Jack walks into the Anime Pawn Shop with Sandai Kitetsu, one of the cursed Kitetsu swords. Roronoa Zoro tested its curse with his own luck in Loguetown: the blade missed him, and he chose to wield it. Jack wants seventy million Berries. The owner says nobody will touch a cursed blade... and the bargaining begins.
+
+Every legend has a price. Which item should Jack bring next? Tell us in the comments!
+
+Follow {handle} for more from the Anime Pawn Shop.
+
+#OnePiece #Zoro #SandaiKitetsu #AnimePawnShop #OnePieceShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, zoro, roronoa zoro, sandai kitetsu, kitetsu, cursed sword, loguetown, zoro swords, anime pawn shop, one piece shorts, anime shorts
+
+instagram caption:
+What's a cursed sword worth? ⚔️
+
+Jack brings Roronoa Zoro's Sandai Kitetsu into the Anime Pawn Shop. Asking price: seventy million Berries.
+
+"...I should've offered less."
+
+Every legend has a price. Which item should Jack bring next? 👇
+
+Follow {handle} for more.
+
+instagram hashtags: #onepiece #zoro #sandaikitetsu #animepawnshop #animereels

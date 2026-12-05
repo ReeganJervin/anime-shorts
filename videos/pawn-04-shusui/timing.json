@@ -1,0 +1,1860 @@
+{
+ "duration": 112.097,
+ "voiceKey": "eb541d06",
+ "lines": [
+  "One stolen sword... can start a war between kingdoms.",
+  "Careful with the wood, kid—put it down gently.",
+  "Feels like a ship's anchor. Painted black scabbard, cheap red rings... Eighty thousand Berries for scrap iron.",
+  "Try pulling two inches of steel, old man. If your wrist doesn't break.",
+  "Pitch-black steel?! That's... Shusui! A Black Blade!",
+  "Once wielded by Shimotsuki Ryuma... the Sword God of Wano.",
+  "No smith painted it dark. A hundred battles of Haki forged black steel forever.",
+  "With one slash over the Flower Capital... Ryuma split a flying dragon in two.",
+  "It guarded his grave for centuries—until grave robbers stole his body... and a green-haired demon earned it from the corpse.",
+  "Heavy enough now? Two hundred million Berries.",
+  "Two hundred million?! Do you realize what's on my desk?!",
+  "Wano's stolen National Treasure! If samurai, or Roronoa Zoro, find it here, they'll split this shop in half! Forty million for hiding death.",
+  "Forty? Wait till you hear what a Celestial Dragon's broker offered.",
+  "One hundred eighty million, to hang Ryuma's Black Blade above his marble fireplace.",
+  "A World Noble?! You'd chain up a Sword God's soul for a spoiled tyrant?!",
+  "Gold spends the same, old man. Unless you beat it.",
+  "You little vulture... Eighty-five million.",
+  "One fifty. You didn't stop me for greed. You hate seeing a legend caged.",
+  "One hundred twenty million! Final offer—and if Zoro kicks down my door... I point straight to you.",
+  "Deal. Just don't swing it... Shusui hates weak wrists.",
+  "Black as midnight... heavy as a kingdom.",
+  "Some blades... refuse to stay buried."
+ ],
+ "speakers": [
+  null,
+  "Owner",
+  "Owner",
+  "Jack",
+  "Owner",
+  null,
+  null,
+  null,
+  null,
+  "Jack",
+  "Owner",
+  "Owner",
+  "Jack",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  null
+ ],
+ "words": [
+  {
+   "text": "One",
+   "line": 0,
+   "start": 0,
+   "end": 0.32,
+   "key": false
+  },
+  {
+   "text": "stolen",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.88,
+   "key": false
+  },
+  {
+   "text": "sword...",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.68,
+   "key": true
+  },
+  {
+   "text": "can",
+   "line": 0,
+   "start": 1.76,
+   "end": 1.84,
+   "key": false
+  },
+  {
+   "text": "start",
+   "line": 0,
+   "start": 1.92,
+   "end": 2.08,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 2.16,
+   "end": 2.24,
+   "key": false
+  },
+  {
+   "text": "war",
+   "line": 0,
+   "start": 2.32,
+   "end": 2.56,
+   "key": false
+  },
+  {
+   "text": "between",
+   "line": 0,
+   "start": 2.64,
+   "end": 2.96,
+   "key": false
+  },
+  {
+   "text": "kingdoms.",
+   "line": 0,
+   "start": 3.12,
+   "end": 4,
+   "key": false
+  },
+  {
+   "text": "Careful",
+   "line": 1,
+   "start": 4.82,
+   "end": 5.153,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 1,
+   "start": 5.22,
+   "end": 5.287,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 5.32,
+   "end": 5.353,
+   "key": false
+  },
+  {
+   "text": "wood,",
+   "line": 1,
+   "start": 5.42,
+   "end": 5.653,
+   "key": false
+  },
+  {
+   "text": "kid—put",
+   "line": 1,
+   "start": 5.687,
+   "end": 6.42,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 1,
+   "start": 6.453,
+   "end": 6.487,
+   "key": false
+  },
+  {
+   "text": "down",
+   "line": 1,
+   "start": 6.553,
+   "end": 6.753,
+   "key": false
+  },
+  {
+   "text": "gently.",
+   "line": 1,
+   "start": 6.82,
+   "end": 7.453,
+   "key": true
+  },
+  {
+   "text": "Feels",
+   "line": 2,
+   "start": 7.687,
+   "end": 7.887,
+   "key": false
+  },
+  {
+   "text": "like",
+   "line": 2,
+   "start": 7.953,
+   "end": 8.02,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 8.053,
+   "end": 8.087,
+   "key": false
+  },
+  {
+   "text": "ship's",
+   "line": 2,
+   "start": 8.22,
+   "end": 8.487,
+   "key": false
+  },
+  {
+   "text": "anchor.",
+   "line": 2,
+   "start": 8.553,
+   "end": 8.953,
+   "key": false
+  },
+  {
+   "text": "Painted",
+   "line": 2,
+   "start": 9.353,
+   "end": 9.687,
+   "key": false
+  },
+  {
+   "text": "black",
+   "line": 2,
+   "start": 9.753,
+   "end": 9.953,
+   "key": false
+  },
+  {
+   "text": "scabbard,",
+   "line": 2,
+   "start": 10.02,
+   "end": 10.753,
+   "key": false
+  },
+  {
+   "text": "cheap",
+   "line": 2,
+   "start": 10.82,
+   "end": 11.087,
+   "key": false
+  },
+  {
+   "text": "red",
+   "line": 2,
+   "start": 11.153,
+   "end": 11.287,
+   "key": false
+  },
+  {
+   "text": "rings...",
+   "line": 2,
+   "start": 11.353,
+   "end": 12.22,
+   "key": false
+  },
+  {
+   "text": "Eighty",
+   "line": 2,
+   "start": 12.287,
+   "end": 12.587,
+   "key": true
+  },
+  {
+   "text": "thousand",
+   "line": 2,
+   "start": 12.687,
+   "end": 13.02,
+   "key": false
+  },
+  {
+   "text": "Berries",
+   "line": 2,
+   "start": 13.087,
+   "end": 13.42,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 2,
+   "start": 13.487,
+   "end": 13.553,
+   "key": false
+  },
+  {
+   "text": "scrap",
+   "line": 2,
+   "start": 13.62,
+   "end": 13.953,
+   "key": false
+  },
+  {
+   "text": "iron.",
+   "line": 2,
+   "start": 14.02,
+   "end": 14.553,
+   "key": false
+  },
+  {
+   "text": "Try",
+   "line": 3,
+   "start": 15.038,
+   "end": 15.238,
+   "key": false
+  },
+  {
+   "text": "pulling",
+   "line": 3,
+   "start": 15.338,
+   "end": 15.572,
+   "key": false
+  },
+  {
+   "text": "two",
+   "line": 3,
+   "start": 15.638,
+   "end": 15.705,
+   "key": false
+  },
+  {
+   "text": "inches",
+   "line": 3,
+   "start": 15.772,
+   "end": 15.972,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 3,
+   "start": 16.038,
+   "end": 16.105,
+   "key": false
+  },
+  {
+   "text": "steel,",
+   "line": 3,
+   "start": 16.238,
+   "end": 16.605,
+   "key": false
+  },
+  {
+   "text": "old",
+   "line": 3,
+   "start": 16.638,
+   "end": 16.772,
+   "key": false
+  },
+  {
+   "text": "man.",
+   "line": 3,
+   "start": 16.838,
+   "end": 17.305,
+   "key": false
+  },
+  {
+   "text": "If",
+   "line": 3,
+   "start": 17.505,
+   "end": 17.638,
+   "key": false
+  },
+  {
+   "text": "your",
+   "line": 3,
+   "start": 17.705,
+   "end": 17.772,
+   "key": false
+  },
+  {
+   "text": "wrist",
+   "line": 3,
+   "start": 17.838,
+   "end": 18.038,
+   "key": true
+  },
+  {
+   "text": "doesn't",
+   "line": 3,
+   "start": 18.105,
+   "end": 18.305,
+   "key": false
+  },
+  {
+   "text": "break.",
+   "line": 3,
+   "start": 18.372,
+   "end": 18.905,
+   "key": false
+  },
+  {
+   "text": "Pitch-black",
+   "line": 4,
+   "start": 19.539,
+   "end": 20.072,
+   "key": false
+  },
+  {
+   "text": "steel?!",
+   "line": 4,
+   "start": 20.206,
+   "end": 20.672,
+   "key": false
+  },
+  {
+   "text": "That's...",
+   "line": 4,
+   "start": 21.072,
+   "end": 21.739,
+   "key": false
+  },
+  {
+   "text": "Shusui!",
+   "line": 4,
+   "start": 21.806,
+   "end": 22.672,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 4,
+   "start": 22.939,
+   "end": 23.006,
+   "key": false
+  },
+  {
+   "text": "Black",
+   "line": 4,
+   "start": 23.139,
+   "end": 23.406,
+   "key": true
+  },
+  {
+   "text": "Blade!",
+   "line": 4,
+   "start": 23.472,
+   "end": 24.139,
+   "key": true
+  },
+  {
+   "text": "Once",
+   "line": 5,
+   "start": 24.692,
+   "end": 25.012,
+   "key": false
+  },
+  {
+   "text": "wielded",
+   "line": 5,
+   "start": 25.092,
+   "end": 25.492,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 5,
+   "start": 25.572,
+   "end": 25.652,
+   "key": false
+  },
+  {
+   "text": "Shimotsuki",
+   "line": 5,
+   "start": 25.732,
+   "end": 26.372,
+   "key": true
+  },
+  {
+   "text": "Ryuma...",
+   "line": 5,
+   "start": 26.452,
+   "end": 27.332,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 27.372,
+   "end": 27.412,
+   "key": false
+  },
+  {
+   "text": "Sword",
+   "line": 5,
+   "start": 27.572,
+   "end": 27.812,
+   "key": false
+  },
+  {
+   "text": "God",
+   "line": 5,
+   "start": 27.892,
+   "end": 28.132,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 5,
+   "start": 28.212,
+   "end": 28.292,
+   "key": false
+  },
+  {
+   "text": "Wano.",
+   "line": 5,
+   "start": 28.372,
+   "end": 28.852,
+   "key": false
+  },
+  {
+   "text": "No",
+   "line": 6,
+   "start": 29.412,
+   "end": 29.572,
+   "key": false
+  },
+  {
+   "text": "smith",
+   "line": 6,
+   "start": 29.732,
+   "end": 30.052,
+   "key": false
+  },
+  {
+   "text": "painted",
+   "line": 6,
+   "start": 30.132,
+   "end": 30.452,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 30.532,
+   "end": 30.612,
+   "key": false
+  },
+  {
+   "text": "dark.",
+   "line": 6,
+   "start": 30.692,
+   "end": 31.252,
+   "key": false
+  },
+  {
+   "text": "A",
+   "line": 6,
+   "start": 31.492,
+   "end": 31.652,
+   "key": false
+  },
+  {
+   "text": "hundred",
+   "line": 6,
+   "start": 31.732,
+   "end": 32.052,
+   "key": true
+  },
+  {
+   "text": "battles",
+   "line": 6,
+   "start": 32.132,
+   "end": 32.452,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 6,
+   "start": 32.532,
+   "end": 32.612,
+   "key": false
+  },
+  {
+   "text": "Haki",
+   "line": 6,
+   "start": 32.692,
+   "end": 33.092,
+   "key": false
+  },
+  {
+   "text": "forged",
+   "line": 6,
+   "start": 33.252,
+   "end": 33.572,
+   "key": false
+  },
+  {
+   "text": "black",
+   "line": 6,
+   "start": 33.652,
+   "end": 33.972,
+   "key": false
+  },
+  {
+   "text": "steel",
+   "line": 6,
+   "start": 34.052,
+   "end": 34.372,
+   "key": false
+  },
+  {
+   "text": "forever.",
+   "line": 6,
+   "start": 34.532,
+   "end": 35.252,
+   "key": false
+  },
+  {
+   "text": "With",
+   "line": 7,
+   "start": 35.492,
+   "end": 35.652,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 7,
+   "start": 35.732,
+   "end": 35.892,
+   "key": false
+  },
+  {
+   "text": "slash",
+   "line": 7,
+   "start": 36.052,
+   "end": 36.452,
+   "key": false
+  },
+  {
+   "text": "over",
+   "line": 7,
+   "start": 36.532,
+   "end": 36.612,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 36.652,
+   "end": 36.692,
+   "key": false
+  },
+  {
+   "text": "Flower",
+   "line": 7,
+   "start": 36.852,
+   "end": 37.092,
+   "key": false
+  },
+  {
+   "text": "Capital...",
+   "line": 7,
+   "start": 37.172,
+   "end": 37.972,
+   "key": false
+  },
+  {
+   "text": "Ryuma",
+   "line": 7,
+   "start": 38.012,
+   "end": 38.452,
+   "key": false
+  },
+  {
+   "text": "split",
+   "line": 7,
+   "start": 38.532,
+   "end": 38.772,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 7,
+   "start": 38.852,
+   "end": 38.932,
+   "key": false
+  },
+  {
+   "text": "flying",
+   "line": 7,
+   "start": 39.012,
+   "end": 39.332,
+   "key": false
+  },
+  {
+   "text": "dragon",
+   "line": 7,
+   "start": 39.412,
+   "end": 39.812,
+   "key": true
+  },
+  {
+   "text": "in",
+   "line": 7,
+   "start": 39.852,
+   "end": 39.892,
+   "key": false
+  },
+  {
+   "text": "two.",
+   "line": 7,
+   "start": 40.052,
+   "end": 40.452,
+   "key": false
+  },
+  {
+   "text": "It",
+   "line": 8,
+   "start": 40.852,
+   "end": 40.932,
+   "key": false
+  },
+  {
+   "text": "guarded",
+   "line": 8,
+   "start": 41.012,
+   "end": 41.332,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 8,
+   "start": 41.412,
+   "end": 41.492,
+   "key": false
+  },
+  {
+   "text": "grave",
+   "line": 8,
+   "start": 41.652,
+   "end": 41.972,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 8,
+   "start": 42.092,
+   "end": 42.212,
+   "key": false
+  },
+  {
+   "text": "centuries—until",
+   "line": 8,
+   "start": 42.292,
+   "end": 43.492,
+   "key": false
+  },
+  {
+   "text": "grave",
+   "line": 8,
+   "start": 43.572,
+   "end": 43.892,
+   "key": false
+  },
+  {
+   "text": "robbers",
+   "line": 8,
+   "start": 43.972,
+   "end": 44.292,
+   "key": false
+  },
+  {
+   "text": "stole",
+   "line": 8,
+   "start": 44.372,
+   "end": 44.612,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 8,
+   "start": 44.692,
+   "end": 44.772,
+   "key": false
+  },
+  {
+   "text": "body...",
+   "line": 8,
+   "start": 44.932,
+   "end": 45.572,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 8,
+   "start": 45.612,
+   "end": 45.652,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 45.692,
+   "end": 45.732,
+   "key": false
+  },
+  {
+   "text": "green-haired",
+   "line": 8,
+   "start": 45.812,
+   "end": 46.452,
+   "key": false
+  },
+  {
+   "text": "demon",
+   "line": 8,
+   "start": 46.532,
+   "end": 46.932,
+   "key": true
+  },
+  {
+   "text": "earned",
+   "line": 8,
+   "start": 47.012,
+   "end": 47.252,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 8,
+   "start": 47.332,
+   "end": 47.412,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 8,
+   "start": 47.492,
+   "end": 47.572,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 47.612,
+   "end": 47.652,
+   "key": false
+  },
+  {
+   "text": "corpse.",
+   "line": 8,
+   "start": 47.732,
+   "end": 48.532,
+   "key": false
+  },
+  {
+   "text": "Heavy",
+   "line": 9,
+   "start": 49.052,
+   "end": 49.252,
+   "key": false
+  },
+  {
+   "text": "enough",
+   "line": 9,
+   "start": 49.319,
+   "end": 49.519,
+   "key": false
+  },
+  {
+   "text": "now?",
+   "line": 9,
+   "start": 49.652,
+   "end": 50.019,
+   "key": false
+  },
+  {
+   "text": "Two",
+   "line": 9,
+   "start": 50.252,
+   "end": 50.452,
+   "key": true
+  },
+  {
+   "text": "hundred",
+   "line": 9,
+   "start": 50.586,
+   "end": 50.852,
+   "key": true
+  },
+  {
+   "text": "million",
+   "line": 9,
+   "start": 51.052,
+   "end": 51.386,
+   "key": false
+  },
+  {
+   "text": "Berries.",
+   "line": 9,
+   "start": 51.452,
+   "end": 52.119,
+   "key": false
+  },
+  {
+   "text": "Two",
+   "line": 10,
+   "start": 52.603,
+   "end": 52.87,
+   "key": false
+  },
+  {
+   "text": "hundred",
+   "line": 10,
+   "start": 53.003,
+   "end": 53.336,
+   "key": false
+  },
+  {
+   "text": "million?!",
+   "line": 10,
+   "start": 53.603,
+   "end": 54.27,
+   "key": false
+  },
+  {
+   "text": "Do",
+   "line": 10,
+   "start": 54.536,
+   "end": 54.603,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 10,
+   "start": 54.67,
+   "end": 54.736,
+   "key": false
+  },
+  {
+   "text": "realize",
+   "line": 10,
+   "start": 54.87,
+   "end": 55.27,
+   "key": false
+  },
+  {
+   "text": "what's",
+   "line": 10,
+   "start": 55.336,
+   "end": 55.536,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 10,
+   "start": 55.603,
+   "end": 55.67,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 10,
+   "start": 55.77,
+   "end": 55.87,
+   "key": false
+  },
+  {
+   "text": "desk?!",
+   "line": 10,
+   "start": 55.936,
+   "end": 56.336,
+   "key": true
+  },
+  {
+   "text": "Wano's",
+   "line": 11,
+   "start": 56.803,
+   "end": 57.203,
+   "key": false
+  },
+  {
+   "text": "stolen",
+   "line": 11,
+   "start": 57.27,
+   "end": 57.536,
+   "key": false
+  },
+  {
+   "text": "National",
+   "line": 11,
+   "start": 57.603,
+   "end": 57.936,
+   "key": false
+  },
+  {
+   "text": "Treasure!",
+   "line": 11,
+   "start": 58.07,
+   "end": 58.536,
+   "key": false
+  },
+  {
+   "text": "If",
+   "line": 11,
+   "start": 58.936,
+   "end": 59.07,
+   "key": false
+  },
+  {
+   "text": "samurai,",
+   "line": 11,
+   "start": 59.136,
+   "end": 59.736,
+   "key": false
+  },
+  {
+   "text": "or",
+   "line": 11,
+   "start": 59.803,
+   "end": 59.936,
+   "key": false
+  },
+  {
+   "text": "Roronoa",
+   "line": 11,
+   "start": 60.003,
+   "end": 60.47,
+   "key": false
+  },
+  {
+   "text": "Zoro,",
+   "line": 11,
+   "start": 60.536,
+   "end": 60.87,
+   "key": true
+  },
+  {
+   "text": "find",
+   "line": 11,
+   "start": 60.936,
+   "end": 61.07,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 11,
+   "start": 61.136,
+   "end": 61.203,
+   "key": false
+  },
+  {
+   "text": "here,",
+   "line": 11,
+   "start": 61.303,
+   "end": 61.67,
+   "key": false
+  },
+  {
+   "text": "they'll",
+   "line": 11,
+   "start": 61.736,
+   "end": 61.936,
+   "key": false
+  },
+  {
+   "text": "split",
+   "line": 11,
+   "start": 62.07,
+   "end": 62.203,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 11,
+   "start": 62.27,
+   "end": 62.403,
+   "key": false
+  },
+  {
+   "text": "shop",
+   "line": 11,
+   "start": 62.47,
+   "end": 62.67,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 11,
+   "start": 62.736,
+   "end": 62.803,
+   "key": false
+  },
+  {
+   "text": "half!",
+   "line": 11,
+   "start": 62.87,
+   "end": 63.27,
+   "key": false
+  },
+  {
+   "text": "Forty",
+   "line": 11,
+   "start": 63.803,
+   "end": 64.103,
+   "key": true
+  },
+  {
+   "text": "million",
+   "line": 11,
+   "start": 64.203,
+   "end": 64.536,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 11,
+   "start": 64.603,
+   "end": 64.67,
+   "key": false
+  },
+  {
+   "text": "hiding",
+   "line": 11,
+   "start": 64.803,
+   "end": 65.07,
+   "key": false
+  },
+  {
+   "text": "death.",
+   "line": 11,
+   "start": 65.203,
+   "end": 65.736,
+   "key": false
+  },
+  {
+   "text": "Forty?",
+   "line": 12,
+   "start": 66.224,
+   "end": 67.091,
+   "key": false
+  },
+  {
+   "text": "Wait",
+   "line": 12,
+   "start": 67.224,
+   "end": 67.357,
+   "key": false
+  },
+  {
+   "text": "till",
+   "line": 12,
+   "start": 67.391,
+   "end": 67.491,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 12,
+   "start": 67.557,
+   "end": 67.624,
+   "key": false
+  },
+  {
+   "text": "hear",
+   "line": 12,
+   "start": 67.691,
+   "end": 67.757,
+   "key": false
+  },
+  {
+   "text": "what",
+   "line": 12,
+   "start": 67.824,
+   "end": 67.891,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 12,
+   "start": 67.924,
+   "end": 67.957,
+   "key": false
+  },
+  {
+   "text": "Celestial",
+   "line": 12,
+   "start": 68.024,
+   "end": 68.424,
+   "key": false
+  },
+  {
+   "text": "Dragon's",
+   "line": 12,
+   "start": 68.557,
+   "end": 68.957,
+   "key": false
+  },
+  {
+   "text": "broker",
+   "line": 12,
+   "start": 69.024,
+   "end": 69.291,
+   "key": true
+  },
+  {
+   "text": "offered.",
+   "line": 12,
+   "start": 69.357,
+   "end": 70.091,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 13,
+   "start": 70.224,
+   "end": 70.357,
+   "key": true
+  },
+  {
+   "text": "hundred",
+   "line": 13,
+   "start": 70.491,
+   "end": 70.691,
+   "key": true
+  },
+  {
+   "text": "eighty",
+   "line": 13,
+   "start": 70.891,
+   "end": 71.224,
+   "key": true
+  },
+  {
+   "text": "million,",
+   "line": 13,
+   "start": 71.357,
+   "end": 72.024,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 13,
+   "start": 72.091,
+   "end": 72.157,
+   "key": false
+  },
+  {
+   "text": "hang",
+   "line": 13,
+   "start": 72.257,
+   "end": 72.357,
+   "key": false
+  },
+  {
+   "text": "Ryuma's",
+   "line": 13,
+   "start": 72.424,
+   "end": 72.891,
+   "key": false
+  },
+  {
+   "text": "Black",
+   "line": 13,
+   "start": 72.991,
+   "end": 73.091,
+   "key": false
+  },
+  {
+   "text": "Blade",
+   "line": 13,
+   "start": 73.157,
+   "end": 73.357,
+   "key": false
+  },
+  {
+   "text": "above",
+   "line": 13,
+   "start": 73.457,
+   "end": 73.557,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 13,
+   "start": 73.624,
+   "end": 73.691,
+   "key": false
+  },
+  {
+   "text": "marble",
+   "line": 13,
+   "start": 73.824,
+   "end": 74.091,
+   "key": false
+  },
+  {
+   "text": "fireplace.",
+   "line": 13,
+   "start": 74.157,
+   "end": 74.891,
+   "key": false
+  },
+  {
+   "text": "A",
+   "line": 14,
+   "start": 75.442,
+   "end": 75.575,
+   "key": false
+  },
+  {
+   "text": "World",
+   "line": 14,
+   "start": 75.708,
+   "end": 75.975,
+   "key": true
+  },
+  {
+   "text": "Noble?!",
+   "line": 14,
+   "start": 76.175,
+   "end": 76.975,
+   "key": true
+  },
+  {
+   "text": "You'd",
+   "line": 14,
+   "start": 77.042,
+   "end": 77.242,
+   "key": false
+  },
+  {
+   "text": "chain",
+   "line": 14,
+   "start": 77.308,
+   "end": 77.508,
+   "key": false
+  },
+  {
+   "text": "up",
+   "line": 14,
+   "start": 77.575,
+   "end": 77.642,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 14,
+   "start": 77.708,
+   "end": 77.775,
+   "key": false
+  },
+  {
+   "text": "Sword",
+   "line": 14,
+   "start": 77.842,
+   "end": 78.042,
+   "key": false
+  },
+  {
+   "text": "God's",
+   "line": 14,
+   "start": 78.108,
+   "end": 78.375,
+   "key": false
+  },
+  {
+   "text": "soul",
+   "line": 14,
+   "start": 78.442,
+   "end": 78.708,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 14,
+   "start": 78.775,
+   "end": 78.842,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 14,
+   "start": 78.875,
+   "end": 78.908,
+   "key": false
+  },
+  {
+   "text": "spoiled",
+   "line": 14,
+   "start": 79.042,
+   "end": 79.442,
+   "key": false
+  },
+  {
+   "text": "tyrant?!",
+   "line": 14,
+   "start": 79.575,
+   "end": 80.308,
+   "key": false
+  },
+  {
+   "text": "Gold",
+   "line": 15,
+   "start": 80.861,
+   "end": 81.128,
+   "key": false
+  },
+  {
+   "text": "spends",
+   "line": 15,
+   "start": 81.195,
+   "end": 81.395,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 15,
+   "start": 81.461,
+   "end": 81.528,
+   "key": false
+  },
+  {
+   "text": "same,",
+   "line": 15,
+   "start": 81.595,
+   "end": 81.895,
+   "key": false
+  },
+  {
+   "text": "old",
+   "line": 15,
+   "start": 81.928,
+   "end": 82.061,
+   "key": false
+  },
+  {
+   "text": "man.",
+   "line": 15,
+   "start": 82.128,
+   "end": 82.395,
+   "key": false
+  },
+  {
+   "text": "Unless",
+   "line": 15,
+   "start": 82.861,
+   "end": 83.128,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 15,
+   "start": 83.195,
+   "end": 83.261,
+   "key": false
+  },
+  {
+   "text": "beat",
+   "line": 15,
+   "start": 83.361,
+   "end": 83.461,
+   "key": true
+  },
+  {
+   "text": "it.",
+   "line": 15,
+   "start": 83.528,
+   "end": 83.861,
+   "key": false
+  },
+  {
+   "text": "You",
+   "line": 16,
+   "start": 84.395,
+   "end": 84.595,
+   "key": false
+  },
+  {
+   "text": "little",
+   "line": 16,
+   "start": 84.795,
+   "end": 84.995,
+   "key": false
+  },
+  {
+   "text": "vulture...",
+   "line": 16,
+   "start": 85.195,
+   "end": 86.129,
+   "key": false
+  },
+  {
+   "text": "Eighty-five",
+   "line": 16,
+   "start": 86.195,
+   "end": 86.795,
+   "key": true
+  },
+  {
+   "text": "million.",
+   "line": 16,
+   "start": 86.995,
+   "end": 87.662,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 17,
+   "start": 88.147,
+   "end": 88.413,
+   "key": true
+  },
+  {
+   "text": "fifty.",
+   "line": 17,
+   "start": 88.447,
+   "end": 89.047,
+   "key": true
+  },
+  {
+   "text": "You",
+   "line": 17,
+   "start": 89.28,
+   "end": 89.413,
+   "key": false
+  },
+  {
+   "text": "didn't",
+   "line": 17,
+   "start": 89.48,
+   "end": 89.613,
+   "key": false
+  },
+  {
+   "text": "stop",
+   "line": 17,
+   "start": 89.68,
+   "end": 89.88,
+   "key": false
+  },
+  {
+   "text": "me",
+   "line": 17,
+   "start": 89.947,
+   "end": 90.013,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 17,
+   "start": 90.08,
+   "end": 90.147,
+   "key": false
+  },
+  {
+   "text": "greed.",
+   "line": 17,
+   "start": 90.213,
+   "end": 90.947,
+   "key": false
+  },
+  {
+   "text": "You",
+   "line": 17,
+   "start": 91.047,
+   "end": 91.147,
+   "key": false
+  },
+  {
+   "text": "hate",
+   "line": 17,
+   "start": 91.213,
+   "end": 91.413,
+   "key": false
+  },
+  {
+   "text": "seeing",
+   "line": 17,
+   "start": 91.48,
+   "end": 91.68,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 17,
+   "start": 91.713,
+   "end": 91.747,
+   "key": false
+  },
+  {
+   "text": "legend",
+   "line": 17,
+   "start": 91.813,
+   "end": 92.147,
+   "key": true
+  },
+  {
+   "text": "caged.",
+   "line": 17,
+   "start": 92.213,
+   "end": 92.947,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 18,
+   "start": 93.483,
+   "end": 93.75,
+   "key": true
+  },
+  {
+   "text": "hundred",
+   "line": 18,
+   "start": 93.883,
+   "end": 94.15,
+   "key": true
+  },
+  {
+   "text": "twenty",
+   "line": 18,
+   "start": 94.35,
+   "end": 94.683,
+   "key": true
+  },
+  {
+   "text": "million!",
+   "line": 18,
+   "start": 94.883,
+   "end": 95.583,
+   "key": false
+  },
+  {
+   "text": "Final",
+   "line": 18,
+   "start": 95.817,
+   "end": 96.083,
+   "key": false
+  },
+  {
+   "text": "offer—and",
+   "line": 18,
+   "start": 96.15,
+   "end": 96.883,
+   "key": false
+  },
+  {
+   "text": "if",
+   "line": 18,
+   "start": 96.917,
+   "end": 96.95,
+   "key": false
+  },
+  {
+   "text": "Zoro",
+   "line": 18,
+   "start": 97.083,
+   "end": 97.35,
+   "key": false
+  },
+  {
+   "text": "kicks",
+   "line": 18,
+   "start": 97.417,
+   "end": 97.617,
+   "key": false
+  },
+  {
+   "text": "down",
+   "line": 18,
+   "start": 97.683,
+   "end": 97.817,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 18,
+   "start": 97.883,
+   "end": 98.017,
+   "key": false
+  },
+  {
+   "text": "door...",
+   "line": 18,
+   "start": 98.083,
+   "end": 98.75,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 18,
+   "start": 98.817,
+   "end": 98.883,
+   "key": false
+  },
+  {
+   "text": "point",
+   "line": 18,
+   "start": 98.95,
+   "end": 99.217,
+   "key": false
+  },
+  {
+   "text": "straight",
+   "line": 18,
+   "start": 99.283,
+   "end": 99.617,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 18,
+   "start": 99.683,
+   "end": 99.75,
+   "key": false
+  },
+  {
+   "text": "you.",
+   "line": 18,
+   "start": 99.817,
+   "end": 100.283,
+   "key": true
+  },
+  {
+   "text": "Deal.",
+   "line": 19,
+   "start": 100.77,
+   "end": 101.303,
+   "key": true
+  },
+  {
+   "text": "Just",
+   "line": 19,
+   "start": 101.503,
+   "end": 101.636,
+   "key": false
+  },
+  {
+   "text": "don't",
+   "line": 19,
+   "start": 101.836,
+   "end": 102.036,
+   "key": false
+  },
+  {
+   "text": "swing",
+   "line": 19,
+   "start": 102.17,
+   "end": 102.37,
+   "key": false
+  },
+  {
+   "text": "it...",
+   "line": 19,
+   "start": 102.436,
+   "end": 102.903,
+   "key": false
+  },
+  {
+   "text": "Shusui",
+   "line": 19,
+   "start": 103.036,
+   "end": 103.436,
+   "key": false
+  },
+  {
+   "text": "hates",
+   "line": 19,
+   "start": 103.57,
+   "end": 103.836,
+   "key": false
+  },
+  {
+   "text": "weak",
+   "line": 19,
+   "start": 103.903,
+   "end": 104.103,
+   "key": false
+  },
+  {
+   "text": "wrists.",
+   "line": 19,
+   "start": 104.17,
+   "end": 104.77,
+   "key": false
+  },
+  {
+   "text": "Black",
+   "line": 20,
+   "start": 105.504,
+   "end": 105.904,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 20,
+   "start": 105.971,
+   "end": 106.037,
+   "key": false
+  },
+  {
+   "text": "midnight...",
+   "line": 20,
+   "start": 106.104,
+   "end": 107.104,
+   "key": false
+  },
+  {
+   "text": "heavy",
+   "line": 20,
+   "start": 107.304,
+   "end": 107.504,
+   "key": false
+  },
+  {
+   "text": "as",
+   "line": 20,
+   "start": 107.571,
+   "end": 107.704,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 20,
+   "start": 107.771,
+   "end": 107.837,
+   "key": false
+  },
+  {
+   "text": "kingdom.",
+   "line": 20,
+   "start": 107.904,
+   "end": 108.571,
+   "key": true
+  },
+  {
+   "text": "Some",
+   "line": 21,
+   "start": 109.057,
+   "end": 109.297,
+   "key": false
+  },
+  {
+   "text": "blades...",
+   "line": 21,
+   "start": 109.377,
+   "end": 110.337,
+   "key": false
+  },
+  {
+   "text": "refuse",
+   "line": 21,
+   "start": 110.417,
+   "end": 110.977,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 21,
+   "start": 111.057,
+   "end": 111.137,
+   "key": false
+  },
+  {
+   "text": "stay",
+   "line": 21,
+   "start": 111.217,
+   "end": 111.377,
+   "key": false
+  },
+  {
+   "text": "buried.",
+   "line": 21,
+   "start": 111.457,
+   "end": 112.177,
+   "key": true
+  }
+ ]
+}

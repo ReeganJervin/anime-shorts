@@ -24,6 +24,7 @@ FIELDS
   voice:        (ElevenLabs) eleven jacob | eleven mike | eleven hans | eleven <voice ID>
                 jacob = British, dark, melancholic (tragic stories)   mike = British, gritty, brooding
                 hans = British, gentle, warm.  Needs ELEVENLABS_API_KEY in .env (uses your ElevenLabs credits).
+                Character voices (Anime Pawn Shop): rusty = old raspy shopkeeper (the Owner), jett = young gritty (Jack).
   voice feel:   (ElevenLabs only) calm | emotional (default) | intense
   voice model:  (ElevenLabs only) v4 (default, says names best) | v3 | v2 (the only one with a speed setting)
                 Names the voice misreads: add  eleven: word = respelling  to pronunciations.txt

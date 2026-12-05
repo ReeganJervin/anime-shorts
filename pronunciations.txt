@@ -106,6 +106,18 @@ Dai = /dˈaɪ/
 Enkai = /ɛŋkˈaɪ/
 Entei = /ɛntˈeɪ/
 Sabo = /sˈɑːbəʊ/
+Pika = Pee-kah
+Goro = Goh-roh
+Enel = Eh-nel
+Skypiea = Skye-pee-ah
+Raigo = Rye-goh
+Amaru = Ah-mah-roo
+Borsalino = Bor-sah-lee-noh
+Kagami = Kah-gah-mee
+Ama = Ah-mah
+Murakumo = Moo-rah-koo-moh
+Yasakani = Yah-sah-kah-nee
+Magatama = Mah-gah-tah-mah
 
 # --- Black Clover ---
 Asta = /ˈɑːstɑː/
@@ -175,3 +187,11 @@ Kozaburo = koh-zah-boo-roh
 Kuina = koo-ee-nah
 Roronoa = roh-roh-noh-ah
 Wado = wah-doh
+eleven: Sandai = Sahn-dye
+eleven: Kitetsu = Kee-teh-tsoo
+
+# --- One Piece: Shusui (Anime Pawn Shop #4) ---
+eleven: Shusui = Shoo-swee
+eleven: Ryuma = Ryoo-mah
+eleven: Shimotsuki = Shee-moh-tsoo-kee
+eleven: Wano = Wah-noh

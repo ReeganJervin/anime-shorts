@@ -1,0 +1,50 @@
+# ============================================================
+#  World Inside the Relic #1: Skypiea (Pure Three.js + Remotion Code)
+#  Warm Collector Workbench -> Empty Swirl Pedestal (ready for Blender Devil Fruit .glb)
+#  -> Scale-Dive into Miniature 3D Skypiea -> Zoom Out Through Glass Sky Jar -> Seamless Loop.
+# ============================================================
+
+title: World Inside the Devil Fruit: Skypiea
+anime: One Piece
+scenes: world-in-devil-fruit
+style: anime
+voice: george
+speed: 1.1
+music: Keep Climbing
+cover: "Bell" in line 5
+cover text: "A *WORLD* INSIDE ONE SWIRL"
+
+script:
+One Devil Fruit hides a *kingdom* inside its *swirl.*
+Every bite steals the *sea* — yet unlocks a *god.*
+Inside this vortex spin ancient *gears* of *destiny.*
+Above the ocean floats *Skypiea* — a city in *clouds.*
+Its *Golden Bell* stood silent for four hundred *years.*
+Until Monkey D. Luffy rang it, waking the *Sun God.*
+Now it rests inside one tiny *jar...* waiting for a *bite.*
+
+youtube title: A Whole Kingdom Inside One Devil Fruit? ☁️ Skypiea 3D #shorts
+
+youtube description:
+Built 100% in Three.js + Remotion code: dive through the Devil Fruit swirl portal into a miniature 3D Skypiea—floating White Cloud Sea, Upper Yard, Poneglyph, Giant Jack beanstalk, Ark Maxim thunderclouds, and the Golden Bell of Shandora—before zooming back out through a glass jar onto the workbench.
+
+Which anime relic should we dive into next? Tell us in the comments!
+
+Follow {handle} for more 3D anime worlds.
+
+#OnePiece #Skypiea #DevilFruit #Nika #ThreeJS #OnePieceShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, skypiea, devil fruit, gomu gomu no mi, nika, golden bell, shandora, upper yard, giant jack, ark maxim, enel, luffy, one piece 3d, threejs, one piece shorts, anime shorts
+
+instagram caption:
+One Devil Fruit hides an entire kingdom inside its swirl. ☁️🔔
+
+Dive into miniature 3D Skypiea — built in pure code.
+
+Which anime world should we build inside a relic next? 👇
+
+Follow {handle} for more.
+
+instagram hashtags: #onepiece #skypiea #devilfruit #threejs #animeshorts

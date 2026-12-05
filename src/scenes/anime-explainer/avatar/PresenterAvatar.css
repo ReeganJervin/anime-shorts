@@ -1,0 +1,97 @@
+/* Simple Anime Explainer Presenter Avatar styles and CSS keyframes */
+
+.presenter-avatar {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.45));
+}
+
+.presenter-avatar--manga {
+  filter: drop-shadow(4px 5px 0 rgba(21, 18, 29, 0.9));
+}
+
+.presenter-avatar__svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.presenter-avatar__badge {
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(15, 21, 36, 0.92);
+  border: 2px solid #52b7ff;
+  color: #f4f8ff;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.presenter-avatar--manga .presenter-avatar__badge {
+  background: #f6f3ec;
+  border: 3px solid #181523;
+  color: #181523;
+  box-shadow: 3px 3px 0 #181523;
+}
+
+.presenter-avatar__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #64748b;
+  transition: transform 0.1s ease, background 0.1s ease;
+}
+
+.presenter-avatar__dot--live {
+  background: #42e89d;
+  box-shadow: 0 0 8px #42e89d;
+}
+
+.presenter-avatar--manga .presenter-avatar__dot--live {
+  background: #e11d48;
+  box-shadow: none;
+}
+
+@keyframes presenterBreathe {
+  0%, 100% {
+    transform: translateY(0px) scaleY(1);
+  }
+  50% {
+    transform: translateY(-2.5px) scaleY(1.012);
+  }
+}
+
+@keyframes presenterHeadBob {
+  0%, 100% {
+    transform: translateY(0px) rotate(-0.8deg);
+  }
+  50% {
+    transform: translateY(-2px) rotate(0.9deg);
+  }
+}
+
+.presenter-avatar--css .presenter-avatar__body {
+  transform-origin: 200px 440px;
+  animation: presenterBreathe 3.2s ease-in-out infinite;
+}
+
+.presenter-avatar--css .presenter-avatar__head {
+  transform-origin: 200px 285px;
+  animation: presenterHeadBob 3.8s ease-in-out infinite;
+}

@@ -1,0 +1,109 @@
+# ============================================================
+#  One Piece: Anime Pawn Shop #4, Shusui   (~85 s, vertical, 56-cut 2.5D style, dialogue)
+#  Jack walks in carrying Wano's stolen National Treasure wrapped in grave cloth.
+#  The old pawnbroker dismisses the heavy black scabbard as an 80k iron scrap until
+#  Jack dares him to draw two inches of pitch-black steel — sparking a fierce
+#  120-million-Berry standoff over Roronoa Zoro and a Celestial Dragon broker.
+#
+#  Commands:
+#    Check it:        check-story.bat stories\anime-pawn-shop\pawn-04-shusui.txt
+#    Make everything: make-video.bat stories\anime-pawn-shop\pawn-04-shusui.txt
+# ============================================================
+
+title: The Stolen National Treasure of Wano
+anime: One Piece
+scenes: pawn-04-shusui
+style: anime
+character art: 25d-56
+voice: eleven jeff
+voice feel: calm
+music: Repair Shop Bed
+cover: "Shusui" in line 5
+cover text: "WHAT'S *RYUMA'S BLACK BLADE* WORTH?"
+
+episode: 4
+item title: SHUSUI
+item subtitle: ONE OF THE 21 GREAT GRADE BLACK BLADES
+currency: ฿
+item: katana | saya=#15161e | tsuka=#1b1c24 | wrap=#8c1d2c | tsuba=#d6ad55 | fittings=#d6ad55 | cord=#9c2030 | blade=#1b1922 | tsubaShape=flower
+threat word: Zoro
+tagline: EVERY LEGEND | HAS A PRICE
+question: WHICH BLADE WALKS IN NEXT?
+
+shots:
+ownerWarn = L11
+
+prices:
+fakeout = 80000 | OWNER OFFERS | Eighty @3
+ask = 200000000 | JACK ASKS | hundred @10
+lowball = 40000000 | OWNER OFFERS | Forty @12
+counter = 180000000 | JACK ASKS | eighty @14
+offer2 = 85000000 | OWNER OFFERS | Eighty-five @17
+counter2 = 150000000 | JACK ASKS | fifty @18
+last_offer = 120000000 | FINAL OFFER | twenty @19
+deal = 120000000 | SOLD | Deal @20
+
+cast:
+Owner = eleven rusty, emotional, tempo 1.2
+Jack = eleven jett, emotional, tempo 1.2
+
+script:
+One stolen *sword...* can start a war between kingdoms.
+[pause 0.9]
+[Owner] Careful with the wood, kid—put it down *gently.*
+[Owner] Feels like a ship's anchor. Painted black scabbard, cheap red rings... *Eighty* thousand Berries for scrap iron.
+[Jack] Try pulling two inches of steel, old man. If your *wrist* doesn't break.
+[pause 0.7]
+[Owner] Pitch-black steel?! That's... *Shusui!* A *Black Blade!*
+Once wielded by *Shimotsuki Ryuma*... the Sword God of Wano.
+No smith painted it dark. A *hundred* battles of Haki forged black steel forever.
+With one slash over the Flower Capital... Ryuma split a flying *dragon* in two.
+It guarded his grave for centuries—until grave robbers stole his body... and a green-haired *demon* earned it from the corpse.
+[pause 0.6]
+[Jack] Heavy enough now? *Two hundred* million Berries.
+[Owner] Two hundred million?! Do you realize what's on my *desk?!*
+[Owner] Wano's stolen National Treasure! If samurai, or Roronoa *Zoro*, find it here, they'll split this shop in half! *Forty* million for hiding death.
+[Jack] Forty? Wait till you hear what a Celestial Dragon's *broker* offered.
+[Jack] *One hundred eighty* million, to hang Ryuma's Black Blade above his marble fireplace.
+[pause 0.5]
+[Owner] A *World Noble?!* You'd chain up a Sword God's soul for a spoiled tyrant?!
+[Jack] Gold spends the same, old man. Unless you *beat* it.
+[pause 0.6]
+[Owner] You little vulture... *Eighty-five* million.
+[Jack] *One fifty.* You didn't stop me for greed. You hate seeing a *legend* caged.
+[pause 0.6]
+[Owner] *One hundred twenty* million! Final offer—and if Zoro kicks down my door... I point straight to *you.*
+[pause 0.5]
+[Jack] *Deal.* Just don't swing it... Shusui hates weak wrists.
+[pause 0.8]
+[Owner] Black as midnight... heavy as a *kingdom.*
+[pause 0.5]
+Some blades... refuse to stay *buried.*
+
+youtube title: What Is Zoro's Black Blade Worth? ⚔️ Shusui | Anime Pawn Shop #4 | One Piece #shorts
+
+youtube description:
+A hooded stranger slams a heavy black katana wrapped in grave cloth onto the Anime Pawn Shop counter—Shusui, the Black Blade of Sword God Shimotsuki Ryuma, National Treasure of Wano, once wielded by Roronoa Zoro. The owner tries an 80k iron-scrap fake-out before locking horns over a Celestial Dragon offer for 120 million Berries.
+
+Every legend has a price. Which blade should Jack bring next? Tell us in the comments!
+
+Follow {handle} for more from the Anime Pawn Shop.
+
+#OnePiece #Shusui #Zoro #AnimePawnShop #OnePieceShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, shusui, roronoa zoro, ryuma, shimotsuki ryuma, black blade, wano, one piece swords, great grade swords, anime pawn shop, one piece shorts, anime shorts
+
+instagram caption:
+What's Ryuma's Black Blade worth? ⚔️
+
+Jack drops Shusui—the stolen National Treasure of Wano—onto the pawn shop counter and dares the owner to pull two inches of jet-black steel.
+
+"Just don't swing it yourself... Shusui hates weak wrists."
+
+Every legend has a price. Which blade should Jack bring next? 👇
+
+Follow {handle} for more.
+
+instagram hashtags: #onepiece #shusui #zoro #ryuma #animepawnshop

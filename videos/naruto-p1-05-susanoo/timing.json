@@ -1,6 +1,6 @@
 {
- "duration": 52.452,
- "voiceKey": "38766d5",
+ "duration": 53.764,
+ "voiceKey": "aa994f00",
  "lines": [
   "Susanoo is a giant warrior made of chakra that surrounds and protects its user.",
   "Like Amaterasu and Tsukuyomi, it's named after a Shinto god: their brother, the storm god.",
@@ -8,10 +8,10 @@
   "Susanoo forms in stages: first ribs, then a skeleton, then a full armored warrior.",
   "The final stage, Perfect Susanoo, is strong enough to slice through mountains.",
   "Each user's Susanoo has its own color and weapons.",
-  "Itachi's carries the Totsuka Blade, which seals whoever it pierces, and the Yata Mirror, a shield.",
+  "Itachi Uchiha's carries the Totsuka Blade, which seals whoever it pierces, and the Yata Mirror, a shield.",
   "But Susanoo comes at a heavy price.",
   "Using it causes pain in every cell of the body, and burns through huge amounts of chakra.",
-  "Next: why Kakashi needed the Sharingan for Chidori."
+  "Next: why Kakashi Hatake needed the Sharingan for Chidori."
  ],
  "words": [
   {
@@ -547,339 +547,353 @@
    "key": false
   },
   {
-   "text": "Itachi's",
+   "text": "Itachi",
    "line": 6,
    "start": 33.151,
-   "end": 33.641,
+   "end": 33.597,
+   "key": false
+  },
+  {
+   "text": "Uchiha's",
+   "line": 6,
+   "start": 33.597,
+   "end": 34.098,
    "key": false
   },
   {
    "text": "carries",
    "line": 6,
-   "start": 33.641,
-   "end": 34.132,
+   "start": 34.098,
+   "end": 34.6,
    "key": false
   },
   {
    "text": "the",
    "line": 6,
-   "start": 34.132,
-   "end": 34.404,
+   "start": 34.6,
+   "end": 34.878,
    "key": false
   },
   {
    "text": "Totsuka",
    "line": 6,
-   "start": 34.404,
-   "end": 34.895,
+   "start": 34.878,
+   "end": 35.38,
    "key": true
   },
   {
    "text": "Blade,",
    "line": 6,
-   "start": 34.895,
-   "end": 35.44,
+   "start": 35.38,
+   "end": 35.937,
    "key": false
   },
   {
    "text": "which",
    "line": 6,
-   "start": 35.44,
-   "end": 35.821,
+   "start": 35.937,
+   "end": 36.327,
    "key": false
   },
   {
    "text": "seals",
    "line": 6,
-   "start": 35.821,
-   "end": 36.203,
+   "start": 36.327,
+   "end": 36.717,
    "key": false
   },
   {
    "text": "whoever",
    "line": 6,
-   "start": 36.203,
-   "end": 36.693,
+   "start": 36.717,
+   "end": 37.219,
    "key": false
   },
   {
    "text": "it",
    "line": 6,
-   "start": 36.693,
-   "end": 36.911,
+   "start": 37.219,
+   "end": 37.442,
    "key": false
   },
   {
    "text": "pierces,",
    "line": 6,
-   "start": 36.911,
-   "end": 37.565,
+   "start": 37.442,
+   "end": 38.11,
    "key": false
   },
   {
    "text": "and",
    "line": 6,
-   "start": 37.565,
-   "end": 37.838,
+   "start": 38.11,
+   "end": 38.389,
    "key": false
   },
   {
    "text": "the",
    "line": 6,
-   "start": 37.838,
-   "end": 38.11,
+   "start": 38.389,
+   "end": 38.668,
    "key": false
   },
   {
    "text": "Yata",
    "line": 6,
-   "start": 38.11,
-   "end": 38.437,
+   "start": 38.668,
+   "end": 39.002,
    "key": true
   },
   {
    "text": "Mirror,",
    "line": 6,
-   "start": 38.437,
-   "end": 39.037,
+   "start": 39.002,
+   "end": 39.615,
    "key": false
   },
   {
    "text": "a",
    "line": 6,
-   "start": 39.037,
-   "end": 39.2,
+   "start": 39.615,
+   "end": 39.782,
    "key": false
   },
   {
    "text": "shield.",
    "line": 6,
-   "start": 39.2,
-   "end": 39.636,
+   "start": 39.782,
+   "end": 40.228,
    "key": false
   },
   {
    "text": "But",
    "line": 7,
-   "start": 40.186,
-   "end": 40.476,
+   "start": 40.778,
+   "end": 41.068,
    "key": false
   },
   {
    "text": "Susanoo",
    "line": 7,
-   "start": 40.476,
-   "end": 40.999,
+   "start": 41.068,
+   "end": 41.591,
    "key": false
   },
   {
    "text": "comes",
    "line": 7,
-   "start": 40.999,
-   "end": 41.406,
+   "start": 41.591,
+   "end": 41.998,
    "key": false
   },
   {
    "text": "at",
    "line": 7,
-   "start": 41.406,
-   "end": 41.638,
+   "start": 41.998,
+   "end": 42.23,
    "key": false
   },
   {
    "text": "a",
    "line": 7,
-   "start": 41.638,
-   "end": 41.813,
+   "start": 42.23,
+   "end": 42.405,
    "key": false
   },
   {
    "text": "heavy",
    "line": 7,
-   "start": 41.813,
-   "end": 42.219,
+   "start": 42.405,
+   "end": 42.811,
    "key": false
   },
   {
    "text": "price.",
    "line": 7,
-   "start": 42.219,
-   "end": 42.626,
+   "start": 42.811,
+   "end": 43.218,
    "key": true
   },
   {
    "text": "Using",
    "line": 8,
-   "start": 43.176,
-   "end": 43.52,
+   "start": 43.768,
+   "end": 44.112,
    "key": false
   },
   {
    "text": "it",
    "line": 8,
-   "start": 43.52,
-   "end": 43.716,
+   "start": 44.112,
+   "end": 44.308,
    "key": false
   },
   {
    "text": "causes",
    "line": 8,
-   "start": 43.716,
-   "end": 44.109,
+   "start": 44.308,
+   "end": 44.701,
    "key": false
   },
   {
    "text": "pain",
    "line": 8,
-   "start": 44.109,
-   "end": 44.404,
+   "start": 44.701,
+   "end": 44.996,
    "key": true
   },
   {
    "text": "in",
    "line": 8,
-   "start": 44.404,
-   "end": 44.6,
+   "start": 44.996,
+   "end": 45.192,
    "key": false
   },
   {
    "text": "every",
    "line": 8,
-   "start": 44.6,
-   "end": 44.944,
+   "start": 45.192,
+   "end": 45.536,
    "key": false
   },
   {
    "text": "cell",
    "line": 8,
-   "start": 44.944,
-   "end": 45.239,
+   "start": 45.536,
+   "end": 45.831,
    "key": false
   },
   {
    "text": "of",
    "line": 8,
-   "start": 45.239,
-   "end": 45.436,
+   "start": 45.831,
+   "end": 46.028,
    "key": false
   },
   {
    "text": "the",
    "line": 8,
-   "start": 45.436,
-   "end": 45.681,
+   "start": 46.028,
+   "end": 46.273,
    "key": false
   },
   {
    "text": "body,",
    "line": 8,
-   "start": 45.681,
-   "end": 46.123,
+   "start": 46.273,
+   "end": 46.715,
    "key": false
   },
   {
    "text": "and",
    "line": 8,
-   "start": 46.123,
-   "end": 46.369,
+   "start": 46.715,
+   "end": 46.961,
    "key": false
   },
   {
    "text": "burns",
    "line": 8,
-   "start": 46.369,
-   "end": 46.713,
+   "start": 46.961,
+   "end": 47.305,
    "key": false
   },
   {
    "text": "through",
    "line": 8,
-   "start": 46.713,
-   "end": 47.155,
+   "start": 47.305,
+   "end": 47.747,
    "key": false
   },
   {
    "text": "huge",
    "line": 8,
-   "start": 47.155,
-   "end": 47.449,
+   "start": 47.747,
+   "end": 48.041,
    "key": false
   },
   {
    "text": "amounts",
    "line": 8,
-   "start": 47.449,
-   "end": 47.892,
+   "start": 48.041,
+   "end": 48.484,
    "key": false
   },
   {
    "text": "of",
    "line": 8,
-   "start": 47.892,
-   "end": 48.088,
+   "start": 48.484,
+   "end": 48.68,
    "key": false
   },
   {
    "text": "chakra.",
    "line": 8,
-   "start": 48.088,
-   "end": 48.481,
+   "start": 48.68,
+   "end": 49.073,
    "key": true
   },
   {
    "text": "Next:",
    "line": 9,
-   "start": 49.031,
-   "end": 49.506,
+   "start": 49.623,
+   "end": 50.137,
    "key": false
   },
   {
    "text": "why",
    "line": 9,
-   "start": 49.506,
-   "end": 49.77,
+   "start": 50.137,
+   "end": 50.423,
    "key": false
   },
   {
    "text": "Kakashi",
    "line": 9,
-   "start": 49.77,
-   "end": 50.245,
+   "start": 50.423,
+   "end": 50.937,
+   "key": false
+  },
+  {
+   "text": "Hatake",
+   "line": 9,
+   "start": 50.937,
+   "end": 51.394,
    "key": false
   },
   {
    "text": "needed",
    "line": 9,
-   "start": 50.245,
-   "end": 50.668,
+   "start": 51.394,
+   "end": 51.851,
    "key": false
   },
   {
    "text": "the",
    "line": 9,
-   "start": 50.668,
-   "end": 50.932,
+   "start": 51.851,
+   "end": 52.136,
    "key": false
   },
   {
    "text": "Sharingan",
    "line": 9,
-   "start": 50.932,
-   "end": 51.513,
+   "start": 52.136,
+   "end": 52.764,
    "key": false
   },
   {
    "text": "for",
    "line": 9,
-   "start": 51.513,
-   "end": 51.777,
+   "start": 52.764,
+   "end": 53.05,
    "key": false
   },
   {
    "text": "Chidori.",
    "line": 9,
-   "start": 51.777,
-   "end": 52.252,
+   "start": 53.05,
+   "end": 53.564,
    "key": true
   }
  ]

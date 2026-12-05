@@ -1,5 +1,6 @@
 import React from 'react';
 import { AbsoluteFill, random } from 'remotion';
+import { Sfx } from '../../kit';
 import { ItemArt, type ItemSpec } from './Items';
 import { BLOOD, H, W, useUid } from './paint';
 
@@ -10,9 +11,11 @@ import { BLOOD, H, W, useUid } from './paint';
 //   duel    two young fighters with wooden swords; one keeps knocking the other down; a tally climbs to `count`
 //   oath    a lone figure under a huge moon raises the item to the sky
 //   relic   the item alone, turning slowly in a swirl of ink
+//   test    Zoro's luck test: the blade thrown up, it misses his arm, bites the floor; he pulls it out and raises it
+//   stance  a swordsman in a low stance, blade forward, a glint running along it
 // ============================================================================
 
-export type FlashPanel = 'forge' | 'duel' | 'oath' | 'relic';
+export type FlashPanel = 'forge' | 'duel' | 'oath' | 'relic' | 'test' | 'stance';
 
 const PAPER = '#efe4cc';
 const PAPER_DARK = '#c9b791';
@@ -141,76 +144,96 @@ const Ground: React.FC<{ y: number }> = ({ y }) => (
 );
 
 /** a smith at the anvil. One blow every `beat` frames: sparks fly, the blade glows. */
-const Forge: React.FC<{ frame: number; item: ItemSpec }> = ({ frame, item }) => {
+const Forge: React.FC<{ frame: number; item: ItemSpec; dur: number }> = ({ frame, item, dur }) => {
   const beat = 20;
   const ph = (frame % beat) / beat;
   const up = ph < 0.6 ? ph / 0.6 : 1 - (ph - 0.6) / 0.4; // raise slowly, strike fast
   const strike = Math.floor(frame / beat);
   const hit = ph > 0.95 || ph < 0.12;
+  const hits = Array.from({ length: Math.max(0, Math.floor((dur - 10) / beat)) }, (_, i) => i * beat + 1);
   return (
-    <g>
-      {/* forge fire behind */}
-      <circle cx={760} cy={1040} r={230} fill={BLOOD} opacity={0.85} />
-      <circle cx={760} cy={1040} r={300} fill={BLOOD} opacity={0.15} />
-      <Ground y={1360} />
-      {/* anvil */}
-      <path d="M 430 1210 L 700 1210 C 700 1240 670 1250 640 1250 L 610 1300 L 640 1360 L 480 1360 L 510 1300 L 480 1250 C 440 1250 410 1240 400 1222 Z" fill={SUMI} />
-      {/* the blade on the anvil, glowing */}
-      <g transform="translate(560 1196)">
-        <ItemArt item={item} length={360} silhouette />
-        <rect x={-150} y={-6} width={300} height={8} fill="#ff6a2a" opacity={hit ? 0.95 : 0.5} />
+    <>
+      <g>
+        {/* forge fire behind */}
+        <circle cx={760} cy={1040} r={230} fill={BLOOD} opacity={0.85} />
+        <circle cx={760} cy={1040} r={300} fill={BLOOD} opacity={0.15} />
+        <Ground y={1360} />
+        {/* anvil */}
+        <path d="M 430 1210 L 700 1210 C 700 1240 670 1250 640 1250 L 610 1300 L 640 1360 L 480 1360 L 510 1300 L 480 1250 C 440 1250 410 1240 400 1222 Z" fill={SUMI} />
+        {/* the blade on the anvil, glowing */}
+        <g transform="translate(560 1196)">
+          <ItemArt item={item} length={360} silhouette />
+          <rect x={-150} y={-6} width={300} height={8} fill="#ff6a2a" opacity={hit ? 0.95 : 0.5} />
+        </g>
+        {/* the smith */}
+        <Figure x={300} y={1150} size={1.25} facing={1} lean={14} hair="bald" legR={[20, 10]} legL={[-18, 6]} armL={[60, 30]} armR={[160 - up * 140, -40 + up * 20]} holds="hammer" holdAngle={80} />
+        {/* sparks */}
+        {hit &&
+          Array.from({ length: 22 }, (_, i) => {
+            const a = rad(-160 + random(`sp${strike}-${i}`) * 140);
+            const r = 40 + random(`spr${strike}-${i}`) * 220 * (ph < 0.12 ? ph / 0.12 : 0.2);
+            const x = 560 + Math.cos(a) * r;
+            const y = 1190 + Math.sin(a) * r;
+            return <line key={i} x1={x} y1={y} x2={x - Math.cos(a) * 18} y2={y - Math.sin(a) * 18} stroke="#ff8a3a" strokeWidth={4} strokeLinecap="round" />;
+          })}
       </g>
-      {/* the smith */}
-      <Figure x={300} y={1150} size={1.25} facing={1} lean={14} hair="bald" legR={[20, 10]} legL={[-18, 6]} armL={[60, 30]} armR={[160 - up * 140, -40 + up * 20]} holds="hammer" holdAngle={80} />
-      {/* sparks */}
-      {hit &&
-        Array.from({ length: 22 }, (_, i) => {
-          const a = rad(-160 + random(`sp${strike}-${i}`) * 140);
-          const r = 40 + random(`spr${strike}-${i}`) * 220 * (ph < 0.12 ? ph / 0.12 : 0.2);
-          const x = 560 + Math.cos(a) * r;
-          const y = 1190 + Math.sin(a) * r;
-          return <line key={i} x1={x} y1={y} x2={x - Math.cos(a) * 18} y2={y - Math.sin(a) * 18} stroke="#ff8a3a" strokeWidth={4} strokeLinecap="round" />;
-        })}
-    </g>
+      {hits.map((t) => (
+        <React.Fragment key={t}>
+          <Sfx at={t} src="escanor-walk/impact" volume={0.28} />
+          <Sfx at={t} src="escanor-walk/shing" volume={0.14} />
+        </React.Fragment>
+      ))}
+    </>
   );
 };
 
-/** two fighters: the left one keeps knocking the right one down. The tally climbs to `count` over `dur` frames. */
+/** two fighters: training clashes climb the tally to `count`, ending in a decisive final clash and stillness */
 const Duel: React.FC<{ frame: number; count: number; dur: number }> = ({ frame, count, dur }) => {
-  const beat = 16;
-  const ph = (frame % beat) / beat;
-  const n = Math.floor(frame / beat);
-  const swing = ph < 0.35 ? ph / 0.35 : 1;
-  const fall = ph < 0.3 ? 0 : ph < 0.6 ? (ph - 0.3) / 0.3 : ph < 0.8 ? 1 : 1 - (ph - 0.8) / 0.2;
-  const k = Math.min(1, frame / Math.max(1, dur * 0.9));
-  const tally = Math.max(1, Math.round(Math.pow(k, 2.2) * count));
+  const activeEnd = Math.max(24, Math.round(dur * 0.74));
+  const beat = 17;
+  const inClashPhase = frame < activeEnd;
+  const ph = inClashPhase ? (frame % beat) / beat : 1;
+  const n = Math.min(Math.floor(activeEnd / beat), Math.floor(frame / beat));
+  const vary = random(`duel${n}`) * 10 - 5;
+  const swing = inClashPhase ? (ph < 0.35 ? ph / 0.35 : 1) : 1;
+  const fall = inClashPhase ? (ph < 0.3 ? 0 : ph < 0.6 ? (ph - 0.3) / 0.3 : ph < 0.8 ? 1 : 1 - (ph - 0.8) / 0.2) : Math.max(0.25, 1 - (frame - activeEnd) / 18);
+  const k = Math.min(1, frame / Math.max(1, activeEnd));
+  const tally = Math.max(1, Math.round(Math.pow(k, 2.1) * count));
+  const clashFrames = Array.from({ length: Math.max(1, Math.floor(activeEnd / beat)) }, (_, i) => i * beat + 5).filter((t) => t < activeEnd - 4);
+  const finalHit = frame >= activeEnd && frame < activeEnd + 7;
   return (
-    <g>
-      {/* dojo: beams and a hanging scroll */}
-      <rect x={-20} y={420} width={W + 40} height={34} fill={SUMI} opacity={0.85} />
-      <rect x={120} y={454} width={30} height={900} fill={SUMI} opacity={0.6} />
-      <rect x={930} y={454} width={30} height={900} fill={SUMI} opacity={0.6} />
-      <rect x={470} y={500} width={140} height={300} fill={SUMI} opacity={0.12} />
-      <circle cx={540} cy={620} r={44} fill={BLOOD} opacity={0.8} />
-      <Ground y={1380} />
-      {/* the winner (taller, ponytail) */}
-      <Figure x={360} y={1180} size={1.05} facing={1} hair="tail" lean={8 + swing * 10} legR={[24, 14]} legL={[-22, 10]} armL={[40 + swing * 40, 30]} armR={[150 - swing * 100, -20]} holds="bokken" holdAngle={70 - swing * 50} />
-      {/* the boy, knocked back and getting up again */}
-      <g transform={`rotate(${fall * 70} 760 1370)`}>
-        <Figure x={760} y={1190} size={0.95} facing={-1} hair="spiky" lean={6} legR={[16, 8]} legL={[-14, 8]} armL={[50, 30]} armR={[90, 10]} holds="bokken" holdAngle={70} />
+    <>
+      <g>
+        {/* dojo: beams and a hanging scroll */}
+        <rect x={-20} y={420} width={W + 40} height={34} fill={SUMI} opacity={0.85} />
+        <rect x={120} y={454} width={30} height={900} fill={SUMI} opacity={0.6} />
+        <rect x={930} y={454} width={30} height={900} fill={SUMI} opacity={0.6} />
+        <rect x={470} y={500} width={140} height={300} fill={SUMI} opacity={0.12} />
+        <circle cx={540} cy={620} r={44} fill={BLOOD} opacity={0.8} />
+        <Ground y={1380} />
+        {/* the winner (taller, ponytail) */}
+        <Figure x={360} y={1180} size={1.05} facing={1} hair="tail" lean={8 + swing * 10 + vary * 0.4} legR={[24, 14]} legL={[-22, 10]} armL={[40 + swing * 40, 30]} armR={[150 - swing * (95 + vary), -20]} holds="bokken" holdAngle={70 - swing * 50} />
+        {/* the boy, knocked back and getting up again */}
+        <g transform={`rotate(${fall * (64 + vary)} 760 1370)`}>
+          <Figure x={760} y={1190} size={0.95} facing={-1} hair="spiky" lean={6} legR={[16, 8]} legL={[-14, 8]} armL={[50, 30]} armR={[90 + vary, 10]} holds="bokken" holdAngle={70} />
+        </g>
+        {/* impact streaks on each hit & decisive final clash */}
+        {((inClashPhase && ph > 0.28 && ph < 0.45) || finalHit) && <path d="M 620 1000 L 760 960 L 640 1040 L 790 1040 L 640 1070 Z" fill={BLOOD} opacity={finalHit ? 1 : 0.85} />}
+        {/* the tally */}
+        <g transform="translate(540 1600)">
+          <text textAnchor="middle" fontSize={150} fontWeight={800} fill={BLOOD} style={{ fontFamily: 'var(--pa-sign)' }}>
+            {tally.toLocaleString('en-US')}
+          </text>
+          <text y={64} textAnchor="middle" fontSize={34} letterSpacing={10} fill={PAPER} style={{ fontFamily: 'var(--pa-type)' }}>
+            {n >= 0 ? 'DEFEATS' : ''}
+          </text>
+        </g>
       </g>
-      {/* impact streaks on each hit */}
-      {ph > 0.28 && ph < 0.45 && <path d="M 620 1000 L 760 960 L 640 1040 L 790 1040 L 640 1070 Z" fill={BLOOD} opacity={0.85} />}
-      {/* the tally */}
-      <g transform="translate(540 1600)">
-        <text textAnchor="middle" fontSize={150} fontWeight={800} fill={BLOOD} style={{ fontFamily: 'var(--pa-sign)' }}>
-          {tally.toLocaleString('en-US')}
-        </text>
-        <text y={64} textAnchor="middle" fontSize={34} letterSpacing={10} fill={PAPER} style={{ fontFamily: 'var(--pa-type)' }}>
-          {n >= 0 ? 'DEFEATS' : ''}
-        </text>
-      </g>
-    </g>
+      {clashFrames.map((t) => (
+        <Sfx key={t} at={t} src="hxh-morel/fist-clench" volume={0.32} />
+      ))}
+      <Sfx at={activeEnd} src="repair-shop/thump" volume={0.42} />
+    </>
   );
 };
 
@@ -249,6 +272,185 @@ const RelicPanel: React.FC<{ frame: number; item: ItemSpec }> = ({ frame, item }
   </g>
 );
 
+// ---------------------------------------------------------------- a sword held in a silhouette's hand
+
+/** where Figure puts the right hand (facing right): same maths as Figure, so a separately drawn sword stays in the grip */
+const handOf = (x: number, y: number, size: number, lean: number, arm: [number, number]): [number, number] => {
+  const [nx, ny] = limb(x, y, 180 + lean, 150 * size);
+  const [ex, ey] = limb(nx, ny + 14 * size, arm[0], 70 * size);
+  return limb(ex, ey, arm[0] + arm[1], 64 * size);
+};
+
+/** a 2-bone arm that reaches for a point (shoulder angle, elbow bend), straight if the point is out of reach */
+const reach = (x: number, y: number, size: number, lean: number, target: [number, number]): [number, number] => {
+  const [nx, ny] = limb(x, y, 180 + lean, 150 * size);
+  const sx = nx;
+  const sy = ny + 14 * size;
+  const a = 70 * size;
+  const b = 64 * size;
+  const dx = target[0] - sx;
+  const dy = target[1] - sy;
+  const d = Math.min(a + b - 0.01, Math.max(Math.abs(a - b) + 0.01, Math.hypot(dx, dy)));
+  const base = (Math.atan2(dx, dy) * 180) / Math.PI; // 0 = straight down, 90 = forward
+  const inner = (Math.acos((a * a + d * d - b * b) / (2 * a * d)) * 180) / Math.PI;
+  const bend = 180 - (Math.acos((a * a + b * b - d * d) / (2 * a * b)) * 180) / Math.PI;
+  return [base + inner, -bend];
+};
+
+/** the item with its grip (the middle of the handle) at (x, y), pointing along `angle` (0 = right, -90 = up, 90 = down) */
+const HeldSword: React.FC<{ x: number; y: number; angle: number; item: ItemSpec; length: number; color?: string }> = ({ x, y, angle, item, length, color }) => (
+  <g transform={`translate(${x} ${y}) rotate(${angle}) translate(${(375 * length) / 1000} 0)`}>
+    <ItemArt item={item} length={length} silhouette color={color} />
+  </g>
+);
+
+const lerp2 = (a: number, b: number, k: number) => a + (b - a) * k;
+const seg = (u: number, a: number, b: number) => Math.min(1, Math.max(0, (u - a) / (b - a)));
+const smooth = (k: number) => k * k * (3 - 2 * k);
+
+/**
+ * Zoro's luck test (Loguetown): he throws the cursed blade high, holds out his arm and does not move.
+ * The sword spins down, misses his arm by a hair and bites into the floor beside him; then he pulls it out
+ * and raises it: he has chosen it.
+ */
+const TestPanel: React.FC<{ frame: number; item: ItemSpec; dur: number }> = ({ frame, item, dur }) => {
+  const u = Math.min(1, frame / Math.max(1, dur));
+  const X = 400;
+  const Y = 1175;
+  const S = 1.08;
+  const L = 460; // the sword's length on screen
+  const floor = 1380;
+  const stuckGrip: [number, number] = [575, floor + 26 - (875 * L) / 1000]; // tip 26 px into the floor
+  const T_TOSS = 0.1; // the throw leaves his hand
+  const T_APEX = 0.22;
+  const T_HIT = 0.46; // bites the floor
+  const T_GRAB = 0.62;
+  const T_RAISE = 0.74;
+  const missU = T_APEX + (T_HIT - T_APEX) * 0.82; // when it passes his arm
+  // his body: still while the blade falls, a small lean in when he reaches for it
+  const lean = -14 * smooth(seg(u, T_HIT + 0.04, T_GRAB)) + 8 * smooth(seg(u, T_GRAB, T_RAISE));
+  // his right arm, phase by phase
+  const tossArm: [number, number] = [lerp2(50, 170, smooth(seg(u, 0, T_TOSS))), lerp2(-30, 0, seg(u, 0, T_TOSS))];
+  const outArm: [number, number] = [lerp2(170, 90, smooth(seg(u, T_TOSS, T_APEX))), 0];
+  const grabArm = reach(X, Y, S, lean, stuckGrip);
+  const raiseArm: [number, number] = [lerp2(grabArm[0], 165, smooth(seg(u, T_GRAB, T_RAISE))), lerp2(grabArm[1], -6, smooth(seg(u, T_GRAB, T_RAISE)))];
+  const armR: [number, number] =
+    u < T_TOSS ? tossArm : u < T_HIT + 0.04 ? outArm : u < T_GRAB ? [lerp2(90, grabArm[0], smooth(seg(u, T_HIT + 0.04, T_GRAB))), lerp2(0, grabArm[1], smooth(seg(u, T_HIT + 0.04, T_GRAB)))] : raiseArm;
+  const hand = handOf(X, Y, S, lean, armR);
+  // the sword
+  let sx: number, sy: number, ang: number;
+  if (u < T_TOSS) {
+    [sx, sy] = hand;
+    ang = -90 + (tossArm[0] - 50) * 0.3; // blade up while he winds up
+  } else if (u < T_APEX) {
+    const k = seg(u, T_TOSS, T_APEX);
+    const from = handOf(X, Y, S, 0, [170, 0]);
+    sx = lerp2(from[0], 560, k);
+    sy = lerp2(from[1], 300, Math.sin((k * Math.PI) / 2));
+    ang = -54 + k * 534;
+  } else if (u < T_HIT) {
+    const k = seg(u, T_APEX, T_HIT);
+    sx = lerp2(560, stuckGrip[0], k);
+    sy = lerp2(300, stuckGrip[1], k * k);
+    ang = 480 + k * (1050 - 480); // 3 turns, ends tip-down (90 + 960)
+  } else if (u < T_GRAB) {
+    [sx, sy] = stuckGrip;
+    ang = 90 + Math.sin((u - T_HIT) * 220) * 3 * (1 - seg(u, T_HIT, T_HIT + 0.08)); // a quiver as it bites
+  } else {
+    // pulled out of the floor, swung up overhead
+    [sx, sy] = hand;
+    ang = lerp2(90, -82, smooth(seg(u, T_GRAB, T_RAISE)));
+  }
+  const ripple = u >= T_HIT ? Math.min(1, (u - T_HIT) / 0.14) : 0;
+  const miss = Math.max(0, 1 - Math.abs(u - missU) / 0.035);
+  const raised = seg(u, T_RAISE, T_RAISE + 0.06);
+  const gleam = seg(u, T_RAISE + 0.02, Math.min(1, T_RAISE + 0.2));
+  const hitFrame = Math.round(dur * T_HIT);
+  return (
+    <>
+      <g>
+        <circle cx={560} cy={760} r={340} fill={BLOOD} opacity={0.22 + 0.25 * raised} />
+        {/* the weapons shop: beams and a rack of swords */}
+        <rect x={-20} y={360} width={W + 40} height={28} fill={SUMI} opacity={0.7} />
+        <rect x={140} y={388} width={28} height={1000} fill={SUMI} opacity={0.45} />
+        <rect x={910} y={388} width={28} height={1000} fill={SUMI} opacity={0.45} />
+        {[0, 1, 2, 3].map((i) => (
+          <rect key={i} x={800 + i * 26} y={700 + (i % 2) * 20} width={10} height={420} rx={4} fill={SUMI} opacity={0.35} transform={`rotate(${-8 + i * 4} ${805 + i * 26} 1120)`} />
+        ))}
+        <Ground y={floor} />
+        <Figure x={X} y={Y} size={S} facing={1} hair="short" lean={lean} legR={[16, 6]} legL={[-16, 6]} armL={[22, 12]} armR={armR} />
+        <HeldSword x={sx} y={sy} angle={ang} item={item} length={L} />
+        {/* the near miss: a red hairline where the blade passes his arm */}
+        {miss > 0 && <path d={`M ${hand[0] - 40} ${hand[1] - 70} L ${hand[0] + 70} ${hand[1] + 70}`} stroke={BLOOD} strokeWidth={10 * miss} strokeLinecap="round" opacity={miss} />}
+        {/* crimson shock ring where it bites the floor */}
+        {ripple > 0 && ripple < 1 && (
+          <g opacity={1 - ripple}>
+            <ellipse cx={stuckGrip[0]} cy={floor} rx={40 + ripple * 220} ry={12 + ripple * 36} fill="none" stroke={BLOOD} strokeWidth={8 * (1 - ripple)} />
+            <path d={`M ${stuckGrip[0] - 90} ${floor - 30} L ${stuckGrip[0] - 20} ${floor - 5} M ${stuckGrip[0] + 90} ${floor - 30} L ${stuckGrip[0] + 20} ${floor - 5}`} stroke={BLOOD} strokeWidth={7} strokeLinecap="round" />
+          </g>
+        )}
+        {/* raised: a glint runs up the blade */}
+        {gleam > 0 && gleam < 1 && (() => {
+          const a = (ang * Math.PI) / 180;
+          const r = (140 + gleam * 730) * (L / 1000); // from the guard to the tip
+          const gx = sx + Math.cos(a) * r;
+          const gy = sy + Math.sin(a) * r;
+          return <path d={`M ${gx} ${gy - 46} L ${gx + 6} ${gy - 6} L ${gx + 46} ${gy} L ${gx + 6} ${gy + 6} L ${gx} ${gy + 46} L ${gx - 6} ${gy + 6} L ${gx - 46} ${gy} L ${gx - 6} ${gy - 6} Z`} fill={PAPER} opacity={Math.sin(gleam * Math.PI)} />;
+        })()}
+      </g>
+      <Sfx at={Math.round(dur * T_TOSS) - 2} src="whoosh" volume={0.4} />
+      <Sfx at={Math.round(dur * missU) - 3} src="whoosh" volume={0.3} />
+      <Sfx at={hitFrame} src="escanor-walk/shing" volume={0.55} />
+      <Sfx at={hitFrame + 1} src="repair-shop/thump" volume={0.55} />
+      <Sfx at={Math.round(dur * T_RAISE)} src="escanor-walk/shing" volume={0.35} />
+    </>
+  );
+};
+
+/** a swordsman in a low stance, the blade forward; a glint runs along it and the wind tears past */
+const StancePanel: React.FC<{ frame: number; item: ItemSpec; dur: number }> = ({ frame, item, dur }) => {
+  const k = smooth(seg(frame, 0, Math.max(1, dur * 0.35)));
+  const X = 460;
+  const Y = 1190 + k * 30; // sinks into the stance
+  const S = 1.15;
+  const lean = -10 * k;
+  const armR: [number, number] = [lerp2(30, 105, k), lerp2(10, -25, k)];
+  const hand = handOf(X, Y, S, lean, armR);
+  const ang = lerp2(70, -12, k);
+  const gleam = seg(frame, dur * 0.4, dur * 0.75);
+  const a = (ang * Math.PI) / 180;
+  const r = (140 + gleam * 730) * 0.52;
+  const gx = hand[0] + Math.cos(a) * r;
+  const gy = hand[1] + Math.sin(a) * r;
+  const gleamAt = Math.round(dur * 0.4);
+  return (
+    <>
+      <g>
+        {/* a red sun behind him, wind lines tearing past */}
+        <circle cx={600} cy={780} r={380} fill={BLOOD} opacity={0.8} />
+        <circle cx={600} cy={780} r={470} fill={BLOOD} opacity={0.12} />
+        {Array.from({ length: 9 }, (_, i) => {
+          const y = 420 + i * 120 + random(`wy${i}`) * 40;
+          const x = ((frame * (14 + random(`ws${i}`) * 10) + random(`wx${i}`) * 1400) % 1600) - 300;
+          return <path key={i} d={`M ${W - x} ${y} l -${180 + random(`wl${i}`) * 160} 6`} stroke={SUMI} strokeWidth={5} strokeLinecap="round" opacity={0.35} />;
+        })}
+        <Ground y={1420} />
+        <Figure x={X} y={Y} size={S} facing={1} hair="short" lean={lean} legR={[lerp2(14, 42, k), lerp2(4, 34, k)]} legL={[lerp2(-12, -40, k), lerp2(4, 8, k)]} armL={[lerp2(20, 80, k), lerp2(10, -30, k)]} armR={armR} />
+        <HeldSword x={hand[0]} y={hand[1]} angle={ang} item={item} length={520} />
+        {/* the blade catching the light */}
+        {gleam > 0 && gleam < 1 && (
+          <>
+            <path d={`M ${gx} ${gy - 70} L ${gx + 8} ${gy - 8} L ${gx + 70} ${gy} L ${gx + 8} ${gy + 8} L ${gx} ${gy + 70} L ${gx - 8} ${gy + 8} L ${gx - 70} ${gy} L ${gx - 8} ${gy - 8} Z`} fill={PAPER} opacity={Math.sin(gleam * Math.PI)} />
+            <circle cx={gx} cy={gy} r={40} fill="#ffffff" opacity={0.5 * Math.sin(gleam * Math.PI)} />
+          </>
+        )}
+      </g>
+      <Sfx at={2} src="whoosh" volume={0.3} />
+      <Sfx at={gleamAt} src="escanor-walk/shing" volume={0.5} />
+    </>
+  );
+};
+
 /** one flashback panel, full frame; `frame` counts from the panel's start, `dur` = its length in frames */
 export const FlashbackPanel: React.FC<{ panel: FlashPanel; frame: number; dur: number; item: ItemSpec; count?: number }> = ({ panel, frame, dur, item, count = 100 }) => {
   const drift = 1.06 - Math.min(1, frame / Math.max(1, dur)) * 0.06;
@@ -256,10 +458,12 @@ export const FlashbackPanel: React.FC<{ panel: FlashPanel; frame: number; dur: n
     <AbsoluteFill>
       <Paper frame={frame} />
       <svg viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute', inset: 0, transform: `scale(${drift})` }}>
-        {panel === 'forge' && <Forge frame={frame} item={item} />}
+        {panel === 'forge' && <Forge frame={frame} item={item} dur={dur} />}
         {panel === 'duel' && <Duel frame={frame} count={count} dur={dur} />}
         {panel === 'oath' && <Oath frame={frame} item={item} dur={dur} />}
         {panel === 'relic' && <RelicPanel frame={frame} item={item} />}
+        {panel === 'test' && <TestPanel frame={frame} item={item} dur={dur} />}
+        {panel === 'stance' && <StancePanel frame={frame} item={item} dur={dur} />}
       </svg>
       {/* brushed frame edges */}
       <AbsoluteFill style={{ boxShadow: `inset 0 0 160px 60px rgba(40,26,14,0.75)` }} />

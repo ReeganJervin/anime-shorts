@@ -1,6 +1,6 @@
 {
- "duration": 49.348,
- "voiceKey": "6905852d",
+ "duration": 47.68,
+ "voiceKey": "9de6cd95",
  "lines": [
   "What if you could turn into fire — and burn through an entire fleet?",
   "This is the Mera Mera no Mi — the Flame-Flame Fruit!",
@@ -16,875 +16,875 @@
    "text": "What",
    "line": 0,
    "start": 0,
-   "end": 0.267,
+   "end": 0.24,
    "key": false
   },
   {
    "text": "if",
    "line": 0,
-   "start": 0.267,
-   "end": 0.446,
+   "start": 0.32,
+   "end": 0.4,
    "key": false
   },
   {
    "text": "you",
    "line": 0,
-   "start": 0.446,
-   "end": 0.669,
+   "start": 0.44,
+   "end": 0.48,
    "key": false
   },
   {
    "text": "could",
    "line": 0,
-   "start": 0.669,
-   "end": 0.98,
+   "start": 0.56,
+   "end": 0.72,
    "key": false
   },
   {
    "text": "turn",
    "line": 0,
-   "start": 0.98,
-   "end": 1.248,
+   "start": 0.84,
+   "end": 0.96,
    "key": false
   },
   {
    "text": "into",
    "line": 0,
-   "start": 1.248,
-   "end": 1.515,
+   "start": 1.04,
+   "end": 1.28,
    "key": false
   },
   {
    "text": "fire",
    "line": 0,
-   "start": 1.515,
-   "end": 1.783,
+   "start": 1.44,
+   "end": 1.84,
    "key": true
   },
   {
    "text": "—",
    "line": 0,
-   "start": 1.783,
-   "end": 1.872,
+   "start": 2.16,
+   "end": 2.213,
    "key": false
   },
   {
    "text": "and",
    "line": 0,
-   "start": 1.872,
-   "end": 2.095,
+   "start": 2.267,
+   "end": 2.32,
    "key": false
   },
   {
    "text": "burn",
    "line": 0,
-   "start": 2.095,
-   "end": 2.362,
+   "start": 2.4,
+   "end": 2.64,
    "key": false
   },
   {
    "text": "through",
    "line": 0,
-   "start": 2.362,
-   "end": 2.763,
+   "start": 2.72,
+   "end": 2.8,
    "key": false
   },
   {
    "text": "an",
    "line": 0,
-   "start": 2.763,
-   "end": 2.941,
+   "start": 2.88,
+   "end": 2.96,
    "key": false
   },
   {
    "text": "entire",
    "line": 0,
-   "start": 2.941,
-   "end": 3.298,
+   "start": 3.12,
+   "end": 3.44,
    "key": false
   },
   {
    "text": "fleet?",
    "line": 0,
-   "start": 3.298,
-   "end": 3.61,
+   "start": 3.68,
+   "end": 4.36,
    "key": true
   },
   {
    "text": "This",
    "line": 1,
-   "start": 4.16,
-   "end": 4.494,
+   "start": 4.64,
+   "end": 4.96,
    "key": false
   },
   {
    "text": "is",
    "line": 1,
-   "start": 4.494,
-   "end": 4.717,
+   "start": 5.04,
+   "end": 5.2,
    "key": false
   },
   {
    "text": "the",
    "line": 1,
-   "start": 4.717,
-   "end": 4.996,
+   "start": 5.24,
+   "end": 5.28,
    "key": false
   },
   {
    "text": "Mera",
    "line": 1,
-   "start": 4.996,
-   "end": 5.33,
+   "start": 5.44,
+   "end": 5.68,
    "key": true
   },
   {
    "text": "Mera",
    "line": 1,
-   "start": 5.33,
-   "end": 5.664,
+   "start": 5.76,
+   "end": 6,
    "key": true
   },
   {
    "text": "no",
    "line": 1,
-   "start": 5.664,
-   "end": 5.887,
+   "start": 6.08,
+   "end": 6.16,
    "key": true
   },
   {
    "text": "Mi",
    "line": 1,
-   "start": 5.887,
-   "end": 6.11,
+   "start": 6.28,
+   "end": 6.4,
    "key": true
   },
   {
    "text": "—",
    "line": 1,
-   "start": 6.11,
-   "end": 6.222,
+   "start": 6.72,
+   "end": 6.747,
    "key": false
   },
   {
    "text": "the",
    "line": 1,
-   "start": 6.222,
-   "end": 6.5,
+   "start": 6.773,
+   "end": 6.8,
    "key": false
   },
   {
    "text": "Flame-Flame",
    "line": 1,
-   "start": 6.5,
-   "end": 7.169,
+   "start": 6.96,
+   "end": 7.68,
    "key": true
   },
   {
    "text": "Fruit!",
    "line": 1,
-   "start": 7.169,
-   "end": 7.559,
+   "start": 7.84,
+   "end": 8.16,
    "key": true
   },
   {
    "text": "A",
    "line": 2,
-   "start": 8.109,
-   "end": 8.3,
+   "start": 8.56,
+   "end": 8.64,
    "key": false
   },
   {
    "text": "Logia-type",
    "line": 2,
-   "start": 8.3,
-   "end": 8.999,
+   "start": 8.72,
+   "end": 9.36,
    "key": true
   },
   {
    "text": "Devil",
    "line": 2,
-   "start": 8.999,
-   "end": 9.445,
+   "start": 9.44,
+   "end": 9.6,
    "key": false
   },
   {
    "text": "Fruit,",
    "line": 2,
-   "start": 9.445,
-   "end": 10.081,
+   "start": 9.68,
+   "end": 10.16,
    "key": false
   },
   {
    "text": "originally",
    "line": 2,
-   "start": 10.081,
-   "end": 10.844,
+   "start": 10.36,
+   "end": 10.72,
    "key": false
   },
   {
    "text": "wielded",
    "line": 2,
-   "start": 10.844,
-   "end": 11.416,
+   "start": 10.8,
+   "end": 11.12,
    "key": false
   },
   {
    "text": "by",
    "line": 2,
-   "start": 11.416,
-   "end": 11.671,
+   "start": 11.2,
+   "end": 11.28,
    "key": false
   },
   {
    "text": "Portgas",
    "line": 2,
-   "start": 11.671,
-   "end": 12.243,
+   "start": 11.36,
+   "end": 11.84,
    "key": true
   },
   {
    "text": "D.",
    "line": 2,
-   "start": 12.243,
-   "end": 12.434,
+   "start": 11.92,
+   "end": 12.16,
    "key": true
   },
   {
    "text": "Ace",
    "line": 2,
-   "start": 12.734,
-   "end": 13.022,
+   "start": 12.36,
+   "end": 12.56,
    "key": true
   },
   {
    "text": "—",
    "line": 2,
-   "start": 13.022,
-   "end": 13.137,
+   "start": 12.8,
+   "end": 12.827,
    "key": false
   },
   {
    "text": "the",
    "line": 2,
-   "start": 13.137,
-   "end": 13.425,
+   "start": 12.853,
+   "end": 12.88,
    "key": false
   },
   {
    "text": "legendary",
    "line": 2,
-   "start": 13.425,
-   "end": 14.058,
+   "start": 13.04,
+   "end": 13.6,
    "key": false
   },
   {
    "text": "Fire",
    "line": 2,
-   "start": 14.058,
-   "end": 14.404,
+   "start": 13.76,
+   "end": 14.08,
    "key": true
   },
   {
    "text": "Fist!",
    "line": 2,
-   "start": 14.404,
-   "end": 14.749,
+   "start": 14.16,
+   "end": 14.8,
    "key": true
   },
   {
    "text": "Ace",
    "line": 3,
-   "start": 15.299,
-   "end": 15.575,
+   "start": 15.04,
+   "end": 15.28,
    "key": false
   },
   {
    "text": "can",
    "line": 3,
-   "start": 15.575,
-   "end": 15.852,
+   "start": 15.36,
+   "end": 15.44,
    "key": false
   },
   {
    "text": "create,",
    "line": 3,
-   "start": 15.852,
-   "end": 16.459,
+   "start": 15.52,
+   "end": 16.16,
    "key": true
   },
   {
    "text": "control,",
    "line": 3,
-   "start": 16.459,
-   "end": 17.123,
+   "start": 16.4,
+   "end": 16.8,
    "key": true
   },
   {
    "text": "and",
    "line": 3,
-   "start": 17.123,
-   "end": 17.399,
+   "start": 16.92,
+   "end": 17.04,
    "key": false
   },
   {
    "text": "transform",
    "line": 3,
-   "start": 17.399,
-   "end": 18.007,
+   "start": 17.12,
+   "end": 17.76,
    "key": true
   },
   {
    "text": "into",
    "line": 3,
-   "start": 18.007,
-   "end": 18.338,
+   "start": 17.84,
+   "end": 18,
    "key": false
   },
   {
    "text": "fire",
    "line": 3,
-   "start": 18.338,
-   "end": 18.67,
+   "start": 18.16,
+   "end": 18.48,
    "key": false
   },
   {
    "text": "—",
    "line": 3,
-   "start": 18.67,
-   "end": 18.78,
+   "start": 18.8,
+   "end": 18.88,
    "key": false
   },
   {
    "text": "launching",
    "line": 3,
-   "start": 18.78,
-   "end": 19.388,
+   "start": 18.96,
+   "end": 19.12,
    "key": false
   },
   {
    "text": "projectiles",
    "line": 3,
-   "start": 19.388,
-   "end": 20.106,
+   "start": 19.36,
+   "end": 19.92,
    "key": false
   },
   {
    "text": "and",
    "line": 3,
-   "start": 20.106,
-   "end": 20.383,
+   "start": 19.96,
+   "end": 20,
    "key": false
   },
   {
    "text": "evading",
    "line": 3,
-   "start": 20.383,
-   "end": 20.88,
+   "start": 20.08,
+   "end": 20.56,
    "key": false
   },
   {
    "text": "physical",
    "line": 3,
-   "start": 20.88,
-   "end": 21.433,
+   "start": 20.64,
+   "end": 20.96,
    "key": false
   },
   {
    "text": "attacks!",
    "line": 3,
-   "start": 21.433,
-   "end": 21.93,
+   "start": 21.24,
+   "end": 21.6,
    "key": false
   },
   {
    "text": "His",
    "line": 4,
-   "start": 22.48,
-   "end": 22.763,
+   "start": 22,
+   "end": 22.16,
    "key": false
   },
   {
    "text": "signature",
    "line": 4,
-   "start": 22.763,
-   "end": 23.385,
+   "start": 22.36,
+   "end": 22.56,
    "key": false
   },
   {
    "text": "move",
    "line": 4,
-   "start": 23.385,
-   "end": 23.724,
+   "start": 22.64,
+   "end": 22.88,
    "key": false
   },
   {
    "text": "is",
    "line": 4,
-   "start": 23.724,
-   "end": 23.95,
+   "start": 22.96,
+   "end": 23.04,
    "key": false
   },
   {
    "text": "Hiken",
    "line": 4,
-   "start": 23.95,
-   "end": 24.346,
+   "start": 23.12,
+   "end": 23.52,
    "key": true
   },
   {
    "text": "—",
    "line": 4,
-   "start": 24.346,
-   "end": 24.459,
+   "start": 23.76,
+   "end": 23.8,
    "key": false
   },
   {
    "text": "Fire",
    "line": 4,
-   "start": 24.459,
-   "end": 24.798,
+   "start": 23.84,
+   "end": 24.08,
    "key": true
   },
   {
    "text": "Fist!",
    "line": 4,
-   "start": 24.798,
-   "end": 25.137,
+   "start": 24.24,
+   "end": 24.64,
    "key": true
   },
   {
    "text": "A",
    "line": 4,
-   "start": 25.437,
-   "end": 25.599,
+   "start": 24.88,
+   "end": 24.92,
    "key": false
   },
   {
    "text": "gigantic",
    "line": 4,
-   "start": 25.599,
-   "end": 26.141,
+   "start": 24.96,
+   "end": 25.6,
    "key": false
   },
   {
    "text": "flame",
    "line": 4,
-   "start": 26.141,
-   "end": 26.52,
+   "start": 25.68,
+   "end": 25.92,
    "key": false
   },
   {
    "text": "column",
    "line": 4,
-   "start": 26.52,
-   "end": 26.953,
+   "start": 26,
+   "end": 26.32,
    "key": false
   },
   {
    "text": "tearing",
    "line": 4,
-   "start": 26.953,
-   "end": 27.44,
+   "start": 26.4,
+   "end": 26.8,
    "key": false
   },
   {
    "text": "through",
    "line": 4,
-   "start": 27.44,
-   "end": 27.928,
+   "start": 26.88,
+   "end": 27.04,
    "key": false
   },
   {
    "text": "multiple",
    "line": 4,
-   "start": 27.928,
-   "end": 28.469,
+   "start": 27.12,
+   "end": 27.52,
    "key": false
   },
   {
    "text": "ships!",
    "line": 4,
-   "start": 28.469,
-   "end": 28.848,
+   "start": 27.68,
+   "end": 28.28,
    "key": false
   },
   {
    "text": "With",
    "line": 5,
-   "start": 29.398,
-   "end": 29.717,
+   "start": 28.48,
+   "end": 28.64,
    "key": false
   },
   {
    "text": "Dai",
    "line": 5,
-   "start": 29.717,
-   "end": 29.982,
+   "start": 28.72,
+   "end": 28.96,
    "key": true
   },
   {
    "text": "Enkai:",
    "line": 5,
-   "start": 29.982,
-   "end": 30.513,
+   "start": 29.04,
+   "end": 29.52,
    "key": true
   },
   {
    "text": "Entei,",
    "line": 5,
-   "start": 30.513,
-   "end": 31.044,
+   "start": 29.68,
+   "end": 30.24,
    "key": true
   },
   {
    "text": "he",
    "line": 5,
-   "start": 31.044,
-   "end": 31.256,
+   "start": 30.32,
+   "end": 30.4,
    "key": false
   },
   {
    "text": "forms",
    "line": 5,
-   "start": 31.256,
-   "end": 31.628,
+   "start": 30.56,
+   "end": 30.72,
    "key": false
   },
   {
    "text": "a",
    "line": 5,
-   "start": 31.628,
-   "end": 31.787,
+   "start": 30.76,
+   "end": 30.8,
    "key": false
   },
   {
    "text": "giant",
    "line": 5,
-   "start": 31.787,
-   "end": 32.159,
+   "start": 30.96,
+   "end": 31.36,
    "key": true
   },
   {
    "text": "fireball",
    "line": 5,
-   "start": 32.159,
-   "end": 32.689,
+   "start": 31.44,
+   "end": 32,
    "key": true
   },
   {
    "text": "—",
    "line": 5,
-   "start": 32.689,
-   "end": 32.796,
+   "start": 32.24,
+   "end": 32.267,
    "key": false
   },
   {
    "text": "a",
    "line": 5,
-   "start": 32.796,
-   "end": 32.955,
+   "start": 32.293,
+   "end": 32.32,
    "key": false
   },
   {
    "text": "blazing",
    "line": 5,
-   "start": 32.955,
-   "end": 33.433,
+   "start": 32.4,
+   "end": 32.88,
    "key": false
   },
   {
    "text": "sun",
    "line": 5,
-   "start": 33.433,
-   "end": 33.698,
+   "start": 33.04,
+   "end": 33.28,
    "key": false
   },
   {
    "text": "aimed",
    "line": 5,
-   "start": 33.698,
-   "end": 34.07,
+   "start": 33.36,
+   "end": 33.68,
    "key": false
   },
   {
    "text": "straight",
    "line": 5,
-   "start": 34.07,
-   "end": 34.601,
+   "start": 33.76,
+   "end": 34.08,
    "key": false
   },
   {
    "text": "at",
    "line": 5,
-   "start": 34.601,
-   "end": 34.813,
+   "start": 34.16,
+   "end": 34.24,
    "key": false
   },
   {
    "text": "his",
    "line": 5,
-   "start": 34.813,
-   "end": 35.078,
+   "start": 34.32,
+   "end": 34.4,
    "key": false
   },
   {
    "text": "enemy!",
    "line": 5,
-   "start": 35.078,
-   "end": 35.45,
+   "start": 34.48,
+   "end": 35,
    "key": false
   },
   {
    "text": "But",
    "line": 6,
-   "start": 36,
-   "end": 36.289,
+   "start": 35.2,
+   "end": 35.28,
    "key": false
   },
   {
    "text": "the",
    "line": 6,
-   "start": 36.289,
-   "end": 36.578,
+   "start": 35.36,
+   "end": 35.44,
    "key": false
   },
   {
    "text": "Magu",
    "line": 6,
-   "start": 36.578,
-   "end": 36.925,
+   "start": 35.52,
+   "end": 35.84,
    "key": true
   },
   {
    "text": "Magu",
    "line": 6,
-   "start": 36.925,
-   "end": 37.272,
+   "start": 35.96,
+   "end": 36.16,
    "key": true
   },
   {
    "text": "no",
    "line": 6,
-   "start": 37.272,
-   "end": 37.503,
+   "start": 36.24,
+   "end": 36.32,
    "key": true
   },
   {
    "text": "Mi",
    "line": 6,
-   "start": 37.503,
-   "end": 37.734,
+   "start": 36.44,
+   "end": 36.56,
    "key": true
   },
   {
    "text": "held",
    "line": 6,
-   "start": 37.734,
-   "end": 38.081,
+   "start": 36.64,
+   "end": 36.8,
    "key": false
   },
   {
    "text": "a",
    "line": 6,
-   "start": 38.081,
-   "end": 38.254,
+   "start": 36.84,
+   "end": 36.88,
    "key": false
   },
   {
    "text": "superior",
    "line": 6,
-   "start": 38.254,
-   "end": 38.832,
+   "start": 36.96,
+   "end": 37.6,
    "key": true
   },
   {
    "text": "elemental",
    "line": 6,
-   "start": 38.832,
-   "end": 39.468,
+   "start": 37.68,
+   "end": 38.08,
    "key": true
   },
   {
    "text": "advantage",
    "line": 6,
-   "start": 39.468,
-   "end": 40.104,
+   "start": 38.2,
+   "end": 38.72,
    "key": true
   },
   {
    "text": "—",
    "line": 6,
-   "start": 40.104,
-   "end": 40.22,
+   "start": 39.04,
+   "end": 39.12,
    "key": false
   },
   {
    "text": "magma",
    "line": 6,
-   "start": 40.22,
-   "end": 40.624,
+   "start": 39.2,
+   "end": 39.6,
    "key": false
   },
   {
    "text": "could",
    "line": 6,
-   "start": 40.624,
-   "end": 41.029,
+   "start": 39.68,
+   "end": 39.84,
    "key": false
   },
   {
    "text": "burn",
    "line": 6,
-   "start": 41.029,
-   "end": 41.376,
+   "start": 39.92,
+   "end": 40.16,
    "key": false
   },
   {
    "text": "through",
    "line": 6,
-   "start": 41.376,
-   "end": 41.896,
+   "start": 40.32,
+   "end": 40.64,
    "key": false
   },
   {
    "text": "his",
    "line": 6,
-   "start": 41.896,
-   "end": 42.185,
+   "start": 40.72,
+   "end": 40.8,
    "key": false
   },
   {
    "text": "fire!",
    "line": 6,
-   "start": 42.185,
-   "end": 42.532,
+   "start": 40.88,
+   "end": 41.36,
    "key": false
   },
   {
    "text": "Yet",
    "line": 7,
-   "start": 43.082,
-   "end": 43.385,
+   "start": 41.76,
+   "end": 41.92,
    "key": false
   },
   {
    "text": "Ace's",
    "line": 7,
-   "start": 43.385,
-   "end": 43.749,
+   "start": 42,
+   "end": 42.32,
    "key": false
   },
   {
    "text": "flames",
    "line": 7,
-   "start": 43.749,
-   "end": 44.235,
+   "start": 42.4,
+   "end": 42.8,
    "key": false
   },
   {
    "text": "lived",
    "line": 7,
-   "start": 44.235,
-   "end": 44.659,
+   "start": 42.96,
+   "end": 43.2,
    "key": false
   },
   {
    "text": "on",
    "line": 7,
-   "start": 44.659,
-   "end": 44.902,
+   "start": 43.28,
+   "end": 43.52,
    "key": false
   },
   {
    "text": "—",
    "line": 7,
-   "start": 44.902,
-   "end": 45.023,
+   "start": 43.76,
+   "end": 43.8,
    "key": false
   },
   {
    "text": "inherited",
    "line": 7,
-   "start": 45.023,
-   "end": 45.69,
+   "start": 43.84,
+   "end": 44.32,
    "key": false
   },
   {
    "text": "by",
    "line": 7,
-   "start": 45.69,
-   "end": 45.933,
+   "start": 44.4,
+   "end": 44.48,
    "key": false
   },
   {
    "text": "Sabo",
    "line": 7,
-   "start": 45.933,
-   "end": 46.297,
+   "start": 44.64,
+   "end": 44.96,
    "key": true
   },
   {
    "text": "to",
    "line": 7,
-   "start": 46.297,
-   "end": 46.54,
+   "start": 45.04,
+   "end": 45.2,
    "key": false
   },
   {
    "text": "carry",
    "line": 7,
-   "start": 46.54,
-   "end": 46.964,
+   "start": 45.36,
+   "end": 45.52,
    "key": false
   },
   {
    "text": "the",
    "line": 7,
-   "start": 46.964,
-   "end": 47.268,
+   "start": 45.56,
+   "end": 45.6,
    "key": false
   },
   {
    "text": "Fire",
    "line": 7,
-   "start": 47.268,
-   "end": 47.632,
+   "start": 45.68,
+   "end": 45.92,
    "key": false
   },
   {
    "text": "Fist",
    "line": 7,
-   "start": 47.632,
-   "end": 47.995,
+   "start": 46,
+   "end": 46.24,
    "key": false
   },
   {
    "text": "into",
    "line": 7,
-   "start": 47.995,
-   "end": 48.359,
+   "start": 46.32,
+   "end": 46.56,
    "key": false
   },
   {
    "text": "a",
    "line": 7,
-   "start": 48.359,
-   "end": 48.541,
+   "start": 46.6,
+   "end": 46.64,
    "key": false
   },
   {
    "text": "new",
    "line": 7,
-   "start": 48.541,
-   "end": 48.845,
+   "start": 46.8,
+   "end": 46.96,
    "key": true
   },
   {
    "text": "era!",
    "line": 7,
-   "start": 48.845,
-   "end": 49.148,
+   "start": 47.12,
+   "end": 47.76,
    "key": true
   }
  ]

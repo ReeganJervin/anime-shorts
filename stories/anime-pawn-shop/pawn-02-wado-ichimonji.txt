@@ -1,0 +1,134 @@
+# ============================================================
+#  One Piece: Anime Pawn Shop #2, Wado Ichimonji   (~72 s, vertical, anime style, dialogue)
+#  Jack walks in with Wado Ichimonji in its plain white scabbard. The owner tries a 50k fake-out
+#  lowball until Jack dares him to draw the steel. They clash in a high-stakes Marine-bait bluff
+#  ending at 65 million Berries with a chilling condition about Roronoa Zoro.
+#  Rendered with the 56-cut 2.5D Google Flow engine (character art: 25d-56 -> public/art/pawn-zelva-56).
+#
+#  Commands (run them in the project folder, or drag this file onto the .bat):
+#    Check it:            check-story.bat stories\anime-pawn-shop\pawn-02-wado-ichimonji.txt
+#    Watch it:            preview.bat stories\anime-pawn-shop\pawn-02-wado-ichimonji.txt
+#    Make everything:     make-video.bat stories\anime-pawn-shop\pawn-02-wado-ichimonji.txt
+# ============================================================
+
+title: The Sword Worth More Than Gold
+anime: One Piece
+scenes: pawn-02-wado-ichimonji
+style: anime
+character art: 25d-56
+voice: eleven jeff
+voice feel: calm
+music: Repair Shop Bed
+cover: "Wado" in line 5
+cover text: "WHAT'S *ZORO'S SWORD* WORTH?"
+
+episode: 2
+item title: WADO ICHIMONJI
+item subtitle: ONE OF THE 21 GREAT GRADE BLADES
+currency: ฿
+item: katana | saya=#f4f1ea | tsuka=#f7f4ee | wrap=#2b2f3c | tsuba=#d6ad55 | fittings=#d6ad55 | cord=#ece6da | blade=#e2ebf2 | tsubaShape=square
+threat word: Zoro
+tagline: EVERY LEGEND | HAS A PRICE
+question: WHICH LEGEND WALKS IN NEXT?
+
+flashback:
+6 = forge
+7, 8 = duel (2001)
+9 = oath
+
+prices:
+fakeout = 50000 | OWNER OFFERS | Fifty @3
+ask = 100000000 | JACK ASKS | hundred @10
+lowball = 20000000 | OWNER OFFERS | Twenty @12
+counter = 90000000 | JACK ASKS | ninety @14
+offer2 = 45000000 | OWNER OFFERS | Forty-five @17
+counter2 = 80000000 | JACK ASKS | Eighty @18
+last_offer = 65000000 | FINAL OFFER | Sixty-five @19
+deal = 65000000 | SOLD | Deal @20
+
+shots:
+descend = L0
+doorOpen = A0+0.2
+ownerPolish = L1
+slam = L2-0.3
+ownerLow = L2
+jackCounter = L3
+draw = L4
+flashback = L5
+jackAsk = L9
+ownerThink = L10
+ownerWarn = L11
+jackOts = L12
+jackCounter = L13
+ownerEye = L14
+twoShot = L15
+ownerOffer = L16
+jackCounter = L17
+ownerOffer = L18
+twoShot = L19
+caseLock = A19+0.2
+jackLeave = L20
+ownerLook = L20+0.6
+final = A20+1.5
+
+# Who speaks: one line per character. [Name] at the start of a script line = that character says it.
+# ElevenLabs voices: narrator Jeff (deep, cinematic), Owner Rusty (old, deep, raspy), Jack Jett (young, gritty, cocky).
+cast:
+Owner = eleven rusty, emotional, tempo 1.2
+Jack = eleven jett, emotional, tempo 1.2
+
+# One line = one caption line. *word* = keyword (bold, turns red while spoken).
+# [pause N] = N seconds with no voice before the next line: a silent acting beat (the door, the sword laid down ...).
+script:
+Someone just walked in to pawn *Roronoa Zoro's* *sword.*
+[Owner] We're closed.
+[Owner] Plain white scabbard... looks like wood. *Fifty* thousand Berries.
+[Jack] Pull the steel, old man. Look at the *hamon.*
+[pause 0.3]
+[Owner] *Wado* Ichimonji?!
+[Owner] Forged by *Shimotsuki* Kozaburo.
+[Owner] Carried by *Kuina*...
+[Owner] who beat *Zoro* two thousand and one times.
+[Owner] When she died, he swore on her *blade* to become the greatest.
+[Jack] Now you remember. One *hundred* million Berries.
+[Owner] Are you *insane?!*
+[Owner] Whoever holds this, *Zoro* hunts down! *Twenty* million for the risk.
+[Jack] Wait till you hear my other *buyer.*
+[Jack] A Marine Captain offered *ninety* million—to bait Zoro into a trap.
+[Owner] You'd sell Kuina's oath to the *Marines?!*
+[Jack] Beat the *offer,* old man.
+[Owner] *Forty-five* million.
+[Jack] *Eighty.* You care about that *oath.*
+[Owner] *Sixty-five* million! Final offer—if *Zoro* comes, I point to *you.*
+[pause 0.3]
+[Jack] *Deal.* Keep it *sharp.*
+[pause 0.4]
+[Owner] Would *you* pay sixty-five million—knowing Zoro's coming?
+
+youtube title: What's Zoro's Sword Worth? ⚔️ Wado Ichimonji | Anime Pawn Shop #2 | One Piece #shorts
+
+youtube description:
+Someone just walked into the Anime Pawn Shop to sell Roronoa Zoro's first sword—Wado Ichimonji. The owner tries a fifty-thousand Berry fake-out until Jack dares him to draw the blade, sparking a tense standoff over Kuina's oath and sixty-five million Berries.
+
+Would you pay sixty-five million knowing Zoro is coming for it? Tell us in the comments!
+
+Follow {handle} for more from the Anime Pawn Shop.
+
+#OnePiece #Zoro #WadoIchimonji #AnimePawnShop #OnePieceShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, zoro, roronoa zoro, wado ichimonji, kuina, zoro sword, one piece swords, great grade swords, shimotsuki kozaburo, anime pawn shop, one piece shorts, anime shorts
+
+instagram caption:
+What's Zoro's sword worth? ⚔️
+
+A hooded stranger brings Wado Ichimonji into the Anime Pawn Shop—and threatens to sell Kuina's oath to the Marines unless the owner pays up.
+
+"Just keep it sharp... he hates rust."
+
+Every legend has a price. Which item should Jack bring next? 👇
+
+Follow {handle} for more.
+
+instagram hashtags: #onepiece #zoro #wadoichimonji #animepawnshop #animereels

@@ -1,0 +1,191 @@
+{
+  "video": "pawn-02-wado-ichimonji",
+  "episode": 2,
+  "itemTitle": "WADO ICHIMONJI",
+  "itemSubtitle": "ONE OF THE 21 GREAT GRADE BLADES",
+  "currency": "฿",
+  "item": {
+    "kind": "katana",
+    "saya": "#f4f1ea",
+    "tsuka": "#f7f4ee",
+    "wrap": "#2b2f3c",
+    "tsuba": "#d6ad55",
+    "fittings": "#d6ad55",
+    "cord": "#ece6da",
+    "blade": "#e2ebf2",
+    "tsubaShape": "square"
+  },
+  "flashback": [
+    {
+      "lines": [
+        5
+      ],
+      "panel": "forge"
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "panel": "duel",
+      "count": 2001
+    },
+    {
+      "lines": [
+        8
+      ],
+      "panel": "oath"
+    }
+  ],
+  "threatWord": "Zoro",
+  "prices": {
+    "fakeout": {
+      "amount": 50000,
+      "who": "OWNER OFFERS",
+      "word": "Fifty",
+      "line": 2
+    },
+    "ask": {
+      "amount": 100000000,
+      "who": "JACK ASKS",
+      "word": "hundred",
+      "line": 9
+    },
+    "lowball": {
+      "amount": 20000000,
+      "who": "OWNER OFFERS",
+      "word": "Twenty",
+      "line": 11
+    },
+    "counter": {
+      "amount": 90000000,
+      "who": "JACK ASKS",
+      "word": "ninety",
+      "line": 13
+    },
+    "offer2": {
+      "amount": 45000000,
+      "who": "OWNER OFFERS",
+      "word": "Forty-five",
+      "line": 16
+    },
+    "counter2": {
+      "amount": 80000000,
+      "who": "JACK ASKS",
+      "word": "Eighty",
+      "line": 17
+    },
+    "last_offer": {
+      "amount": 65000000,
+      "who": "FINAL OFFER",
+      "word": "Sixty-five",
+      "line": 18
+    },
+    "deal": {
+      "amount": 65000000,
+      "who": "SOLD",
+      "word": "Deal",
+      "line": 19
+    }
+  },
+  "tagline": [
+    "EVERY LEGEND",
+    "HAS A PRICE"
+  ],
+  "question": "WHICH LEGEND WALKS IN NEXT?",
+  "characterArt": "25d-56",
+  "shots": [
+    [
+      "descend",
+      "L0"
+    ],
+    [
+      "doorOpen",
+      "A0+0.2"
+    ],
+    [
+      "ownerPolish",
+      "L1"
+    ],
+    [
+      "slam",
+      "L2-0.3"
+    ],
+    [
+      "ownerLow",
+      "L2"
+    ],
+    [
+      "jackCounter",
+      "L3"
+    ],
+    [
+      "draw",
+      "L4"
+    ],
+    [
+      "flashback",
+      "L5"
+    ],
+    [
+      "jackAsk",
+      "L9"
+    ],
+    [
+      "ownerThink",
+      "L10"
+    ],
+    [
+      "ownerWarn",
+      "L11"
+    ],
+    [
+      "jackOts",
+      "L12"
+    ],
+    [
+      "jackCounter",
+      "L13"
+    ],
+    [
+      "ownerEye",
+      "L14"
+    ],
+    [
+      "twoShot",
+      "L15"
+    ],
+    [
+      "ownerOffer",
+      "L16"
+    ],
+    [
+      "jackCounter",
+      "L17"
+    ],
+    [
+      "ownerOffer",
+      "L18"
+    ],
+    [
+      "twoShot",
+      "L19"
+    ],
+    [
+      "caseLock",
+      "A19+0.2"
+    ],
+    [
+      "jackLeave",
+      "L20"
+    ],
+    [
+      "ownerLook",
+      "L20+0.6"
+    ],
+    [
+      "final",
+      "A20+1.5"
+    ]
+  ]
+}

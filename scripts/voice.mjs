@@ -44,7 +44,7 @@ const providers = [...new Set(runs.map((r) => r.voice.provider ?? 'windows'))];
 console.log(`▶ ${slug}: ${lines.length} lines, ${scriptWords.length} words, voice = ${providers.join(' + ')}${dialogue ? ` · dialogue: ${Object.keys(cast).join(', ')} (${runs.length} parts)` : ''}`);
 
 let timed; // [{ start, end }] per script word
-if (runs.length === 1) timed = await synth(runs[0], wav);
+if (runs.length === 1) timed = withTempo(runs[0].voice, wav, await synth(runs[0], wav));
 else {
   // make each part, then join them with a pause between speakers
   // the silence after part i: the speaker change pause, or the "[pause N]" written before the next part
@@ -55,7 +55,7 @@ else {
   for (const [i, r] of runs.entries()) {
     const part = path.join(publicDir(slug), `voice-part-${i}.wav`);
     console.log(`  part ${i + 1}/${runs.length}: ${r.speaker ?? 'narrator'} (lines ${r.lineIds[0] + 1}-${r.lineIds.at(-1) + 1})`);
-    const t = await synth(r, part);
+    const t = withTempo(r.voice, part, await synth(r, part));
     timed.push(...t.map((w) => ({ start: w.start + at, end: w.end + at })));
     at += audioDuration(part) + gapAfter(i);
     parts.push(part);
@@ -88,6 +88,20 @@ lines.forEach((l, li) => {
 console.log(`✔ voice ${duration.toFixed(1)}s → public/videos/${slug}/voice.wav, timing → videos/${slug}/timing.json`);
 
 // ---------------------------------------------------------------------------
+
+/**
+ * A voice's "tempo" (cast: "eleven rusty, emotional, tempo 1.12"): speeds the finished clip up (or down) with ffmpeg,
+ * keeping the pitch, and scales its word timings to match. For ElevenLabs v3/v4, which have no speed setting.
+ */
+function withTempo(voice, file, words) {
+  const k = voice?.tempo;
+  if (!k || k === 1) return words;
+  const tmp = file.replace(/\.wav$/, '.tempo.wav');
+  run('ffmpeg', ['-v', 'error', '-y', '-i', file, '-filter:a', `atempo=${k}`, tmp], { shell: false });
+  fs.renameSync(tmp, file);
+  console.log(`  tempo ×${k}`);
+  return words.map((w) => ({ start: w.start / k, end: w.end / k }));
+}
 
 /** Speaks one run of lines with its voice into `out`; returns [{ start, end }] for each of the run's words. */
 async function synth(r, out) {

@@ -1,0 +1,63 @@
+{
+  "video": "pawn-02-wado-ichimonji-25d",
+  "episode": 2,
+  "itemTitle": "WADO ICHIMONJI",
+  "itemSubtitle": "ONE OF THE 21 GREAT GRADE BLADES",
+  "currency": "฿",
+  "threatWord": "Zoro",
+  "tagline": [
+    "EVERY LEGEND",
+    "HAS A PRICE"
+  ],
+  "question": "WHICH LEGEND WALKS IN NEXT?",
+  "prices": {
+    "fakeout": {
+      "amount": 50000,
+      "who": "OWNER OFFERS",
+      "word": "Fifty",
+      "line": 2
+    },
+    "ask": {
+      "amount": 100000000,
+      "who": "JACK ASKS",
+      "word": "hundred",
+      "line": 9
+    },
+    "lowball": {
+      "amount": 20000000,
+      "who": "OWNER OFFERS",
+      "word": "Twenty",
+      "line": 11
+    },
+    "counter": {
+      "amount": 90000000,
+      "who": "JACK ASKS",
+      "word": "ninety",
+      "line": 13
+    },
+    "offer2": {
+      "amount": 45000000,
+      "who": "OWNER OFFERS",
+      "word": "Forty-five",
+      "line": 16
+    },
+    "counter2": {
+      "amount": 80000000,
+      "who": "JACK ASKS",
+      "word": "Eighty",
+      "line": 17
+    },
+    "last_offer": {
+      "amount": 65000000,
+      "who": "FINAL OFFER",
+      "word": "Sixty-five",
+      "line": 18
+    },
+    "deal": {
+      "amount": 65000000,
+      "who": "SOLD",
+      "word": "Deal",
+      "line": 19
+    }
+  }
+}

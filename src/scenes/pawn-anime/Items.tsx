@@ -27,8 +27,15 @@ export type KatanaSpec = {
   blade?: string;
   tsubaShape?: 'round' | 'square' | 'flower';
 };
+export type KabutoSpec = {
+  kind: 'kabuto';
+  pole?: string;
+  fork?: string;
+  band?: string;
+  accent?: string;
+};
 export type ImageSpec = { kind: 'image'; src: string; aspect?: number };
-export type ItemSpec = KatanaSpec | ImageSpec;
+export type ItemSpec = KatanaSpec | KabutoSpec | ImageSpec;
 
 export const isSword = (item: ItemSpec) => item.kind === 'katana';
 
@@ -38,6 +45,7 @@ export const isSword = (item: ItemSpec) => item.kind === 'katana';
  */
 export const ItemArt: React.FC<{ item: ItemSpec; length: number; drawn?: number; gleam?: number | null; silhouette?: boolean; color?: string }> = ({ item, length, drawn = 0, gleam = null, silhouette = false, color }) => {
   if (item.kind === 'image') return <ImageItem item={item} length={length} gleam={gleam} silhouette={silhouette} color={color} />;
+  if (item.kind === 'kabuto') return <Kabuto spec={item} length={length} gleam={gleam} silhouette={silhouette} color={color} />;
   return <Katana spec={item} length={length} drawn={drawn} gleam={gleam} silhouette={silhouette} color={color} />;
 };
 
@@ -170,6 +178,101 @@ const Tsuba: React.FC<{ shape: 'round' | 'square' | 'flower'; metalId: string; c
       <path d={d} fill={`url(#${metalId})`} stroke={INK} strokeWidth={4.5} strokeLinejoin="round" />
       <path d="M -264 -34 L -264 34" stroke="#fff6d0" strokeWidth={3} opacity={0.8} strokeLinecap="round" />
       <path d="M -252 -30 L -252 30" stroke="#5c3f12" strokeWidth={2.5} opacity={0.6} strokeLinecap="round" />
+    </g>
+  );
+};
+
+// ---------------------------------------------------------------- Usopp's Kabuto (5-pronged slingshot, drawn in code)
+
+const Kabuto: React.FC<{ spec: KabutoSpec; length: number; gleam: number | null; silhouette: boolean; color?: string }> = ({ spec, length, gleam, silhouette, color }) => {
+  const s = length / 1000;
+  const pole = spec.pole ?? '#264d36';
+  const fork = spec.fork ?? '#1d3b29';
+  const band = spec.band ?? '#f0c43c';
+  const accent = spec.accent ?? '#d6ad55';
+  const solid = color ?? '#050505';
+  const gleamId = useUid('kgleam');
+  // Five distinct prongs fanning out from the hub at (150, 0)
+  const prongs = [-64, -32, 0, 32, 64];
+  const forkPath = (aDeg: number, len: number, w0: number, w1: number) => {
+    const r = (aDeg * Math.PI) / 180;
+    const nx = -Math.sin(r);
+    const ny = Math.cos(r);
+    const x0 = 148;
+    const y0 = 0;
+    const x1 = x0 + Math.cos(r) * len;
+    const y1 = y0 + Math.sin(r) * len;
+    return `M ${x0 + nx * w0} ${y0 + ny * w0} L ${x1 + nx * w1} ${y1 + ny * w1} C ${x1 + Math.cos(r) * 14} ${y1 + Math.sin(r) * 14} ${x1 - nx * w1 + Math.cos(r) * 6} ${y1 - ny * w1 + Math.sin(r) * 6} ${x1 - nx * w1} ${y1 - ny * w1} L ${x0 - nx * w0} ${y0 - ny * w0} Z`;
+  };
+  const tip = (aDeg: number, len: number): [number, number] => {
+    const r = (aDeg * Math.PI) / 180;
+    return [148 + Math.cos(r) * len, Math.sin(r) * len];
+  };
+  const topOuter = tip(-64, 215);
+  const topInner = tip(-32, 195);
+  const botInner = tip(32, 195);
+  const botOuter = tip(64, 215);
+
+  if (silhouette) {
+    return (
+      <g transform={`scale(${s})`}>
+        <rect x={-480} y={-15} width={635} height={30} rx={12} fill={solid} />
+        {prongs.map((a, i) => (
+          <path key={a} d={forkPath(a, i === 0 || i === 4 ? 220 : i === 2 ? 185 : 200, 14, 9)} fill={solid} />
+        ))}
+        <circle cx={158} cy={0} r={42} fill={solid} />
+        <path d={`M ${topOuter[0]} ${topOuter[1]} Q 410 -45 440 0 Q 410 45 ${botOuter[0]} ${botOuter[1]}`} fill="none" stroke={solid} strokeWidth={12} />
+      </g>
+    );
+  }
+
+  return (
+    <g transform={`scale(${s})`}>
+      <defs>
+        <linearGradient id={gleamId} x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stopColor="#ffffff" stopOpacity={0} />
+          <stop offset="50%" stopColor="#ffffff" stopOpacity={0.85} />
+          <stop offset="100%" stopColor="#ffffff" stopOpacity={0} />
+        </linearGradient>
+      </defs>
+      {/* segmented green staff */}
+      <Cel d="M -470 -15 L 154 -17 L 154 17 L -470 15 C -492 13 -494 -13 -470 -15 Z" fill={pole} shade="#102418" shadeD="M -495 2 L 160 2 L 160 24 L -495 24 Z" sw={5}>
+        <Line d="M -450 -7 L 136 -7" w={3.5} color="#63ae80" opacity={0.65} />
+        {[-330, -180, -30].map((x) => (
+          <Line key={x} d={`M ${x} -16 L ${x} 16`} w={3} color="#0c1b12" opacity={0.75} />
+        ))}
+      </Cel>
+      {/* grip wrap & brass rings */}
+      {[-420, -392, -364, -270, -242].map((x) => (
+        <rect key={x} x={x} y={-18} width={17} height={36} rx={4} fill="#6b2b20" stroke={INK} strokeWidth={3.5} />
+      ))}
+      <rect x={-486} y={-20} width={24} height={40} rx={6} fill={accent} stroke={INK} strokeWidth={4} />
+      <rect x={112} y={-22} width={22} height={44} rx={5} fill={accent} stroke={INK} strokeWidth={4} />
+      {/* 5 distinct prongs */}
+      {prongs.map((a, i) => {
+        const len = i === 0 || i === 4 ? 220 : i === 2 ? 185 : 200;
+        const [tx, ty] = tip(a, len);
+        return (
+          <g key={a}>
+            <Cel d={forkPath(a, len, 14, 9)} fill={fork} shade="#0d1e14" shadeD={`M 140 2 L 400 2 L 400 240 L 140 240 Z`} sw={4.5} />
+            <circle cx={tx} cy={ty} r={11} fill={accent} stroke={INK} strokeWidth={3.5} />
+          </g>
+        );
+      })}
+      {/* yellow elastic bands + leather pouch */}
+      <path d={`M ${topOuter[0]} ${topOuter[1]} Q 400 -55 444 0 Q 400 55 ${botOuter[0]} ${botOuter[1]}`} fill="none" stroke={INK} strokeWidth={15} strokeLinecap="round" />
+      <path d={`M ${topOuter[0]} ${topOuter[1]} Q 400 -55 444 0 Q 400 55 ${botOuter[0]} ${botOuter[1]}`} fill="none" stroke={band} strokeWidth={9} strokeLinecap="round" />
+      <path d={`M ${topInner[0]} ${topInner[1]} L 444 0 L ${botInner[0]} ${botInner[1]}`} fill="none" stroke={INK} strokeWidth={11} strokeLinecap="round" />
+      <path d={`M ${topInner[0]} ${topInner[1]} L 444 0 L ${botInner[0]} ${botInner[1]}`} fill="none" stroke={band} strokeWidth={6.5} strokeLinecap="round" />
+      <ellipse cx={444} cy={0} rx={18} ry={30} fill="#4b291c" stroke={INK} strokeWidth={4.5} />
+      <ellipse cx={440} cy={-8} rx={6} ry={10} fill="#7d4a36" opacity={0.75} />
+      {/* Dial shell hub */}
+      <circle cx={158} cy={0} r={42} fill="#e9f2f7" stroke={INK} strokeWidth={5} />
+      <circle cx={158} cy={0} r={30} fill="#6eb5d9" stroke={INK} strokeWidth={3.5} />
+      <path d="M 142 -6 C 148 -18 168 -18 172 -4 C 174 10 158 18 148 12 C 142 8 144 -2 154 -2 C 160 -2 162 4 158 6" fill="none" stroke="#ffffff" strokeWidth={4} strokeLinecap="round" />
+      {gleam !== null && (
+        <rect x={-480 + gleam * 920} y={-180} width={120} height={360} fill={`url(#${gleamId})`} opacity={0.65} />
+      )}
     </g>
   );
 };

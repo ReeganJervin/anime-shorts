@@ -1,8 +1,9 @@
 import React from 'react';
 import {
   ACCENT, Background, Blink, EnemySilhouette, Flash, Hand, ImpactStar, INK, MANGA_SPOT, Minato, PAPER, RockLee, SFX_FONT, Sfx, SfxText, SpeedLines,
-  Stage, Tag, ThunderFormula, ThunderKunai, Title, WinStamp, defineVideo, easeOutCubic, useCue, useCurrentFrame, useRamp,
+  Stage, Tag, ThunderFormula, ThunderKunai, Title, WinStamp, defineVideo, easeOutCubic, useCue, useCurrentFrame, useRamp, type Timing,
 } from '../../src/kit';
+import { withPresenterAvatar } from '../../src/scenes/anime-explainer/avatar/withPresenterAvatar';
 import config from './config.json';
 import timing from './timing.json';
 
@@ -273,9 +274,9 @@ const Outro: React.FC = () => (
   </>
 );
 
-export default defineVideo({
+const baseVideo = defineVideo({
   config: config as Parameters<typeof defineVideo>[0]['config'],
-  timing,
+  timing: timing as Timing,
   scenes: [
     { line: 0, component: Instant },
     { line: 1, component: Name },
@@ -296,4 +297,9 @@ export default defineVideo({
     { word: 'Flash', line: 7, boost: 1.5 },
     { word: 'Eight', line: 9, boost: 1.6 },
   ],
+});
+
+export default withPresenterAvatar(baseVideo, {
+  config,
+  timing: timing as Timing,
 });

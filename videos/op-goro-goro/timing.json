@@ -1,0 +1,944 @@
+{
+ "duration": 54.56,
+ "voiceKey": "7e7de728",
+ "lines": [
+  "How do you beat a god who can become LIGHTNING?",
+  "This is the Goro Goro no Mi — the Rumble-Rumble Fruit.",
+  "A Logia fruit wielded by Enel, the self-proclaimed God of Skypiea.",
+  "He can create, control, and transform into electricity — so blades pass right through him.",
+  "He vaporizes islands with El Thor, strikes at 200 million volts, and moves at lightning speed.",
+  "He can even restart his own stopped heart using electricity.",
+  "Combined with Observation Haki, Enel hears every voice across Skypiea.",
+  "An inescapable island-wide radar.",
+  "So how did he lose? One ridiculous weakness.",
+  "Enel's natural counter is RUBBER!",
+  "Monkey D. Luffy is completely immune — leaving a literal god shocked by a rubber punch.",
+  "The Goro Goro no Mi is pure LIGHTNING — without that weakness, could anyone beat Enel?"
+ ],
+ "words": [
+  {
+   "text": "How",
+   "line": 0,
+   "start": 0,
+   "end": 0.24,
+   "key": false
+  },
+  {
+   "text": "do",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.32,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.48,
+   "key": false
+  },
+  {
+   "text": "beat",
+   "line": 0,
+   "start": 0.56,
+   "end": 0.64,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 0.72,
+   "end": 0.8,
+   "key": false
+  },
+  {
+   "text": "god",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.12,
+   "key": false
+  },
+  {
+   "text": "who",
+   "line": 0,
+   "start": 1.2,
+   "end": 1.28,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 0,
+   "start": 1.32,
+   "end": 1.36,
+   "key": false
+  },
+  {
+   "text": "become",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.76,
+   "key": true
+  },
+  {
+   "text": "LIGHTNING?",
+   "line": 0,
+   "start": 1.92,
+   "end": 2.72,
+   "key": true
+  },
+  {
+   "text": "This",
+   "line": 1,
+   "start": 2.96,
+   "end": 3.36,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 1,
+   "start": 3.44,
+   "end": 3.52,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 3.6,
+   "end": 3.76,
+   "key": false
+  },
+  {
+   "text": "Goro",
+   "line": 1,
+   "start": 3.8,
+   "end": 4.08,
+   "key": true
+  },
+  {
+   "text": "Goro",
+   "line": 1,
+   "start": 4.12,
+   "end": 4.32,
+   "key": false
+  },
+  {
+   "text": "no",
+   "line": 1,
+   "start": 4.4,
+   "end": 4.48,
+   "key": false
+  },
+  {
+   "text": "Mi",
+   "line": 1,
+   "start": 4.56,
+   "end": 4.72,
+   "key": false
+  },
+  {
+   "text": "—",
+   "line": 1,
+   "start": 5.04,
+   "end": 5.067,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 5.093,
+   "end": 5.12,
+   "key": false
+  },
+  {
+   "text": "Rumble-Rumble",
+   "line": 1,
+   "start": 5.28,
+   "end": 6,
+   "key": true
+  },
+  {
+   "text": "Fruit.",
+   "line": 1,
+   "start": 6.08,
+   "end": 6.8,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 2,
+   "start": 6.88,
+   "end": 6.96,
+   "key": false
+  },
+  {
+   "text": "Logia",
+   "line": 2,
+   "start": 7.08,
+   "end": 7.36,
+   "key": true
+  },
+  {
+   "text": "fruit",
+   "line": 2,
+   "start": 7.44,
+   "end": 7.68,
+   "key": false
+  },
+  {
+   "text": "wielded",
+   "line": 2,
+   "start": 7.76,
+   "end": 8.08,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 2,
+   "start": 8.2,
+   "end": 8.32,
+   "key": false
+  },
+  {
+   "text": "Enel,",
+   "line": 2,
+   "start": 8.4,
+   "end": 8.88,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 8.96,
+   "end": 9.04,
+   "key": false
+  },
+  {
+   "text": "self-proclaimed",
+   "line": 2,
+   "start": 9.16,
+   "end": 9.92,
+   "key": false
+  },
+  {
+   "text": "God",
+   "line": 2,
+   "start": 10,
+   "end": 10.24,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 10.32,
+   "end": 10.4,
+   "key": false
+  },
+  {
+   "text": "Skypiea.",
+   "line": 2,
+   "start": 10.48,
+   "end": 11.52,
+   "key": true
+  },
+  {
+   "text": "He",
+   "line": 3,
+   "start": 11.6,
+   "end": 11.68,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 3,
+   "start": 11.76,
+   "end": 11.84,
+   "key": false
+  },
+  {
+   "text": "create,",
+   "line": 3,
+   "start": 11.92,
+   "end": 12.56,
+   "key": false
+  },
+  {
+   "text": "control,",
+   "line": 3,
+   "start": 12.88,
+   "end": 13.28,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 13.36,
+   "end": 13.44,
+   "key": false
+  },
+  {
+   "text": "transform",
+   "line": 3,
+   "start": 13.8,
+   "end": 14.16,
+   "key": true
+  },
+  {
+   "text": "into",
+   "line": 3,
+   "start": 14.24,
+   "end": 14.4,
+   "key": false
+  },
+  {
+   "text": "electricity",
+   "line": 3,
+   "start": 14.48,
+   "end": 15.12,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 3,
+   "start": 15.44,
+   "end": 15.493,
+   "key": false
+  },
+  {
+   "text": "so",
+   "line": 3,
+   "start": 15.547,
+   "end": 15.6,
+   "key": false
+  },
+  {
+   "text": "blades",
+   "line": 3,
+   "start": 15.68,
+   "end": 16.08,
+   "key": false
+  },
+  {
+   "text": "pass",
+   "line": 3,
+   "start": 16.16,
+   "end": 16.4,
+   "key": false
+  },
+  {
+   "text": "right",
+   "line": 3,
+   "start": 16.48,
+   "end": 16.72,
+   "key": false
+  },
+  {
+   "text": "through",
+   "line": 3,
+   "start": 16.84,
+   "end": 16.96,
+   "key": true
+  },
+  {
+   "text": "him.",
+   "line": 3,
+   "start": 17.04,
+   "end": 17.52,
+   "key": false
+  },
+  {
+   "text": "He",
+   "line": 4,
+   "start": 17.6,
+   "end": 17.76,
+   "key": false
+  },
+  {
+   "text": "vaporizes",
+   "line": 4,
+   "start": 17.84,
+   "end": 18.48,
+   "key": false
+  },
+  {
+   "text": "islands",
+   "line": 4,
+   "start": 18.56,
+   "end": 18.96,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 4,
+   "start": 19.08,
+   "end": 19.2,
+   "key": false
+  },
+  {
+   "text": "El",
+   "line": 4,
+   "start": 19.28,
+   "end": 19.36,
+   "key": true
+  },
+  {
+   "text": "Thor,",
+   "line": 4,
+   "start": 19.52,
+   "end": 20.08,
+   "key": true
+  },
+  {
+   "text": "strikes",
+   "line": 4,
+   "start": 20.16,
+   "end": 20.56,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 4,
+   "start": 20.68,
+   "end": 20.8,
+   "key": false
+  },
+  {
+   "text": "200",
+   "line": 4,
+   "start": 20.88,
+   "end": 21.44,
+   "key": true
+  },
+  {
+   "text": "million",
+   "line": 4,
+   "start": 21.68,
+   "end": 22,
+   "key": false
+  },
+  {
+   "text": "volts,",
+   "line": 4,
+   "start": 22.08,
+   "end": 22.64,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 22.72,
+   "end": 22.8,
+   "key": false
+  },
+  {
+   "text": "moves",
+   "line": 4,
+   "start": 22.88,
+   "end": 23.2,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 4,
+   "start": 23.28,
+   "end": 23.36,
+   "key": false
+  },
+  {
+   "text": "lightning",
+   "line": 4,
+   "start": 23.52,
+   "end": 23.84,
+   "key": true
+  },
+  {
+   "text": "speed.",
+   "line": 4,
+   "start": 23.92,
+   "end": 24.64,
+   "key": false
+  },
+  {
+   "text": "He",
+   "line": 5,
+   "start": 24.72,
+   "end": 24.8,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 5,
+   "start": 24.88,
+   "end": 24.96,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 5,
+   "start": 25.04,
+   "end": 25.28,
+   "key": false
+  },
+  {
+   "text": "restart",
+   "line": 5,
+   "start": 25.36,
+   "end": 25.76,
+   "key": true
+  },
+  {
+   "text": "his",
+   "line": 5,
+   "start": 25.84,
+   "end": 26.08,
+   "key": false
+  },
+  {
+   "text": "own",
+   "line": 5,
+   "start": 26.2,
+   "end": 26.32,
+   "key": false
+  },
+  {
+   "text": "stopped",
+   "line": 5,
+   "start": 26.48,
+   "end": 26.8,
+   "key": false
+  },
+  {
+   "text": "heart",
+   "line": 5,
+   "start": 26.88,
+   "end": 27.2,
+   "key": true
+  },
+  {
+   "text": "using",
+   "line": 5,
+   "start": 27.28,
+   "end": 27.44,
+   "key": false
+  },
+  {
+   "text": "electricity.",
+   "line": 5,
+   "start": 27.52,
+   "end": 28.64,
+   "key": true
+  },
+  {
+   "text": "Combined",
+   "line": 6,
+   "start": 28.84,
+   "end": 29.04,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 6,
+   "start": 29.12,
+   "end": 29.2,
+   "key": false
+  },
+  {
+   "text": "Observation",
+   "line": 6,
+   "start": 29.36,
+   "end": 29.84,
+   "key": true
+  },
+  {
+   "text": "Haki,",
+   "line": 6,
+   "start": 29.88,
+   "end": 30.48,
+   "key": false
+  },
+  {
+   "text": "Enel",
+   "line": 6,
+   "start": 30.56,
+   "end": 30.8,
+   "key": false
+  },
+  {
+   "text": "hears",
+   "line": 6,
+   "start": 30.88,
+   "end": 31.28,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 6,
+   "start": 31.36,
+   "end": 31.6,
+   "key": false
+  },
+  {
+   "text": "voice",
+   "line": 6,
+   "start": 31.68,
+   "end": 32,
+   "key": false
+  },
+  {
+   "text": "across",
+   "line": 6,
+   "start": 32.08,
+   "end": 32.32,
+   "key": false
+  },
+  {
+   "text": "Skypiea.",
+   "line": 6,
+   "start": 32.4,
+   "end": 33.28,
+   "key": true
+  },
+  {
+   "text": "An",
+   "line": 7,
+   "start": 33.4,
+   "end": 33.52,
+   "key": false
+  },
+  {
+   "text": "inescapable",
+   "line": 7,
+   "start": 33.68,
+   "end": 34.24,
+   "key": false
+  },
+  {
+   "text": "island-wide",
+   "line": 7,
+   "start": 34.4,
+   "end": 35.12,
+   "key": false
+  },
+  {
+   "text": "radar.",
+   "line": 7,
+   "start": 35.2,
+   "end": 35.96,
+   "key": true
+  },
+  {
+   "text": "So",
+   "line": 8,
+   "start": 36.24,
+   "end": 36.48,
+   "key": false
+  },
+  {
+   "text": "how",
+   "line": 8,
+   "start": 36.72,
+   "end": 36.8,
+   "key": false
+  },
+  {
+   "text": "did",
+   "line": 8,
+   "start": 36.88,
+   "end": 36.96,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 8,
+   "start": 37.04,
+   "end": 37.12,
+   "key": false
+  },
+  {
+   "text": "lose?",
+   "line": 8,
+   "start": 37.2,
+   "end": 37.88,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 8,
+   "start": 38.16,
+   "end": 38.4,
+   "key": false
+  },
+  {
+   "text": "ridiculous",
+   "line": 8,
+   "start": 38.56,
+   "end": 39.28,
+   "key": false
+  },
+  {
+   "text": "weakness.",
+   "line": 8,
+   "start": 39.36,
+   "end": 40.12,
+   "key": true
+  },
+  {
+   "text": "Enel's",
+   "line": 9,
+   "start": 40.32,
+   "end": 40.64,
+   "key": false
+  },
+  {
+   "text": "natural",
+   "line": 9,
+   "start": 40.72,
+   "end": 41.04,
+   "key": false
+  },
+  {
+   "text": "counter",
+   "line": 9,
+   "start": 41.12,
+   "end": 41.6,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 9,
+   "start": 41.84,
+   "end": 42,
+   "key": false
+  },
+  {
+   "text": "RUBBER!",
+   "line": 9,
+   "start": 42.16,
+   "end": 42.56,
+   "key": true
+  },
+  {
+   "text": "Monkey",
+   "line": 10,
+   "start": 42.96,
+   "end": 43.2,
+   "key": false
+  },
+  {
+   "text": "D.",
+   "line": 10,
+   "start": 43.28,
+   "end": 43.48,
+   "key": false
+  },
+  {
+   "text": "Luffy",
+   "line": 10,
+   "start": 43.52,
+   "end": 43.84,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 10,
+   "start": 43.92,
+   "end": 44,
+   "key": false
+  },
+  {
+   "text": "completely",
+   "line": 10,
+   "start": 44.08,
+   "end": 44.72,
+   "key": false
+  },
+  {
+   "text": "immune",
+   "line": 10,
+   "start": 44.96,
+   "end": 45.2,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 10,
+   "start": 45.44,
+   "end": 45.48,
+   "key": false
+  },
+  {
+   "text": "leaving",
+   "line": 10,
+   "start": 45.52,
+   "end": 45.76,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 10,
+   "start": 45.84,
+   "end": 45.92,
+   "key": false
+  },
+  {
+   "text": "literal",
+   "line": 10,
+   "start": 46,
+   "end": 46.32,
+   "key": false
+  },
+  {
+   "text": "god",
+   "line": 10,
+   "start": 46.56,
+   "end": 46.88,
+   "key": false
+  },
+  {
+   "text": "shocked",
+   "line": 10,
+   "start": 47.12,
+   "end": 47.44,
+   "key": true
+  },
+  {
+   "text": "by",
+   "line": 10,
+   "start": 47.52,
+   "end": 47.6,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 10,
+   "start": 47.68,
+   "end": 47.76,
+   "key": false
+  },
+  {
+   "text": "rubber",
+   "line": 10,
+   "start": 47.84,
+   "end": 48.08,
+   "key": false
+  },
+  {
+   "text": "punch.",
+   "line": 10,
+   "start": 48.16,
+   "end": 48.76,
+   "key": false
+  },
+  {
+   "text": "The",
+   "line": 11,
+   "start": 48.96,
+   "end": 49.04,
+   "key": false
+  },
+  {
+   "text": "Goro",
+   "line": 11,
+   "start": 49.12,
+   "end": 49.36,
+   "key": true
+  },
+  {
+   "text": "Goro",
+   "line": 11,
+   "start": 49.4,
+   "end": 49.6,
+   "key": false
+  },
+  {
+   "text": "no",
+   "line": 11,
+   "start": 49.68,
+   "end": 49.76,
+   "key": false
+  },
+  {
+   "text": "Mi",
+   "line": 11,
+   "start": 49.84,
+   "end": 50.08,
+   "key": false
+  },
+  {
+   "text": "is",
+   "line": 11,
+   "start": 50.2,
+   "end": 50.32,
+   "key": false
+  },
+  {
+   "text": "pure",
+   "line": 11,
+   "start": 50.52,
+   "end": 50.72,
+   "key": false
+  },
+  {
+   "text": "LIGHTNING",
+   "line": 11,
+   "start": 50.88,
+   "end": 51.36,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 11,
+   "start": 51.68,
+   "end": 51.72,
+   "key": false
+  },
+  {
+   "text": "without",
+   "line": 11,
+   "start": 51.76,
+   "end": 52,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 11,
+   "start": 52.12,
+   "end": 52.24,
+   "key": false
+  },
+  {
+   "text": "weakness,",
+   "line": 11,
+   "start": 52.36,
+   "end": 52.96,
+   "key": true
+  },
+  {
+   "text": "could",
+   "line": 11,
+   "start": 53.04,
+   "end": 53.28,
+   "key": false
+  },
+  {
+   "text": "anyone",
+   "line": 11,
+   "start": 53.44,
+   "end": 53.68,
+   "key": false
+  },
+  {
+   "text": "beat",
+   "line": 11,
+   "start": 53.76,
+   "end": 53.92,
+   "key": false
+  },
+  {
+   "text": "Enel?",
+   "line": 11,
+   "start": 54,
+   "end": 54.64,
+   "key": false
+  }
+ ]
+}

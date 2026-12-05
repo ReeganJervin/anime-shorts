@@ -1,0 +1,42 @@
+{
+  "title": "The Sword Worth More Than Gold",
+  "style": "anime",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "dUdaTcCeBJKScrY9EdRg",
+    "modelId": "eleven_v4",
+    "feel": "calm",
+    "speed": 1
+  },
+  "music": {
+    "volume": 0.55,
+    "duck": 0.55,
+    "start": 0,
+    "track": "music/ambient/repair-shop-bed.wav"
+  },
+  "dialoguePause": 0.28,
+  "cast": {
+    "Owner": {
+      "provider": "elevenlabs",
+      "voiceId": "507tTFX0IPtqFzGd1CAL",
+      "modelId": "eleven_v4",
+      "feel": "emotional",
+      "speed": 1,
+      "tempo": 1.2
+    },
+    "Jack": {
+      "provider": "elevenlabs",
+      "voiceId": "6IwYbsNENZgAB1dtBZDp",
+      "modelId": "eleven_v4",
+      "feel": "emotional",
+      "speed": 1,
+      "tempo": 1.2
+    }
+  },
+  "speakerColors": {
+    "Owner": "#e8c27a",
+    "Jack": "#7fc08f"
+  },
+  "cta": false
+}

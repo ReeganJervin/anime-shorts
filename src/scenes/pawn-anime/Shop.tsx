@@ -555,16 +555,23 @@ export const Alley: React.FC<{ frame: number; h?: number; doorGlow?: number }> =
         <line x1={W / 2} y1={doorY - 270} x2={W / 2} y2={doorY - 80} stroke={INK} strokeWidth={6} />
         <line x1={W / 2 - 140} y1={doorY - 175} x2={W / 2 + 140} y2={doorY - 175} stroke={INK} strokeWidth={6} />
         <rect x={W / 2 - 172} y={doorY + 170} width={344} height={10} fill={LAMP_HOT} opacity={0.8 * doorGlow} />
-        {/* hanging sign: 質 (the pawnbroker's mark) */}
-        <g transform={`rotate(${Math.sin(frame / 30) * 2} ${W / 2 + 230} ${doorY - 470})`}>
-          <line x1={W / 2 + 200} y1={doorY - 470} x2={W / 2 + 200} y2={doorY - 420} stroke="#1a1214" strokeWidth={4} />
-          <line x1={W / 2 + 280} y1={doorY - 470} x2={W / 2 + 280} y2={doorY - 420} stroke="#1a1214" strokeWidth={4} />
-          <rect x={W / 2 + 170} y={doorY - 420} width={140} height={200} rx={8} fill="#3a2219" stroke="#d6ad55" strokeWidth={5} />
-          <text x={W / 2 + 240} y={doorY - 290} fontSize={110} textAnchor="middle" fill="#f0d38a" fontFamily="'Yu Mincho', 'MS Mincho', serif" fontWeight={700}>
+        {/* the shop's sign, swinging on two chains above the door: 質 (the pawnbroker's mark) + ANIME PAWN SHOP */}
+        <line x1={W / 2 - 270} y1={doorY - 560} x2={W / 2 + 270} y2={doorY - 560} stroke="#1a1214" strokeWidth={14} strokeLinecap="round" />
+        <g transform={`rotate(${Math.sin(frame / 26) * 2.6} ${W / 2} ${doorY - 560})`}>
+          <line x1={W / 2 - 200} y1={doorY - 560} x2={W / 2 - 200} y2={doorY - 500} stroke="#1a1214" strokeWidth={5} strokeDasharray="10 5" />
+          <line x1={W / 2 + 200} y1={doorY - 560} x2={W / 2 + 200} y2={doorY - 500} stroke="#1a1214" strokeWidth={5} strokeDasharray="10 5" />
+          <Glow cx={W / 2} cy={doorY - 440} r={300} ry={120} color={LAMP} opacity={0.3 * doorGlow} />
+          <rect x={W / 2 - 250} y={doorY - 500} width={500} height={124} rx={10} fill="#3a2219" stroke="#d6ad55" strokeWidth={6} />
+          <rect x={W / 2 - 238} y={doorY - 488} width={476} height={100} rx={6} fill="none" stroke="#d6ad55" strokeWidth={2} opacity={0.55} />
+          <text x={W / 2 - 192} y={doorY - 412} fontSize={68} textAnchor="middle" fill="#f0d38a" fontFamily="'Yu Mincho', 'MS Mincho', serif" fontWeight={700}>
             質
           </text>
-          <text x={W / 2 + 240} y={doorY - 240} fontSize={26} textAnchor="middle" fill="#f0d38a" fontFamily="serif" letterSpacing={4}>
-            PAWN
+          <line x1={W / 2 - 146} y1={doorY - 478} x2={W / 2 - 146} y2={doorY - 398} stroke="#d6ad55" strokeWidth={2} opacity={0.6} />
+          <text x={W / 2 + 40} y={doorY - 447} fontSize={40} textAnchor="middle" fill="#f0d38a" fontFamily="var(--pa-sign), serif" fontWeight={800} letterSpacing={5}>
+            ANIME
+          </text>
+          <text x={W / 2 + 40} y={doorY - 404} fontSize={32} textAnchor="middle" fill="#f0d38a" fontFamily="var(--pa-sign), serif" fontWeight={800} letterSpacing={4}>
+            PAWN SHOP
           </text>
         </g>
       </g>

@@ -1,0 +1,17 @@
+{
+  "title": "World Inside the Devil Fruit: Skypiea",
+  "style": "anime",
+  "handle": "@HissatsuAnime",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "bm_george",
+    "speed": 1.1
+  },
+  "music": {
+    "volume": 0.48,
+    "duck": 0.4,
+    "start": 0,
+    "track": "music/suspense/keep-climbing.mp3"
+  },
+  "cta": false
+}

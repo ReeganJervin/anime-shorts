@@ -2,8 +2,9 @@ import React from 'react';
 import {
   ACCENT, AbsoluteFill, MANGA_SPOT, Background, ChakraSplit, Counter, EmptySilhouette, Flash, Hand, ImpactStar, Kakashi, Meter, MemoryStream, Minato, Naruto,
   SealScroll, Sfx, SfxText, SmokePuff, SpeedLines, Stage, Tag, ThunderKunai, Title, TrainingClock, WinStamp, defineVideo, easeOutCubic, useCue,
-  useCurrentFrame, useRamp, useShake,
+  useCurrentFrame, useRamp, useShake, type Timing,
 } from '../../src/kit';
+import { withPresenterAvatar } from '../../src/scenes/anime-explainer/avatar/withPresenterAvatar';
 import config from './config.json';
 import timing from './timing.json';
 
@@ -263,9 +264,9 @@ const Outro: React.FC = () => (
   </>
 );
 
-export default defineVideo({
+const baseVideo = defineVideo({
   config: config as Parameters<typeof defineVideo>[0]['config'],
-  timing,
+  timing: timing as Timing,
   scenes: [
     { line: 0, component: Hook },
     { line: 1, component: Solid },
@@ -285,4 +286,9 @@ export default defineVideo({
     { word: 'memories', line: 6, boost: 1.6 },
     { word: 'Flying', line: 9, boost: 1.6 },
   ],
+});
+
+export default withPresenterAvatar(baseVideo, {
+  config,
+  timing: timing as Timing,
 });

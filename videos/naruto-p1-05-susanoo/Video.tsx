@@ -2,8 +2,9 @@ import React from 'react';
 import {
   ACCENT, AbsoluteFill, Background, ChidoriSpark, Counter, CrescentMoon, Flash, Itachi, Kakashi, MANGA_SPOT, MangekyoEye, Meter, PainBody, Panel, Sfx, SfxText,
   SpeedLines, SplitMountain, Stage, StormCloud, SunSymbol, SusanooRibs, SusanooWarrior, Tag, Title, TotsukaBlade, WinStamp, YataMirror, defineVideo,
-  easeOutCubic, panelRect, useCue, useCurrentFrame, useRamp, useShake,
+  easeOutCubic, panelRect, useCue, useCurrentFrame, useRamp, useShake, type Timing,
 } from '../../src/kit';
+import { withPresenterAvatar } from '../../src/scenes/anime-explainer/avatar/withPresenterAvatar';
 import config from './config.json';
 import timing from './timing.json';
 
@@ -252,9 +253,9 @@ const Outro: React.FC = () => (
   </>
 );
 
-export default defineVideo({
+const baseVideo = defineVideo({
   config: config as Parameters<typeof defineVideo>[0]['config'],
-  timing,
+  timing: timing as Timing,
   scenes: [
     { line: 0, component: Hook },
     { line: 1, component: Siblings },
@@ -274,4 +275,18 @@ export default defineVideo({
     { word: 'price', line: 7 },
     { word: 'Chidori', line: 9, boost: 1.6 },
   ],
+});
+
+export default withPresenterAvatar(baseVideo, {
+  config,
+  timing: timing as Timing,
+  expressions: {
+    0: 'excited',
+    2: 'excited',
+    4: 'surprised',
+    6: 'excited',
+    7: 'surprised',
+    8: 'surprised',
+    9: 'excited',
+  },
 });

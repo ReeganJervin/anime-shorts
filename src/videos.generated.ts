@@ -30,17 +30,30 @@ import v26 from '../videos/naruto-p1-09-flying-thunder-god/Video';
 import v27 from '../videos/naruto-p1-10-eight-gates/Video';
 import v28 from '../videos/naruto-p2-11-rasenshuriken/Video';
 import v29 from '../videos/op-devil-fruits-all-types/Video';
-import v30 from '../videos/op-gura-gura/Video';
-import v31 from '../videos/op-hito-hito-nika/Video';
-import v32 from '../videos/op-luffy-gears/Video';
-import v33 from '../videos/op-mera-mera/Video';
-import v34 from '../videos/op-ope-ope/Video';
-import v35 from '../videos/op-power-system/Video';
-import v36 from '../videos/op-three-haki/Video';
-import v37 from '../videos/op-yami-yami/Video';
-import v38 from '../videos/pawn-01-wado-ichimonji/Video';
-import v39 from '../videos/repair-01-straw-hat/Video';
-import v40 from '../videos/sds-escanor/Video';
+import v30 from '../videos/op-goro-goro/Video';
+import v31 from '../videos/op-gura-gura/Video';
+import v32 from '../videos/op-hito-hito-nika/Video';
+import v33 from '../videos/op-luffy-gears/Video';
+import v34 from '../videos/op-magu-magu/Video';
+import v35 from '../videos/op-mera-mera/Video';
+import v36 from '../videos/op-ope-ope/Video';
+import v37 from '../videos/op-pika-pika/Video';
+import v38 from '../videos/op-power-system/Video';
+import v39 from '../videos/op-three-haki/Video';
+import v40 from '../videos/op-yami-yami/Video';
+import v41 from '../videos/pawn-01-sandai-kitetsu/Video';
+import v42 from '../videos/pawn-02-wado-ichimonji/Video';
+import v43 from '../videos/pawn-02-wado-ichimonji-25d/Video';
+import v44 from '../videos/pawn-03-usopp-kabuto/Video';
+import v45 from '../videos/pawn-03-usopp-kabuto-3d/Video';
+import v46 from '../videos/pawn-03-usopp-kabuto-don/Video';
+import v47 from '../videos/pawn-04-shusui/Video';
+import v48 from '../videos/repair-01-straw-hat/Video';
+import v49 from '../videos/repair-02-edward-watch/Video';
+import v50 from '../videos/repair-03-yuta-ring/Video';
+import v51 from '../videos/repair-04-wado-ichimonji/Video';
+import v52 from '../videos/sds-escanor/Video';
+import v53 from '../videos/world-in-devil-fruit/Video';
 
 export const VIDEOS: { slug: string; video: VideoDefinition }[] = [
   { slug: 'bc-00-world-of-magic', video: v0 },
@@ -73,15 +86,28 @@ export const VIDEOS: { slug: string; video: VideoDefinition }[] = [
   { slug: 'naruto-p1-10-eight-gates', video: v27 },
   { slug: 'naruto-p2-11-rasenshuriken', video: v28 },
   { slug: 'op-devil-fruits-all-types', video: v29 },
-  { slug: 'op-gura-gura', video: v30 },
-  { slug: 'op-hito-hito-nika', video: v31 },
-  { slug: 'op-luffy-gears', video: v32 },
-  { slug: 'op-mera-mera', video: v33 },
-  { slug: 'op-ope-ope', video: v34 },
-  { slug: 'op-power-system', video: v35 },
-  { slug: 'op-three-haki', video: v36 },
-  { slug: 'op-yami-yami', video: v37 },
-  { slug: 'pawn-01-wado-ichimonji', video: v38 },
-  { slug: 'repair-01-straw-hat', video: v39 },
-  { slug: 'sds-escanor', video: v40 },
+  { slug: 'op-goro-goro', video: v30 },
+  { slug: 'op-gura-gura', video: v31 },
+  { slug: 'op-hito-hito-nika', video: v32 },
+  { slug: 'op-luffy-gears', video: v33 },
+  { slug: 'op-magu-magu', video: v34 },
+  { slug: 'op-mera-mera', video: v35 },
+  { slug: 'op-ope-ope', video: v36 },
+  { slug: 'op-pika-pika', video: v37 },
+  { slug: 'op-power-system', video: v38 },
+  { slug: 'op-three-haki', video: v39 },
+  { slug: 'op-yami-yami', video: v40 },
+  { slug: 'pawn-01-sandai-kitetsu', video: v41 },
+  { slug: 'pawn-02-wado-ichimonji', video: v42 },
+  { slug: 'pawn-02-wado-ichimonji-25d', video: v43 },
+  { slug: 'pawn-03-usopp-kabuto', video: v44 },
+  { slug: 'pawn-03-usopp-kabuto-3d', video: v45 },
+  { slug: 'pawn-03-usopp-kabuto-don', video: v46 },
+  { slug: 'pawn-04-shusui', video: v47 },
+  { slug: 'repair-01-straw-hat', video: v48 },
+  { slug: 'repair-02-edward-watch', video: v49 },
+  { slug: 'repair-03-yuta-ring', video: v50 },
+  { slug: 'repair-04-wado-ichimonji', video: v51 },
+  { slug: 'sds-escanor', video: v52 },
+  { slug: 'world-in-devil-fruit', video: v53 },
 ];

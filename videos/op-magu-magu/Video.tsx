@@ -31,7 +31,9 @@ import {
   useCurrentFrame,
   useRamp,
   useShake,
+  type Timing,
 } from '../../src/kit';
+import { withPresenterAvatar } from '../../src/scenes/anime-explainer/avatar/withPresenterAvatar';
 import config from './config.json';
 import timing from './timing.json';
 
@@ -397,9 +399,9 @@ const Outro: React.FC = () => (
   </>
 );
 
-export default defineVideo({
+const baseVideo = defineVideo({
   config: config as Parameters<typeof defineVideo>[0]['config'],
-  timing,
+  timing: timing as Timing,
   scenes: [
     { line: 0, component: MagmaRevealHook },
     { line: 1, component: FruitIntro },
@@ -427,4 +429,18 @@ export default defineVideo({
     { word: 'Haki', line: 9, boost: 1.45 },
     { word: 'extreme', line: 10, boost: 1.65 },
   ],
+});
+
+export default withPresenterAvatar(baseVideo, {
+  config,
+  timing: timing as Timing,
+  expressions: {
+    0: 'excited',
+    4: 'surprised',
+    5: 'excited',
+    6: 'excited',
+    7: 'excited',
+    9: 'surprised',
+    10: 'excited',
+  },
 });

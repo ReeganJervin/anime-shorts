@@ -1,0 +1,117 @@
+# ============================================================
+#  One Piece: Anime Pawn Shop #3, Usopp's Kabuto   (~65 s, vertical, anime style, dialogue)
+#  Jack brings Usopp's Kabuto into the pawn shop. He wants 100 million Berries; the owner lowballs him
+#  until Jack tells the story of Enies Lobby and Sogeking. They bargain down to 75 million.
+#  Drawn in code (src/scenes/pawn-anime). Workflow: check-story.bat / preview.bat / make-video.bat
+# ============================================================
+
+title: The Slingshot of God Usopp
+anime: One Piece
+scenes: pawn-03-usopp-kabuto
+style: anime
+character art: don
+voice: eleven jeff
+voice feel: calm
+music: Repair Shop Bed
+cover: "Kabuto" in line 4
+cover text: "WHAT'S *GOD USOPP'S* SLINGSHOT WORTH?"
+
+episode: 3
+item title: KABUTO
+item subtitle: THE SLINGSHOT OF GOD USOPP
+currency: ฿
+item: kabuto | pole=#264d36 | fork=#1d3b29 | band=#e6b83a | accent=#d6ad55
+tagline: EVERY LEGEND | HAS A PRICE
+question: WHICH LEGEND WALKS IN NEXT?
+
+flashback:
+8 = oath
+9 = relic
+
+prices:
+ask = 100000000 | JACK ASKS | hundred @1
+lowball = 20 | OWNER OFFERS | twenty @3
+counter = 50000000 | OWNER OFFERS | fifty @12
+final_offer = 80000000 | JACK ASKS | eighty @13
+last_offer = 60000000 | FINAL OFFER | sixty @14
+deal = 75000000 | SOLD | seventy-five @16
+
+shots:
+descend = L0
+slam = A0+0.15
+ownerLow = L1
+jackCounter = L3
+ownerLook = L4
+jackOts = L5
+ownerEye = L6
+flashback = L7
+ownerReflect = L9
+jackAsk = L10
+twoShot = L11
+jackCounter = L12
+ownerThink = L13
+jackAsk = L14
+ownerOffer = L15
+caseLock = A15+0.2
+jackDoor = L16
+ownerLook = L17
+jackLeave = A17+0.1
+final = A17+2.5
+
+cast:
+Owner = eleven rusty, emotional, tempo 1.15
+Jack = eleven jett, emotional, tempo 1.15
+
+script:
+[Jack] Hey, old man! I need *one hundred* million Berries. Take this!
+[pause 0.8]
+[Owner] One hundred million? For this tiny slingshot? Who would pay one hundred million for this?
+[Owner] I can give you just *twenty.* Take it or leave it.
+[Jack] Hey, old man! Look closer. That's not an ordinary slingshot. This is *Kabuto!*
+[Owner] Kabuto? What's so special about it?
+[Jack] It belonged to *Usopp!* The legendary Sogeking... and the great God Usopp himself!
+[Owner] Ho? That little slingshot belongs to a legendary warrior?
+[pause 0.6]
+[Jack] During the battle at Enies Lobby, Usopp used *Kabuto* to support his crew from a distance.
+[Jack] Even when he was scared, he never abandoned his friends. As *Sogeking,* he helped the Straw Hats fight against the World Government and rescue Robin.
+[pause 0.8]
+[Owner] Ho! So this little slingshot has such a legendary history!
+[Jack] Exactly! Now give me my *one hundred* million Berries!
+[Owner] One hundred million? No way! I'll give you *fifty!*
+[Jack] Come on, old man! At least *eighty* million!
+[Owner] *Sixty* million! That's my final offer!
+[Jack] *Seventy-five* million. Deal?
+[pause 0.7]
+[Owner] Fine! *Seventy-five* million Berries. You've got a deal!
+[pause 1.0]
+[Jack] Pleasure doing business with you, old man!
+[Owner] God Usopp, huh? I better take good care of this thing!
+[pause 0.8]
+
+youtube title: The Slingshot of God Usopp ⚔️ Anime Pawn Shop #3 | One Piece #shorts
+
+youtube description:
+Jack walks into the Anime Pawn Shop with Usopp's Kabuto—the slingshot Sogeking used at Enies Lobby to help save Robin. He wants one hundred million Berries, and the bargaining begins.
+
+Every legend has a price. Which item should Jack bring next? Tell us in the comments!
+
+Follow {handle} for more from the Anime Pawn Shop.
+
+#OnePiece #Usopp #Sogeking #AnimePawnShop #OnePieceShorts #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, usopp, sogeking, god usopp, kabuto, enies lobby, anime pawn shop, one piece shorts, anime shorts
+
+instagram caption:
+What's God Usopp's slingshot worth? 🎯
+
+Jack brings Kabuto into the Anime Pawn Shop. Asking price: one hundred million Berries.
+
+"God Usopp, huh? I better take good care of this thing!"
+
+Every legend has a price. Which item should Jack bring next? 👇
+
+Follow {handle} for more.
+
+instagram hashtags: #onepiece #usopp #sogeking #animepawnshop #animereels

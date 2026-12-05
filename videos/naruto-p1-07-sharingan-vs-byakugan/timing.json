@@ -1,6 +1,6 @@
 {
- "duration": 55.362,
- "voiceKey": "1d8b7ec1",
+ "duration": 55.978,
+ "voiceKey": "549dbe42",
  "lines": [
   "The Sharingan and the Byakugan are both legendary eyes, but they see the world very differently.",
   "The Byakugan belongs to the Hyuga clan. When it activates, veins bulge around the eyes.",
@@ -11,7 +11,7 @@
   "The Sharingan can see chakra too, but its real strength is reading movement and copying many jutsu.",
   "So which eye sees more? The Byakugan sees further and wider.",
   "But the Sharingan reads what's coming, predicting moves before they land.",
-  "Next: Shadow Clones, and why Naruto learns faster with them."
+  "Next: Shadow Clones, and why Naruto Uzumaki learns faster with them."
  ],
  "words": [
   {
@@ -879,70 +879,77 @@
    "text": "Next:",
    "line": 9,
    "start": 51.262,
-   "end": 51.736,
+   "end": 51.752,
    "key": false
   },
   {
    "text": "Shadow",
    "line": 9,
-   "start": 51.736,
-   "end": 52.158,
+   "start": 51.752,
+   "end": 52.187,
    "key": true
   },
   {
    "text": "Clones,",
    "line": 9,
-   "start": 52.158,
-   "end": 52.738,
+   "start": 52.187,
+   "end": 52.785,
    "key": false
   },
   {
    "text": "and",
    "line": 9,
-   "start": 52.738,
-   "end": 53.001,
+   "start": 52.785,
+   "end": 53.058,
    "key": false
   },
   {
    "text": "why",
    "line": 9,
-   "start": 53.001,
-   "end": 53.265,
+   "start": 53.058,
+   "end": 53.33,
    "key": false
   },
   {
    "text": "Naruto",
    "line": 9,
-   "start": 53.265,
-   "end": 53.686,
+   "start": 53.33,
+   "end": 53.765,
+   "key": false
+  },
+  {
+   "text": "Uzumaki",
+   "line": 9,
+   "start": 53.765,
+   "end": 54.255,
    "key": false
   },
   {
    "text": "learns",
    "line": 9,
-   "start": 53.686,
-   "end": 54.108,
+   "start": 54.255,
+   "end": 54.69,
    "key": false
   },
   {
    "text": "faster",
    "line": 9,
-   "start": 54.108,
-   "end": 54.53,
+   "start": 54.69,
+   "end": 55.125,
    "key": false
   },
   {
    "text": "with",
    "line": 9,
-   "start": 54.53,
-   "end": 54.846,
+   "start": 55.125,
+   "end": 55.452,
    "key": false
   },
   {
    "text": "them.",
    "line": 9,
-   "start": 54.846,
-   "end": 55.162,
+   "start": 55.452,
+   "end": 55.778,
    "key": false
   }
  ]

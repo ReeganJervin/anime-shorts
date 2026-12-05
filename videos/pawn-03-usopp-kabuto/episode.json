@@ -1,0 +1,154 @@
+{
+  "video": "pawn-03-usopp-kabuto",
+  "episode": 3,
+  "itemTitle": "KABUTO",
+  "itemSubtitle": "THE SLINGSHOT OF GOD USOPP",
+  "currency": "฿",
+  "item": {
+    "kind": "kabuto",
+    "pole": "#264d36",
+    "fork": "#1d3b29",
+    "band": "#e6b83a",
+    "accent": "#d6ad55"
+  },
+  "flashback": [
+    {
+      "lines": [
+        7
+      ],
+      "panel": "oath"
+    },
+    {
+      "lines": [
+        8
+      ],
+      "panel": "relic"
+    }
+  ],
+  "prices": {
+    "ask": {
+      "amount": 100000000,
+      "who": "JACK ASKS",
+      "word": "hundred",
+      "line": 0
+    },
+    "lowball": {
+      "amount": 20,
+      "who": "OWNER OFFERS",
+      "word": "twenty",
+      "line": 2
+    },
+    "counter": {
+      "amount": 50000000,
+      "who": "OWNER OFFERS",
+      "word": "fifty",
+      "line": 11
+    },
+    "final_offer": {
+      "amount": 80000000,
+      "who": "JACK ASKS",
+      "word": "eighty",
+      "line": 12
+    },
+    "last_offer": {
+      "amount": 60000000,
+      "who": "FINAL OFFER",
+      "word": "sixty",
+      "line": 13
+    },
+    "deal": {
+      "amount": 75000000,
+      "who": "SOLD",
+      "word": "seventy-five",
+      "line": 15
+    }
+  },
+  "tagline": [
+    "EVERY LEGEND",
+    "HAS A PRICE"
+  ],
+  "question": "WHICH LEGEND WALKS IN NEXT?",
+  "shots": [
+    [
+      "descend",
+      "L0"
+    ],
+    [
+      "slam",
+      "A0+0.15"
+    ],
+    [
+      "ownerLow",
+      "L1"
+    ],
+    [
+      "jackCounter",
+      "L3"
+    ],
+    [
+      "ownerLook",
+      "L4"
+    ],
+    [
+      "jackOts",
+      "L5"
+    ],
+    [
+      "ownerEye",
+      "L6"
+    ],
+    [
+      "flashback",
+      "L7"
+    ],
+    [
+      "ownerReflect",
+      "L9"
+    ],
+    [
+      "jackAsk",
+      "L10"
+    ],
+    [
+      "twoShot",
+      "L11"
+    ],
+    [
+      "jackCounter",
+      "L12"
+    ],
+    [
+      "ownerThink",
+      "L13"
+    ],
+    [
+      "jackAsk",
+      "L14"
+    ],
+    [
+      "ownerOffer",
+      "L15"
+    ],
+    [
+      "caseLock",
+      "A15+0.2"
+    ],
+    [
+      "jackDoor",
+      "L16"
+    ],
+    [
+      "ownerLook",
+      "L17"
+    ],
+    [
+      "jackLeave",
+      "A17+0.1"
+    ],
+    [
+      "final",
+      "A17+2.5"
+    ]
+  ],
+  "characterArt": "don"
+}

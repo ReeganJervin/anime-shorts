@@ -1,0 +1,484 @@
+{
+ "duration": 28.128,
+ "voiceKey": "cb61caab",
+ "lines": [
+  "One Devil Fruit hides a kingdom inside its swirl.",
+  "Every bite steals the sea — yet unlocks a god.",
+  "Inside this vortex spin ancient gears of destiny.",
+  "Above the ocean floats Skypiea — a city in clouds.",
+  "Its Golden Bell stood silent for four hundred years.",
+  "Until Monkey D. Luffy rang it, waking the Sun God.",
+  "Now it rests inside one tiny jar... waiting for a bite."
+ ],
+ "words": [
+  {
+   "text": "One",
+   "line": 0,
+   "start": 0,
+   "end": 0.282,
+   "key": false
+  },
+  {
+   "text": "Devil",
+   "line": 0,
+   "start": 0.282,
+   "end": 0.678,
+   "key": false
+  },
+  {
+   "text": "Fruit",
+   "line": 0,
+   "start": 0.678,
+   "end": 1.073,
+   "key": false
+  },
+  {
+   "text": "hides",
+   "line": 0,
+   "start": 1.073,
+   "end": 1.468,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 1.468,
+   "end": 1.637,
+   "key": false
+  },
+  {
+   "text": "kingdom",
+   "line": 0,
+   "start": 1.637,
+   "end": 2.146,
+   "key": true
+  },
+  {
+   "text": "inside",
+   "line": 0,
+   "start": 2.146,
+   "end": 2.597,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 0,
+   "start": 2.597,
+   "end": 2.88,
+   "key": false
+  },
+  {
+   "text": "swirl.",
+   "line": 0,
+   "start": 2.88,
+   "end": 3.275,
+   "key": true
+  },
+  {
+   "text": "Every",
+   "line": 1,
+   "start": 3.825,
+   "end": 4.202,
+   "key": false
+  },
+  {
+   "text": "bite",
+   "line": 1,
+   "start": 4.202,
+   "end": 4.526,
+   "key": false
+  },
+  {
+   "text": "steals",
+   "line": 1,
+   "start": 4.526,
+   "end": 4.957,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 4.957,
+   "end": 5.227,
+   "key": false
+  },
+  {
+   "text": "sea",
+   "line": 1,
+   "start": 5.227,
+   "end": 5.496,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 1,
+   "start": 5.496,
+   "end": 5.604,
+   "key": false
+  },
+  {
+   "text": "yet",
+   "line": 1,
+   "start": 5.604,
+   "end": 5.874,
+   "key": false
+  },
+  {
+   "text": "unlocks",
+   "line": 1,
+   "start": 5.874,
+   "end": 6.359,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 6.359,
+   "end": 6.52,
+   "key": false
+  },
+  {
+   "text": "god.",
+   "line": 1,
+   "start": 6.52,
+   "end": 6.79,
+   "key": true
+  },
+  {
+   "text": "Inside",
+   "line": 2,
+   "start": 7.34,
+   "end": 7.827,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 2,
+   "start": 7.827,
+   "end": 8.192,
+   "key": false
+  },
+  {
+   "text": "vortex",
+   "line": 2,
+   "start": 8.192,
+   "end": 8.679,
+   "key": false
+  },
+  {
+   "text": "spin",
+   "line": 2,
+   "start": 8.679,
+   "end": 9.044,
+   "key": false
+  },
+  {
+   "text": "ancient",
+   "line": 2,
+   "start": 9.044,
+   "end": 9.592,
+   "key": false
+  },
+  {
+   "text": "gears",
+   "line": 2,
+   "start": 9.592,
+   "end": 10.018,
+   "key": true
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 10.018,
+   "end": 10.261,
+   "key": false
+  },
+  {
+   "text": "destiny.",
+   "line": 2,
+   "start": 10.261,
+   "end": 10.809,
+   "key": true
+  },
+  {
+   "text": "Above",
+   "line": 3,
+   "start": 11.359,
+   "end": 11.774,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 11.774,
+   "end": 12.07,
+   "key": false
+  },
+  {
+   "text": "ocean",
+   "line": 3,
+   "start": 12.07,
+   "end": 12.485,
+   "key": false
+  },
+  {
+   "text": "floats",
+   "line": 3,
+   "start": 12.485,
+   "end": 12.959,
+   "key": false
+  },
+  {
+   "text": "Skypiea",
+   "line": 3,
+   "start": 12.959,
+   "end": 13.492,
+   "key": true
+  },
+  {
+   "text": "—",
+   "line": 3,
+   "start": 13.492,
+   "end": 13.611,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 3,
+   "start": 13.611,
+   "end": 13.788,
+   "key": false
+  },
+  {
+   "text": "city",
+   "line": 3,
+   "start": 13.788,
+   "end": 14.144,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 3,
+   "start": 14.144,
+   "end": 14.381,
+   "key": false
+  },
+  {
+   "text": "clouds.",
+   "line": 3,
+   "start": 14.381,
+   "end": 14.855,
+   "key": true
+  },
+  {
+   "text": "Its",
+   "line": 4,
+   "start": 15.405,
+   "end": 15.667,
+   "key": false
+  },
+  {
+   "text": "Golden",
+   "line": 4,
+   "start": 15.667,
+   "end": 16.087,
+   "key": true
+  },
+  {
+   "text": "Bell",
+   "line": 4,
+   "start": 16.087,
+   "end": 16.402,
+   "key": true
+  },
+  {
+   "text": "stood",
+   "line": 4,
+   "start": 16.402,
+   "end": 16.769,
+   "key": false
+  },
+  {
+   "text": "silent",
+   "line": 4,
+   "start": 16.769,
+   "end": 17.189,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 4,
+   "start": 17.189,
+   "end": 17.451,
+   "key": false
+  },
+  {
+   "text": "four",
+   "line": 4,
+   "start": 17.451,
+   "end": 17.766,
+   "key": false
+  },
+  {
+   "text": "hundred",
+   "line": 4,
+   "start": 17.766,
+   "end": 18.238,
+   "key": false
+  },
+  {
+   "text": "years.",
+   "line": 4,
+   "start": 18.238,
+   "end": 18.605,
+   "key": true
+  },
+  {
+   "text": "Until",
+   "line": 5,
+   "start": 19.155,
+   "end": 19.678,
+   "key": false
+  },
+  {
+   "text": "Monkey",
+   "line": 5,
+   "start": 19.678,
+   "end": 20.277,
+   "key": false
+  },
+  {
+   "text": "D.",
+   "line": 5,
+   "start": 20.277,
+   "end": 20.501,
+   "key": false
+  },
+  {
+   "text": "Luffy",
+   "line": 5,
+   "start": 20.801,
+   "end": 21.189,
+   "key": false
+  },
+  {
+   "text": "rang",
+   "line": 5,
+   "start": 21.189,
+   "end": 21.521,
+   "key": false
+  },
+  {
+   "text": "it,",
+   "line": 5,
+   "start": 21.521,
+   "end": 21.909,
+   "key": false
+  },
+  {
+   "text": "waking",
+   "line": 5,
+   "start": 21.909,
+   "end": 22.353,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 22.353,
+   "end": 22.63,
+   "key": false
+  },
+  {
+   "text": "Sun",
+   "line": 5,
+   "start": 22.63,
+   "end": 22.907,
+   "key": true
+  },
+  {
+   "text": "God.",
+   "line": 5,
+   "start": 22.907,
+   "end": 23.184,
+   "key": true
+  },
+  {
+   "text": "Now",
+   "line": 6,
+   "start": 23.734,
+   "end": 24.06,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 6,
+   "start": 24.06,
+   "end": 24.32,
+   "key": false
+  },
+  {
+   "text": "rests",
+   "line": 6,
+   "start": 24.32,
+   "end": 24.776,
+   "key": false
+  },
+  {
+   "text": "inside",
+   "line": 6,
+   "start": 24.776,
+   "end": 25.298,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 6,
+   "start": 25.298,
+   "end": 25.623,
+   "key": false
+  },
+  {
+   "text": "tiny",
+   "line": 6,
+   "start": 25.623,
+   "end": 26.014,
+   "key": false
+  },
+  {
+   "text": "jar...",
+   "line": 6,
+   "start": 26.014,
+   "end": 26.34,
+   "key": true
+  },
+  {
+   "text": "waiting",
+   "line": 6,
+   "start": 26.64,
+   "end": 27.144,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 6,
+   "start": 27.144,
+   "end": 27.424,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 27.424,
+   "end": 27.592,
+   "key": false
+  },
+  {
+   "text": "bite.",
+   "line": 6,
+   "start": 27.592,
+   "end": 27.928,
+   "key": true
+  }
+ ]
+}

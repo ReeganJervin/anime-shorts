@@ -1,0 +1,55 @@
+# ============================================================
+#  Fullmetal Alchemist: Midnight Repair Shop #2, Edward's Pocket Watch (~38s, 3D Code-Only)
+#  Sentimental story built 100% in Three.js + Remotion (no Blender, no AI images).
+# ============================================================
+
+title: The Watch That Refused to Tick
+anime: Fullmetal Alchemist
+scenes: repair-02-edward-watch
+style: anime
+voice: eleven hans
+voice feel: emotional
+voice model: v4
+music: Repair Shop Bed
+cover: "October" in line 6
+cover text: "THE WATCH THAT *REFUSED* TO TICK"
+
+# One line = one caption line. *word* = keyword (bold, highlights while spoken).
+script:
+Someone dropped off a *silver watch* in the rain, *welded shut* with alchemy.
+No key could open it... until I *cracked* the transmutation seal.
+Inside, the golden gears were *dead* and frozen in soot.
+So I oiled every jewel pivot, aligned the tiny springs, and brought time *back to life.*
+[pause 0.5]
+Then I wiped the ash from the silver lid... and my hands *stopped.*
+Carved into the steel by hand was *"Don't forget October third, nineteen eleven."*
+The night *two brothers* burned down their own *home,* leaving nowhere left to turn back to.
+[pause 0.5]
+I pressed my thumb against the balance wheel, and *stopped* the watch on purpose.
+[pause 0.4]
+Some clocks keep time. This one keeps a *promise.*
+*Subscribe,* and tell me which broken anime treasure lands on my bench *next.*
+
+youtube title: The Watch That Refused to Tick ⌚ Midnight Repair Shop #2 | Fullmetal Alchemist #shorts
+
+youtube description:
+A sealed silver pocket watch is left at the Midnight Artifact Repair Shop in the pouring rain. Inside the lid lies one unforgettable engraving: "Don't forget 3.Oct.11."
+
+Subscribe and tell us in the comments which sentimental anime treasure should come into the shop next!
+
+Follow {handle} for more stories from the Midnight Artifact Repair Shop.
+
+#FullmetalAlchemist #FMAB #EdwardElric #AnimeRepairShop #AnimeShorts
+
+{music credit}
+
+youtube tags: fullmetal alchemist, fmab, edward elric, 3 oct 11, don't forget 3 oct 11, edward pocket watch, anime repair shop, alphonse elric, fullmetal alchemist brotherhood, anime shorts
+
+instagram caption:
+Some clocks aren't meant to keep time. This one keeps a promise. ⌚🌧️
+
+Follow & comment which broken anime treasure lands on the bench next! 👇
+
+Follow {handle} for more from the Midnight Artifact Repair Shop.
+
+instagram hashtags: #fullmetalalchemist #fmab #edwardelric #animerepairshop #animereels

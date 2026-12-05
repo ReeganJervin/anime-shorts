@@ -1,0 +1,54 @@
+# ============================================================
+#  One Piece: Anime Repair Shop #4, Zoro's Wado Ichimonji (~48s, 3D Code-Only)
+#  Bright sunlit dojo workshop + curved katana + wet whetstone sharpening + bite-mark grip reveal.
+# ============================================================
+
+title: The Scars He Refused to Erase
+anime: One Piece
+scenes: repair-04-wado-ichimonji
+style: anime
+voice: eleven hans
+voice feel: emotional
+voice model: v4
+music: Repair Shop Bed
+cover: "hamon" in line 5
+cover text: "THE SCARS HE *REFUSED* TO ERASE"
+
+# One line = one caption line. *word* = keyword (bold, highlights while spoken).
+script:
+A wandering swordsman laid a *plain white katana* on my bench... scarred from a hundred battles.
+Other blades carry *curses,* yet this simple white steel refused to break... even against the *world's strongest.*
+It belonged to a girl named *Kuina,* who beat him two thousand and one times before one quiet night took her away.
+So I poured cool water across my whetstone, and honed every battle nick from her blade.
+As the edge caught the sun, a pure silver *hamon* wave shimmered straight down the steel.
+Then I lifted fresh white silk to wrap the worn handle... and my hands *stopped.*
+Pressed deep into the frayed cord were unmistakable *teeth marks.*
+[pause 0.5]
+He grips this sword between his jaws so she still fights beside him to become the *greatest.*
+[pause 0.4]
+I set the new silk aside, and slid the gleaming blade gently home. Some scars are *promises* you never erase.
+*Subscribe,* and tell me which broken anime treasure lands on my bench *next.*
+
+youtube title: The Scars He Refused to Erase ⚔️ Anime Repair Shop #4 | One Piece #shorts
+
+youtube description:
+Roronoa Zoro's plain white katana — Wado Ichimonji — arrives at the Anime Repair Shop covered in battle scars. Polishing the steel is easy... until the craftsman sees the worn teeth marks along the hilt.
+
+Subscribe and tell us in the comments which sentimental anime treasure should come into the shop next!
+
+Follow {handle} for more stories from the Anime Repair Shop.
+
+#OnePiece #Zoro #WadoIchimonji #Kuina #AnimeRepairShop #AnimeShorts
+
+{music credit}
+
+youtube tags: one piece, zoro, roronoa zoro, wado ichimonji, kuina, zoro sword, anime repair shop, one piece shorts, zoro wado ichimonji, anime shorts
+
+instagram caption:
+Some scars are promises you never erase. ⚔️☀️
+
+Subscribe & comment which broken anime treasure lands on the bench next! 👇
+
+Follow {handle} for more from the Anime Repair Shop.
+
+instagram hashtags: #onepiece #zoro #wadoichimonji #animerepairshop #animereels

@@ -23,7 +23,8 @@ const t0 = Date.now();
 const log = (s) => console.log(s);
 
 log(`\n${F.title ?? slug}   (${rel})`);
-if (!fs.existsSync(path.join(dir, 'Video.tsx'))) fail(`No scenes for "${slug}" yet (videos\\${slug}\\Video.tsx). Claude builds these in step 2.`);
+const hasStoryboard = fs.existsSync(path.join(dir, 'storyboard.json'));
+if (!hasStoryboard && !fs.existsSync(path.join(dir, 'Video.tsx'))) fail(`No scenes for "${slug}" yet (videos\\${slug}\\Video.tsx or storyboard.json).`);
 
 // ---- settings: story fields override videos/<slug>/config.json -------------------
 const cfgPath = path.join(dir, 'config.json');
@@ -150,6 +151,124 @@ const sceneLines = [...tsx.matchAll(/\{\s*line:\s*(\d+)\s*,\s*component/g)].map(
 if (sceneLines.length && script.length && Math.max(...sceneLines) >= script.length) problems.push(`there are scenes up to line ${Math.max(...sceneLines) + 1}, but the script has ${script.length} lines.`);
 if ((config.voice?.provider ?? 'kokoro') !== 'kokoro') for (const l of script) if (/\d/.test(l.spoken)) warnings.push(`Write numbers as words so voice and captions match: "${l.spoken}"`);
 
+// ---- pawn-anime episode: story fields override videos/<slug>/episode.json ----------
+const epPath = path.join(dir, 'episode.json');
+const hasPawnFields = ['episode', 'item title', 'item', 'flashback', 'prices'].some((k) => F[k] !== undefined);
+let episode = fs.existsSync(epPath) ? readJson(epPath) : null;
+let pawnCues = 0;
+if (episode || hasPawnFields) {
+  episode = episode ?? { video: slug };
+  if (F.episode) {
+    const n = parseInt(F.episode, 10);
+    if (!Number.isFinite(n) || n < 1) problems.push(`episode: "${F.episode}". Use a positive integer.`);
+    else episode.episode = n;
+  }
+  if (F['item title'] !== undefined) episode.itemTitle = F['item title'].trim();
+  if (F['item subtitle'] !== undefined) episode.itemSubtitle = F['item subtitle'].trim();
+  if (F.currency !== undefined) episode.currency = F.currency.trim();
+  if (F['threat word'] !== undefined) episode.threatWord = F['threat word'].trim();
+  if (F.tagline !== undefined) {
+    const parts = F.tagline.split('|').map((x) => x.trim()).filter(Boolean);
+    if (parts.length !== 2) problems.push(`tagline: "${F.tagline}". Use two parts separated by |, e.g. EVERY LEGEND | HAS A PRICE`);
+    else episode.tagline = parts;
+  }
+  if (F.question !== undefined) episode.question = F.question.trim();
+  // cursed: yes  = a cursed item: the lights flicker when it's unwrapped, and it glows red in its case
+  if (F.cursed !== undefined) {
+    if (/^(yes|true|on)$/i.test(F.cursed.trim())) episode.cursed = true;
+    else delete episode.cursed;
+  }
+  // polish: coin | goblet  = what the owner is polishing when we first see him
+  if (F.polish !== undefined) {
+    const v = F.polish.trim().toLowerCase();
+    if (!['coin', 'goblet'].includes(v)) problems.push(`polish: "${F.polish}". Use coin or goblet.`);
+    else episode.polish = v;
+  }
+  // character art: code (default SVG) | sheet (Flow PNG sprite sheet) | don (don-film PyCairo) | 25d-56 (56-cut cohesive 2.5D)
+  if (F['character art'] !== undefined) {
+    const v = F['character art'].trim().toLowerCase();
+    if (!['code', 'sheet', 'don', '25d-56'].includes(v)) problems.push(`character art: "${F['character art']}". Use code, sheet, don, or 25d-56.`);
+    else if (v !== 'code') episode.characterArt = v;
+    else delete episode.characterArt;
+  } else {
+    delete episode.characterArt;
+  }
+  if (F.item !== undefined) {
+    const parts = F.item.split('|').map((x) => x.trim()).filter(Boolean);
+    const head = parts[0] ?? '';
+    const kv = {};
+    for (const p of parts.slice(1)) {
+      const eq = p.indexOf('=');
+      if (eq < 0) problems.push(`item: "${p}". Use key=value pairs after |.`)
+      else kv[p.slice(0, eq).trim()] = p.slice(eq + 1).trim();
+    }
+    if (head.toLowerCase() === 'katana') {
+      episode.item = { kind: 'katana', ...kv };
+    } else if (head.toLowerCase() === 'kabuto') {
+      episode.item = { kind: 'kabuto', ...kv };
+    } else if (head) {
+      const aspect = kv.aspect ? parseFloat(kv.aspect) : 1.4;
+      episode.item = { kind: 'image', src: head, ...(Number.isFinite(aspect) ? { aspect } : {}) };
+    } else problems.push(`item: "${F.item}". Specify "katana | ..." or "<image path> | aspect=1.4".`);
+  }
+  if (F.flashback !== undefined) {
+    const fb = [];
+    for (const l of F.flashback.split('\n').map((x) => x.trim()).filter((x) => x && !isComment(x))) {
+      const m = l.match(/^([\d,\s]+)=\s*(forge|duel|oath|relic|test|stance)(?:\s*\((\d+)\))?$/i);
+      if (!m) { problems.push(`flashback: "${l}". Use e.g. "7, 8 = duel (2001)" or "9 = test" (panels: forge, duel, oath, relic, test, stance).`); continue; }
+      const lines = m[1].split(',').map((n) => parseInt(n.trim(), 10) - 1).filter((n) => Number.isFinite(n) && n >= 0);
+      fb.push({ lines, panel: m[2].toLowerCase(), ...(m[3] ? { count: parseInt(m[3], 10) } : {}) });
+    }
+    episode.flashback = fb;
+  }
+  if (F.prices !== undefined) {
+    const prices = {};
+    for (const l of F.prices.split('\n').map((x) => x.trim()).filter((x) => x && !isComment(x))) {
+      // any key works (ask, lowball, counter, counter2 ... deal): the tags show in the order they're spoken; "deal" gets the SOLD stamp
+      const m = l.match(/^([a-z][a-z0-9_]*)\s*=\s*([^|]+)\|([^|]+)\|(.+)$/i);
+      if (!m) { problems.push(`prices: "${l}". Use "key = amount | WHO | word" (optional "@line").`); continue; }
+      const amt = Number(m[2].replace(/[,_\s]/g, ''));
+      if (!Number.isFinite(amt)) { problems.push(`prices: "${l}". Invalid amount "${m[2].trim()}".`); continue; }
+      const rawWord = m[4].trim();
+      const lm = rawWord.match(/^(.+?)\s*@(\d+)$/);
+      const word = lm ? lm[1].trim() : rawWord;
+      const line = lm ? parseInt(lm[2], 10) - 1 : undefined;
+      prices[m[1].toLowerCase()] = { amount: amt, who: m[3].trim(), word, ...(line !== undefined ? { line } : {}) };
+    }
+    episode.prices = prices;
+  }
+  if (F.shots !== undefined) {
+    const shots = [];
+    for (const l of F.shots.split('\n').map((x) => x.trim()).filter((x) => x && !isComment(x))) {
+      const m = l.match(/^([A-Za-z0-9_]+)\s*=\s*([LA]\d+(?:[+-][0-9.]+)?)$/);
+      if (!m) { problems.push(`shots: "${l}". Use "shotKind = L0" or "shotKind = A2+0.2".`); continue; }
+      shots.push([m[1], m[2]]);
+    }
+    episode.shots = shots;
+  }
+  // validate pawn cues against the script
+  if (episode.threatWord && script.length && (!episode.shots || episode.shots.some((s) => s[0] === 'ownerWarn'))) {
+    const warnAnchor = episode.shots?.find((s) => s[0] === 'ownerWarn')?.[1]?.match(/^L(\d+)/);
+    const warnLine = warnAnchor ? parseInt(warnAnchor[1], 10) : 9;
+    pawnCues++;
+    if (!script[warnLine]) problems.push(`threat word "${episode.threatWord}" needs script line ${warnLine + 1}, but the script only has ${script.length} lines.`);
+    else if (!script[warnLine].words.some((x) => clean(x.text) === clean(episode.threatWord))) problems.push(`threat word "${episode.threatWord}" is not in script line ${warnLine + 1}: "${script[warnLine].spoken}"`);
+  }
+  const PRICE_LINE = { ask: 10, lowball: 11, counter: 12, final_offer: 13, last_offer: 16, deal: 17 };
+  if (episode.prices && script.length) {
+    for (const [k, p] of Object.entries(episode.prices)) {
+      const li = p.line ?? PRICE_LINE[k];
+      if (li === undefined) { problems.push(`price "${k}" needs its script line: add @N after the word (e.g. "Thirty @16").`); continue; }
+      pawnCues++;
+      if (!script[li]) problems.push(`price "${k}" needs script line ${li + 1}, but the script only has ${script.length} lines.`);
+      else if (!script[li].words.some((x) => clean(x.text) === clean(p.word))) problems.push(`price "${k}" word "${p.word}" is not in script line ${li + 1}: "${script[li].spoken}"`);
+    }
+  }
+  if (episode.item?.kind === 'image' && episode.item.src && !episode.item.src.includes('my-item.png')) {
+    if (!fs.existsSync(path.join(ROOT, 'public', episode.item.src))) warnings.push(`item image public/${episode.item.src} does not exist yet.`);
+  }
+}
+
 // chapters (long videos): YouTube shows chapters when there are at least 3, each at least 10 seconds long
 const chapters = F.script ? parseChapters(F.script) : [];
 if (chapters.length) {
@@ -170,26 +289,34 @@ if (F.cover) {
 
 if (problems.length) fail(`Fix ${rel} first:\n  - ${problems.join('\n  - ')}${warnings.length ? `\n\n⚠ ${warnings.join('\n⚠ ')}` : ''}`);
 const timingPath = path.join(dir, 'timing.json');
+const wavPath = path.join(publicDir(slug), 'voice.wav');
 const key = voiceKey(F.script, config.voice, speakers.length ? config.cast : null);
-const haveVoice = fs.existsSync(path.join(publicDir(slug), 'voice.wav')) && fs.existsSync(timingPath) && readJson(timingPath).voiceKey === key;
+const existingTiming = fs.existsSync(timingPath) ? readJson(timingPath) : null;
+const wavMatchesTiming = fs.existsSync(wavPath) && existingTiming && Math.abs(audioDuration(wavPath) - (existingTiming.duration ?? 0)) < 0.25;
+const haveVoice = wavMatchesTiming && existingTiming.voiceKey === key;
 
 if (checkOnly) {
-  log(`✔ Story looks good: ${script.length} script lines, ${cues.length} scene cues checked.`);
+  log(`✔ Story looks good: ${script.length} script lines, ${cues.length + pawnCues} scene cues checked.`);
   if (chapters.length) log(`  ${wide ? 'wide video, ' : ''}${chapters.length} chapters: ${chapters.map((c) => c.title).join(' | ')}`);
   const names = musicFiles.map((f) => lib.tracks.find((t) => t.file === f)?.title ?? f);
   const v = config.voice ?? {};
   const nameOf = (v) => v.provider === 'elevenlabs'
-    ? `ElevenLabs ${Object.keys(ELEVEN_VOICES).find((k) => ELEVEN_VOICES[k] === v.voiceId) ?? v.voiceId} (${v.modelId}, ${v.feel})`
+    ? `ElevenLabs ${Object.keys(ELEVEN_VOICES).find((k) => ELEVEN_VOICES[k] === v.voiceId) ?? v.voiceId} (${v.modelId}, ${v.feel}${v.tempo ? `, tempo ${v.tempo}` : ''})`
     : `${v.voice} x${v.speed ?? 1}`;
   const voiceName = nameOf(v);
   if (speakers.length) log(`  cast: ${speakers.map((sp) => `${sp} = ${nameOf(config.cast[sp])}`).join(' · ')}`);
   log(`  style ${config.style ?? 'anime'} · voice ${voiceName} · music ${names.join(' → ') || 'none'} · handle ${config.handle}`);
-  log(haveVoice ? '  The voice is up to date.' : '  The voice will be (re)made when you run make-video.');
+  if (existingTiming?.voiceKey === key && fs.existsSync(wavPath) && !wavMatchesTiming) {
+    log(`  ⚠ voice.wav (${audioDuration(wavPath).toFixed(1)}s) does not match timing.json (${existingTiming.duration.toFixed(1)}s) — voice will be (re)made when you run make-video.`);
+  } else {
+    log(haveVoice ? '  The voice is up to date.' : '  The voice will be (re)made when you run make-video.');
+  }
   if (warnings.length) log(`\n⚠ ${warnings.join('\n⚠ ')}`);
   process.exit(0);
 }
 
 fs.writeFileSync(cfgPath, JSON.stringify(config, null, 2) + '\n');
+if (episode) fs.writeFileSync(epPath, JSON.stringify(episode, null, 2) + '\n');
 const relStory = path.relative('stories', rel);
 const animeFolder = !relStory.startsWith('..') && relStory.includes(path.sep) ? relStory.split(path.sep)[0] : '';
 const outRel = animeFolder ? path.join('out', animeFolder, slug) : path.join('out', slug);
@@ -211,12 +338,24 @@ const delay = config.voiceDelay ?? 0.4;
 step(2, 'Video');
 writeRegistry();
 const mp4 = path.join(outRel, `${slug}.mp4`);
+const use25d = episode?.characterArt === '25d-56' || config?.renderEngine === 'pawn-25d-56' || hasStoryboard;
 if (noVideo) {
   if (!fs.existsSync(path.join(ROOT, mp4))) fail(`No ${mp4} yet: run without --no-video first.`);
   log('  --no-video: keeping the existing video');
 } else {
-  run('npx', ['remotion', 'render', slug, mp4, '--concurrency=50%', '--log=error']);
-  master(mp4);
+  if (use25d) {
+    if (!hasStoryboard) fail(`56-cut 2.5D mode requires videos\\${slug}\\storyboard.json`);
+    log('  rendering 56-cut 2.5D video (-14 LUFS mastered)...');
+    run('python', ['-u', 'scripts/render-pawn-56.py', '--slug', slug, '--out', mp4], { shell: false });
+  } else if (episode?.characterArt === 'don') {
+    log('  rendering don-film PyCairo frames...');
+    run('python', ['-u', '-m', 'scripts.pawn_don.render_episode', '--slug', slug, '--render'], { shell: false });
+    run('npx', ['remotion', 'render', slug, mp4, '--concurrency=2', '--timeout=120000', '--log=error']);
+    master(mp4);
+  } else {
+    run('npx', ['remotion', 'render', slug, mp4, '--concurrency=50%', '--log=error']);
+    master(mp4);
+  }
 }
 
 // ---- 3. covers ---------------------------------------------------------------------
@@ -229,7 +368,10 @@ if (cover) {
 const propsFile = path.join(outDir, '.cover-props.json');
 fs.writeFileSync(propsFile, JSON.stringify({ slug, cover: (wide && F['thumbnail text']) || F['cover text'] || F.title || '' }));
 const thumb = path.join(outRel, 'youtube', 'thumbnail.jpg');
-if (wide) {
+if (use25d) {
+  const coverSec = Math.max(0.1, coverFrame / 30).toFixed(2);
+  run('ffmpeg', ['-v', 'error', '-y', '-ss', coverSec, '-i', mp4, '-frames:v', '1', '-q:v', '2', thumb], { shell: false });
+} else if (wide) {
   // a long video's thumbnail: 1280x720 (YouTube's size), drawn at full size and scaled down, under 2 MB
   const big = path.join(outRel, 'youtube', '.thumbnail-1920.png');
   run('npx', ['remotion', 'still', slug, big, `--frame=${coverFrame}`, `--props=${propsFile}`, '--log=error']);
@@ -328,7 +470,7 @@ INSTAGRAM REEL   (Instagram app > + > Reel)
 ${musicInfo?.credit ? `\nMUSIC CREDIT (already in the YouTube description; add it to Instagram too)\n  ${musicInfo.credit}\n` : ''}`,
 );
 
-log(`\n✔ Done in ${Math.round((Date.now() - t0) / 1000)}s → out\\${slug}\\`);
+log(`\n✔ Done in ${Math.round((Date.now() - t0) / 1000)}s → ${outRel}\\`);
 log(`   ${slug}.mp4\n   youtube\\    thumbnail.jpg  captions.srt  youtube.txt${wide ? '' : '\n   instagram\\  cover.jpg  grid-4x5.jpg  caption.txt'}\n   UPLOAD.txt`);
 if (warnings.length) log(`\n⚠ ${warnings.join('\n⚠ ')}`);
-log(`\nNext: open out\\${slug}\\UPLOAD.txt and follow it.`);
+log(`\nNext: open ${outRel}\\UPLOAD.txt and follow it.`);

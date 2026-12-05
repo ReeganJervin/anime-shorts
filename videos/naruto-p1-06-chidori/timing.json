@@ -1,878 +1,745 @@
 {
- "duration": 53.833,
- "voiceKey": "46e12d3d",
+ "duration": 46.156,
+ "voiceKey": "c003e25b",
  "lines": [
-  "Chidori is Kakashi's own jutsu, but its biggest weakness made it dangerous to use.",
-  "He created it by gathering Lightning Release chakra in his hand.",
-  "Its crackling sounds like a thousand birds chirping. That's what Chidori means.",
-  "The user charges forward at incredible speed and thrusts straight into the target.",
-  "But that speed creates a deadly problem: tunnel vision.",
-  "Moving that fast, the user struggles to see an enemy's counterattack coming.",
-  "The Sharingan helps overcome this. It tracks the opponent's movements, even during the charge.",
-  "That's why Kakashi later taught Chidori to Sasuke, another Sharingan user.",
-  "After Kakashi used it to cut a bolt of lightning, it became known as the Raikiri, or Lightning Blade.",
-  "Next: Sharingan versus Byakugan. Which eye sees more?"
+  "Kakashi's own jutsu was so fast, it became dangerous.",
+  "He forged it by packing Lightning Release chakra into one hand.",
+  "Its screech sounds like a thousand birds — that's what Chidori means.",
+  "The user charges at blinding speed, straight through the target.",
+  "Except that speed triggers lethal tunnel vision.",
+  "You move too fast to see a counterattack coming.",
+  "Only the Sharingan fixes it, tracking enemy movements mid-charge.",
+  "That's why Kakashi Hatake taught Chidori to Sasuke Uchiha, another Sharingan user.",
+  "After Kakashi Hatake cut a bolt of lightning, it became Raikiri — the Lightning Blade.",
+  "So between Sharingan and Byakugan, which eye truly sees more?"
  ],
  "words": [
   {
-   "text": "Chidori",
-   "line": 0,
-   "start": 0,
-   "end": 0.52,
-   "key": true
-  },
-  {
-   "text": "is",
-   "line": 0,
-   "start": 0.52,
-   "end": 0.751,
-   "key": false
-  },
-  {
    "text": "Kakashi's",
    "line": 0,
-   "start": 0.751,
-   "end": 1.328,
+   "start": 0,
+   "end": 0.619,
    "key": false
   },
   {
    "text": "own",
    "line": 0,
-   "start": 1.328,
-   "end": 1.617,
+   "start": 0.619,
+   "end": 0.929,
+   "key": true
+  },
+  {
+   "text": "jutsu",
+   "line": 0,
+   "start": 0.929,
+   "end": 1.362,
    "key": false
   },
   {
-   "text": "jutsu,",
+   "text": "was",
    "line": 0,
-   "start": 1.617,
-   "end": 2.194,
+   "start": 1.362,
+   "end": 1.671,
    "key": false
   },
   {
-   "text": "but",
+   "text": "so",
    "line": 0,
-   "start": 2.194,
-   "end": 2.483,
+   "start": 1.671,
+   "end": 1.919,
    "key": false
   },
   {
-   "text": "its",
+   "text": "fast,",
    "line": 0,
-   "start": 2.483,
-   "end": 2.772,
-   "key": false
-  },
-  {
-   "text": "biggest",
-   "line": 0,
-   "start": 2.772,
-   "end": 3.291,
-   "key": false
-  },
-  {
-   "text": "weakness",
-   "line": 0,
-   "start": 3.291,
-   "end": 3.869,
-   "key": false
-  },
-  {
-   "text": "made",
-   "line": 0,
-   "start": 3.869,
-   "end": 4.215,
+   "start": 1.919,
+   "end": 2.476,
    "key": false
   },
   {
    "text": "it",
    "line": 0,
-   "start": 4.215,
-   "end": 4.446,
+   "start": 2.476,
+   "end": 2.724,
    "key": false
   },
   {
-   "text": "dangerous",
+   "text": "became",
    "line": 0,
-   "start": 4.446,
-   "end": 5.081,
+   "start": 2.724,
+   "end": 3.219,
+   "key": false
+  },
+  {
+   "text": "dangerous.",
+   "line": 0,
+   "start": 3.219,
+   "end": 3.9,
    "key": true
-  },
-  {
-   "text": "to",
-   "line": 0,
-   "start": 5.081,
-   "end": 5.312,
-   "key": false
-  },
-  {
-   "text": "use.",
-   "line": 0,
-   "start": 5.312,
-   "end": 5.601,
-   "key": false
   },
   {
    "text": "He",
    "line": 1,
-   "start": 6.151,
-   "end": 6.36,
+   "start": 4.45,
+   "end": 4.662,
    "key": false
   },
   {
-   "text": "created",
+   "text": "forged",
    "line": 1,
-   "start": 6.36,
-   "end": 6.83,
+   "start": 4.662,
+   "end": 5.086,
    "key": false
   },
   {
    "text": "it",
    "line": 1,
-   "start": 6.83,
-   "end": 7.039,
+   "start": 5.086,
+   "end": 5.297,
    "key": false
   },
   {
    "text": "by",
    "line": 1,
-   "start": 7.039,
-   "end": 7.248,
+   "start": 5.297,
+   "end": 5.509,
    "key": false
   },
   {
-   "text": "gathering",
+   "text": "packing",
    "line": 1,
-   "start": 7.248,
-   "end": 7.823,
+   "start": 5.509,
+   "end": 5.986,
    "key": false
   },
   {
    "text": "Lightning",
    "line": 1,
-   "start": 7.823,
-   "end": 8.397,
+   "start": 5.986,
+   "end": 6.568,
    "key": true
   },
   {
    "text": "Release",
    "line": 1,
-   "start": 8.397,
-   "end": 8.867,
+   "start": 6.568,
+   "end": 7.045,
    "key": false
   },
   {
    "text": "chakra",
    "line": 1,
-   "start": 8.867,
-   "end": 9.285,
+   "start": 7.045,
+   "end": 7.469,
    "key": false
   },
   {
-   "text": "in",
+   "text": "into",
    "line": 1,
-   "start": 9.285,
-   "end": 9.494,
+   "start": 7.469,
+   "end": 7.786,
    "key": false
   },
   {
-   "text": "his",
+   "text": "one",
    "line": 1,
-   "start": 9.494,
-   "end": 9.756,
+   "start": 7.786,
+   "end": 8.051,
    "key": false
   },
   {
    "text": "hand.",
    "line": 1,
-   "start": 9.756,
-   "end": 10.069,
-   "key": false
+   "start": 8.051,
+   "end": 8.369,
+   "key": true
   },
   {
    "text": "Its",
    "line": 2,
-   "start": 10.619,
-   "end": 10.885,
+   "start": 8.919,
+   "end": 9.172,
    "key": false
   },
   {
-   "text": "crackling",
+   "text": "screech",
    "line": 2,
-   "start": 10.885,
-   "end": 11.471,
+   "start": 9.172,
+   "end": 9.629,
    "key": false
   },
   {
    "text": "sounds",
    "line": 2,
-   "start": 11.471,
-   "end": 11.897,
+   "start": 9.629,
+   "end": 10.034,
    "key": false
   },
   {
    "text": "like",
    "line": 2,
-   "start": 11.897,
-   "end": 12.216,
+   "start": 10.034,
+   "end": 10.338,
    "key": false
   },
   {
    "text": "a",
    "line": 2,
-   "start": 12.216,
-   "end": 12.376,
+   "start": 10.338,
+   "end": 10.49,
    "key": false
   },
   {
    "text": "thousand",
    "line": 2,
-   "start": 12.376,
-   "end": 12.909,
+   "start": 10.49,
+   "end": 10.997,
    "key": false
   },
   {
    "text": "birds",
    "line": 2,
-   "start": 12.909,
-   "end": 13.282,
+   "start": 10.997,
+   "end": 11.352,
    "key": true
   },
   {
-   "text": "chirping.",
+   "text": "—",
    "line": 2,
-   "start": 13.282,
-   "end": 13.814,
+   "start": 11.352,
+   "end": 11.453,
    "key": false
   },
   {
-   "text": "That's",
+   "text": "that's",
    "line": 2,
-   "start": 14.114,
-   "end": 14.506,
+   "start": 11.453,
+   "end": 11.808,
    "key": false
   },
   {
    "text": "what",
    "line": 2,
-   "start": 14.506,
-   "end": 14.842,
+   "start": 11.808,
+   "end": 12.112,
    "key": false
   },
   {
    "text": "Chidori",
    "line": 2,
-   "start": 14.842,
-   "end": 15.346,
+   "start": 12.112,
+   "end": 12.568,
    "key": false
   },
   {
    "text": "means.",
    "line": 2,
-   "start": 15.346,
-   "end": 15.738,
-   "key": false
+   "start": 12.568,
+   "end": 12.923,
+   "key": true
   },
   {
    "text": "The",
    "line": 3,
-   "start": 16.288,
-   "end": 16.548,
+   "start": 13.473,
+   "end": 13.713,
    "key": false
   },
   {
    "text": "user",
    "line": 3,
-   "start": 16.548,
-   "end": 16.859,
+   "start": 13.713,
+   "end": 14,
    "key": false
   },
   {
    "text": "charges",
    "line": 3,
-   "start": 16.859,
-   "end": 17.327,
-   "key": false
-  },
-  {
-   "text": "forward",
-   "line": 3,
-   "start": 17.327,
-   "end": 17.794,
-   "key": false
+   "start": 14,
+   "end": 14.431,
+   "key": true
   },
   {
    "text": "at",
    "line": 3,
-   "start": 17.794,
-   "end": 18.002,
+   "start": 14.431,
+   "end": 14.623,
    "key": false
   },
   {
-   "text": "incredible",
+   "text": "blinding",
    "line": 3,
-   "start": 18.002,
-   "end": 18.626,
+   "start": 14.623,
+   "end": 15.102,
    "key": false
   },
   {
-   "text": "speed",
+   "text": "speed,",
    "line": 3,
-   "start": 18.626,
-   "end": 18.989,
+   "start": 15.102,
+   "end": 15.581,
    "key": true
-  },
-  {
-   "text": "and",
-   "line": 3,
-   "start": 18.989,
-   "end": 19.249,
-   "key": false
-  },
-  {
-   "text": "thrusts",
-   "line": 3,
-   "start": 19.249,
-   "end": 19.717,
-   "key": false
   },
   {
    "text": "straight",
    "line": 3,
-   "start": 19.717,
-   "end": 20.236,
+   "start": 15.581,
+   "end": 16.06,
    "key": false
   },
   {
-   "text": "into",
+   "text": "through",
    "line": 3,
-   "start": 20.236,
-   "end": 20.548,
+   "start": 16.06,
+   "end": 16.491,
    "key": false
   },
   {
    "text": "the",
    "line": 3,
-   "start": 20.548,
-   "end": 20.807,
+   "start": 16.491,
+   "end": 16.731,
    "key": false
   },
   {
    "text": "target.",
    "line": 3,
-   "start": 20.807,
-   "end": 21.223,
+   "start": 16.731,
+   "end": 17.114,
    "key": true
   },
   {
-   "text": "But",
+   "text": "Except",
    "line": 4,
-   "start": 21.773,
-   "end": 22.016,
+   "start": 17.664,
+   "end": 18.106,
    "key": false
   },
   {
    "text": "that",
    "line": 4,
-   "start": 22.016,
-   "end": 22.307,
+   "start": 18.106,
+   "end": 18.438,
    "key": false
   },
   {
    "text": "speed",
    "line": 4,
-   "start": 22.307,
-   "end": 22.647,
+   "start": 18.438,
+   "end": 18.825,
    "key": false
   },
   {
-   "text": "creates",
+   "text": "triggers",
    "line": 4,
-   "start": 22.647,
-   "end": 23.084,
+   "start": 18.825,
+   "end": 19.379,
    "key": false
   },
   {
-   "text": "a",
+   "text": "lethal",
    "line": 4,
-   "start": 23.084,
-   "end": 23.23,
-   "key": false
-  },
-  {
-   "text": "deadly",
-   "line": 4,
-   "start": 23.23,
-   "end": 23.618,
-   "key": false
-  },
-  {
-   "text": "problem:",
-   "line": 4,
-   "start": 23.618,
-   "end": 24.201,
+   "start": 19.379,
+   "end": 19.821,
    "key": false
   },
   {
    "text": "tunnel",
    "line": 4,
-   "start": 24.201,
-   "end": 24.59,
+   "start": 19.821,
+   "end": 20.264,
    "key": true
   },
   {
    "text": "vision.",
    "line": 4,
-   "start": 24.59,
-   "end": 24.978,
+   "start": 20.264,
+   "end": 20.706,
    "key": false
   },
   {
-   "text": "Moving",
+   "text": "You",
    "line": 5,
-   "start": 25.528,
-   "end": 25.932,
+   "start": 21.256,
+   "end": 21.505,
    "key": false
   },
   {
-   "text": "that",
+   "text": "move",
    "line": 5,
-   "start": 25.932,
-   "end": 26.234,
+   "start": 21.505,
+   "end": 21.804,
    "key": false
   },
   {
-   "text": "fast,",
+   "text": "too",
    "line": 5,
-   "start": 26.234,
-   "end": 26.689,
+   "start": 21.804,
+   "end": 22.053,
    "key": false
   },
   {
-   "text": "the",
+   "text": "fast",
    "line": 5,
-   "start": 26.689,
-   "end": 26.941,
-   "key": false
-  },
-  {
-   "text": "user",
-   "line": 5,
-   "start": 26.941,
-   "end": 27.244,
-   "key": false
-  },
-  {
-   "text": "struggles",
-   "line": 5,
-   "start": 27.244,
-   "end": 27.799,
+   "start": 22.053,
+   "end": 22.352,
    "key": false
   },
   {
    "text": "to",
    "line": 5,
-   "start": 27.799,
-   "end": 28.001,
+   "start": 22.352,
+   "end": 22.551,
    "key": false
   },
   {
    "text": "see",
    "line": 5,
-   "start": 28.001,
-   "end": 28.253,
+   "start": 22.551,
+   "end": 22.801,
    "key": false
   },
   {
-   "text": "an",
+   "text": "a",
    "line": 5,
-   "start": 28.253,
-   "end": 28.455,
-   "key": false
-  },
-  {
-   "text": "enemy's",
-   "line": 5,
-   "start": 28.455,
-   "end": 28.858,
+   "start": 22.801,
+   "end": 22.95,
    "key": false
   },
   {
    "text": "counterattack",
    "line": 5,
-   "start": 28.858,
-   "end": 29.615,
+   "start": 22.95,
+   "end": 23.697,
    "key": true
   },
   {
    "text": "coming.",
    "line": 5,
-   "start": 29.615,
-   "end": 30.019,
+   "start": 23.697,
+   "end": 24.096,
    "key": false
   },
   {
-   "text": "The",
+   "text": "Only",
    "line": 6,
-   "start": 30.569,
-   "end": 30.871,
+   "start": 24.646,
+   "end": 24.978,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 24.978,
+   "end": 25.255,
    "key": false
   },
   {
    "text": "Sharingan",
    "line": 6,
-   "start": 30.871,
-   "end": 31.537,
+   "start": 25.255,
+   "end": 25.865,
    "key": true
   },
   {
-   "text": "helps",
+   "text": "fixes",
    "line": 6,
-   "start": 31.537,
-   "end": 31.96,
+   "start": 25.865,
+   "end": 26.253,
    "key": false
   },
   {
-   "text": "overcome",
+   "text": "it,",
    "line": 6,
-   "start": 31.96,
-   "end": 32.565,
+   "start": 26.253,
+   "end": 26.64,
    "key": false
   },
   {
-   "text": "this.",
+   "text": "tracking",
    "line": 6,
-   "start": 32.565,
-   "end": 32.928,
+   "start": 26.64,
+   "end": 27.194,
    "key": false
   },
   {
-   "text": "It",
+   "text": "enemy",
    "line": 6,
-   "start": 33.228,
-   "end": 33.411,
+   "start": 27.194,
+   "end": 27.582,
    "key": false
   },
   {
-   "text": "tracks",
+   "text": "movements",
    "line": 6,
-   "start": 33.411,
-   "end": 33.777,
-   "key": false
-  },
-  {
-   "text": "the",
-   "line": 6,
-   "start": 33.777,
-   "end": 34.006,
-   "key": false
-  },
-  {
-   "text": "opponent's",
-   "line": 6,
-   "start": 34.006,
-   "end": 34.51,
-   "key": false
-  },
-  {
-   "text": "movements,",
-   "line": 6,
-   "start": 34.51,
-   "end": 35.151,
+   "start": 27.582,
+   "end": 28.192,
    "key": true
   },
   {
-   "text": "even",
+   "text": "mid-charge.",
    "line": 6,
-   "start": 35.151,
-   "end": 35.426,
-   "key": false
-  },
-  {
-   "text": "during",
-   "line": 6,
-   "start": 35.426,
-   "end": 35.792,
-   "key": false
-  },
-  {
-   "text": "the",
-   "line": 6,
-   "start": 35.792,
-   "end": 36.021,
-   "key": false
-  },
-  {
-   "text": "charge.",
-   "line": 6,
-   "start": 36.021,
-   "end": 36.387,
+   "start": 28.192,
+   "end": 28.801,
    "key": false
   },
   {
    "text": "That's",
    "line": 7,
-   "start": 36.937,
-   "end": 37.327,
+   "start": 29.351,
+   "end": 29.775,
    "key": false
   },
   {
    "text": "why",
    "line": 7,
-   "start": 37.327,
-   "end": 37.605,
+   "start": 29.775,
+   "end": 30.077,
    "key": false
   },
   {
    "text": "Kakashi",
    "line": 7,
-   "start": 37.605,
-   "end": 38.106,
+   "start": 30.077,
+   "end": 30.622,
    "key": false
   },
   {
-   "text": "later",
+   "text": "Hatake",
    "line": 7,
-   "start": 38.106,
-   "end": 38.495,
+   "start": 30.622,
+   "end": 31.106,
    "key": false
   },
   {
    "text": "taught",
    "line": 7,
-   "start": 38.495,
-   "end": 38.94,
+   "start": 31.106,
+   "end": 31.59,
    "key": false
   },
   {
    "text": "Chidori",
    "line": 7,
-   "start": 38.94,
-   "end": 39.441,
-   "key": false
+   "start": 31.59,
+   "end": 32.135,
+   "key": true
   },
   {
    "text": "to",
    "line": 7,
-   "start": 39.441,
-   "end": 39.664,
+   "start": 32.135,
+   "end": 32.377,
    "key": false
   },
   {
-   "text": "Sasuke,",
+   "text": "Sasuke",
    "line": 7,
-   "start": 39.664,
-   "end": 40.276,
+   "start": 32.377,
+   "end": 32.861,
    "key": true
+  },
+  {
+   "text": "Uchiha,",
+   "line": 7,
+   "start": 32.861,
+   "end": 33.527,
+   "key": false
   },
   {
    "text": "another",
    "line": 7,
-   "start": 40.276,
-   "end": 40.777,
+   "start": 33.527,
+   "end": 34.071,
    "key": false
   },
   {
    "text": "Sharingan",
    "line": 7,
-   "start": 40.777,
-   "end": 41.389,
+   "start": 34.071,
+   "end": 34.737,
    "key": false
   },
   {
    "text": "user.",
    "line": 7,
-   "start": 41.389,
-   "end": 41.723,
-   "key": false
+   "start": 34.737,
+   "end": 35.1,
+   "key": true
   },
   {
    "text": "After",
    "line": 8,
-   "start": 42.273,
-   "end": 42.63,
+   "start": 35.65,
+   "end": 36.031,
    "key": false
   },
   {
    "text": "Kakashi",
    "line": 8,
-   "start": 42.63,
-   "end": 43.088,
+   "start": 36.031,
+   "end": 36.52,
    "key": false
   },
   {
-   "text": "used",
+   "text": "Hatake",
    "line": 8,
-   "start": 43.088,
-   "end": 43.394,
-   "key": false
-  },
-  {
-   "text": "it",
-   "line": 8,
-   "start": 43.394,
-   "end": 43.597,
-   "key": false
-  },
-  {
-   "text": "to",
-   "line": 8,
-   "start": 43.597,
-   "end": 43.801,
+   "start": 36.52,
+   "end": 36.955,
    "key": false
   },
   {
    "text": "cut",
    "line": 8,
-   "start": 43.801,
-   "end": 44.056,
-   "key": false
+   "start": 36.955,
+   "end": 37.227,
+   "key": true
   },
   {
    "text": "a",
    "line": 8,
-   "start": 44.056,
-   "end": 44.209,
+   "start": 37.227,
+   "end": 37.39,
    "key": false
   },
   {
    "text": "bolt",
    "line": 8,
-   "start": 44.209,
-   "end": 44.514,
+   "start": 37.39,
+   "end": 37.717,
    "key": false
   },
   {
    "text": "of",
    "line": 8,
-   "start": 44.514,
-   "end": 44.718,
+   "start": 37.717,
+   "end": 37.934,
    "key": false
   },
   {
    "text": "lightning,",
    "line": 8,
-   "start": 44.718,
-   "end": 45.431,
+   "start": 37.934,
+   "end": 38.695,
    "key": true
   },
   {
    "text": "it",
    "line": 8,
-   "start": 45.431,
-   "end": 45.635,
+   "start": 38.695,
+   "end": 38.913,
    "key": false
   },
   {
    "text": "became",
    "line": 8,
-   "start": 45.635,
-   "end": 46.042,
+   "start": 38.913,
+   "end": 39.348,
    "key": false
   },
   {
-   "text": "known",
+   "text": "Raikiri",
    "line": 8,
-   "start": 46.042,
-   "end": 46.399,
-   "key": false
+   "start": 39.348,
+   "end": 39.837,
+   "key": true
   },
   {
-   "text": "as",
+   "text": "—",
    "line": 8,
-   "start": 46.399,
-   "end": 46.603,
+   "start": 39.837,
+   "end": 39.946,
    "key": false
   },
   {
    "text": "the",
    "line": 8,
-   "start": 46.603,
-   "end": 46.857,
-   "key": false
-  },
-  {
-   "text": "Raikiri,",
-   "line": 8,
-   "start": 46.857,
-   "end": 47.468,
-   "key": true
-  },
-  {
-   "text": "or",
-   "line": 8,
-   "start": 47.468,
-   "end": 47.672,
+   "start": 39.946,
+   "end": 40.218,
    "key": false
   },
   {
    "text": "Lightning",
    "line": 8,
-   "start": 47.672,
-   "end": 48.232,
+   "start": 40.218,
+   "end": 40.816,
    "key": false
   },
   {
    "text": "Blade.",
    "line": 8,
-   "start": 48.232,
-   "end": 48.589,
+   "start": 40.816,
+   "end": 41.197,
+   "key": true
+  },
+  {
+   "text": "So",
+   "line": 9,
+   "start": 41.747,
+   "end": 41.978,
    "key": false
   },
   {
-   "text": "Next:",
+   "text": "between",
    "line": 9,
-   "start": 49.139,
-   "end": 49.798,
+   "start": 41.978,
+   "end": 42.497,
    "key": false
   },
   {
    "text": "Sharingan",
    "line": 9,
-   "start": 49.798,
-   "end": 50.603,
+   "start": 42.497,
+   "end": 43.131,
    "key": false
   },
   {
-   "text": "versus",
+   "text": "and",
    "line": 9,
-   "start": 50.603,
-   "end": 51.189,
+   "start": 43.131,
+   "end": 43.419,
    "key": false
   },
   {
-   "text": "Byakugan.",
+   "text": "Byakugan,",
    "line": 9,
-   "start": 51.189,
-   "end": 51.921,
+   "start": 43.419,
+   "end": 44.169,
    "key": true
   },
   {
-   "text": "Which",
+   "text": "which",
    "line": 9,
-   "start": 52.221,
-   "end": 52.633,
+   "start": 44.169,
+   "end": 44.572,
    "key": false
   },
   {
    "text": "eye",
    "line": 9,
-   "start": 52.633,
-   "end": 52.927,
+   "start": 44.572,
+   "end": 44.861,
+   "key": false
+  },
+  {
+   "text": "truly",
+   "line": 9,
+   "start": 44.861,
+   "end": 45.264,
    "key": false
   },
   {
    "text": "sees",
    "line": 9,
-   "start": 52.927,
-   "end": 53.28,
-   "key": false
+   "start": 45.264,
+   "end": 45.61,
+   "key": true
   },
   {
    "text": "more?",
    "line": 9,
-   "start": 53.28,
-   "end": 53.633,
+   "start": 45.61,
+   "end": 45.956,
    "key": false
   }
  ]

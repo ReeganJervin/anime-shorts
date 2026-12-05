@@ -1,0 +1,1033 @@
+{
+ "duration": 72.862,
+ "voiceKey": "f3858740",
+ "lines": [
+  "Welcome to the Anime Pawn Shop.",
+  "Every legendary item has a story... and every story has a price.",
+  "Old man. I've got something special today.",
+  "Sandai Kitetsu... one of the cursed Kitetsu swords.",
+  "Why would you bring a cursed blade into my shop?",
+  "This sword was used by Roronoa Zoro. It's known for its curse... but Roronoa Zoro never feared it.",
+  "He tested the sword's curse with his own luck. The blade missed him... and he chose to wield it.",
+  "That's what makes this sword legendary.",
+  "I want seventy million Berries.",
+  "Seventy million? It's cursed! Most buyers wouldn't even touch it.",
+  "Ten million. That's my offer.",
+  "Ten? You know exactly what this sword is!",
+  "Fifty million. It's a legendary blade.",
+  "Twenty million! I'll be lucky if I can sell it.",
+  "Forty million.",
+  "Thirty million. Final offer.",
+  "Deal.",
+  "...I should've offered less."
+ ],
+ "speakers": [
+  "Owner",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Owner",
+  "Jack",
+  "Jack",
+  "Jack",
+  "Jack",
+  "Owner",
+  "Owner",
+  "Jack",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner"
+ ],
+ "words": [
+  {
+   "text": "Welcome",
+   "line": 0,
+   "start": 0,
+   "end": 0.417,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 0,
+   "start": 0.487,
+   "end": 0.557,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 0.626,
+   "end": 0.696,
+   "key": false
+  },
+  {
+   "text": "Anime",
+   "line": 0,
+   "start": 0.765,
+   "end": 1.043,
+   "key": false
+  },
+  {
+   "text": "Pawn",
+   "line": 0,
+   "start": 1.183,
+   "end": 1.391,
+   "key": false
+  },
+  {
+   "text": "Shop.",
+   "line": 0,
+   "start": 1.461,
+   "end": 2.017,
+   "key": false
+  },
+  {
+   "text": "Every",
+   "line": 1,
+   "start": 2.226,
+   "end": 2.574,
+   "key": false
+  },
+  {
+   "text": "legendary",
+   "line": 1,
+   "start": 2.713,
+   "end": 3.2,
+   "key": false
+  },
+  {
+   "text": "item",
+   "line": 1,
+   "start": 3.27,
+   "end": 3.617,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 1,
+   "start": 3.687,
+   "end": 3.826,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 3.896,
+   "end": 3.965,
+   "key": false
+  },
+  {
+   "text": "story...",
+   "line": 1,
+   "start": 4.035,
+   "end": 4.939,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 1,
+   "start": 5.009,
+   "end": 5.078,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 1,
+   "start": 5.148,
+   "end": 5.426,
+   "key": false
+  },
+  {
+   "text": "story",
+   "line": 1,
+   "start": 5.496,
+   "end": 5.913,
+   "key": false
+  },
+  {
+   "text": "has",
+   "line": 1,
+   "start": 6.191,
+   "end": 6.33,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 6.4,
+   "end": 6.435,
+   "key": false
+  },
+  {
+   "text": "price.",
+   "line": 1,
+   "start": 6.47,
+   "end": 7.235,
+   "key": true
+  },
+  {
+   "text": "Old",
+   "line": 2,
+   "start": 9.966,
+   "end": 10.245,
+   "key": false
+  },
+  {
+   "text": "man.",
+   "line": 2,
+   "start": 10.314,
+   "end": 10.905,
+   "key": false
+  },
+  {
+   "text": "I've",
+   "line": 2,
+   "start": 11.149,
+   "end": 11.288,
+   "key": false
+  },
+  {
+   "text": "got",
+   "line": 2,
+   "start": 11.358,
+   "end": 11.497,
+   "key": false
+  },
+  {
+   "text": "something",
+   "line": 2,
+   "start": 11.671,
+   "end": 11.845,
+   "key": false
+  },
+  {
+   "text": "special",
+   "line": 2,
+   "start": 11.914,
+   "end": 12.262,
+   "key": true
+  },
+  {
+   "text": "today.",
+   "line": 2,
+   "start": 12.331,
+   "end": 12.888,
+   "key": false
+  },
+  {
+   "text": "Sandai",
+   "line": 3,
+   "start": 14.89,
+   "end": 15.446,
+   "key": true
+  },
+  {
+   "text": "Kitetsu...",
+   "line": 3,
+   "start": 15.516,
+   "end": 16.698,
+   "key": true
+  },
+  {
+   "text": "one",
+   "line": 3,
+   "start": 16.768,
+   "end": 16.838,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 3,
+   "start": 16.907,
+   "end": 16.977,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 17.046,
+   "end": 17.116,
+   "key": false
+  },
+  {
+   "text": "cursed",
+   "line": 3,
+   "start": 17.185,
+   "end": 17.533,
+   "key": false
+  },
+  {
+   "text": "Kitetsu",
+   "line": 3,
+   "start": 17.603,
+   "end": 18.124,
+   "key": false
+  },
+  {
+   "text": "swords.",
+   "line": 3,
+   "start": 18.159,
+   "end": 18.646,
+   "key": false
+  },
+  {
+   "text": "Why",
+   "line": 4,
+   "start": 19.133,
+   "end": 19.272,
+   "key": false
+  },
+  {
+   "text": "would",
+   "line": 4,
+   "start": 19.342,
+   "end": 19.481,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 4,
+   "start": 19.551,
+   "end": 19.62,
+   "key": false
+  },
+  {
+   "text": "bring",
+   "line": 4,
+   "start": 19.69,
+   "end": 19.759,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 19.829,
+   "end": 19.898,
+   "key": false
+  },
+  {
+   "text": "cursed",
+   "line": 4,
+   "start": 19.968,
+   "end": 20.246,
+   "key": true
+  },
+  {
+   "text": "blade",
+   "line": 4,
+   "start": 20.316,
+   "end": 20.664,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 4,
+   "start": 20.768,
+   "end": 20.872,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 4,
+   "start": 20.942,
+   "end": 21.011,
+   "key": false
+  },
+  {
+   "text": "shop?",
+   "line": 4,
+   "start": 21.151,
+   "end": 21.707,
+   "key": false
+  },
+  {
+   "text": "This",
+   "line": 5,
+   "start": 22.187,
+   "end": 22.395,
+   "key": false
+  },
+  {
+   "text": "sword",
+   "line": 5,
+   "start": 22.534,
+   "end": 22.674,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 5,
+   "start": 22.743,
+   "end": 22.813,
+   "key": false
+  },
+  {
+   "text": "used",
+   "line": 5,
+   "start": 22.882,
+   "end": 23.091,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 5,
+   "start": 23.161,
+   "end": 23.23,
+   "key": false
+  },
+  {
+   "text": "Roronoa",
+   "line": 5,
+   "start": 23.3,
+   "end": 23.787,
+   "key": true
+  },
+  {
+   "text": "Zoro.",
+   "line": 5,
+   "start": 23.856,
+   "end": 24.274,
+   "key": true
+  },
+  {
+   "text": "It's",
+   "line": 5,
+   "start": 24.761,
+   "end": 24.9,
+   "key": false
+  },
+  {
+   "text": "known",
+   "line": 5,
+   "start": 24.969,
+   "end": 25.178,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 5,
+   "start": 25.247,
+   "end": 25.317,
+   "key": false
+  },
+  {
+   "text": "its",
+   "line": 5,
+   "start": 25.387,
+   "end": 25.456,
+   "key": false
+  },
+  {
+   "text": "curse...",
+   "line": 5,
+   "start": 25.526,
+   "end": 26.5,
+   "key": false
+  },
+  {
+   "text": "but",
+   "line": 5,
+   "start": 26.569,
+   "end": 26.639,
+   "key": false
+  },
+  {
+   "text": "Roronoa",
+   "line": 5,
+   "start": 26.708,
+   "end": 27.126,
+   "key": false
+  },
+  {
+   "text": "Zoro",
+   "line": 5,
+   "start": 27.195,
+   "end": 27.543,
+   "key": false
+  },
+  {
+   "text": "never",
+   "line": 5,
+   "start": 27.752,
+   "end": 27.961,
+   "key": false
+  },
+  {
+   "text": "feared",
+   "line": 5,
+   "start": 28.1,
+   "end": 28.308,
+   "key": true
+  },
+  {
+   "text": "it.",
+   "line": 5,
+   "start": 28.378,
+   "end": 28.726,
+   "key": false
+  },
+  {
+   "text": "He",
+   "line": 6,
+   "start": 31.256,
+   "end": 31.395,
+   "key": false
+  },
+  {
+   "text": "tested",
+   "line": 6,
+   "start": 31.569,
+   "end": 31.743,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 31.778,
+   "end": 31.813,
+   "key": false
+  },
+  {
+   "text": "sword's",
+   "line": 6,
+   "start": 31.882,
+   "end": 32.23,
+   "key": false
+  },
+  {
+   "text": "curse",
+   "line": 6,
+   "start": 32.334,
+   "end": 32.578,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 6,
+   "start": 32.647,
+   "end": 32.717,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 6,
+   "start": 32.821,
+   "end": 32.926,
+   "key": false
+  },
+  {
+   "text": "own",
+   "line": 6,
+   "start": 32.995,
+   "end": 33.134,
+   "key": false
+  },
+  {
+   "text": "luck.",
+   "line": 6,
+   "start": 33.204,
+   "end": 33.726,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 6,
+   "start": 33.969,
+   "end": 34.039,
+   "key": false
+  },
+  {
+   "text": "blade",
+   "line": 6,
+   "start": 34.178,
+   "end": 34.317,
+   "key": false
+  },
+  {
+   "text": "missed",
+   "line": 6,
+   "start": 34.456,
+   "end": 34.665,
+   "key": false
+  },
+  {
+   "text": "him...",
+   "line": 6,
+   "start": 34.769,
+   "end": 35.361,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 6,
+   "start": 35.43,
+   "end": 35.5,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 6,
+   "start": 35.569,
+   "end": 35.708,
+   "key": false
+  },
+  {
+   "text": "chose",
+   "line": 6,
+   "start": 35.813,
+   "end": 36.056,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 36.126,
+   "end": 36.265,
+   "key": false
+  },
+  {
+   "text": "wield",
+   "line": 6,
+   "start": 36.334,
+   "end": 36.474,
+   "key": true
+  },
+  {
+   "text": "it.",
+   "line": 6,
+   "start": 36.543,
+   "end": 36.682,
+   "key": false
+  },
+  {
+   "text": "That's",
+   "line": 7,
+   "start": 37.239,
+   "end": 37.517,
+   "key": false
+  },
+  {
+   "text": "what",
+   "line": 7,
+   "start": 37.587,
+   "end": 37.656,
+   "key": false
+  },
+  {
+   "text": "makes",
+   "line": 7,
+   "start": 37.726,
+   "end": 37.934,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 7,
+   "start": 38.004,
+   "end": 38.143,
+   "key": false
+  },
+  {
+   "text": "sword",
+   "line": 7,
+   "start": 38.213,
+   "end": 38.491,
+   "key": false
+  },
+  {
+   "text": "legendary.",
+   "line": 7,
+   "start": 38.63,
+   "end": 39.534,
+   "key": true
+  },
+  {
+   "text": "I",
+   "line": 8,
+   "start": 41.068,
+   "end": 41.207,
+   "key": false
+  },
+  {
+   "text": "want",
+   "line": 8,
+   "start": 41.346,
+   "end": 41.485,
+   "key": false
+  },
+  {
+   "text": "seventy",
+   "line": 8,
+   "start": 41.624,
+   "end": 42.007,
+   "key": true
+  },
+  {
+   "text": "million",
+   "line": 8,
+   "start": 42.111,
+   "end": 42.459,
+   "key": false
+  },
+  {
+   "text": "Berries.",
+   "line": 8,
+   "start": 42.528,
+   "end": 43.294,
+   "key": false
+  },
+  {
+   "text": "Seventy",
+   "line": 9,
+   "start": 43.775,
+   "end": 44.262,
+   "key": false
+  },
+  {
+   "text": "million?",
+   "line": 9,
+   "start": 44.366,
+   "end": 45.096,
+   "key": false
+  },
+  {
+   "text": "It's",
+   "line": 9,
+   "start": 45.305,
+   "end": 45.583,
+   "key": false
+  },
+  {
+   "text": "cursed!",
+   "line": 9,
+   "start": 45.618,
+   "end": 46.418,
+   "key": true
+  },
+  {
+   "text": "Most",
+   "line": 9,
+   "start": 46.557,
+   "end": 46.696,
+   "key": false
+  },
+  {
+   "text": "buyers",
+   "line": 9,
+   "start": 46.766,
+   "end": 47.044,
+   "key": false
+  },
+  {
+   "text": "wouldn't",
+   "line": 9,
+   "start": 47.114,
+   "end": 47.253,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 9,
+   "start": 47.322,
+   "end": 47.462,
+   "key": false
+  },
+  {
+   "text": "touch",
+   "line": 9,
+   "start": 47.601,
+   "end": 47.809,
+   "key": false
+  },
+  {
+   "text": "it.",
+   "line": 9,
+   "start": 47.879,
+   "end": 48.088,
+   "key": false
+  },
+  {
+   "text": "Ten",
+   "line": 10,
+   "start": 48.575,
+   "end": 48.714,
+   "key": true
+  },
+  {
+   "text": "million.",
+   "line": 10,
+   "start": 48.783,
+   "end": 49.201,
+   "key": false
+  },
+  {
+   "text": "That's",
+   "line": 10,
+   "start": 49.549,
+   "end": 49.757,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 10,
+   "start": 49.827,
+   "end": 49.896,
+   "key": false
+  },
+  {
+   "text": "offer.",
+   "line": 10,
+   "start": 49.966,
+   "end": 50.522,
+   "key": false
+  },
+  {
+   "text": "Ten?",
+   "line": 11,
+   "start": 51.005,
+   "end": 51.423,
+   "key": false
+  },
+  {
+   "text": "You",
+   "line": 11,
+   "start": 51.84,
+   "end": 51.91,
+   "key": false
+  },
+  {
+   "text": "know",
+   "line": 11,
+   "start": 51.979,
+   "end": 52.049,
+   "key": false
+  },
+  {
+   "text": "exactly",
+   "line": 11,
+   "start": 52.118,
+   "end": 52.675,
+   "key": false
+  },
+  {
+   "text": "what",
+   "line": 11,
+   "start": 52.744,
+   "end": 52.883,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 11,
+   "start": 52.953,
+   "end": 53.023,
+   "key": false
+  },
+  {
+   "text": "sword",
+   "line": 11,
+   "start": 53.092,
+   "end": 53.301,
+   "key": false
+  },
+  {
+   "text": "is!",
+   "line": 11,
+   "start": 53.37,
+   "end": 53.857,
+   "key": false
+  },
+  {
+   "text": "Fifty",
+   "line": 12,
+   "start": 54.33,
+   "end": 54.747,
+   "key": true
+  },
+  {
+   "text": "million.",
+   "line": 12,
+   "start": 54.956,
+   "end": 55.582,
+   "key": false
+  },
+  {
+   "text": "It's",
+   "line": 12,
+   "start": 55.791,
+   "end": 55.93,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 12,
+   "start": 55.964,
+   "end": 55.999,
+   "key": false
+  },
+  {
+   "text": "legendary",
+   "line": 12,
+   "start": 56.138,
+   "end": 56.695,
+   "key": false
+  },
+  {
+   "text": "blade.",
+   "line": 12,
+   "start": 56.764,
+   "end": 57.391,
+   "key": false
+  },
+  {
+   "text": "Twenty",
+   "line": 13,
+   "start": 57.873,
+   "end": 58.36,
+   "key": true
+  },
+  {
+   "text": "million!",
+   "line": 13,
+   "start": 58.569,
+   "end": 59.265,
+   "key": false
+  },
+  {
+   "text": "I'll",
+   "line": 13,
+   "start": 59.473,
+   "end": 59.612,
+   "key": false
+  },
+  {
+   "text": "be",
+   "line": 13,
+   "start": 59.682,
+   "end": 59.752,
+   "key": false
+  },
+  {
+   "text": "lucky",
+   "line": 13,
+   "start": 59.891,
+   "end": 60.169,
+   "key": false
+  },
+  {
+   "text": "if",
+   "line": 13,
+   "start": 60.239,
+   "end": 60.308,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 13,
+   "start": 60.378,
+   "end": 60.447,
+   "key": false
+  },
+  {
+   "text": "can",
+   "line": 13,
+   "start": 60.517,
+   "end": 60.586,
+   "key": false
+  },
+  {
+   "text": "sell",
+   "line": 13,
+   "start": 60.725,
+   "end": 60.934,
+   "key": false
+  },
+  {
+   "text": "it.",
+   "line": 13,
+   "start": 61.004,
+   "end": 61.421,
+   "key": false
+  },
+  {
+   "text": "Forty",
+   "line": 14,
+   "start": 61.905,
+   "end": 62.322,
+   "key": true
+  },
+  {
+   "text": "million.",
+   "line": 14,
+   "start": 62.531,
+   "end": 63.226,
+   "key": false
+  },
+  {
+   "text": "Thirty",
+   "line": 15,
+   "start": 64.16,
+   "end": 64.438,
+   "key": true
+  },
+  {
+   "text": "million.",
+   "line": 15,
+   "start": 64.578,
+   "end": 65.204,
+   "key": false
+  },
+  {
+   "text": "Final",
+   "line": 15,
+   "start": 65.412,
+   "end": 65.691,
+   "key": false
+  },
+  {
+   "text": "offer.",
+   "line": 15,
+   "start": 65.76,
+   "end": 66.386,
+   "key": false
+  },
+  {
+   "text": "Deal.",
+   "line": 16,
+   "start": 67.116,
+   "end": 67.812,
+   "key": true
+  },
+  {
+   "text": "...I",
+   "line": 17,
+   "start": 71.249,
+   "end": 71.457,
+   "key": false
+  },
+  {
+   "text": "should've",
+   "line": 17,
+   "start": 71.527,
+   "end": 71.805,
+   "key": false
+  },
+  {
+   "text": "offered",
+   "line": 17,
+   "start": 71.875,
+   "end": 72.153,
+   "key": false
+  },
+  {
+   "text": "less.",
+   "line": 17,
+   "start": 72.223,
+   "end": 72.918,
+   "key": false
+  }
+ ]
+}

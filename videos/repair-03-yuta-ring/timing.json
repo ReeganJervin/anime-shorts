@@ -1,0 +1,963 @@
+{
+ "duration": 55.86,
+ "voiceKey": "e05ff421",
+ "lines": [
+  "Someone left a bent silver ring on my sunlit bench, pulsing with six years of grief.",
+  "A little boy once slipped it on a girl's finger, promising they would marry someday.",
+  "Then a speeding car took her life right in front of his eyes.",
+  "And his sorrow trapped her soul inside this tiny silver band.",
+  "I slid the warped ring onto my steel mandrel, and gently tapped out every scar.",
+  "As the black soot brushed away, dark violet sparks dissolved into warm morning light.",
+  "Carved inside the polished silver was a promise time never broke.",
+  "He didn't fix her with strength. He finally freed her by saying goodbye.",
+  "Some rings don't bind two people forever. They just hold one last thank you.",
+  "Subscribe, and tell me which broken anime treasure lands on my bench next."
+ ],
+ "words": [
+  {
+   "text": "Someone",
+   "line": 0,
+   "start": 0,
+   "end": 0.4,
+   "key": false
+  },
+  {
+   "text": "left",
+   "line": 0,
+   "start": 0.48,
+   "end": 0.64,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 0.72,
+   "end": 0.8,
+   "key": false
+  },
+  {
+   "text": "bent",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.12,
+   "key": true
+  },
+  {
+   "text": "silver",
+   "line": 0,
+   "start": 1.28,
+   "end": 1.6,
+   "key": true
+  },
+  {
+   "text": "ring",
+   "line": 0,
+   "start": 1.68,
+   "end": 2,
+   "key": true
+  },
+  {
+   "text": "on",
+   "line": 0,
+   "start": 2.08,
+   "end": 2.16,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 0,
+   "start": 2.28,
+   "end": 2.4,
+   "key": false
+  },
+  {
+   "text": "sunlit",
+   "line": 0,
+   "start": 2.52,
+   "end": 2.8,
+   "key": false
+  },
+  {
+   "text": "bench,",
+   "line": 0,
+   "start": 2.88,
+   "end": 3.76,
+   "key": false
+  },
+  {
+   "text": "pulsing",
+   "line": 0,
+   "start": 3.84,
+   "end": 4.4,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 0,
+   "start": 4.48,
+   "end": 4.72,
+   "key": false
+  },
+  {
+   "text": "six",
+   "line": 0,
+   "start": 4.8,
+   "end": 5.12,
+   "key": true
+  },
+  {
+   "text": "years",
+   "line": 0,
+   "start": 5.2,
+   "end": 5.52,
+   "key": true
+  },
+  {
+   "text": "of",
+   "line": 0,
+   "start": 5.6,
+   "end": 5.68,
+   "key": true
+  },
+  {
+   "text": "grief.",
+   "line": 0,
+   "start": 5.76,
+   "end": 6.68,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 1,
+   "start": 7.12,
+   "end": 7.2,
+   "key": false
+  },
+  {
+   "text": "little",
+   "line": 1,
+   "start": 7.32,
+   "end": 7.44,
+   "key": false
+  },
+  {
+   "text": "boy",
+   "line": 1,
+   "start": 7.52,
+   "end": 7.84,
+   "key": false
+  },
+  {
+   "text": "once",
+   "line": 1,
+   "start": 7.92,
+   "end": 8.16,
+   "key": false
+  },
+  {
+   "text": "slipped",
+   "line": 1,
+   "start": 8.2,
+   "end": 8.48,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 1,
+   "start": 8.52,
+   "end": 8.56,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 1,
+   "start": 8.6,
+   "end": 8.64,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 1,
+   "start": 8.72,
+   "end": 8.8,
+   "key": false
+  },
+  {
+   "text": "girl's",
+   "line": 1,
+   "start": 8.92,
+   "end": 9.12,
+   "key": false
+  },
+  {
+   "text": "finger,",
+   "line": 1,
+   "start": 9.2,
+   "end": 10,
+   "key": false
+  },
+  {
+   "text": "promising",
+   "line": 1,
+   "start": 10.12,
+   "end": 10.56,
+   "key": false
+  },
+  {
+   "text": "they",
+   "line": 1,
+   "start": 10.64,
+   "end": 10.72,
+   "key": false
+  },
+  {
+   "text": "would",
+   "line": 1,
+   "start": 10.8,
+   "end": 10.88,
+   "key": false
+  },
+  {
+   "text": "marry",
+   "line": 1,
+   "start": 10.96,
+   "end": 11.28,
+   "key": true
+  },
+  {
+   "text": "someday.",
+   "line": 1,
+   "start": 11.32,
+   "end": 11.84,
+   "key": false
+  },
+  {
+   "text": "Then",
+   "line": 2,
+   "start": 12.56,
+   "end": 12.88,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 13.04,
+   "end": 13.12,
+   "key": false
+  },
+  {
+   "text": "speeding",
+   "line": 2,
+   "start": 13.28,
+   "end": 13.6,
+   "key": false
+  },
+  {
+   "text": "car",
+   "line": 2,
+   "start": 13.68,
+   "end": 14,
+   "key": false
+  },
+  {
+   "text": "took",
+   "line": 2,
+   "start": 14.08,
+   "end": 14.24,
+   "key": false
+  },
+  {
+   "text": "her",
+   "line": 2,
+   "start": 14.32,
+   "end": 14.4,
+   "key": false
+  },
+  {
+   "text": "life",
+   "line": 2,
+   "start": 14.48,
+   "end": 14.88,
+   "key": true
+  },
+  {
+   "text": "right",
+   "line": 2,
+   "start": 15.04,
+   "end": 15.28,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 2,
+   "start": 15.36,
+   "end": 15.44,
+   "key": false
+  },
+  {
+   "text": "front",
+   "line": 2,
+   "start": 15.52,
+   "end": 15.68,
+   "key": false
+  },
+  {
+   "text": "of",
+   "line": 2,
+   "start": 15.76,
+   "end": 15.8,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 2,
+   "start": 15.84,
+   "end": 16,
+   "key": false
+  },
+  {
+   "text": "eyes.",
+   "line": 2,
+   "start": 16.24,
+   "end": 16.72,
+   "key": false
+  },
+  {
+   "text": "And",
+   "line": 3,
+   "start": 16.96,
+   "end": 17.04,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 3,
+   "start": 17.16,
+   "end": 17.28,
+   "key": false
+  },
+  {
+   "text": "sorrow",
+   "line": 3,
+   "start": 17.36,
+   "end": 17.76,
+   "key": false
+  },
+  {
+   "text": "trapped",
+   "line": 3,
+   "start": 17.84,
+   "end": 18.16,
+   "key": false
+  },
+  {
+   "text": "her",
+   "line": 3,
+   "start": 18.28,
+   "end": 18.4,
+   "key": false
+  },
+  {
+   "text": "soul",
+   "line": 3,
+   "start": 18.44,
+   "end": 18.8,
+   "key": false
+  },
+  {
+   "text": "inside",
+   "line": 3,
+   "start": 19.04,
+   "end": 19.28,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 3,
+   "start": 19.4,
+   "end": 19.52,
+   "key": false
+  },
+  {
+   "text": "tiny",
+   "line": 3,
+   "start": 19.6,
+   "end": 20,
+   "key": true
+  },
+  {
+   "text": "silver",
+   "line": 3,
+   "start": 20.16,
+   "end": 20.48,
+   "key": true
+  },
+  {
+   "text": "band.",
+   "line": 3,
+   "start": 20.56,
+   "end": 21.04,
+   "key": true
+  },
+  {
+   "text": "I",
+   "line": 4,
+   "start": 21.92,
+   "end": 22.08,
+   "key": false
+  },
+  {
+   "text": "slid",
+   "line": 4,
+   "start": 22.16,
+   "end": 22.4,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 22.48,
+   "end": 22.56,
+   "key": false
+  },
+  {
+   "text": "warped",
+   "line": 4,
+   "start": 22.64,
+   "end": 22.96,
+   "key": false
+  },
+  {
+   "text": "ring",
+   "line": 4,
+   "start": 23.04,
+   "end": 23.28,
+   "key": false
+  },
+  {
+   "text": "onto",
+   "line": 4,
+   "start": 23.4,
+   "end": 23.52,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 4,
+   "start": 23.6,
+   "end": 23.76,
+   "key": false
+  },
+  {
+   "text": "steel",
+   "line": 4,
+   "start": 23.92,
+   "end": 24.08,
+   "key": false
+  },
+  {
+   "text": "mandrel,",
+   "line": 4,
+   "start": 24.16,
+   "end": 24.88,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 25,
+   "end": 25.12,
+   "key": false
+  },
+  {
+   "text": "gently",
+   "line": 4,
+   "start": 25.2,
+   "end": 25.6,
+   "key": false
+  },
+  {
+   "text": "tapped",
+   "line": 4,
+   "start": 25.64,
+   "end": 25.92,
+   "key": true
+  },
+  {
+   "text": "out",
+   "line": 4,
+   "start": 26,
+   "end": 26.24,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 4,
+   "start": 26.32,
+   "end": 26.64,
+   "key": false
+  },
+  {
+   "text": "scar.",
+   "line": 4,
+   "start": 26.72,
+   "end": 27.52,
+   "key": false
+  },
+  {
+   "text": "As",
+   "line": 5,
+   "start": 27.84,
+   "end": 27.92,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 28,
+   "end": 28.08,
+   "key": false
+  },
+  {
+   "text": "black",
+   "line": 5,
+   "start": 28.24,
+   "end": 28.4,
+   "key": false
+  },
+  {
+   "text": "soot",
+   "line": 5,
+   "start": 28.48,
+   "end": 28.72,
+   "key": false
+  },
+  {
+   "text": "brushed",
+   "line": 5,
+   "start": 28.8,
+   "end": 29.12,
+   "key": false
+  },
+  {
+   "text": "away,",
+   "line": 5,
+   "start": 29.32,
+   "end": 29.92,
+   "key": false
+  },
+  {
+   "text": "dark",
+   "line": 5,
+   "start": 30.08,
+   "end": 30.24,
+   "key": false
+  },
+  {
+   "text": "violet",
+   "line": 5,
+   "start": 30.32,
+   "end": 30.72,
+   "key": false
+  },
+  {
+   "text": "sparks",
+   "line": 5,
+   "start": 30.88,
+   "end": 31.44,
+   "key": false
+  },
+  {
+   "text": "dissolved",
+   "line": 5,
+   "start": 31.48,
+   "end": 32.08,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 5,
+   "start": 32.2,
+   "end": 32.32,
+   "key": false
+  },
+  {
+   "text": "warm",
+   "line": 5,
+   "start": 32.4,
+   "end": 32.72,
+   "key": true
+  },
+  {
+   "text": "morning",
+   "line": 5,
+   "start": 32.8,
+   "end": 33.12,
+   "key": true
+  },
+  {
+   "text": "light.",
+   "line": 5,
+   "start": 33.2,
+   "end": 33.6,
+   "key": true
+  },
+  {
+   "text": "Carved",
+   "line": 6,
+   "start": 34.16,
+   "end": 34.48,
+   "key": false
+  },
+  {
+   "text": "inside",
+   "line": 6,
+   "start": 34.72,
+   "end": 34.96,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 35.04,
+   "end": 35.12,
+   "key": false
+  },
+  {
+   "text": "polished",
+   "line": 6,
+   "start": 35.2,
+   "end": 35.52,
+   "key": false
+  },
+  {
+   "text": "silver",
+   "line": 6,
+   "start": 35.6,
+   "end": 36.08,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 6,
+   "start": 36.24,
+   "end": 36.4,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 6,
+   "start": 36.44,
+   "end": 36.48,
+   "key": false
+  },
+  {
+   "text": "promise",
+   "line": 6,
+   "start": 36.56,
+   "end": 36.96,
+   "key": true
+  },
+  {
+   "text": "time",
+   "line": 6,
+   "start": 37.12,
+   "end": 37.52,
+   "key": false
+  },
+  {
+   "text": "never",
+   "line": 6,
+   "start": 37.68,
+   "end": 37.92,
+   "key": false
+  },
+  {
+   "text": "broke.",
+   "line": 6,
+   "start": 38,
+   "end": 38.72,
+   "key": false
+  },
+  {
+   "text": "He",
+   "line": 7,
+   "start": 39.14,
+   "end": 39.3,
+   "key": false
+  },
+  {
+   "text": "didn't",
+   "line": 7,
+   "start": 39.38,
+   "end": 39.54,
+   "key": false
+  },
+  {
+   "text": "fix",
+   "line": 7,
+   "start": 39.7,
+   "end": 39.94,
+   "key": false
+  },
+  {
+   "text": "her",
+   "line": 7,
+   "start": 40.02,
+   "end": 40.1,
+   "key": false
+  },
+  {
+   "text": "with",
+   "line": 7,
+   "start": 40.18,
+   "end": 40.26,
+   "key": false
+  },
+  {
+   "text": "strength.",
+   "line": 7,
+   "start": 40.34,
+   "end": 41.22,
+   "key": false
+  },
+  {
+   "text": "He",
+   "line": 7,
+   "start": 41.46,
+   "end": 41.62,
+   "key": false
+  },
+  {
+   "text": "finally",
+   "line": 7,
+   "start": 41.7,
+   "end": 42.1,
+   "key": false
+  },
+  {
+   "text": "freed",
+   "line": 7,
+   "start": 42.26,
+   "end": 42.58,
+   "key": false
+  },
+  {
+   "text": "her",
+   "line": 7,
+   "start": 42.66,
+   "end": 42.82,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 7,
+   "start": 43.06,
+   "end": 43.22,
+   "key": false
+  },
+  {
+   "text": "saying",
+   "line": 7,
+   "start": 43.3,
+   "end": 43.54,
+   "key": false
+  },
+  {
+   "text": "goodbye.",
+   "line": 7,
+   "start": 43.62,
+   "end": 44.42,
+   "key": true
+  },
+  {
+   "text": "Some",
+   "line": 8,
+   "start": 44.74,
+   "end": 45.06,
+   "key": false
+  },
+  {
+   "text": "rings",
+   "line": 8,
+   "start": 45.1,
+   "end": 45.46,
+   "key": false
+  },
+  {
+   "text": "don't",
+   "line": 8,
+   "start": 45.54,
+   "end": 45.78,
+   "key": false
+  },
+  {
+   "text": "bind",
+   "line": 8,
+   "start": 45.86,
+   "end": 46.18,
+   "key": false
+  },
+  {
+   "text": "two",
+   "line": 8,
+   "start": 46.26,
+   "end": 46.42,
+   "key": false
+  },
+  {
+   "text": "people",
+   "line": 8,
+   "start": 46.5,
+   "end": 46.82,
+   "key": false
+  },
+  {
+   "text": "forever.",
+   "line": 8,
+   "start": 46.9,
+   "end": 47.66,
+   "key": false
+  },
+  {
+   "text": "They",
+   "line": 8,
+   "start": 47.94,
+   "end": 48.1,
+   "key": false
+  },
+  {
+   "text": "just",
+   "line": 8,
+   "start": 48.18,
+   "end": 48.34,
+   "key": false
+  },
+  {
+   "text": "hold",
+   "line": 8,
+   "start": 48.42,
+   "end": 48.66,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 8,
+   "start": 48.82,
+   "end": 48.98,
+   "key": false
+  },
+  {
+   "text": "last",
+   "line": 8,
+   "start": 49.06,
+   "end": 49.46,
+   "key": false
+  },
+  {
+   "text": "thank",
+   "line": 8,
+   "start": 49.78,
+   "end": 50.02,
+   "key": true
+  },
+  {
+   "text": "you.",
+   "line": 8,
+   "start": 50.1,
+   "end": 50.7,
+   "key": true
+  },
+  {
+   "text": "Subscribe,",
+   "line": 9,
+   "start": 51.14,
+   "end": 51.9,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 9,
+   "start": 52.02,
+   "end": 52.1,
+   "key": false
+  },
+  {
+   "text": "tell",
+   "line": 9,
+   "start": 52.18,
+   "end": 52.34,
+   "key": false
+  },
+  {
+   "text": "me",
+   "line": 9,
+   "start": 52.42,
+   "end": 52.5,
+   "key": false
+  },
+  {
+   "text": "which",
+   "line": 9,
+   "start": 52.58,
+   "end": 52.74,
+   "key": false
+  },
+  {
+   "text": "broken",
+   "line": 9,
+   "start": 52.9,
+   "end": 53.22,
+   "key": false
+  },
+  {
+   "text": "anime",
+   "line": 9,
+   "start": 53.3,
+   "end": 53.62,
+   "key": false
+  },
+  {
+   "text": "treasure",
+   "line": 9,
+   "start": 53.7,
+   "end": 54.1,
+   "key": false
+  },
+  {
+   "text": "lands",
+   "line": 9,
+   "start": 54.18,
+   "end": 54.42,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 9,
+   "start": 54.5,
+   "end": 54.58,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 9,
+   "start": 54.7,
+   "end": 54.82,
+   "key": false
+  },
+  {
+   "text": "bench",
+   "line": 9,
+   "start": 54.98,
+   "end": 55.14,
+   "key": false
+  },
+  {
+   "text": "next.",
+   "line": 9,
+   "start": 55.22,
+   "end": 55.94,
+   "key": true
+  }
+ ]
+}

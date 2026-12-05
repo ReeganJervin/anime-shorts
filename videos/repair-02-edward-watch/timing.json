@@ -1,0 +1,914 @@
+{
+ "duration": 53.72,
+ "voiceKey": "1c7929f9",
+ "lines": [
+  "Someone dropped off a silver watch in the rain, welded shut with alchemy.",
+  "No key could open it... until I cracked the transmutation seal.",
+  "Inside, the golden gears were dead and frozen in soot.",
+  "So I oiled every jewel pivot, aligned the tiny springs, and brought time back to life.",
+  "Then I wiped the ash from the silver lid... and my hands stopped.",
+  "Carved into the steel by hand was \"Don't forget October third, nineteen eleven.\"",
+  "The night two brothers burned down their own home, leaving nowhere left to turn back to.",
+  "I pressed my thumb against the balance wheel, and stopped the watch on purpose.",
+  "Some clocks keep time. This one keeps a promise.",
+  "Subscribe, and tell me which broken anime treasure lands on my bench next."
+ ],
+ "words": [
+  {
+   "text": "Someone",
+   "line": 0,
+   "start": 0,
+   "end": 0.48,
+   "key": false
+  },
+  {
+   "text": "dropped",
+   "line": 0,
+   "start": 0.56,
+   "end": 0.72,
+   "key": false
+  },
+  {
+   "text": "off",
+   "line": 0,
+   "start": 0.8,
+   "end": 0.88,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.04,
+   "key": false
+  },
+  {
+   "text": "silver",
+   "line": 0,
+   "start": 1.12,
+   "end": 1.44,
+   "key": true
+  },
+  {
+   "text": "watch",
+   "line": 0,
+   "start": 1.52,
+   "end": 1.84,
+   "key": true
+  },
+  {
+   "text": "in",
+   "line": 0,
+   "start": 1.92,
+   "end": 2,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 0,
+   "start": 2.04,
+   "end": 2.08,
+   "key": false
+  },
+  {
+   "text": "rain,",
+   "line": 0,
+   "start": 2.16,
+   "end": 2.88,
+   "key": false
+  },
+  {
+   "text": "welded",
+   "line": 0,
+   "start": 2.96,
+   "end": 3.36,
+   "key": true
+  },
+  {
+   "text": "shut",
+   "line": 0,
+   "start": 3.44,
+   "end": 3.76,
+   "key": true
+  },
+  {
+   "text": "with",
+   "line": 0,
+   "start": 3.84,
+   "end": 3.92,
+   "key": false
+  },
+  {
+   "text": "alchemy.",
+   "line": 0,
+   "start": 4,
+   "end": 4.88,
+   "key": false
+  },
+  {
+   "text": "No",
+   "line": 1,
+   "start": 5.2,
+   "end": 5.36,
+   "key": false
+  },
+  {
+   "text": "key",
+   "line": 1,
+   "start": 5.44,
+   "end": 5.76,
+   "key": false
+  },
+  {
+   "text": "could",
+   "line": 1,
+   "start": 5.84,
+   "end": 5.92,
+   "key": false
+  },
+  {
+   "text": "open",
+   "line": 1,
+   "start": 6,
+   "end": 6.24,
+   "key": false
+  },
+  {
+   "text": "it...",
+   "line": 1,
+   "start": 6.36,
+   "end": 7.12,
+   "key": false
+  },
+  {
+   "text": "until",
+   "line": 1,
+   "start": 7.28,
+   "end": 7.44,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 1,
+   "start": 7.6,
+   "end": 7.84,
+   "key": false
+  },
+  {
+   "text": "cracked",
+   "line": 1,
+   "start": 7.92,
+   "end": 8.16,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 8.2,
+   "end": 8.24,
+   "key": false
+  },
+  {
+   "text": "transmutation",
+   "line": 1,
+   "start": 8.4,
+   "end": 9.12,
+   "key": false
+  },
+  {
+   "text": "seal.",
+   "line": 1,
+   "start": 9.2,
+   "end": 9.6,
+   "key": false
+  },
+  {
+   "text": "Inside,",
+   "line": 2,
+   "start": 10.32,
+   "end": 11.12,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 2,
+   "start": 11.2,
+   "end": 11.28,
+   "key": false
+  },
+  {
+   "text": "golden",
+   "line": 2,
+   "start": 11.48,
+   "end": 11.68,
+   "key": false
+  },
+  {
+   "text": "gears",
+   "line": 2,
+   "start": 11.76,
+   "end": 12.08,
+   "key": false
+  },
+  {
+   "text": "were",
+   "line": 2,
+   "start": 12.2,
+   "end": 12.32,
+   "key": false
+  },
+  {
+   "text": "dead",
+   "line": 2,
+   "start": 12.48,
+   "end": 12.64,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 12.72,
+   "end": 12.8,
+   "key": false
+  },
+  {
+   "text": "frozen",
+   "line": 2,
+   "start": 12.96,
+   "end": 13.36,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 2,
+   "start": 13.44,
+   "end": 13.52,
+   "key": false
+  },
+  {
+   "text": "soot.",
+   "line": 2,
+   "start": 13.6,
+   "end": 14,
+   "key": false
+  },
+  {
+   "text": "So",
+   "line": 3,
+   "start": 14.64,
+   "end": 14.88,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 3,
+   "start": 15.04,
+   "end": 15.2,
+   "key": false
+  },
+  {
+   "text": "oiled",
+   "line": 3,
+   "start": 15.28,
+   "end": 15.68,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 3,
+   "start": 15.76,
+   "end": 16,
+   "key": false
+  },
+  {
+   "text": "jewel",
+   "line": 3,
+   "start": 16.16,
+   "end": 16.4,
+   "key": false
+  },
+  {
+   "text": "pivot,",
+   "line": 3,
+   "start": 16.6,
+   "end": 17.12,
+   "key": false
+  },
+  {
+   "text": "aligned",
+   "line": 3,
+   "start": 17.36,
+   "end": 17.6,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 17.68,
+   "end": 17.76,
+   "key": false
+  },
+  {
+   "text": "tiny",
+   "line": 3,
+   "start": 17.84,
+   "end": 18.16,
+   "key": false
+  },
+  {
+   "text": "springs,",
+   "line": 3,
+   "start": 18.24,
+   "end": 19.04,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 19.12,
+   "end": 19.2,
+   "key": false
+  },
+  {
+   "text": "brought",
+   "line": 3,
+   "start": 19.24,
+   "end": 19.52,
+   "key": false
+  },
+  {
+   "text": "time",
+   "line": 3,
+   "start": 19.6,
+   "end": 20,
+   "key": false
+  },
+  {
+   "text": "back",
+   "line": 3,
+   "start": 20.16,
+   "end": 20.32,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 3,
+   "start": 20.4,
+   "end": 20.48,
+   "key": true
+  },
+  {
+   "text": "life.",
+   "line": 3,
+   "start": 20.56,
+   "end": 21.2,
+   "key": true
+  },
+  {
+   "text": "Then",
+   "line": 4,
+   "start": 21.62,
+   "end": 21.86,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 4,
+   "start": 22.02,
+   "end": 22.1,
+   "key": false
+  },
+  {
+   "text": "wiped",
+   "line": 4,
+   "start": 22.18,
+   "end": 22.5,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 22.58,
+   "end": 22.66,
+   "key": false
+  },
+  {
+   "text": "ash",
+   "line": 4,
+   "start": 22.74,
+   "end": 22.98,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 4,
+   "start": 23.06,
+   "end": 23.22,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 23.26,
+   "end": 23.3,
+   "key": false
+  },
+  {
+   "text": "silver",
+   "line": 4,
+   "start": 23.38,
+   "end": 23.7,
+   "key": false
+  },
+  {
+   "text": "lid...",
+   "line": 4,
+   "start": 23.78,
+   "end": 24.74,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 4,
+   "start": 24.82,
+   "end": 24.9,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 4,
+   "start": 24.98,
+   "end": 25.06,
+   "key": false
+  },
+  {
+   "text": "hands",
+   "line": 4,
+   "start": 25.14,
+   "end": 25.46,
+   "key": false
+  },
+  {
+   "text": "stopped.",
+   "line": 4,
+   "start": 25.54,
+   "end": 26.1,
+   "key": true
+  },
+  {
+   "text": "Carved",
+   "line": 5,
+   "start": 26.74,
+   "end": 27.06,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 5,
+   "start": 27.14,
+   "end": 27.3,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 27.38,
+   "end": 27.46,
+   "key": false
+  },
+  {
+   "text": "steel",
+   "line": 5,
+   "start": 27.54,
+   "end": 27.86,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 5,
+   "start": 27.94,
+   "end": 28.1,
+   "key": false
+  },
+  {
+   "text": "hand",
+   "line": 5,
+   "start": 28.18,
+   "end": 28.58,
+   "key": false
+  },
+  {
+   "text": "was",
+   "line": 5,
+   "start": 28.74,
+   "end": 28.98,
+   "key": false
+  },
+  {
+   "text": "\"Don't",
+   "line": 5,
+   "start": 29.62,
+   "end": 29.86,
+   "key": true
+  },
+  {
+   "text": "forget",
+   "line": 5,
+   "start": 29.94,
+   "end": 30.42,
+   "key": true
+  },
+  {
+   "text": "October",
+   "line": 5,
+   "start": 30.82,
+   "end": 31.3,
+   "key": true
+  },
+  {
+   "text": "third,",
+   "line": 5,
+   "start": 31.46,
+   "end": 32.1,
+   "key": true
+  },
+  {
+   "text": "nineteen",
+   "line": 5,
+   "start": 32.18,
+   "end": 32.5,
+   "key": true
+  },
+  {
+   "text": "eleven.\"",
+   "line": 5,
+   "start": 32.58,
+   "end": 33.06,
+   "key": true
+  },
+  {
+   "text": "The",
+   "line": 6,
+   "start": 33.7,
+   "end": 33.74,
+   "key": false
+  },
+  {
+   "text": "night",
+   "line": 6,
+   "start": 33.78,
+   "end": 34.1,
+   "key": false
+  },
+  {
+   "text": "two",
+   "line": 6,
+   "start": 34.18,
+   "end": 34.42,
+   "key": true
+  },
+  {
+   "text": "brothers",
+   "line": 6,
+   "start": 34.5,
+   "end": 34.9,
+   "key": true
+  },
+  {
+   "text": "burned",
+   "line": 6,
+   "start": 34.98,
+   "end": 35.26,
+   "key": false
+  },
+  {
+   "text": "down",
+   "line": 6,
+   "start": 35.3,
+   "end": 35.54,
+   "key": false
+  },
+  {
+   "text": "their",
+   "line": 6,
+   "start": 35.66,
+   "end": 35.78,
+   "key": false
+  },
+  {
+   "text": "own",
+   "line": 6,
+   "start": 35.86,
+   "end": 36.02,
+   "key": false
+  },
+  {
+   "text": "home,",
+   "line": 6,
+   "start": 36.1,
+   "end": 36.82,
+   "key": true
+  },
+  {
+   "text": "leaving",
+   "line": 6,
+   "start": 36.9,
+   "end": 37.22,
+   "key": false
+  },
+  {
+   "text": "nowhere",
+   "line": 6,
+   "start": 37.3,
+   "end": 37.7,
+   "key": false
+  },
+  {
+   "text": "left",
+   "line": 6,
+   "start": 37.78,
+   "end": 38.02,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 6,
+   "start": 38.06,
+   "end": 38.1,
+   "key": false
+  },
+  {
+   "text": "turn",
+   "line": 6,
+   "start": 38.18,
+   "end": 38.34,
+   "key": false
+  },
+  {
+   "text": "back",
+   "line": 6,
+   "start": 38.42,
+   "end": 38.66,
+   "key": false
+  },
+  {
+   "text": "to.",
+   "line": 6,
+   "start": 38.74,
+   "end": 39.22,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 7,
+   "start": 39.64,
+   "end": 39.8,
+   "key": false
+  },
+  {
+   "text": "pressed",
+   "line": 7,
+   "start": 39.88,
+   "end": 40.12,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 7,
+   "start": 40.2,
+   "end": 40.36,
+   "key": false
+  },
+  {
+   "text": "thumb",
+   "line": 7,
+   "start": 40.44,
+   "end": 40.68,
+   "key": false
+  },
+  {
+   "text": "against",
+   "line": 7,
+   "start": 40.76,
+   "end": 41,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 41.08,
+   "end": 41.16,
+   "key": false
+  },
+  {
+   "text": "balance",
+   "line": 7,
+   "start": 41.36,
+   "end": 41.56,
+   "key": false
+  },
+  {
+   "text": "wheel,",
+   "line": 7,
+   "start": 41.64,
+   "end": 42.2,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 42.28,
+   "end": 42.36,
+   "key": false
+  },
+  {
+   "text": "stopped",
+   "line": 7,
+   "start": 42.44,
+   "end": 42.76,
+   "key": true
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 42.8,
+   "end": 42.84,
+   "key": false
+  },
+  {
+   "text": "watch",
+   "line": 7,
+   "start": 43,
+   "end": 43.16,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 7,
+   "start": 43.24,
+   "end": 43.32,
+   "key": false
+  },
+  {
+   "text": "purpose.",
+   "line": 7,
+   "start": 43.4,
+   "end": 44.28,
+   "key": false
+  },
+  {
+   "text": "Some",
+   "line": 8,
+   "start": 44.6,
+   "end": 44.92,
+   "key": false
+  },
+  {
+   "text": "clocks",
+   "line": 8,
+   "start": 45,
+   "end": 45.32,
+   "key": false
+  },
+  {
+   "text": "keep",
+   "line": 8,
+   "start": 45.4,
+   "end": 45.64,
+   "key": false
+  },
+  {
+   "text": "time.",
+   "line": 8,
+   "start": 45.72,
+   "end": 46.2,
+   "key": false
+  },
+  {
+   "text": "This",
+   "line": 8,
+   "start": 46.68,
+   "end": 46.84,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 8,
+   "start": 46.92,
+   "end": 47.16,
+   "key": false
+  },
+  {
+   "text": "keeps",
+   "line": 8,
+   "start": 47.32,
+   "end": 47.56,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 8,
+   "start": 47.6,
+   "end": 47.64,
+   "key": false
+  },
+  {
+   "text": "promise.",
+   "line": 8,
+   "start": 47.72,
+   "end": 48.56,
+   "key": true
+  },
+  {
+   "text": "Subscribe,",
+   "line": 9,
+   "start": 48.84,
+   "end": 49.64,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 9,
+   "start": 49.8,
+   "end": 49.88,
+   "key": false
+  },
+  {
+   "text": "tell",
+   "line": 9,
+   "start": 49.96,
+   "end": 50.12,
+   "key": false
+  },
+  {
+   "text": "me",
+   "line": 9,
+   "start": 50.2,
+   "end": 50.28,
+   "key": false
+  },
+  {
+   "text": "which",
+   "line": 9,
+   "start": 50.36,
+   "end": 50.6,
+   "key": false
+  },
+  {
+   "text": "broken",
+   "line": 9,
+   "start": 50.68,
+   "end": 51.08,
+   "key": false
+  },
+  {
+   "text": "anime",
+   "line": 9,
+   "start": 51.16,
+   "end": 51.48,
+   "key": false
+  },
+  {
+   "text": "treasure",
+   "line": 9,
+   "start": 51.56,
+   "end": 51.96,
+   "key": false
+  },
+  {
+   "text": "lands",
+   "line": 9,
+   "start": 52.04,
+   "end": 52.28,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 9,
+   "start": 52.36,
+   "end": 52.44,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 9,
+   "start": 52.56,
+   "end": 52.68,
+   "key": false
+  },
+  {
+   "text": "bench",
+   "line": 9,
+   "start": 52.84,
+   "end": 53,
+   "key": false
+  },
+  {
+   "text": "next.",
+   "line": 9,
+   "start": 53.08,
+   "end": 53.8,
+   "key": true
+  }
+ ]
+}

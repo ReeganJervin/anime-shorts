@@ -1,0 +1,187 @@
+{
+  "video": "pawn-01-sandai-kitetsu",
+  "episode": 1,
+  "itemTitle": "SANDAI KITETSU",
+  "itemSubtitle": "ONE OF THE CURSED KITETSU BLADES",
+  "currency": "฿",
+  "item": {
+    "kind": "katana",
+    "saya": "#7d141b",
+    "tsuka": "#f4f1ea",
+    "wrap": "#7d141b",
+    "tsuba": "#d6ad55",
+    "fittings": "#d6ad55",
+    "cord": "#1b1a22",
+    "blade": "#d6e2ec",
+    "tsubaShape": "flower"
+  },
+  "flashback": [
+    {
+      "lines": [
+        6
+      ],
+      "panel": "test"
+    },
+    {
+      "lines": [
+        7
+      ],
+      "panel": "stance"
+    }
+  ],
+  "threatWord": "cursed",
+  "prices": {
+    "ask": {
+      "amount": 70000000,
+      "who": "JACK ASKS",
+      "word": "seventy",
+      "line": 8
+    },
+    "lowball": {
+      "amount": 10000000,
+      "who": "OWNER OFFERS",
+      "word": "Ten",
+      "line": 10
+    },
+    "counter": {
+      "amount": 50000000,
+      "who": "JACK ASKS",
+      "word": "Fifty",
+      "line": 12
+    },
+    "counter2": {
+      "amount": 20000000,
+      "who": "OWNER OFFERS",
+      "word": "Twenty",
+      "line": 13
+    },
+    "final_offer": {
+      "amount": 40000000,
+      "who": "JACK ASKS",
+      "word": "Forty",
+      "line": 14
+    },
+    "last_offer": {
+      "amount": 30000000,
+      "who": "FINAL OFFER",
+      "word": "Thirty",
+      "line": 15
+    },
+    "deal": {
+      "amount": 30000000,
+      "who": "SOLD",
+      "word": "Deal",
+      "line": 16
+    }
+  },
+  "tagline": [
+    "EVERY LEGEND",
+    "HAS A PRICE"
+  ],
+  "question": "WHICH LEGEND WALKS IN NEXT?",
+  "shots": [
+    [
+      "descend",
+      "L0"
+    ],
+    [
+      "ownerPolish",
+      "L1"
+    ],
+    [
+      "doorOpen",
+      "A1+0.2"
+    ],
+    [
+      "slam",
+      "L2-0.4"
+    ],
+    [
+      "jackOts",
+      "L2+0.9"
+    ],
+    [
+      "draw",
+      "A2+0.1"
+    ],
+    [
+      "ownerReflect",
+      "L3"
+    ],
+    [
+      "ownerWarn",
+      "L4"
+    ],
+    [
+      "jackCounter",
+      "L5"
+    ],
+    [
+      "flashback",
+      "A5+0.15"
+    ],
+    [
+      "slam",
+      "A7+0.15"
+    ],
+    [
+      "jackAsk",
+      "L8"
+    ],
+    [
+      "ownerWait",
+      "L9"
+    ],
+    [
+      "ownerOffer",
+      "L10"
+    ],
+    [
+      "jackCounter",
+      "L11"
+    ],
+    [
+      "twoShotJack",
+      "L12"
+    ],
+    [
+      "ownerLow",
+      "L13"
+    ],
+    [
+      "jackOts",
+      "L14"
+    ],
+    [
+      "ownerThink",
+      "A14+0.1"
+    ],
+    [
+      "ownerOffer",
+      "L15"
+    ],
+    [
+      "twoShotJack",
+      "A15+0.15"
+    ],
+    [
+      "caseLock",
+      "A16+0.2"
+    ],
+    [
+      "lightsOut",
+      "L17-0.8"
+    ],
+    [
+      "jackLeave",
+      "A17+0.3"
+    ],
+    [
+      "final",
+      "A17+2.6"
+    ]
+  ],
+  "cursed": true,
+  "polish": "coin",
+  "characterArt": "don"
+}

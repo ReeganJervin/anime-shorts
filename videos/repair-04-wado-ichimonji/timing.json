@@ -1,0 +1,1152 @@
+{
+ "duration": 67.14,
+ "voiceKey": "228af479",
+ "lines": [
+  "A wandering swordsman laid a plain white katana on my bench... scarred from a hundred battles.",
+  "Other blades carry curses, yet this simple white steel refused to break... even against the world's strongest.",
+  "It belonged to a girl named Kuina, who beat him two thousand and one times before one quiet night took her away.",
+  "So I poured cool water across my whetstone, and honed every battle nick from her blade.",
+  "As the edge caught the sun, a pure silver hamon wave shimmered straight down the steel.",
+  "Then I lifted fresh white silk to wrap the worn handle... and my hands stopped.",
+  "Pressed deep into the frayed cord were unmistakable teeth marks.",
+  "He grips this sword between his jaws so she still fights beside him to become the greatest.",
+  "I set the new silk aside, and slid the gleaming blade gently home. Some scars are promises you never erase.",
+  "Subscribe, and tell me which broken anime treasure lands on my bench next."
+ ],
+ "words": [
+  {
+   "text": "A",
+   "line": 0,
+   "start": 0,
+   "end": 0.08,
+   "key": false
+  },
+  {
+   "text": "wandering",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.56,
+   "key": false
+  },
+  {
+   "text": "swordsman",
+   "line": 0,
+   "start": 0.64,
+   "end": 1.2,
+   "key": false
+  },
+  {
+   "text": "laid",
+   "line": 0,
+   "start": 1.28,
+   "end": 1.52,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.6,
+   "key": false
+  },
+  {
+   "text": "plain",
+   "line": 0,
+   "start": 1.68,
+   "end": 2,
+   "key": true
+  },
+  {
+   "text": "white",
+   "line": 0,
+   "start": 2.08,
+   "end": 2.24,
+   "key": true
+  },
+  {
+   "text": "katana",
+   "line": 0,
+   "start": 2.32,
+   "end": 2.88,
+   "key": true
+  },
+  {
+   "text": "on",
+   "line": 0,
+   "start": 2.96,
+   "end": 3.04,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 0,
+   "start": 3.12,
+   "end": 3.28,
+   "key": false
+  },
+  {
+   "text": "bench...",
+   "line": 0,
+   "start": 3.52,
+   "end": 4.32,
+   "key": false
+  },
+  {
+   "text": "scarred",
+   "line": 0,
+   "start": 4.52,
+   "end": 4.88,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 0,
+   "start": 4.96,
+   "end": 5.04,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 0,
+   "start": 5.12,
+   "end": 5.2,
+   "key": false
+  },
+  {
+   "text": "hundred",
+   "line": 0,
+   "start": 5.28,
+   "end": 5.6,
+   "key": false
+  },
+  {
+   "text": "battles.",
+   "line": 0,
+   "start": 5.68,
+   "end": 6.32,
+   "key": false
+  },
+  {
+   "text": "Other",
+   "line": 1,
+   "start": 7.2,
+   "end": 7.36,
+   "key": false
+  },
+  {
+   "text": "blades",
+   "line": 1,
+   "start": 7.44,
+   "end": 7.84,
+   "key": false
+  },
+  {
+   "text": "carry",
+   "line": 1,
+   "start": 7.92,
+   "end": 8.16,
+   "key": false
+  },
+  {
+   "text": "curses,",
+   "line": 1,
+   "start": 8.24,
+   "end": 9.28,
+   "key": true
+  },
+  {
+   "text": "yet",
+   "line": 1,
+   "start": 9.36,
+   "end": 9.52,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 1,
+   "start": 9.6,
+   "end": 9.84,
+   "key": false
+  },
+  {
+   "text": "simple",
+   "line": 1,
+   "start": 10.04,
+   "end": 10.24,
+   "key": false
+  },
+  {
+   "text": "white",
+   "line": 1,
+   "start": 10.32,
+   "end": 10.56,
+   "key": false
+  },
+  {
+   "text": "steel",
+   "line": 1,
+   "start": 10.64,
+   "end": 11.04,
+   "key": false
+  },
+  {
+   "text": "refused",
+   "line": 1,
+   "start": 11.12,
+   "end": 11.68,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 1,
+   "start": 11.76,
+   "end": 11.84,
+   "key": false
+  },
+  {
+   "text": "break...",
+   "line": 1,
+   "start": 12.04,
+   "end": 12.72,
+   "key": false
+  },
+  {
+   "text": "even",
+   "line": 1,
+   "start": 12.84,
+   "end": 12.96,
+   "key": false
+  },
+  {
+   "text": "against",
+   "line": 1,
+   "start": 13.16,
+   "end": 13.36,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 1,
+   "start": 13.4,
+   "end": 13.44,
+   "key": false
+  },
+  {
+   "text": "world's",
+   "line": 1,
+   "start": 13.6,
+   "end": 14,
+   "key": true
+  },
+  {
+   "text": "strongest.",
+   "line": 1,
+   "start": 14.2,
+   "end": 15.12,
+   "key": true
+  },
+  {
+   "text": "It",
+   "line": 2,
+   "start": 15.52,
+   "end": 15.6,
+   "key": false
+  },
+  {
+   "text": "belonged",
+   "line": 2,
+   "start": 15.68,
+   "end": 16,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 2,
+   "start": 16.08,
+   "end": 16.16,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 2,
+   "start": 16.2,
+   "end": 16.24,
+   "key": false
+  },
+  {
+   "text": "girl",
+   "line": 2,
+   "start": 16.32,
+   "end": 16.56,
+   "key": false
+  },
+  {
+   "text": "named",
+   "line": 2,
+   "start": 16.64,
+   "end": 16.8,
+   "key": false
+  },
+  {
+   "text": "Kuina,",
+   "line": 2,
+   "start": 16.96,
+   "end": 17.76,
+   "key": true
+  },
+  {
+   "text": "who",
+   "line": 2,
+   "start": 17.84,
+   "end": 17.92,
+   "key": false
+  },
+  {
+   "text": "beat",
+   "line": 2,
+   "start": 18.04,
+   "end": 18.16,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 2,
+   "start": 18.28,
+   "end": 18.4,
+   "key": false
+  },
+  {
+   "text": "two",
+   "line": 2,
+   "start": 18.48,
+   "end": 18.56,
+   "key": false
+  },
+  {
+   "text": "thousand",
+   "line": 2,
+   "start": 18.72,
+   "end": 19.04,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 2,
+   "start": 19.12,
+   "end": 19.2,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 2,
+   "start": 19.36,
+   "end": 19.44,
+   "key": false
+  },
+  {
+   "text": "times",
+   "line": 2,
+   "start": 19.6,
+   "end": 20.08,
+   "key": false
+  },
+  {
+   "text": "before",
+   "line": 2,
+   "start": 20.24,
+   "end": 20.56,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 2,
+   "start": 20.64,
+   "end": 20.88,
+   "key": false
+  },
+  {
+   "text": "quiet",
+   "line": 2,
+   "start": 21.04,
+   "end": 21.36,
+   "key": false
+  },
+  {
+   "text": "night",
+   "line": 2,
+   "start": 21.44,
+   "end": 21.76,
+   "key": false
+  },
+  {
+   "text": "took",
+   "line": 2,
+   "start": 21.84,
+   "end": 22,
+   "key": false
+  },
+  {
+   "text": "her",
+   "line": 2,
+   "start": 22.08,
+   "end": 22.16,
+   "key": false
+  },
+  {
+   "text": "away.",
+   "line": 2,
+   "start": 22.24,
+   "end": 22.64,
+   "key": false
+  },
+  {
+   "text": "So",
+   "line": 3,
+   "start": 23.6,
+   "end": 23.68,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 3,
+   "start": 23.76,
+   "end": 23.92,
+   "key": false
+  },
+  {
+   "text": "poured",
+   "line": 3,
+   "start": 23.96,
+   "end": 24.24,
+   "key": false
+  },
+  {
+   "text": "cool",
+   "line": 3,
+   "start": 24.32,
+   "end": 24.64,
+   "key": false
+  },
+  {
+   "text": "water",
+   "line": 3,
+   "start": 24.72,
+   "end": 25.04,
+   "key": false
+  },
+  {
+   "text": "across",
+   "line": 3,
+   "start": 25.12,
+   "end": 25.44,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 3,
+   "start": 25.52,
+   "end": 25.6,
+   "key": false
+  },
+  {
+   "text": "whetstone,",
+   "line": 3,
+   "start": 25.68,
+   "end": 26.56,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 3,
+   "start": 26.64,
+   "end": 26.72,
+   "key": false
+  },
+  {
+   "text": "honed",
+   "line": 3,
+   "start": 26.8,
+   "end": 27.2,
+   "key": false
+  },
+  {
+   "text": "every",
+   "line": 3,
+   "start": 27.28,
+   "end": 27.6,
+   "key": false
+  },
+  {
+   "text": "battle",
+   "line": 3,
+   "start": 27.68,
+   "end": 28,
+   "key": false
+  },
+  {
+   "text": "nick",
+   "line": 3,
+   "start": 28.12,
+   "end": 28.24,
+   "key": false
+  },
+  {
+   "text": "from",
+   "line": 3,
+   "start": 28.32,
+   "end": 28.4,
+   "key": false
+  },
+  {
+   "text": "her",
+   "line": 3,
+   "start": 28.48,
+   "end": 28.56,
+   "key": false
+  },
+  {
+   "text": "blade.",
+   "line": 3,
+   "start": 28.64,
+   "end": 29.12,
+   "key": false
+  },
+  {
+   "text": "As",
+   "line": 4,
+   "start": 29.84,
+   "end": 30,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 30.08,
+   "end": 30.16,
+   "key": false
+  },
+  {
+   "text": "edge",
+   "line": 4,
+   "start": 30.24,
+   "end": 30.48,
+   "key": false
+  },
+  {
+   "text": "caught",
+   "line": 4,
+   "start": 30.56,
+   "end": 30.72,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 30.8,
+   "end": 30.88,
+   "key": false
+  },
+  {
+   "text": "sun,",
+   "line": 4,
+   "start": 30.96,
+   "end": 31.6,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 4,
+   "start": 31.68,
+   "end": 31.76,
+   "key": false
+  },
+  {
+   "text": "pure",
+   "line": 4,
+   "start": 31.96,
+   "end": 32.16,
+   "key": false
+  },
+  {
+   "text": "silver",
+   "line": 4,
+   "start": 32.32,
+   "end": 32.64,
+   "key": false
+  },
+  {
+   "text": "hamon",
+   "line": 4,
+   "start": 32.72,
+   "end": 33.12,
+   "key": true
+  },
+  {
+   "text": "wave",
+   "line": 4,
+   "start": 33.2,
+   "end": 33.52,
+   "key": false
+  },
+  {
+   "text": "shimmered",
+   "line": 4,
+   "start": 33.68,
+   "end": 34.08,
+   "key": false
+  },
+  {
+   "text": "straight",
+   "line": 4,
+   "start": 34.16,
+   "end": 34.48,
+   "key": false
+  },
+  {
+   "text": "down",
+   "line": 4,
+   "start": 34.6,
+   "end": 34.72,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 4,
+   "start": 34.76,
+   "end": 34.8,
+   "key": false
+  },
+  {
+   "text": "steel.",
+   "line": 4,
+   "start": 34.88,
+   "end": 35.36,
+   "key": false
+  },
+  {
+   "text": "Then",
+   "line": 5,
+   "start": 36,
+   "end": 36.24,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 5,
+   "start": 36.32,
+   "end": 36.4,
+   "key": false
+  },
+  {
+   "text": "lifted",
+   "line": 5,
+   "start": 36.48,
+   "end": 36.8,
+   "key": false
+  },
+  {
+   "text": "fresh",
+   "line": 5,
+   "start": 36.88,
+   "end": 37.2,
+   "key": false
+  },
+  {
+   "text": "white",
+   "line": 5,
+   "start": 37.28,
+   "end": 37.52,
+   "key": false
+  },
+  {
+   "text": "silk",
+   "line": 5,
+   "start": 37.6,
+   "end": 37.92,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 5,
+   "start": 38,
+   "end": 38.16,
+   "key": false
+  },
+  {
+   "text": "wrap",
+   "line": 5,
+   "start": 38.32,
+   "end": 38.48,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 5,
+   "start": 38.52,
+   "end": 38.56,
+   "key": false
+  },
+  {
+   "text": "worn",
+   "line": 5,
+   "start": 38.64,
+   "end": 38.88,
+   "key": false
+  },
+  {
+   "text": "handle...",
+   "line": 5,
+   "start": 38.96,
+   "end": 40.08,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 5,
+   "start": 40.12,
+   "end": 40.16,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 5,
+   "start": 40.24,
+   "end": 40.4,
+   "key": false
+  },
+  {
+   "text": "hands",
+   "line": 5,
+   "start": 40.6,
+   "end": 40.8,
+   "key": false
+  },
+  {
+   "text": "stopped.",
+   "line": 5,
+   "start": 40.88,
+   "end": 41.36,
+   "key": true
+  },
+  {
+   "text": "Pressed",
+   "line": 6,
+   "start": 42.16,
+   "end": 42.48,
+   "key": false
+  },
+  {
+   "text": "deep",
+   "line": 6,
+   "start": 42.56,
+   "end": 42.8,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 6,
+   "start": 42.88,
+   "end": 43.04,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 6,
+   "start": 43.08,
+   "end": 43.12,
+   "key": false
+  },
+  {
+   "text": "frayed",
+   "line": 6,
+   "start": 43.2,
+   "end": 43.6,
+   "key": false
+  },
+  {
+   "text": "cord",
+   "line": 6,
+   "start": 43.68,
+   "end": 44,
+   "key": false
+  },
+  {
+   "text": "were",
+   "line": 6,
+   "start": 44.32,
+   "end": 44.48,
+   "key": false
+  },
+  {
+   "text": "unmistakable",
+   "line": 6,
+   "start": 44.56,
+   "end": 45.44,
+   "key": false
+  },
+  {
+   "text": "teeth",
+   "line": 6,
+   "start": 45.52,
+   "end": 45.84,
+   "key": true
+  },
+  {
+   "text": "marks.",
+   "line": 6,
+   "start": 45.92,
+   "end": 46.64,
+   "key": true
+  },
+  {
+   "text": "He",
+   "line": 7,
+   "start": 47.06,
+   "end": 47.22,
+   "key": false
+  },
+  {
+   "text": "grips",
+   "line": 7,
+   "start": 47.3,
+   "end": 47.62,
+   "key": false
+  },
+  {
+   "text": "this",
+   "line": 7,
+   "start": 47.74,
+   "end": 47.86,
+   "key": false
+  },
+  {
+   "text": "sword",
+   "line": 7,
+   "start": 47.94,
+   "end": 48.26,
+   "key": false
+  },
+  {
+   "text": "between",
+   "line": 7,
+   "start": 48.42,
+   "end": 48.58,
+   "key": false
+  },
+  {
+   "text": "his",
+   "line": 7,
+   "start": 48.66,
+   "end": 48.82,
+   "key": false
+  },
+  {
+   "text": "jaws",
+   "line": 7,
+   "start": 48.9,
+   "end": 49.38,
+   "key": false
+  },
+  {
+   "text": "so",
+   "line": 7,
+   "start": 49.62,
+   "end": 49.78,
+   "key": false
+  },
+  {
+   "text": "she",
+   "line": 7,
+   "start": 49.9,
+   "end": 50.02,
+   "key": false
+  },
+  {
+   "text": "still",
+   "line": 7,
+   "start": 50.18,
+   "end": 50.34,
+   "key": false
+  },
+  {
+   "text": "fights",
+   "line": 7,
+   "start": 50.5,
+   "end": 50.82,
+   "key": false
+  },
+  {
+   "text": "beside",
+   "line": 7,
+   "start": 50.9,
+   "end": 51.3,
+   "key": false
+  },
+  {
+   "text": "him",
+   "line": 7,
+   "start": 51.38,
+   "end": 51.54,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 7,
+   "start": 51.7,
+   "end": 51.78,
+   "key": false
+  },
+  {
+   "text": "become",
+   "line": 7,
+   "start": 51.86,
+   "end": 52.18,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 7,
+   "start": 52.26,
+   "end": 52.34,
+   "key": false
+  },
+  {
+   "text": "greatest.",
+   "line": 7,
+   "start": 52.5,
+   "end": 53.46,
+   "key": true
+  },
+  {
+   "text": "I",
+   "line": 8,
+   "start": 53.78,
+   "end": 53.94,
+   "key": false
+  },
+  {
+   "text": "set",
+   "line": 8,
+   "start": 54.02,
+   "end": 54.18,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 54.26,
+   "end": 54.34,
+   "key": false
+  },
+  {
+   "text": "new",
+   "line": 8,
+   "start": 54.42,
+   "end": 54.58,
+   "key": false
+  },
+  {
+   "text": "silk",
+   "line": 8,
+   "start": 54.66,
+   "end": 54.9,
+   "key": false
+  },
+  {
+   "text": "aside,",
+   "line": 8,
+   "start": 55.18,
+   "end": 55.7,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 8,
+   "start": 55.78,
+   "end": 55.86,
+   "key": false
+  },
+  {
+   "text": "slid",
+   "line": 8,
+   "start": 55.94,
+   "end": 56.26,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 56.3,
+   "end": 56.34,
+   "key": false
+  },
+  {
+   "text": "gleaming",
+   "line": 8,
+   "start": 56.42,
+   "end": 56.82,
+   "key": false
+  },
+  {
+   "text": "blade",
+   "line": 8,
+   "start": 56.9,
+   "end": 57.3,
+   "key": false
+  },
+  {
+   "text": "gently",
+   "line": 8,
+   "start": 57.46,
+   "end": 57.86,
+   "key": false
+  },
+  {
+   "text": "home.",
+   "line": 8,
+   "start": 57.94,
+   "end": 58.34,
+   "key": false
+  },
+  {
+   "text": "Some",
+   "line": 8,
+   "start": 58.98,
+   "end": 59.22,
+   "key": false
+  },
+  {
+   "text": "scars",
+   "line": 8,
+   "start": 59.3,
+   "end": 59.78,
+   "key": false
+  },
+  {
+   "text": "are",
+   "line": 8,
+   "start": 59.94,
+   "end": 60.02,
+   "key": false
+  },
+  {
+   "text": "promises",
+   "line": 8,
+   "start": 60.1,
+   "end": 60.66,
+   "key": true
+  },
+  {
+   "text": "you",
+   "line": 8,
+   "start": 60.74,
+   "end": 60.82,
+   "key": false
+  },
+  {
+   "text": "never",
+   "line": 8,
+   "start": 60.98,
+   "end": 61.22,
+   "key": false
+  },
+  {
+   "text": "erase.",
+   "line": 8,
+   "start": 61.3,
+   "end": 61.94,
+   "key": false
+  },
+  {
+   "text": "Subscribe,",
+   "line": 9,
+   "start": 62.58,
+   "end": 63.38,
+   "key": true
+  },
+  {
+   "text": "and",
+   "line": 9,
+   "start": 63.46,
+   "end": 63.54,
+   "key": false
+  },
+  {
+   "text": "tell",
+   "line": 9,
+   "start": 63.62,
+   "end": 63.7,
+   "key": false
+  },
+  {
+   "text": "me",
+   "line": 9,
+   "start": 63.78,
+   "end": 63.86,
+   "key": false
+  },
+  {
+   "text": "which",
+   "line": 9,
+   "start": 63.94,
+   "end": 64.18,
+   "key": false
+  },
+  {
+   "text": "broken",
+   "line": 9,
+   "start": 64.26,
+   "end": 64.58,
+   "key": false
+  },
+  {
+   "text": "anime",
+   "line": 9,
+   "start": 64.66,
+   "end": 64.98,
+   "key": false
+  },
+  {
+   "text": "treasure",
+   "line": 9,
+   "start": 65.06,
+   "end": 65.46,
+   "key": false
+  },
+  {
+   "text": "lands",
+   "line": 9,
+   "start": 65.54,
+   "end": 65.78,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 9,
+   "start": 65.86,
+   "end": 65.94,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 9,
+   "start": 66.02,
+   "end": 66.1,
+   "key": false
+  },
+  {
+   "text": "bench",
+   "line": 9,
+   "start": 66.18,
+   "end": 66.42,
+   "key": false
+  },
+  {
+   "text": "next.",
+   "line": 9,
+   "start": 66.5,
+   "end": 67.22,
+   "key": true
+  }
+ ]
+}

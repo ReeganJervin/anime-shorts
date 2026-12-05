@@ -1,0 +1,1018 @@
+{
+ "duration": 63.269,
+ "voiceKey": "b4647be",
+ "lines": [
+  "Someone just walked in to pawn Roronoa Zoro's sword.",
+  "We're closed.",
+  "Plain white scabbard... looks like wood. Fifty thousand Berries.",
+  "Pull the steel, old man. Look at the hamon.",
+  "Wado Ichimonji?!",
+  "Forged by Shimotsuki Kozaburo.",
+  "Carried by Kuina...",
+  "who beat Zoro two thousand and one times.",
+  "When she died, he swore on her blade to become the greatest.",
+  "Now you remember. One hundred million Berries.",
+  "Are you insane?!",
+  "Whoever holds this, Zoro hunts down! Twenty million for the risk.",
+  "Wait till you hear my other buyer.",
+  "A Marine Captain offered ninety million—to bait Zoro into a trap.",
+  "You'd sell Kuina's oath to the Marines?!",
+  "Beat the offer, old man.",
+  "Forty-five million.",
+  "Eighty. You care about that oath.",
+  "Sixty-five million! Final offer—if Zoro comes, I point to you.",
+  "Deal. Keep it sharp.",
+  "Would you pay sixty-five million—knowing Zoro's coming?"
+ ],
+ "speakers": [
+  null,
+  "Owner",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Owner",
+  "Owner",
+  "Owner",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Owner",
+  "Jack",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner",
+  "Jack",
+  "Owner"
+ ],
+ "words": [
+  {
+   "text": "Someone",
+   "line": 0,
+   "start": 0,
+   "end": 0.4,
+   "key": false
+  },
+  {
+   "text": "just",
+   "line": 0,
+   "start": 0.48,
+   "end": 0.56,
+   "key": false
+  },
+  {
+   "text": "walked",
+   "line": 0,
+   "start": 0.64,
+   "end": 0.88,
+   "key": false
+  },
+  {
+   "text": "in",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.04,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 0,
+   "start": 1.12,
+   "end": 1.28,
+   "key": false
+  },
+  {
+   "text": "pawn",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.6,
+   "key": false
+  },
+  {
+   "text": "Roronoa",
+   "line": 0,
+   "start": 1.68,
+   "end": 2.16,
+   "key": true
+  },
+  {
+   "text": "Zoro's",
+   "line": 0,
+   "start": 2.24,
+   "end": 2.64,
+   "key": true
+  },
+  {
+   "text": "sword.",
+   "line": 0,
+   "start": 2.72,
+   "end": 3.36,
+   "key": true
+  },
+  {
+   "text": "We're",
+   "line": 1,
+   "start": 3.91,
+   "end": 4.11,
+   "key": false
+  },
+  {
+   "text": "closed.",
+   "line": 1,
+   "start": 4.343,
+   "end": 4.81,
+   "key": false
+  },
+  {
+   "text": "Plain",
+   "line": 2,
+   "start": 5.043,
+   "end": 5.31,
+   "key": false
+  },
+  {
+   "text": "white",
+   "line": 2,
+   "start": 5.443,
+   "end": 5.643,
+   "key": false
+  },
+  {
+   "text": "scabbard...",
+   "line": 2,
+   "start": 5.71,
+   "end": 6.577,
+   "key": false
+  },
+  {
+   "text": "looks",
+   "line": 2,
+   "start": 6.643,
+   "end": 6.843,
+   "key": false
+  },
+  {
+   "text": "like",
+   "line": 2,
+   "start": 6.91,
+   "end": 7.043,
+   "key": false
+  },
+  {
+   "text": "wood.",
+   "line": 2,
+   "start": 7.177,
+   "end": 7.71,
+   "key": false
+  },
+  {
+   "text": "Fifty",
+   "line": 2,
+   "start": 7.977,
+   "end": 8.243,
+   "key": true
+  },
+  {
+   "text": "thousand",
+   "line": 2,
+   "start": 8.443,
+   "end": 8.843,
+   "key": false
+  },
+  {
+   "text": "Berries.",
+   "line": 2,
+   "start": 8.91,
+   "end": 9.643,
+   "key": false
+  },
+  {
+   "text": "Pull",
+   "line": 3,
+   "start": 10.126,
+   "end": 10.326,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 10.392,
+   "end": 10.459,
+   "key": false
+  },
+  {
+   "text": "steel,",
+   "line": 3,
+   "start": 10.526,
+   "end": 10.892,
+   "key": false
+  },
+  {
+   "text": "old",
+   "line": 3,
+   "start": 10.926,
+   "end": 11.059,
+   "key": false
+  },
+  {
+   "text": "man.",
+   "line": 3,
+   "start": 11.126,
+   "end": 11.392,
+   "key": false
+  },
+  {
+   "text": "Look",
+   "line": 3,
+   "start": 11.859,
+   "end": 11.926,
+   "key": false
+  },
+  {
+   "text": "at",
+   "line": 3,
+   "start": 11.992,
+   "end": 12.059,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 3,
+   "start": 12.092,
+   "end": 12.126,
+   "key": false
+  },
+  {
+   "text": "hamon.",
+   "line": 3,
+   "start": 12.226,
+   "end": 12.792,
+   "key": true
+  },
+  {
+   "text": "Wado",
+   "line": 4,
+   "start": 13.278,
+   "end": 13.678,
+   "key": true
+  },
+  {
+   "text": "Ichimonji?!",
+   "line": 4,
+   "start": 13.745,
+   "end": 14.411,
+   "key": false
+  },
+  {
+   "text": "Forged",
+   "line": 5,
+   "start": 14.878,
+   "end": 15.211,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 5,
+   "start": 15.278,
+   "end": 15.411,
+   "key": false
+  },
+  {
+   "text": "Shimotsuki",
+   "line": 5,
+   "start": 15.478,
+   "end": 16.145,
+   "key": true
+  },
+  {
+   "text": "Kozaburo.",
+   "line": 5,
+   "start": 16.211,
+   "end": 16.811,
+   "key": false
+  },
+  {
+   "text": "Carried",
+   "line": 6,
+   "start": 17.211,
+   "end": 17.545,
+   "key": false
+  },
+  {
+   "text": "by",
+   "line": 6,
+   "start": 17.611,
+   "end": 17.745,
+   "key": false
+  },
+  {
+   "text": "Kuina...",
+   "line": 6,
+   "start": 17.811,
+   "end": 18.678,
+   "key": true
+  },
+  {
+   "text": "who",
+   "line": 7,
+   "start": 18.745,
+   "end": 18.811,
+   "key": false
+  },
+  {
+   "text": "beat",
+   "line": 7,
+   "start": 18.878,
+   "end": 19.078,
+   "key": false
+  },
+  {
+   "text": "Zoro",
+   "line": 7,
+   "start": 19.145,
+   "end": 19.478,
+   "key": true
+  },
+  {
+   "text": "two",
+   "line": 7,
+   "start": 19.611,
+   "end": 19.745,
+   "key": false
+  },
+  {
+   "text": "thousand",
+   "line": 7,
+   "start": 19.878,
+   "end": 20.145,
+   "key": false
+  },
+  {
+   "text": "and",
+   "line": 7,
+   "start": 20.211,
+   "end": 20.345,
+   "key": false
+  },
+  {
+   "text": "one",
+   "line": 7,
+   "start": 20.411,
+   "end": 20.545,
+   "key": false
+  },
+  {
+   "text": "times.",
+   "line": 7,
+   "start": 20.678,
+   "end": 21.145,
+   "key": false
+  },
+  {
+   "text": "When",
+   "line": 8,
+   "start": 21.545,
+   "end": 21.678,
+   "key": false
+  },
+  {
+   "text": "she",
+   "line": 8,
+   "start": 21.745,
+   "end": 21.878,
+   "key": false
+  },
+  {
+   "text": "died,",
+   "line": 8,
+   "start": 21.945,
+   "end": 22.545,
+   "key": false
+  },
+  {
+   "text": "he",
+   "line": 8,
+   "start": 22.645,
+   "end": 22.745,
+   "key": false
+  },
+  {
+   "text": "swore",
+   "line": 8,
+   "start": 22.811,
+   "end": 23.078,
+   "key": false
+  },
+  {
+   "text": "on",
+   "line": 8,
+   "start": 23.145,
+   "end": 23.211,
+   "key": false
+  },
+  {
+   "text": "her",
+   "line": 8,
+   "start": 23.278,
+   "end": 23.411,
+   "key": false
+  },
+  {
+   "text": "blade",
+   "line": 8,
+   "start": 23.478,
+   "end": 23.745,
+   "key": true
+  },
+  {
+   "text": "to",
+   "line": 8,
+   "start": 23.811,
+   "end": 23.878,
+   "key": false
+  },
+  {
+   "text": "become",
+   "line": 8,
+   "start": 23.978,
+   "end": 24.211,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 8,
+   "start": 24.278,
+   "end": 24.345,
+   "key": false
+  },
+  {
+   "text": "greatest.",
+   "line": 8,
+   "start": 24.478,
+   "end": 25.211,
+   "key": false
+  },
+  {
+   "text": "Now",
+   "line": 9,
+   "start": 25.697,
+   "end": 25.964,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 9,
+   "start": 26.03,
+   "end": 26.097,
+   "key": false
+  },
+  {
+   "text": "remember.",
+   "line": 9,
+   "start": 26.33,
+   "end": 26.797,
+   "key": false
+  },
+  {
+   "text": "One",
+   "line": 9,
+   "start": 27.03,
+   "end": 27.164,
+   "key": false
+  },
+  {
+   "text": "hundred",
+   "line": 9,
+   "start": 27.297,
+   "end": 27.564,
+   "key": true
+  },
+  {
+   "text": "million",
+   "line": 9,
+   "start": 27.764,
+   "end": 28.097,
+   "key": false
+  },
+  {
+   "text": "Berries.",
+   "line": 9,
+   "start": 28.164,
+   "end": 28.897,
+   "key": false
+  },
+  {
+   "text": "Are",
+   "line": 10,
+   "start": 29.384,
+   "end": 29.584,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 10,
+   "start": 29.651,
+   "end": 29.718,
+   "key": false
+  },
+  {
+   "text": "insane?!",
+   "line": 10,
+   "start": 29.784,
+   "end": 30.718,
+   "key": true
+  },
+  {
+   "text": "Whoever",
+   "line": 11,
+   "start": 30.784,
+   "end": 31.051,
+   "key": false
+  },
+  {
+   "text": "holds",
+   "line": 11,
+   "start": 31.118,
+   "end": 31.384,
+   "key": false
+  },
+  {
+   "text": "this,",
+   "line": 11,
+   "start": 31.451,
+   "end": 31.784,
+   "key": false
+  },
+  {
+   "text": "Zoro",
+   "line": 11,
+   "start": 31.851,
+   "end": 32.251,
+   "key": true
+  },
+  {
+   "text": "hunts",
+   "line": 11,
+   "start": 32.318,
+   "end": 32.584,
+   "key": false
+  },
+  {
+   "text": "down!",
+   "line": 11,
+   "start": 32.651,
+   "end": 33.051,
+   "key": false
+  },
+  {
+   "text": "Twenty",
+   "line": 11,
+   "start": 33.451,
+   "end": 33.718,
+   "key": true
+  },
+  {
+   "text": "million",
+   "line": 11,
+   "start": 33.851,
+   "end": 34.184,
+   "key": false
+  },
+  {
+   "text": "for",
+   "line": 11,
+   "start": 34.251,
+   "end": 34.384,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 11,
+   "start": 34.418,
+   "end": 34.451,
+   "key": false
+  },
+  {
+   "text": "risk.",
+   "line": 11,
+   "start": 34.584,
+   "end": 35.184,
+   "key": false
+  },
+  {
+   "text": "Wait",
+   "line": 12,
+   "start": 35.669,
+   "end": 35.869,
+   "key": false
+  },
+  {
+   "text": "till",
+   "line": 12,
+   "start": 35.902,
+   "end": 36.002,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 12,
+   "start": 36.069,
+   "end": 36.136,
+   "key": false
+  },
+  {
+   "text": "hear",
+   "line": 12,
+   "start": 36.202,
+   "end": 36.269,
+   "key": false
+  },
+  {
+   "text": "my",
+   "line": 12,
+   "start": 36.336,
+   "end": 36.469,
+   "key": false
+  },
+  {
+   "text": "other",
+   "line": 12,
+   "start": 36.536,
+   "end": 36.669,
+   "key": false
+  },
+  {
+   "text": "buyer.",
+   "line": 12,
+   "start": 36.802,
+   "end": 37.136,
+   "key": true
+  },
+  {
+   "text": "A",
+   "line": 13,
+   "start": 37.469,
+   "end": 37.536,
+   "key": false
+  },
+  {
+   "text": "Marine",
+   "line": 13,
+   "start": 37.636,
+   "end": 37.869,
+   "key": false
+  },
+  {
+   "text": "Captain",
+   "line": 13,
+   "start": 37.936,
+   "end": 38.269,
+   "key": false
+  },
+  {
+   "text": "offered",
+   "line": 13,
+   "start": 38.336,
+   "end": 38.669,
+   "key": false
+  },
+  {
+   "text": "ninety",
+   "line": 13,
+   "start": 38.736,
+   "end": 39.002,
+   "key": true
+  },
+  {
+   "text": "million—to",
+   "line": 13,
+   "start": 39.202,
+   "end": 40.002,
+   "key": false
+  },
+  {
+   "text": "bait",
+   "line": 13,
+   "start": 40.136,
+   "end": 40.336,
+   "key": false
+  },
+  {
+   "text": "Zoro",
+   "line": 13,
+   "start": 40.402,
+   "end": 40.669,
+   "key": false
+  },
+  {
+   "text": "into",
+   "line": 13,
+   "start": 40.736,
+   "end": 40.869,
+   "key": false
+  },
+  {
+   "text": "a",
+   "line": 13,
+   "start": 40.936,
+   "end": 41.002,
+   "key": false
+  },
+  {
+   "text": "trap.",
+   "line": 13,
+   "start": 41.202,
+   "end": 41.602,
+   "key": false
+  },
+  {
+   "text": "You'd",
+   "line": 14,
+   "start": 42.087,
+   "end": 42.354,
+   "key": false
+  },
+  {
+   "text": "sell",
+   "line": 14,
+   "start": 42.454,
+   "end": 42.554,
+   "key": false
+  },
+  {
+   "text": "Kuina's",
+   "line": 14,
+   "start": 42.62,
+   "end": 43.087,
+   "key": false
+  },
+  {
+   "text": "oath",
+   "line": 14,
+   "start": 43.154,
+   "end": 43.354,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 14,
+   "start": 43.42,
+   "end": 43.487,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 14,
+   "start": 43.554,
+   "end": 43.587,
+   "key": false
+  },
+  {
+   "text": "Marines?!",
+   "line": 14,
+   "start": 43.62,
+   "end": 44.554,
+   "key": true
+  },
+  {
+   "text": "Beat",
+   "line": 15,
+   "start": 45.11,
+   "end": 45.377,
+   "key": false
+  },
+  {
+   "text": "the",
+   "line": 15,
+   "start": 45.41,
+   "end": 45.443,
+   "key": false
+  },
+  {
+   "text": "offer,",
+   "line": 15,
+   "start": 45.51,
+   "end": 45.977,
+   "key": true
+  },
+  {
+   "text": "old",
+   "line": 15,
+   "start": 46.043,
+   "end": 46.177,
+   "key": false
+  },
+  {
+   "text": "man.",
+   "line": 15,
+   "start": 46.243,
+   "end": 46.777,
+   "key": false
+  },
+  {
+   "text": "Forty-five",
+   "line": 16,
+   "start": 47.261,
+   "end": 47.928,
+   "key": true
+  },
+  {
+   "text": "million.",
+   "line": 16,
+   "start": 48.128,
+   "end": 48.794,
+   "key": false
+  },
+  {
+   "text": "Eighty.",
+   "line": 17,
+   "start": 49.278,
+   "end": 50.078,
+   "key": true
+  },
+  {
+   "text": "You",
+   "line": 17,
+   "start": 50.145,
+   "end": 50.278,
+   "key": false
+  },
+  {
+   "text": "care",
+   "line": 17,
+   "start": 50.345,
+   "end": 50.545,
+   "key": false
+  },
+  {
+   "text": "about",
+   "line": 17,
+   "start": 50.611,
+   "end": 50.811,
+   "key": false
+  },
+  {
+   "text": "that",
+   "line": 17,
+   "start": 50.878,
+   "end": 50.945,
+   "key": false
+  },
+  {
+   "text": "oath.",
+   "line": 17,
+   "start": 51.011,
+   "end": 51.545,
+   "key": true
+  },
+  {
+   "text": "Sixty-five",
+   "line": 18,
+   "start": 52.03,
+   "end": 52.897,
+   "key": true
+  },
+  {
+   "text": "million!",
+   "line": 18,
+   "start": 53.163,
+   "end": 53.83,
+   "key": false
+  },
+  {
+   "text": "Final",
+   "line": 18,
+   "start": 54.03,
+   "end": 54.297,
+   "key": false
+  },
+  {
+   "text": "offer—if",
+   "line": 18,
+   "start": 54.363,
+   "end": 55.163,
+   "key": false
+  },
+  {
+   "text": "Zoro",
+   "line": 18,
+   "start": 55.23,
+   "end": 55.497,
+   "key": true
+  },
+  {
+   "text": "comes,",
+   "line": 18,
+   "start": 55.563,
+   "end": 56.097,
+   "key": false
+  },
+  {
+   "text": "I",
+   "line": 18,
+   "start": 56.163,
+   "end": 56.23,
+   "key": false
+  },
+  {
+   "text": "point",
+   "line": 18,
+   "start": 56.297,
+   "end": 56.497,
+   "key": false
+  },
+  {
+   "text": "to",
+   "line": 18,
+   "start": 56.563,
+   "end": 56.697,
+   "key": false
+  },
+  {
+   "text": "you.",
+   "line": 18,
+   "start": 56.763,
+   "end": 57.23,
+   "key": true
+  },
+  {
+   "text": "Deal.",
+   "line": 19,
+   "start": 57.715,
+   "end": 58.215,
+   "key": true
+  },
+  {
+   "text": "Keep",
+   "line": 19,
+   "start": 58.382,
+   "end": 58.515,
+   "key": false
+  },
+  {
+   "text": "it",
+   "line": 19,
+   "start": 58.582,
+   "end": 58.649,
+   "key": false
+  },
+  {
+   "text": "sharp.",
+   "line": 19,
+   "start": 58.715,
+   "end": 59.249,
+   "key": true
+  },
+  {
+   "text": "Would",
+   "line": 20,
+   "start": 59.734,
+   "end": 59.934,
+   "key": false
+  },
+  {
+   "text": "you",
+   "line": 20,
+   "start": 60.001,
+   "end": 60.068,
+   "key": true
+  },
+  {
+   "text": "pay",
+   "line": 20,
+   "start": 60.168,
+   "end": 60.268,
+   "key": false
+  },
+  {
+   "text": "sixty-five",
+   "line": 20,
+   "start": 60.401,
+   "end": 60.934,
+   "key": false
+  },
+  {
+   "text": "million—knowing",
+   "line": 20,
+   "start": 61.134,
+   "end": 62.268,
+   "key": false
+  },
+  {
+   "text": "Zoro's",
+   "line": 20,
+   "start": 62.334,
+   "end": 62.734,
+   "key": false
+  },
+  {
+   "text": "coming?",
+   "line": 20,
+   "start": 62.901,
+   "end": 63.334,
+   "key": false
+  }
+ ]
+}

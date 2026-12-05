@@ -1,16 +1,16 @@
 {
- "duration": 44.116,
- "voiceKey": "673f1dd1",
+ "duration": 47.189,
+ "voiceKey": "fd9638e3",
  "lines": [
   "Tsukuyomi can trap someone for days in a single second.",
   "It's a Mangekyō Sharingan genjutsu, named after the Shinto moon god.",
-  "With a single glance, Itachi pulls his target into an illusion world.",
-  "Inside it, Itachi controls time, space, and even mass.",
-  "He trapped Kakashi there for seventy-two hours of torment.",
+  "With a single glance, Itachi Uchiha pulls his target into an illusion world.",
+  "Inside it, Itachi Uchiha controls time, space, and even mass.",
+  "He trapped Kakashi Hatake there for seventy-two hours of torment.",
   "But in the real world, only a moment passed.",
-  "Kakashi collapsed, and was left unable to fight.",
+  "Kakashi Hatake collapsed, and was left unable to fight.",
   "Tsukuyomi doesn't wound the body. It breaks the mind.",
-  "But it isn't free. Each use drains Itachi's chakra and strains his eyes.",
+  "But it isn't free. Each use drains Itachi Uchiha's chakra and strains his eyes.",
   "Next: Susanoo, the giant warrior that protects the Uchiha."
  ],
  "words": [
@@ -165,546 +165,581 @@
    "text": "With",
    "line": 2,
    "start": 9.462,
-   "end": 9.769,
+   "end": 9.789,
    "key": false
   },
   {
    "text": "a",
    "line": 2,
-   "start": 9.769,
-   "end": 9.922,
+   "start": 9.789,
+   "end": 9.953,
    "key": false
   },
   {
    "text": "single",
    "line": 2,
-   "start": 9.922,
-   "end": 10.331,
+   "start": 9.953,
+   "end": 10.389,
    "key": false
   },
   {
    "text": "glance,",
    "line": 2,
-   "start": 10.331,
-   "end": 10.894,
+   "start": 10.389,
+   "end": 10.989,
    "key": true
   },
   {
    "text": "Itachi",
    "line": 2,
-   "start": 10.894,
-   "end": 11.303,
+   "start": 10.989,
+   "end": 11.425,
+   "key": false
+  },
+  {
+   "text": "Uchiha",
+   "line": 2,
+   "start": 11.425,
+   "end": 11.862,
    "key": false
   },
   {
    "text": "pulls",
    "line": 2,
-   "start": 11.303,
-   "end": 11.661,
+   "start": 11.862,
+   "end": 12.243,
    "key": false
   },
   {
    "text": "his",
    "line": 2,
-   "start": 11.661,
-   "end": 11.917,
+   "start": 12.243,
+   "end": 12.516,
    "key": false
   },
   {
    "text": "target",
    "line": 2,
-   "start": 11.917,
-   "end": 12.326,
+   "start": 12.516,
+   "end": 12.952,
    "key": false
   },
   {
    "text": "into",
    "line": 2,
-   "start": 12.326,
-   "end": 12.633,
+   "start": 12.952,
+   "end": 13.28,
    "key": false
   },
   {
    "text": "an",
    "line": 2,
-   "start": 12.633,
-   "end": 12.838,
+   "start": 13.28,
+   "end": 13.498,
    "key": false
   },
   {
    "text": "illusion",
    "line": 2,
-   "start": 12.838,
-   "end": 13.349,
+   "start": 13.498,
+   "end": 14.043,
    "key": false
   },
   {
    "text": "world.",
    "line": 2,
-   "start": 13.349,
-   "end": 13.707,
+   "start": 14.043,
+   "end": 14.425,
    "key": false
   },
   {
    "text": "Inside",
    "line": 3,
-   "start": 14.258,
-   "end": 14.725,
+   "start": 14.975,
+   "end": 15.461,
    "key": false
   },
   {
    "text": "it,",
    "line": 3,
-   "start": 14.725,
-   "end": 15.133,
+   "start": 15.461,
+   "end": 15.885,
    "key": false
   },
   {
    "text": "Itachi",
    "line": 3,
-   "start": 15.133,
-   "end": 15.6,
+   "start": 15.885,
+   "end": 16.371,
+   "key": false
+  },
+  {
+   "text": "Uchiha",
+   "line": 3,
+   "start": 16.371,
+   "end": 16.856,
    "key": false
   },
   {
    "text": "controls",
    "line": 3,
-   "start": 15.6,
-   "end": 16.184,
+   "start": 16.856,
+   "end": 17.463,
    "key": false
   },
   {
    "text": "time,",
    "line": 3,
-   "start": 16.184,
-   "end": 16.709,
+   "start": 17.463,
+   "end": 18.009,
    "key": true
   },
   {
    "text": "space,",
    "line": 3,
-   "start": 16.709,
-   "end": 17.293,
+   "start": 18.009,
+   "end": 18.616,
    "key": false
   },
   {
    "text": "and",
    "line": 3,
-   "start": 17.293,
-   "end": 17.585,
+   "start": 18.616,
+   "end": 18.92,
    "key": false
   },
   {
    "text": "even",
    "line": 3,
-   "start": 17.585,
-   "end": 17.935,
+   "start": 18.92,
+   "end": 19.284,
    "key": false
   },
   {
    "text": "mass.",
    "line": 3,
-   "start": 17.935,
-   "end": 18.285,
+   "start": 19.284,
+   "end": 19.648,
    "key": true
   },
   {
    "text": "He",
    "line": 4,
-   "start": 18.835,
-   "end": 19.046,
+   "start": 20.198,
+   "end": 20.413,
    "key": false
   },
   {
    "text": "trapped",
    "line": 4,
-   "start": 19.046,
-   "end": 19.522,
+   "start": 20.413,
+   "end": 20.898,
    "key": false
   },
   {
    "text": "Kakashi",
    "line": 4,
-   "start": 19.522,
-   "end": 19.998,
+   "start": 20.898,
+   "end": 21.383,
+   "key": false
+  },
+  {
+   "text": "Hatake",
+   "line": 4,
+   "start": 21.383,
+   "end": 21.814,
    "key": false
   },
   {
    "text": "there",
    "line": 4,
-   "start": 19.998,
-   "end": 20.368,
+   "start": 21.814,
+   "end": 22.191,
    "key": false
   },
   {
    "text": "for",
    "line": 4,
-   "start": 20.368,
-   "end": 20.632,
+   "start": 22.191,
+   "end": 22.46,
    "key": false
   },
   {
    "text": "seventy-two",
    "line": 4,
-   "start": 20.632,
-   "end": 21.267,
+   "start": 22.46,
+   "end": 23.107,
    "key": true
   },
   {
    "text": "hours",
    "line": 4,
-   "start": 21.267,
-   "end": 21.637,
+   "start": 23.107,
+   "end": 23.484,
    "key": false
   },
   {
    "text": "of",
    "line": 4,
-   "start": 21.637,
-   "end": 21.848,
+   "start": 23.484,
+   "end": 23.699,
    "key": false
   },
   {
    "text": "torment.",
    "line": 4,
-   "start": 21.848,
-   "end": 22.324,
+   "start": 23.699,
+   "end": 24.184,
    "key": false
   },
   {
    "text": "But",
    "line": 5,
-   "start": 22.874,
-   "end": 23.106,
+   "start": 24.734,
+   "end": 24.966,
    "key": false
   },
   {
    "text": "in",
    "line": 5,
-   "start": 23.106,
-   "end": 23.292,
+   "start": 24.966,
+   "end": 25.152,
    "key": false
   },
   {
    "text": "the",
    "line": 5,
-   "start": 23.292,
-   "end": 23.525,
+   "start": 25.152,
+   "end": 25.385,
    "key": false
   },
   {
    "text": "real",
    "line": 5,
-   "start": 23.525,
-   "end": 23.803,
+   "start": 25.385,
+   "end": 25.663,
    "key": false
   },
   {
    "text": "world,",
    "line": 5,
-   "start": 23.803,
-   "end": 24.268,
+   "start": 25.663,
+   "end": 26.128,
    "key": false
   },
   {
    "text": "only",
    "line": 5,
-   "start": 24.268,
-   "end": 24.547,
+   "start": 26.128,
+   "end": 26.407,
    "key": false
   },
   {
    "text": "a",
    "line": 5,
-   "start": 24.547,
-   "end": 24.686,
+   "start": 26.407,
+   "end": 26.546,
    "key": false
   },
   {
    "text": "moment",
    "line": 5,
-   "start": 24.686,
-   "end": 25.058,
+   "start": 26.546,
+   "end": 26.918,
    "key": true
   },
   {
    "text": "passed.",
    "line": 5,
-   "start": 25.058,
-   "end": 25.43,
+   "start": 26.918,
+   "end": 27.29,
    "key": false
   },
   {
    "text": "Kakashi",
    "line": 6,
-   "start": 25.98,
-   "end": 26.453,
+   "start": 27.84,
+   "end": 28.357,
+   "key": false
+  },
+  {
+   "text": "Hatake",
+   "line": 6,
+   "start": 28.357,
+   "end": 28.817,
    "key": false
   },
   {
    "text": "collapsed,",
    "line": 6,
-   "start": 26.453,
-   "end": 27.19,
+   "start": 28.817,
+   "end": 29.621,
    "key": true
   },
   {
    "text": "and",
    "line": 6,
-   "start": 27.19,
-   "end": 27.453,
+   "start": 29.621,
+   "end": 29.908,
    "key": false
   },
   {
    "text": "was",
    "line": 6,
-   "start": 27.453,
-   "end": 27.716,
+   "start": 29.908,
+   "end": 30.196,
    "key": false
   },
   {
    "text": "left",
    "line": 6,
-   "start": 27.716,
-   "end": 28.032,
+   "start": 30.196,
+   "end": 30.54,
    "key": false
   },
   {
    "text": "unable",
    "line": 6,
-   "start": 28.032,
-   "end": 28.452,
+   "start": 30.54,
+   "end": 31,
    "key": false
   },
   {
    "text": "to",
    "line": 6,
-   "start": 28.452,
-   "end": 28.663,
+   "start": 31,
+   "end": 31.23,
    "key": false
   },
   {
    "text": "fight.",
    "line": 6,
-   "start": 28.663,
-   "end": 29.031,
+   "start": 31.23,
+   "end": 31.632,
    "key": false
   },
   {
    "text": "Tsukuyomi",
    "line": 7,
-   "start": 29.581,
-   "end": 30.273,
+   "start": 32.182,
+   "end": 32.874,
    "key": false
   },
   {
    "text": "doesn't",
    "line": 7,
-   "start": 30.273,
-   "end": 30.776,
+   "start": 32.874,
+   "end": 33.377,
    "key": false
   },
   {
    "text": "wound",
    "line": 7,
-   "start": 30.776,
-   "end": 31.217,
+   "start": 33.377,
+   "end": 33.818,
    "key": false
   },
   {
    "text": "the",
    "line": 7,
-   "start": 31.217,
-   "end": 31.531,
+   "start": 33.818,
+   "end": 34.132,
    "key": false
   },
   {
    "text": "body.",
    "line": 7,
-   "start": 31.531,
-   "end": 31.909,
+   "start": 34.132,
+   "end": 34.51,
    "key": false
   },
   {
    "text": "It",
    "line": 7,
-   "start": 32.209,
-   "end": 32.424,
+   "start": 34.81,
+   "end": 35.025,
    "key": false
   },
   {
    "text": "breaks",
    "line": 7,
-   "start": 32.424,
-   "end": 32.853,
+   "start": 35.025,
+   "end": 35.455,
    "key": false
   },
   {
    "text": "the",
    "line": 7,
-   "start": 32.853,
-   "end": 33.122,
+   "start": 35.455,
+   "end": 35.724,
    "key": false
   },
   {
    "text": "mind.",
    "line": 7,
-   "start": 33.122,
-   "end": 33.444,
+   "start": 35.724,
+   "end": 36.046,
    "key": true
   },
   {
    "text": "But",
    "line": 8,
-   "start": 33.994,
-   "end": 34.282,
+   "start": 36.596,
+   "end": 36.884,
    "key": false
   },
   {
    "text": "it",
    "line": 8,
-   "start": 34.282,
-   "end": 34.512,
+   "start": 36.884,
+   "end": 37.114,
    "key": false
   },
   {
    "text": "isn't",
    "line": 8,
-   "start": 34.512,
-   "end": 34.858,
+   "start": 37.114,
+   "end": 37.46,
    "key": false
   },
   {
    "text": "free.",
    "line": 8,
-   "start": 34.858,
-   "end": 35.203,
+   "start": 37.46,
+   "end": 37.805,
    "key": false
   },
   {
    "text": "Each",
    "line": 8,
-   "start": 35.503,
-   "end": 35.892,
+   "start": 38.105,
+   "end": 38.49,
    "key": false
   },
   {
    "text": "use",
    "line": 8,
-   "start": 35.892,
-   "end": 36.216,
+   "start": 38.49,
+   "end": 38.81,
    "key": false
   },
   {
    "text": "drains",
    "line": 8,
-   "start": 36.216,
-   "end": 36.734,
+   "start": 38.81,
+   "end": 39.323,
    "key": false
   },
   {
-   "text": "Itachi's",
+   "text": "Itachi",
    "line": 8,
-   "start": 36.734,
-   "end": 37.317,
+   "start": 39.323,
+   "end": 39.836,
+   "key": false
+  },
+  {
+   "text": "Uchiha's",
+   "line": 8,
+   "start": 39.836,
+   "end": 40.413,
    "key": false
   },
   {
    "text": "chakra",
    "line": 8,
-   "start": 37.317,
-   "end": 37.836,
+   "start": 40.413,
+   "end": 40.926,
    "key": true
   },
   {
    "text": "and",
    "line": 8,
-   "start": 37.836,
-   "end": 38.16,
+   "start": 40.926,
+   "end": 41.247,
    "key": false
   },
   {
    "text": "strains",
    "line": 8,
-   "start": 38.16,
-   "end": 38.743,
+   "start": 41.247,
+   "end": 41.824,
    "key": false
   },
   {
    "text": "his",
    "line": 8,
-   "start": 38.743,
-   "end": 39.067,
+   "start": 41.824,
+   "end": 42.144,
    "key": false
   },
   {
    "text": "eyes.",
    "line": 8,
-   "start": 39.067,
-   "end": 39.456,
+   "start": 42.144,
+   "end": 42.529,
    "key": true
   },
   {
    "text": "Next:",
    "line": 9,
-   "start": 40.006,
-   "end": 40.502,
+   "start": 43.079,
+   "end": 43.575,
    "key": false
   },
   {
    "text": "Susanoo,",
    "line": 9,
-   "start": 40.502,
-   "end": 41.162,
+   "start": 43.575,
+   "end": 44.235,
    "key": true
   },
   {
    "text": "the",
    "line": 9,
-   "start": 41.162,
-   "end": 41.438,
+   "start": 44.235,
+   "end": 44.511,
    "key": false
   },
   {
    "text": "giant",
    "line": 9,
-   "start": 41.438,
-   "end": 41.823,
+   "start": 44.511,
+   "end": 44.896,
    "key": false
   },
   {
    "text": "warrior",
    "line": 9,
-   "start": 41.823,
-   "end": 42.319,
+   "start": 44.896,
+   "end": 45.392,
    "key": false
   },
   {
    "text": "that",
    "line": 9,
-   "start": 42.319,
-   "end": 42.649,
+   "start": 45.392,
+   "end": 45.722,
    "key": false
   },
   {
    "text": "protects",
    "line": 9,
-   "start": 42.649,
-   "end": 43.2,
+   "start": 45.722,
+   "end": 46.273,
    "key": false
   },
   {
    "text": "the",
    "line": 9,
-   "start": 43.2,
-   "end": 43.475,
+   "start": 46.273,
+   "end": 46.548,
    "key": false
   },
   {
    "text": "Uchiha.",
    "line": 9,
-   "start": 43.475,
-   "end": 43.916,
+   "start": 46.548,
+   "end": 46.989,
    "key": false
   }
  ]

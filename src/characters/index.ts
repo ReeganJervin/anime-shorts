@@ -113,6 +113,27 @@ export {
   type SaboProps,
 } from './mera-mera';
 export {
+  AmaNoMurakumoClash,
+  ConvergingLightBurst,
+  HakiLightIntercept,
+  Kizaru,
+  LightTransformationShowcase,
+  PikaPikaFruit,
+  YasakaniBarrage,
+  YataNoKagamiPath,
+  type KizaruProps,
+  type PikaPikaFruitProps,
+} from './pika-pika';
+export {
+  ElThorBeam,
+  ElectricBolts,
+  Enel,
+  GoroGoroFruit,
+  HeartRestartMonitor,
+  SkypieaRadar,
+  StormClouds,
+} from './goro-goro';
+export {
   FruitWallpaperGrand,
   GomuGomuFruit3D,
   GoroGoroFruit3D,

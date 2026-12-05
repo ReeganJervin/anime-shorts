@@ -1,0 +1,103 @@
+{
+  "video": "pawn-04-shusui",
+  "episode": 4,
+  "itemTitle": "SHUSUI",
+  "itemSubtitle": "ONE OF THE 21 GREAT GRADE BLACK BLADES",
+  "currency": "฿",
+  "item": {
+    "kind": "katana",
+    "saya": "#15161e",
+    "tsuka": "#1b1c24",
+    "wrap": "#8c1d2c",
+    "tsuba": "#d6ad55",
+    "fittings": "#d6ad55",
+    "cord": "#9c2030",
+    "blade": "#1b1922",
+    "tsubaShape": "flower"
+  },
+  "flashback": [
+    {
+      "lines": [
+        5
+      ],
+      "panel": "relic"
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "panel": "duel",
+      "count": 100
+    },
+    {
+      "lines": [
+        8
+      ],
+      "panel": "oath"
+    }
+  ],
+  "threatWord": "Zoro",
+  "prices": {
+    "fakeout": {
+      "amount": 80000,
+      "who": "OWNER OFFERS",
+      "word": "Eighty",
+      "line": 2
+    },
+    "ask": {
+      "amount": 200000000,
+      "who": "JACK ASKS",
+      "word": "hundred",
+      "line": 9
+    },
+    "lowball": {
+      "amount": 40000000,
+      "who": "OWNER OFFERS",
+      "word": "Forty",
+      "line": 11
+    },
+    "counter": {
+      "amount": 180000000,
+      "who": "JACK ASKS",
+      "word": "eighty",
+      "line": 13
+    },
+    "offer2": {
+      "amount": 85000000,
+      "who": "OWNER OFFERS",
+      "word": "Eighty-five",
+      "line": 16
+    },
+    "counter2": {
+      "amount": 150000000,
+      "who": "JACK ASKS",
+      "word": "fifty",
+      "line": 17
+    },
+    "last_offer": {
+      "amount": 120000000,
+      "who": "FINAL OFFER",
+      "word": "twenty",
+      "line": 18
+    },
+    "deal": {
+      "amount": 120000000,
+      "who": "SOLD",
+      "word": "Deal",
+      "line": 19
+    }
+  },
+  "tagline": [
+    "EVERY LEGEND",
+    "HAS A PRICE"
+  ],
+  "question": "WHICH BLADE WALKS IN NEXT?",
+  "characterArt": "25d-56",
+  "shots": [
+    [
+      "ownerWarn",
+      "L11"
+    ]
+  ]
+}

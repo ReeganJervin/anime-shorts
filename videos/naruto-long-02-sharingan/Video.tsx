@@ -1,5 +1,6 @@
 import React from 'react';
-import { EndScreen, defineVideo } from '../../src/kit';
+import { EndScreen, defineVideo, type Timing } from '../../src/kit';
+import { withPresenterAvatar } from '../../src/scenes/anime-explainer/avatar/withPresenterAvatar';
 import config from './config.json';
 import timing from './timing.json';
 import * as A from './scenes-a';
@@ -12,9 +13,9 @@ import * as C from './scenes-c';
 
 const Outro: React.FC = () => <EndScreen />;
 
-export default defineVideo({
+const baseVideo = defineVideo({
   config: config as Parameters<typeof defineVideo>[0]['config'],
-  timing,
+  timing: timing as Timing,
   scenes: [
     // intro
     { line: 0, component: A.I0 },
@@ -165,4 +166,9 @@ export default defineVideo({
     { word: 'Susanoo', line: 77, boost: 1.6 },
     { word: 'Rinnegan', line: 125, boost: 1.5 },
   ],
+});
+
+export default withPresenterAvatar(baseVideo, {
+  config,
+  timing: timing as Timing,
 });
