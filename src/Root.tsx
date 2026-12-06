@@ -8,6 +8,7 @@ import { DURATION_FRAMES, FPS, H, HxHMorelScene, W } from './scenes/hxh-morel-te
 import * as EscanorWalk from './scenes/escanor-walk-test/Scene';
 import { EscanorWalkTemplates } from './scenes/escanor-walk-test/Templates';
 import { PawnAnimeLab } from './scenes/pawn-anime/Lab';
+import * as FoodPotato from './scenes/food-potato-test/Scene';
 import {
   GURA_TEST_FPS,
   GURA_TEST_FRAMES,
@@ -52,6 +53,14 @@ export const RemotionRoot: React.FC = () => (
     />
     <EscanorWalkTemplates />
     <PawnAnimeLab />
+    <Composition
+      id="food-potato-test"
+      component={FoodPotato.FoodPotatoTest}
+      durationInFrames={FoodPotato.DURATION_FRAMES}
+      fps={FoodPotato.FPS}
+      width={FoodPotato.W}
+      height={FoodPotato.H}
+    />
     <Composition
       id="op-gura-gura-presenter-test"
       component={GuraGuraPresenterTest}
